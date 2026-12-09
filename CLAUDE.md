@@ -46,3 +46,6 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 - Added three verified GitHub source links to `data/manual_skill_candidates.json`: `rtk-ai/rtk`, `headroomlabs-ai/headroom`, `microsoft/LLMLingua`; the public candidate queue now contains 34 items. Root upstream README and LICENSE files checked.
 - RTK edition licensing varies: Apache-2.0 OSS filter edition vs BUSL-1.1 engine/proxy components; Headroom root Apache-2.0; LLMLingua root MIT. This does not clear transitive licenses.
 - Each remains SOURCE_LINK_VERIFIED_UNREVIEWED / LIMITED_ROOT_STATIC_HOLD. No install, execution or integration to production plugins. Evaluate against existing Context Mode, code indexing and observability stack. Measure actual total-token savings, cost, latency and exact evidence preservation on separate research plugin and twelve-book tasks.
+
+## 2026-12-09 — Creative UI manual intake
+- Added two source links to the unreviewed manual queue; one is a commercial vendor link, not GitHub. See `data/intake/creative-ui-sources-2026-12-09.md`. No reviewed promotion, third-party execution, or Pages change.

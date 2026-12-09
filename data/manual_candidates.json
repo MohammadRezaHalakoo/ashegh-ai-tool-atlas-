@@ -292,5 +292,36 @@
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
     "source_date": "2026-11-12"
+  },
+  {
+    "id": "github:reallabsprojects/realcreativex",
+    "name": "RealCreativeX",
+    "url": "https://github.com/reallabsprojects/RealCreativeX",
+    "proposed_category": "Interfaces",
+    "description": "Windows x64 creative toolkit with Persian and English font previews, asset organization, and palette/contrast tools.",
+    "archived": false,
+    "license_spdx": "UNKNOWN",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Upstream repository and prerelease",
+    "source_type": "github_release",
+    "source_date": "2026-12-09",
+    "release_url": "https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.3",
+    "risk_notes": [
+      "Unsigned prerelease; clean-Windows installation is not verified by the publisher.",
+      "No recognized upstream repository license; do not infer open-source or redistribution rights."
+    ]
+  },
+  {
+    "id": "vendor:dev3.tech/aurora-login",
+    "name": "Aurora Login (DEV3)",
+    "url": "https://www.dev3.tech/item/dev3-motion-aurora-login",
+    "proposed_category": "Interfaces",
+    "description": "Commercial animated sign-in UI template using three.js, GLSL, and GSAP; not an authentication backend.",
+    "license_spdx": "UNKNOWN",
+    "license_note": "Commercial vendor terms; no open-source grant or official GitHub repository verified.",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Vendor product and license listing",
+    "source_type": "vendor_product",
+    "source_date": "2026-12-09"
   }
 ]

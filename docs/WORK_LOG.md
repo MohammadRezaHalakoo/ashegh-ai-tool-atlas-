@@ -4,3 +4,6 @@
 
 ## 2026-10-20 — 24-domain discovery expansion and scheduled run verification
 Expanded public GitHub discovery from eight to 24 topic domains with rate-limit-conscious delays, retries and failure gates. Updated eligibility taxonomy and tests. Checked actual GitHub Actions: Pages scheduled run succeeded 2026-10-19; operations health scheduled run failed, with the failure Issue step succeeding. No successful scheduled discovery or source-metadata runs were observed yet; do not assert daily end-to-end automation is validated. Do not declare v1.0.0 complete until first full scheduled chain, 7-day reliability, review of new entries and remaining release acceptance criteria. No private registry data exported.
+
+## 2026-12-09 — Creative UI manual intake
+- Added two source links to the unreviewed manual queue; one is a commercial vendor link, not GitHub. See `data/intake/creative-ui-sources-2026-12-09.md`. No reviewed promotion, third-party execution, or Pages change.
