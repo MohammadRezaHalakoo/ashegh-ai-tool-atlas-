@@ -371,5 +371,23 @@
     "risk_notes": [
       "Source link only; no dependency or runtime review."
     ]
+  },
+  {
+    "id": "github:ankitects/anki",
+    "name": "Anki",
+    "url": "https://github.com/ankitects/anki",
+    "proposed_category": "Language Learning",
+    "description": "Desktop spaced-repetition flashcards for vocabulary and sentence recall. A study aid, not a conversation tutor or pronunciation scorer.",
+    "archived": false,
+    "license_spdx": "AGPL-3.0-or-later",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "language learning / spaced-repetition flashcards; official GitHub README, license and release",
+    "source_type": "github_repository",
+    "source_date": "2026-12-11",
+    "risk_notes": [
+      "Source verified only; no install, dependency, security, sync, or runtime review.",
+      "Pinned source: 3bd448040c3dd432134fa2e0284dd9a703b0b726 (26.11); component licenses vary.",
+      "Upstream published security advisories; review version applicability before installation or importing decks."
+    ]
   }
 ]

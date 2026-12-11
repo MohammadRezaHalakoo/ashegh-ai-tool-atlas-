@@ -55,3 +55,9 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 
 ## 2026-12-11 — Code-graph tools
 - Recorded GitNexus and related tools as source-linked references; only GitNexus ran on a synthetic fixture. See `data/intake/code-graph-sources-2026-12-11.md` for license, scope, results and limitations. No change to editorial promotion or production configuration.
+
+## 2026-12-11 — Language-learning source candidate
+- Added Anki to the manual, unreviewed queue only. It complements spoken practice with spaced recall; it is not a conversation or pronunciation tutor.
+- [Official release 26.11](https://github.com/ankitects/anki/releases/tag/26.11), [pinned README](https://github.com/ankitects/anki/blob/3bd448040c3dd432134fa2e0284dd9a703b0b726/README.md), [pinned license](https://github.com/ankitects/anki/blob/3bd448040c3dd432134fa2e0284dd9a703b0b726/LICENSE), [upstream advisories](https://github.com/ankitects/anki/security/advisories). Root AGPL-3.0-or-later; other components have separate terms.
+- Expected/observed: one new canonical entry, no previous queue records changed, no reviewed catalogue changes. Duplicate, mismatched source, archived and promoted-status controls exercised; 8 metadata checks passed. Application runtime NOT_RUN; dependency and advisory applicability review pending. No deck import, installation, account, sync or deployment.
+- Next optional check: compare recall of ten synthetic bilingual phrases against a plain list; no microphone or personal data. Rollback: revert this intake commit.
