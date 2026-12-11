@@ -56,3 +56,6 @@ Registered Jakeschincariol/day-trader-skill and Jakeschincariol/instagram-agent-
 
 ## 2026-12-10 — RealCreativeX release metadata refresh
 - Updated the unreviewed RealCreativeX reference to Beta 7 (upstream commit `0ec6bf5d2b082d8cc304cabd64075cc0277c0759`). The publisher still reports an unsigned installer and unverified clean Windows install/launch; the release archives do not include the desktop application source. No installation, license approval, review promotion, or change to published listings. Rollback: revert this refresh commit.
+
+## 2026-12-11 — Code-graph tools
+- Recorded GitNexus and related tools as source-linked references; only GitNexus ran on a synthetic fixture. See `data/intake/code-graph-sources-2026-12-11.md` for license, scope, results and limitations. No change to editorial promotion or production configuration.
