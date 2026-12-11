@@ -389,5 +389,22 @@
       "Pinned source: 3bd448040c3dd432134fa2e0284dd9a703b0b726 (26.11); component licenses vary.",
       "Upstream published security advisories; review version applicability before installation or importing decks."
     ]
+  },
+  {
+    "id": "github:kterfan/farsi-sub",
+    "name": "FarsiSub",
+    "url": "https://github.com/kterfan/farsi-sub",
+    "proposed_category": "Speech & Audio",
+    "description": "Persian desktop subtitle editor and generator. Upstream describes local Whisper transcription and exports SRT, VTT, ASS, and optionally burned-in video.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Local Persian subtitle editing, speech recognition and RTL output",
+    "source_type": "github_repository",
+    "source_date": "2026-12-11",
+    "risk_notes": [
+      "Release v1.8.0 source pin: 10ef458da47c932d04b13c4c0f3b216a81905332; root MIT only.",
+      "Upstream documents a one-time model download; Windows installer, bundled dependencies, and offline/RTL behavior not verified. No runtime, installation or upload."
+    ]
   }
 ]
