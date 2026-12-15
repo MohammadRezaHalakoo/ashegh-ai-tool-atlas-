@@ -729,5 +729,95 @@
       "Use a disposable workspace; do not restructure existing project files.",
       "Metadata only; upstream commit 8bc2f5610d3843b3ffa31a142effe6b6337fef3c; not installed or tested."
     ]
+  },
+  {
+    "id": "github:heydamir/unslop",
+    "name": "Unslop",
+    "url": "https://github.com/heydamir/unslop",
+    "proposed_category": "Interfaces",
+    "description": "Design skill to critique and refine AI-generated interfaces.",
+    "archived": false,
+    "license_spdx": "CC-BY-4.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Retain attribution if adapting protected material; no automatic edits or video workflow.",
+      "Source only; no install, account link, runtime test or promotion.",
+      "Pinned upstream commit 896748a3220f50b16070b065941d9abba9e9b4f3; see intake note."
+    ]
+  },
+  {
+    "id": "github:21st-dev/magic-mcp",
+    "name": "21st MCP (formerly Magic MCP)",
+    "url": "https://github.com/21st-dev/magic-mcp",
+    "proposed_category": "MCP, Skills & Plugins",
+    "description": "Remote UI component discovery and generation; the repository retains the legacy compatibility proxy.",
+    "archived": false,
+    "license_spdx": "ISC",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "HOLD for connection: verify service and per-component rights and data handling before use. ISC applies to the proxy, not the hosted service or component collection.",
+      "Source only; no install, account link, runtime test or promotion.",
+      "Pinned upstream commit 4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847; see intake note."
+    ]
+  },
+  {
+    "id": "github:nutlope/hallmark",
+    "name": "Hallmark",
+    "url": "https://github.com/Nutlope/hallmark",
+    "proposed_category": "Interfaces",
+    "description": "Design and usability review skill for coding agents.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review permissions, optional services and asset provenance before activation.",
+      "Source only; no install, account link, runtime test or promotion.",
+      "Pinned upstream commit 04977e15f3dfd6ee4b74c887dac3eb52665d6c92; see intake note."
+    ]
+  },
+  {
+    "id": "github:meta/astryx",
+    "name": "Astryx",
+    "url": "https://github.com/meta/astryx",
+    "proposed_category": "Interfaces",
+    "description": "Meta’s React and StyleX design system, documented as beta at the pinned revision.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review beta compatibility and third-party asset rights independently.",
+      "Source only; no install, account link, runtime test or promotion.",
+      "Pinned upstream commit 35c0fc22d2b4758da4d9b8fd96c1e3e5bab6dcac; see intake note."
+    ]
+  },
+  {
+    "id": "github:lucasmarkes/hairline",
+    "name": "Hairline",
+    "url": "https://github.com/lucasmarkes/hairline",
+    "proposed_category": "Interfaces",
+    "description": "Isometric, pointer-responsive figures and motion design skills.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Verify reduced motion, keyboard behavior and touch before integrating.",
+      "Source only; no install, account link, runtime test or promotion.",
+      "Pinned upstream commit 034f4bf9902c6adcf3cf39d82f85e6010cb4e094; see intake note."
+    ]
   }
 ]

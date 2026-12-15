@@ -30,3 +30,6 @@ Added ten unreviewed upstream sources to the manual queue; see `data/intake/ai-a
 
 ## 2026-12-15 — Design and engineering skill intake
 Nine verified upstream references added to the manual unreviewed queue; existing entries preserved. Twelve metadata controls passed. No runtime, catalogue, Pages or workflow change.
+
+## 2026-12-15 — UI design screenshot intake
+- Recorded Unslop, 21st MCP, Hallmark, Astryx and Hairline as five metadata-only candidates after deduplication and pinned upstream source/license checks. 21st MCP is on hold for connection; the proxy license does not apply to service or component rights. No public promotion, deployment, installation, or runtime verification. Revert this intake commit to roll back.
