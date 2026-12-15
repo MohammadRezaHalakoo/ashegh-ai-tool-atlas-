@@ -24,3 +24,6 @@ Expanded public GitHub discovery from eight to 24 topic domains with rate-limit-
 - FarsiSub v1.8.0 was added to the unreviewed manual queue. [Release](https://github.com/kterfan/farsi-sub/releases/tag/v1.8.0), [source README](https://github.com/kterfan/farsi-sub/blob/10ef458da47c932d04b13c4c0f3b216a81905332/README.md), [MIT root license](https://github.com/kterfan/farsi-sub/blob/10ef458da47c932d04b13c4c0f3b216a81905332/LICENSE), [upstream advisory page](https://github.com/kterfan/farsi-sub/security/advisories).
 - Expected and observed: one canonical new entry, no changes to existing entries or reviewed catalogue. Valid metadata accepted; duplicate, wrong-origin, archived and promoted-status cases rejected. Runtime NOT_RUN; installer, bundled dependencies and model weights not approved or reviewed.
 - Next: if permitted, test on synthetic Persian speech for half-spaces, mixed-direction punctuation and monotonic SRT timecodes. Rollback: revert intake commit. No install, model download, account, media upload or publication.
+
+## 2026-12-15 — Ten AI-agent source candidates
+Added ten unreviewed upstream sources to the manual queue; see `data/intake/ai-agents-2026-12-15.md` for pins and license links. Catalogue, Pages and workflow configuration unchanged. Runtime NOT_RUN; revert the intake commit to roll back.

@@ -406,5 +406,175 @@
       "Release v1.8.0 source pin: 10ef458da47c932d04b13c4c0f3b216a81905332; root MIT only.",
       "Upstream documents a one-time model download; Windows installer, bundled dependencies, and offline/RTL behavior not verified. No runtime, installation or upload."
     ]
+  },
+  {
+    "id": "github:nousresearch/hermes-agent",
+    "name": "Hermes Agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "proposed_category": "Agent Frameworks",
+    "description": "Personal agent framework with tools and persistent memory.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review tool access and persistence with synthetic data only.",
+      "Metadata only; upstream commit 9cabe6c1cb23e6ddf6c89d24201887e165b25edd; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:n8n-io/nod",
+    "name": "Nod",
+    "url": "https://github.com/n8n-io/nod",
+    "proposed_category": "Automation & Integration",
+    "description": "Personal desktop agent with its own browser and work-assistance workflows.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Do not connect email, calendars or browser profiles before permission review.",
+      "Metadata only; upstream commit 61c8fc6a0a244c0ceed5287df69aa2bc761306d7; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:hkuds/cli-anything",
+    "name": "CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "proposed_category": "AI Coding",
+    "description": "Toolkit for creating CLI interfaces for software that agents can operate.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review generated commands and third-party packages before any execution.",
+      "Metadata only; upstream commit 34f519533bc175d2fe287ab8316b0dd99bb9cc43; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:career-ops-hq/career-ops",
+    "name": "career-ops",
+    "url": "https://github.com/career-ops-hq/career-ops",
+    "proposed_category": "Automation & Integration",
+    "description": "Job-search assistant for comparing listings, tailoring documents and tracking applications.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Synthetic CV only in a future test; no applications or personal information.",
+      "Metadata only; upstream commit 51f070815866c31d53b59750bc60e1df2cb54af3; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:langbot-app/langbot",
+    "name": "LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "proposed_category": "Agent Frameworks",
+    "description": "Host AI agents across chat platforms such as Slack, Discord and Telegram.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review permissions with a mock channel; do not connect live chat workspaces.",
+      "Metadata only; upstream commit 801035ebbf3915d351c50d8a06032ed1bb091fc5; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:ag-ui-protocol/ag-ui",
+    "name": "AG-UI",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "proposed_category": "Interfaces",
+    "description": "Open event protocol connecting agent backends to frontend apps.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Check event compatibility and approval-state handling with fixed synthetic events.",
+      "Metadata only; upstream commit e1a053f36e674ffcb3c3157c2611dbad600263c0; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:tracer-cloud/opensre",
+    "name": "OpenSRE",
+    "url": "https://github.com/Tracer-Cloud/opensre",
+    "proposed_category": "Serving & MLOps",
+    "description": "CI/CD diagnostics assistant that proposes fixes for review.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Synthetic CI logs only; no live repository write permission or execution.",
+      "Metadata only; upstream commit 698f2765004e707e0d38053e312ee6c898f8ac5b; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:hindsightai/hindsight",
+    "name": "Hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "proposed_category": "Agent Memory",
+    "description": "Memory layer for retaining, retrieving and reflecting on prior agent interactions.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review memory isolation and deletion; no personal data or benchmark claims.",
+      "Metadata only; upstream commit 0f6f5c64c610a8e04bb2248c53fc28e038eb5f15; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:pierridotite/mobile-agent-testers",
+    "name": "mobile-agent-testers",
+    "url": "https://github.com/pierridotite/mobile-agent-testers",
+    "proposed_category": "Evaluation & Observability",
+    "description": "Agent-based UI testing for iOS and Android emulators.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "First-party toy app only; no third-party apps, accounts or real traffic.",
+      "Metadata only; upstream commit 9c921cbf3fcb0012d61cb6aa94cc4f94e1714cac; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:milind-soni/openmausbot",
+    "name": "OpenMausBot",
+    "url": "https://github.com/milind-soni/OpenMausBot",
+    "proposed_category": "Agent Frameworks",
+    "description": "Desktop chat app for interacting with multiple Claude or Codex agents.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, README and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Keep connected apps and external actions disabled during any future evaluation.",
+      "Metadata only; upstream commit 0881777faad3d947a57434df164d31298ea5951a; not installed or tested."
+    ]
   }
 ]
