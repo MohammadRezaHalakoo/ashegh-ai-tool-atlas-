@@ -1,8 +1,134 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ashegh AI Tool Atlas | Discover and Compare AI Tools</title><meta name="description" content="Discover public AI agent frameworks, MCP tooling, RAG, inference engines and speech tools. Search the catalogue and read evidence-aware comparisons."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/"><style>
-:root{font-family:system-ui,sans-serif;color-scheme:dark;background:#0b1220;color:#eaf1ff}body{max-width:1160px;margin:auto;padding:24px}header{padding:32px 0}h1{font-size:clamp(2rem,5vw,3.3rem);margin:0}.muted{color:#acbad4}a{color:#8ccaff}input,select,button{font:inherit;background:#192840;border:1px solid #465b7a;color:white;padding:12px;border-radius:9px}.filters{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}.filters>*{flex:1;min-width:160px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.card{border:1px solid #31445e;background:#16233a;border-radius:14px;padding:18px;overflow-wrap:anywhere}.card h2{font-size:1.15rem;margin-top:0}.card p{min-height:54px}.pill{display:inline-block;font-size:.78rem;background:#304461;padding:5px 8px;border-radius:20px}.notice{padding:14px;border-left:3px solid #88a5d4;background:#17243b;margin:18px 0}footer{margin:36px 0;color:#a9b7d0}#error{color:#ffb6b6}
-</style></head><body><header><h1>Ashegh AI Tool Atlas</h1><p class="muted">An evidence-aware directory of open AI tooling — agents, RAG, MCP, inference, speech and more.</p><div class="notice">Public example catalogue. Source URLs are verified; software security, license compliance and performance are <strong>not audited</strong>. The private research registry is not published here.</div></header><nav aria-label="Site navigation"><a href="compare/index.html">Explore comparison guides →</a> · <a href="tools/index.html">Browse tool profiles →</a></nav><section class="filters"><input id="q" placeholder="Search tools, descriptions or categories" aria-label="Search catalogue"><select id="category" aria-label="Filter by category"><option value="">All categories</option></select><select id="sort" aria-label="Sort"><option value="name">Name A–Z</option><option value="category">Category</option></select></section><p id="count" aria-live="polite"></p><p id="error" role="alert"></p><main id="cards" class="grid"></main><footer>Want to suggest a project? Open an issue on <a href="https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/issues">GitHub</a>. Listings are informational, not endorsements.</footer><script>
-const $=id=>document.getElementById(id),q=$('q'),category=$('category'),sort=$('sort'),cards=$('cards');let entries=[];let snapshots={};
-function render(){const search=q.value.trim().toLowerCase();const selected=entries.filter(x=>(!category.value||x.category===category.value)&&(!search||[x.name,x.category,x.description,x.id].join(' ').toLowerCase().includes(search))).sort((a,b)=>String(a[sort.value]).localeCompare(String(b[sort.value])));$('count').textContent=selected.length+' results · '+entries.length+' public entries';cards.replaceChildren();for(const x of selected){const box=document.createElement('article');box.className='card';const h=document.createElement('h2'),a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=x.name;h.append(a);const p=document.createElement('p');p.textContent=x.description;const tag=document.createElement('span');tag.className='pill';tag.textContent=x.category;box.append(h,p,tag);cards.append(box)}}
-async function start(){try{const r=await fetch('./data/public_examples.json',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const data=await r.json();entries=data.items;try{const m=await fetch('./data/source_metadata.json',{cache:'no-store'});if(m.ok){const metadata=await m.json();snapshots=Object.fromEntries(metadata.items.map(x=>[x.id,x]))}}catch(e){}for(const c of [...new Set(entries.map(x=>x.category))].sort()){const o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)}render()}catch(e){$('error').textContent='Could not load the public catalogue. Please refresh the page.'}}
-for(const el of [q,category,sort])el.addEventListener('input',render);start();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashegh AI Tool Atlas | Discover and Compare AI Tools</title>
+<meta name="description" content="Find public AI tooling by job to be done. Compare documented capabilities and open original project sources.">
+<link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/">
+<style>
+:root{color-scheme:light;--ink:#172e29;--muted:#4e665f;--forest:#163931;--forest-2:#102e27;--cream:#f7f6ed;--surface:#fffefa;--line:#c8d4c8;--mint:#c3efaa;--link:#125a43;--focus:#14775b;font:16px/1.53 system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--cream);color:var(--ink)}a{color:var(--link)}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.dark a:focus-visible{outline-color:var(--mint)}h1,h2,h3,p{margin:0}svg{display:block}.wrap{max-width:76rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,2.5rem)}.dark{background:var(--forest-2);color:#f5fff3}
+.skip{position:absolute;inset:auto auto auto 1rem;transform:translateY(-200%);padding:.75rem 1rem;background:white;z-index:2}.skip:focus{transform:translateY(0)}.top{border-bottom:1px solid #47705f}.nav{min-height:4.5rem;display:flex;align-items:center;justify-content:space-between;gap:.45rem 1.25rem;flex-wrap:wrap;padding-block:.65rem}.brand{display:inline-flex;align-items:center;gap:.65rem;font-weight:800;text-decoration:none;color:#f5fff3}.brand svg{color:var(--mint)}.navlinks{display:flex;gap:.1rem .85rem;flex-wrap:wrap}.navlinks a{padding:.5rem .3rem;color:#deeee2;text-decoration:none;font-size:.92rem}.nav a:hover{text-decoration:underline}
+.hero{position:relative;overflow:hidden;isolation:isolate}.hero-inner{position:relative;display:grid;grid-template-columns:1.55fr .85fr;align-items:center;gap:2rem;padding-block:clamp(2rem,6vw,4.7rem)}.eyebrow{letter-spacing:.13em;font-weight:750;font-size:.72rem;text-transform:uppercase}.hero .eyebrow{color:var(--mint);margin-bottom:.75rem}.hero h1{font:500 clamp(2.7rem,6.35vw,5.25rem)/.99 Georgia,serif;letter-spacing:-.052em;max-width:12ch}.hero h1 em{color:var(--mint);font-style:normal}.lede{max-width:48ch;color:#deeee2;margin-top:1.05rem;font-size:clamp(1rem,2vw,1.14rem)}.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.45rem}.button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:.55rem;border:1px solid transparent;padding:.57rem .88rem;font-weight:700;text-decoration:none}.primary{background:var(--mint);color:#193629}.primary:hover{background:#d9f9cb}.ghost{color:#f3fff2;border-color:#78998b}.ghost:hover{background:#244a3f}.map{width:100%;max-height:17rem;color:#5a9a7f}.map circle.active{fill:#c3efaa;stroke:#c3efaa}
+.main{padding-block:1.85rem 3rem}.headrow{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}.headrow h2{font:500 clamp(1.9rem,4vw,2.75rem)/1.07 Georgia,serif;letter-spacing:-.03em}.help{color:var(--muted);margin-top:.3rem}.filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,.8fr) auto;gap:.75rem;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:.85rem;padding:1rem;margin-top:1.15rem}.field{min-width:0}.field label{display:block;font-weight:750;font-size:.84rem;margin-bottom:.3rem}.field input,.field select{background:#fff;color:var(--ink);border:1px solid #849b8e;width:100%;border-radius:.52rem;padding:.57rem .67rem;min-height:44px}.reset{background:#edf4e9;color:#21493a;border-color:#9bb2a2;font-size:.9rem}.reset:hover,.chip:hover{background:#dcebd9}.topics{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap;margin:.8rem 0 0}.topics span{color:var(--muted);font-size:.82rem;font-weight:650;margin-right:.2rem}.chip{padding:.38rem .7rem;min-height:36px;border:1px solid #abc0b0;border-radius:99px;background:transparent;color:#23483b;font-size:.85rem;font-weight:650}.chip[aria-pressed=true]{background:var(--forest);color:white;border-color:var(--forest)}.results{display:flex;align-items:center;min-height:2.9rem;gap:.6rem;flex-wrap:wrap}.results p{font-size:.9rem;color:var(--muted);font-weight:680}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}.card{background:var(--surface);border:1px solid var(--line);border-radius:.85rem;padding:1rem;display:flex;flex-direction:column;min-width:0;gap:.55rem;overflow-wrap:anywhere}.card:hover{border-color:#5b8c75}.card h3{font-size:1.25rem;line-height:1.15}.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}.card p{color:var(--muted);font-size:.92rem}.pill{align-self:flex-start;border-radius:.35rem;background:#e6f0e2;color:#235441;font-weight:730;font-size:.72rem;padding:.22rem .45rem}.meta{font-size:.76rem;color:var(--muted)}.card-foot{display:flex;flex-wrap:wrap;gap:.25rem .75rem;margin-top:auto;padding-top:.45rem;border-top:1px solid #dfe7db}.card-foot a{display:inline-flex;align-items:center;min-height:36px;font-size:.86rem;font-weight:700;text-underline-offset:.2em}.notice,.state{padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:var(--surface)}.notice{margin-top:1.4rem;color:var(--muted);font-size:.88rem}.state p{margin-bottom:.5rem}.foot{padding-block:1.25rem 1.8rem;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-inner{grid-template-columns:1.35fr .65fr;gap:.7rem}}
+@media(max-width:540px){.nav{justify-content:flex-start}.navlinks{width:100%}.navlinks a{min-height:44px;display:inline-flex;align-items:center}.hero-inner{display:block}.map{display:none}.grid,.filters{grid-template-columns:minmax(0,1fr)}.headrow{align-items:start}.reset{justify-self:start}.chip{min-height:44px}.card-foot a{min-height:44px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#catalogue">Skip to catalogue</a>
+<header class="dark top"><nav class="wrap nav" aria-label="Site navigation">
+<a href="./" class="brand"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="16" cy="16" r="13"/><path d="M22 10l-4 8-8 4 4-8z"/><path d="M16 1v5m0 20v5M1 16h5m20 0h5"/></svg>Ashegh AI Tool Atlas</a>
+<div class="navlinks"><a href="#catalogue">Catalogue</a><a href="compare/index.html">Compare</a><a href="tools/index.html">Profiles</a></div>
+</nav></header>
+<section class="hero dark" aria-labelledby="hero-title"><div class="wrap hero-inner">
+<div><p class="eyebrow">A field guide to open AI tooling</p><h1 id="hero-title">Find the right tool <em>for the job.</em></h1>
+<p class="lede">Explore public projects for building agents, improving search, running models locally, and more. Start with a task, then check the source.</p>
+<div class="actions"><a class="button primary" href="#catalogue">Browse tools <span aria-hidden="true">↓</span></a><a class="button ghost" href="compare/index.html">Compare approaches <span aria-hidden="true">↗</span></a></div></div>
+<svg class="map" aria-hidden="true" viewBox="0 0 396 280" fill="none"><g stroke="currentColor" stroke-width="1">
+<path opacity=".6" d="M198 16v248M74 140h248M110 52l176 176M110 228L286 52"/><circle cx="198" cy="140" r="112"/><circle cx="198" cy="140" r="88"/><circle cx="198" cy="140" r="62"/><circle cx="198" cy="140" r="35"/><path d="m198 28 62 50 50 62-50 62-62 50-62-50-50-62 50-62zm-62 50 62 62 62-62m-62 62v112m0-112-62 62m62-62 112 0m-112 0 62 62"/><path d="M198 16l6 12h-12z" fill="#c3efaa"/><circle class="active" cx="198" cy="140" r="4"/><circle class="active" cx="260" cy="78" r="4"/><circle class="active" cx="136" cy="202" r="4"/><circle class="active" cx="310" cy="140" r="3"/><circle class="active" cx="198" cy="252" r="3"/>
+</g></svg>
+</div></section>
+<main id="catalogue" class="wrap main" tabindex="-1">
+<div class="headrow"><div><p class="eyebrow">Public catalogue</p><h2>Explore the atlas</h2><p class="help">Search by name, topic or what you want to build.</p></div></div>
+<form id="filters" class="filters" role="search" aria-label="Filter the tool catalogue">
+<div class="field"><label for="q">Search tools</label><input id="q" name="q" type="search" placeholder="e.g. speech recognition" autocomplete="off"></div>
+<div class="field"><label for="category">Category</label><select id="category" name="category"><option value="">All categories</option></select></div>
+<div class="field"><label for="sort">Sort by</label><select id="sort" name="sort"><option value="name">Name A–Z</option><option value="category">Category</option></select></div>
+<button type="button" class="button reset" id="reset">Clear filters</button>
+</form>
+<div id="topics" class="topics" hidden><span>Quick filters</span></div>
+<div class="results"><p id="count" aria-live="polite" aria-atomic="true">Loading public tools…</p></div>
+<div id="error" class="state" hidden><p id="error-message" role="alert"></p><button class="button reset" type="button" id="retry">Try again</button></div>
+<div id="empty" class="state" hidden><p><strong>No matching tools.</strong> Try a shorter search or choose a different category.</p><button class="button reset" type="button" id="reset-empty">Show all tools</button></div>
+<div id="cards" class="grid" aria-label="Matching tools"></div>
+<noscript><p class="notice">Search requires JavaScript. You can still <a href="tools/index.html">browse tool profiles</a> or <a href="compare/index.html">read comparison guides</a>.</p></noscript>
+<aside class="notice"><strong>What’s checked:</strong> source links are verified. Security, license compliance, and performance are not audited. Listings are informational, not endorsements.</aside>
+</main>
+<footer class="wrap foot">Know a useful tool? <a href="https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/issues">Suggest it on GitHub</a>.</footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const q=$('q'),cat=$('category'),sort=$('sort'),cards=$('cards'),topics=$('topics'), count=$('count');
+const topicList=[['Build agents','Agent Frameworks'],['Search & RAG','RAG & Search'],['Connect tools','MCP, Skills & Plugins'],['Run locally','Local Inference'],['Speech & audio','Speech & Audio']];
+let entries=[], snapshots=new Map(), ready=false, initial=true;
+const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const getJSON=async path=>{const r=await fetch(path);if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+const elem=(tag,text,className)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(className)e.className=className;return e};
+function locationState(){
+ const p=new URLSearchParams(location.search);
+ q.value=(p.get('q')??'').slice(0,180);
+ const value=p.get('category')??'';
+ cat.value=Array.from(cat.options).some(o=>o.value===value)?value:'';
+ sort.value=p.get('sort')==='category'?'category':'name';
+}
+function keepURL(){
+ const url=new URL(location.href);
+ for(const [k,v] of [['q',q.value.trim()],['category',cat.value],['sort',sort.value==='name'?'':sort.value]]) v?url.searchParams.set(k,v):url.searchParams.delete(k);
+ if(url.href!==location.href)history.replaceState(null,'',url);
+}
+function profileURL(id){return 'tools/'+id.slice(7).replace('/','--').toLowerCase()+'.html'}
+function matchURL(value){try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='github.com'&&!u.username&&!u.password&&!u.port?u.href:null}catch{return null}}
+function makeCard(x){
+ const box=elem('article',null,'card'), heading=elem('h3'), title=elem('a',x.name);
+ const profile=profileURL(x.id);title.href=profile;heading.append(title);
+ box.append(elem('span',x.category,'pill'),heading,elem('p',x.description));
+ const status=elem('div',null,'meta');status.dataset.tool=x.id;status.hidden=true;box.append(status);
+ const foot=elem('div',null,'card-foot'),more=elem('a','View profile →');
+ more.href=profile;
+ more.setAttribute('aria-label','View profile: '+x.name);
+ foot.append(more);
+ const source=matchURL(x.url);
+ if(source){const g=elem('a','GitHub ↗');g.href=source;g.target='_blank';g.rel='noopener noreferrer';g.setAttribute('aria-label',x.name+' on GitHub (opens in a new tab)');foot.append(g)}
+ box.append(foot);return box;
+}
+function updateMetadata(){
+ for(const el of cards.querySelectorAll('[data-tool]')){
+  const m=snapshots.get(el.dataset.tool);
+  const label=m?.archived===true?'Archived in source snapshot':(typeof m?.license_spdx==='string'&&/^[A-Za-z0-9.+-]{1,45}$/.test(m.license_spdx)&&!['UNKNOWN','NOASSERTION','NONE'].includes(m.license_spdx)?'Upstream lists '+m.license_spdx:'');
+  el.textContent=label;el.hidden=!label;
+ }
+}
+function render(sync=false){
+ if(!ready)return;
+ if(sync)keepURL();
+ const terms=normalize(q.value).split(' ').filter(Boolean);
+ const selected=entries.filter(x=>(!cat.value||x.category===cat.value)&&terms.every(t=>x.key.includes(t)))
+  .sort((a,b)=>(sort.value==='category'?a.category.localeCompare(b.category):0)||a.name.localeCompare(b.name,undefined,{sensitivity:'base'}));
+ const total=selected.length;
+ count.textContent=total+' '+(total===1?'tool':'tools')+' shown · '+entries.length+' in the public catalogue';
+ $('empty').hidden=total!==0;
+ for(const btn of topics.querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn.dataset.category===cat.value));
+ const frag=document.createDocumentFragment();for(const x of selected)frag.append(makeCard(x));
+ cards.replaceChildren(frag);updateMetadata();
+}
+function reset(){q.value='';cat.value='';sort.value='name';render(true);q.focus()}
+async function start(){
+ count.textContent='Loading public tools…';$('error').hidden=true;$('retry').disabled=true;
+ try{
+  const data=await getJSON('./data/public_examples.json');
+  if(!Array.isArray(data.items)||!data.items.every(x=>x&&/^github:[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(x.id)&&[x.name,x.description,x.category].every(v=>typeof v==='string')))throw Error('Invalid entries');
+  entries=data.items.map(x=>({...x,key:normalize([x.name,x.description,x.category,x.id].join(' '))}));
+  const categories=[...new Set(entries.map(x=>x.category))].sort();
+  for(const name of categories)cat.add(new Option(name,name));
+  for(const [label,name] of topicList)if(categories.includes(name)){
+   const b=elem('button',label,'chip');b.type='button';b.dataset.category=name;b.addEventListener('click',()=>{cat.value=cat.value===name?'':name;render(true)});topics.append(b);
+  }
+  topics.hidden=topics.children.length<=1;
+  if(initial){locationState();initial=false}ready=true;render();
+  getJSON('./data/source_metadata.json').then(d=>{if(Array.isArray(d?.items)){snapshots=new Map(d.items.filter(x=>x&&typeof x.id==='string').map(x=>[x.id,x]));updateMetadata()}}).catch(()=>{});
+ }catch{
+  count.textContent='Catalogue unavailable.';$('error-message').textContent='The public catalogue couldn’t load. Try again, or use the Profiles link above.';$('error').hidden=false;
+ }finally{$('retry').disabled=false}
+}
+q.maxLength=180;$('filters').addEventListener('submit',e=>{e.preventDefault();render(true)});
+q.addEventListener('input',()=>render(true));
+for(const el of [cat,sort])el.addEventListener('change',()=>render(true));
+$('reset').addEventListener('click',reset);$('reset-empty').addEventListener('click',reset);$('retry').addEventListener('click',start);
+window.addEventListener('popstate',()=>{if(ready){locationState();render()}});
+start();
+</script>
+</body>
+</html>

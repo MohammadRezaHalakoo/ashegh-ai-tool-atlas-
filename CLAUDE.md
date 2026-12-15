@@ -46,3 +46,10 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 - Added three verified GitHub source links to `data/manual_skill_candidates.json`: `rtk-ai/rtk`, `headroomlabs-ai/headroom`, `microsoft/LLMLingua`; the public candidate queue now contains 34 items. Root upstream README and LICENSE files checked.
 - RTK edition licensing varies: Apache-2.0 OSS filter edition vs BUSL-1.1 engine/proxy components; Headroom root Apache-2.0; LLMLingua root MIT. This does not clear transitive licenses.
 - Each remains SOURCE_LINK_VERIFIED_UNREVIEWED / LIMITED_ROOT_STATIC_HOLD. No install, execution or integration to production plugins. Evaluate against existing Context Mode, code indexing and observability stack. Measure actual total-token savings, cost, latency and exact evidence preservation on separate research plugin and twelve-book tasks.
+
+## 2026-12-15 — Public homepage usability redesign
+- Scope: public homepage only. Base: 1e2fde31faadc9a6f3c229ea5dbd5858b7f8f5d9. No change to public catalogue data, private inventories, Pages workflow, or other pages.
+- UX and QA reviewed the homepage separately. Applied a read-only design heuristic pass from the Atlas Impeccable candidate (upstream 41a6f566f600a2519f80bb26ae4c17b4ce04693e): hierarchy, mobile rhythm, visible labels/focus and error recovery. No candidate code, packages or assets installed or copied.
+- New homepage: multi-word search, combined category/sort, task shortcuts, URL state, reset/retry, optional nonblocking source metadata, and internal profile links with separate GitHub sources.
+- Evidence: 9/9 existing unit tests and JavaScript syntax passed. Cloud Chromium preview checked initial 24 entries, multi-word and exact search, empty/reset, keyboard category, URL restoration, an actual generated profile, and responsive 320/390/768px iframe layouts without horizontal overflow. Optional headless browser regression script provided; not run in shell because Chromium binary was unavailable. No claim of production deployment or software audit.
+- Rollback: abandon the draft branch, or revert this isolated redesign commit after any future approved merge.
