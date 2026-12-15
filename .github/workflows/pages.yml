@@ -37,6 +37,8 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/index.html
+          cp -r assets _site/assets
+          test -s _site/assets/atlas.css
           mkdir -p _site/data
           cp data/public_examples.json _site/data/public_examples.json
           if [ -f data/source_metadata.json ]; then cp data/source_metadata.json _site/data/source_metadata.json; fi
