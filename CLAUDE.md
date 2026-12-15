@@ -69,3 +69,6 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 
 ## 2026-12-15 — Ten AI-agent source candidates
 Added ten unreviewed upstream sources to the manual queue; see `data/intake/ai-agents-2026-12-15.md` for pins and license links. Catalogue, Pages and workflow configuration unchanged. Runtime NOT_RUN; revert the intake commit to roll back.
+
+## 2026-12-15 — Design and engineering skill intake
+Nine verified upstream references added to the manual unreviewed queue; existing entries preserved. Twelve metadata controls passed. No runtime, catalogue, Pages or workflow change.

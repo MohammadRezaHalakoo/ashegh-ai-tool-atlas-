@@ -576,5 +576,158 @@
       "Keep connected apps and external actions disabled during any future evaluation.",
       "Metadata only; upstream commit 0881777faad3d947a57434df164d31298ea5951a; not installed or tested."
     ]
+  },
+  {
+    "id": "github:janestreet/agent_skills",
+    "name": "Socratic Tutor",
+    "url": "https://github.com/janestreet/agent_skills",
+    "proposed_category": "MCP, Skills & Plugins",
+    "description": "Jane Street skill for structured tutoring through guided questions and recall.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Use only on a user-requested teaching task.",
+      "Metadata only; upstream commit 45a7e47ad18b692e0df94df5619bc38b482f3d51; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:tt-a1i/archify",
+    "name": "Archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "proposed_category": "Interfaces",
+    "description": "Creates interactive architecture diagrams from descriptions and code.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Use synthetic diagrams first; do not upload private repository content.",
+      "Metadata only; upstream commit 3383334ae2d443457af080e4f611e94c26cf12a6; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:dietrichgebert/ponytail",
+    "name": "Ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "proposed_category": "AI Coding",
+    "description": "Coding skill that favors simpler changes while preserving existing behavior.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Check behavior preservation with unit tests before adopting suggestions.",
+      "Metadata only; upstream commit c01848810e995f356b91dfcf5d1d24fa8c5dda67; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:obra/superpowers",
+    "name": "Superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "proposed_category": "AI Coding",
+    "description": "Skill framework for planning, incremental implementation, testing, and review.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review behavior and permissions before enabling any skills.",
+      "Metadata only; upstream commit 522986dabe61efd8bee711a6ffe30df679cf6195; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:pbakaus/impeccable",
+    "name": "Impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "proposed_category": "Interfaces",
+    "description": "Design critique and refinement skills for existing or new interfaces.",
+    "archived": false,
+    "license_spdx": "Apache-2.0",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Use sample layouts and review any assets before reuse.",
+      "Metadata only; upstream commit 41a6f566f600a2519f80bb26ae4c17b4ce04693e; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:affaan-m/ecc",
+    "name": "ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "proposed_category": "AI Coding",
+    "description": "Agent harness collection for planning, memory and engineering review.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Metadata only; scope to planning and code quality; do not install the bundle.",
+      "Metadata only; upstream commit c4c62511b968f32cba284b51437eff9eb7d5935f; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:mattpocock/skills",
+    "name": "Matt Pocock’s skills",
+    "url": "https://github.com/mattpocock/skills",
+    "proposed_category": "AI Coding",
+    "description": "Collection of engineering skills, including clarification of ambiguous plans.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Review each skill independently before activation.",
+      "Metadata only; upstream commit 665a2d04a818b88e57e5f535f958794134857c25; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:voltagent/awesome-design-md",
+    "name": "Awesome DESIGN.md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "proposed_category": "Interfaces",
+    "description": "Reference collection of design-system analyses in DESIGN.md files.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Root code license does not constitute clearance of third-party brand assets.",
+      "Metadata only; upstream commit f263c872e7ca1d41581cfee762df0017ce9018cc; not installed or tested."
+    ]
+  },
+  {
+    "id": "github:rindig/icm-architect",
+    "name": "ICM Architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "proposed_category": "Agent Frameworks",
+    "description": "Skill for mapping workflows into folder-based agent workspaces.",
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_type": "github_repository",
+    "source_date": "2026-12-15",
+    "risk_notes": [
+      "Use a disposable workspace; do not restructure existing project files.",
+      "Metadata only; upstream commit 8bc2f5610d3843b3ffa31a142effe6b6337fef3c; not installed or tested."
+    ]
   }
 ]
