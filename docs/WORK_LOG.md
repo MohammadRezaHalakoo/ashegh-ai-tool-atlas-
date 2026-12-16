@@ -36,3 +36,6 @@ Nine verified upstream references added to the manual unreviewed queue; existing
 
 ## 2026-12-16 — Public queue evidence screen
 - Screened 762 source rows (676 automatic, 52 general, 34 skills); separately queried 156 unique GitHub roots. The [row-level receipt](reviews/PUBLIC_QUEUE_SCREEN_2026-12-16.md) records first-pass outcomes and next evidence without new promoted entries, runtime claims, or private input. The five entries in draft PR #37 still require editorial review. No Pages change. Rollback: revert these documentation commits.
+
+## 2026-12-16 — Screenshot source intake
+- Added Cursor Plugins, Strata and Rusty Teams to the manual candidate queue. Refreshed Archify evidence in place and added pinned evidence for the existing grad discovery entry without duplicating it. [Intake record](reviews/SCREENSHOT_INTAKE_2026-12-16.md). No runtime, catalogue or Pages change.
