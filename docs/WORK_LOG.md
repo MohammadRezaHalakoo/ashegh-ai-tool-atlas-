@@ -33,3 +33,6 @@ Nine verified upstream references added to the manual unreviewed queue; existing
 
 ## 2026-12-15 — UI design screenshot intake
 - Recorded Unslop, 21st MCP, Hallmark, Astryx and Hairline as five metadata-only candidates after deduplication and pinned upstream source/license checks. 21st MCP is on hold for connection; the proxy license does not apply to service or component rights. No public promotion, deployment, installation, or runtime verification. Revert this intake commit to roll back.
+
+## 2026-12-16 — Public queue evidence screen
+- Screened 762 source rows (676 automatic, 52 general, 34 skills); separately queried 156 unique GitHub roots. The [row-level receipt](reviews/PUBLIC_QUEUE_SCREEN_2026-12-16.md) records first-pass outcomes and next evidence without new promoted entries, runtime claims, or private input. The five entries in draft PR #37 still require editorial review. No Pages change. Rollback: revert these documentation commits.
