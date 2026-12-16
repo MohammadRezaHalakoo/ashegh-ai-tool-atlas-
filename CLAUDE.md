@@ -59,3 +59,6 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 - Public scope unchanged: 24 examples in 12 categories, no candidates promoted. No discovery, registry data, schedules, or publish triggers changed. Pages packaging now includes the shared stylesheet.
 - 11/11 local checks pass, including all 31 routes' shared theme and static local paths. Chrome preview walked Home → Profiles → n8n → Compare → RAG → qdrant → Catalogue and showed 24 tools. The previous single-file mockup pointed at live profiles; the replacement ZIP includes every internal route.
 - Rollback: revert this follow-up commit or close draft PR #36. No merge or publication performed.
+
+## 2026-12-16 — Proposed UI source-link catalogue batch
+- Five public-only interface references proposed for human review with exact source and root-license links in `docs/reviews/UI_CATALOGUE_BATCH_2026-12-16.md`. No installation, runtime audit, private data transfer or automated promotion. Draft only; rollback by reverting the batch commit.

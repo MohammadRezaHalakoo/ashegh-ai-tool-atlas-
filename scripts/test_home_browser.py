@@ -1,5 +1,6 @@
 """Optional reproducible Chromium smoke, never deploys. Requires Playwright and Chromium."""
 import argparse
+import json
 import functools
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import os
@@ -19,6 +20,7 @@ def main():
     parser.add_argument('--screenshots', type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parents[1]
+    total=len(json.loads((root/'data/public_examples.json').read_text())['items'])
     subprocess.run([sys.executable, str(root/'scripts/build_tool_pages.py')], check=True)
     server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root.parent)))
     threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -32,9 +34,9 @@ def main():
                 page.on('pageerror', lambda e: errors.append(str(e)))
                 page.goto(url)
                 count=page.locator('#count')
-                expect(count).to_contain_text('24 tools shown')
+                expect(count).to_contain_text(f'{total} tools shown')
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
-                assert page.locator('#cards article').count()==24
+                assert page.locator('#cards article').count()==total
                 if args.screenshots and width in (390,1440):
                     args.screenshots.mkdir(parents=True,exist_ok=True)
                     page.screenshot(path=str(args.screenshots/('Atlas-mobile.png' if width==390 else 'Atlas-desktop.png')))
@@ -48,7 +50,7 @@ def main():
                 expect(page.get_by_text('No matching tools.',exact=True)).to_be_visible()
                 page.get_by_role('button',name='Show all tools').click()
                 expect(q).to_be_focused()
-                expect(count).to_contain_text('24 tools shown')
+                expect(count).to_contain_text(f'{total} tools shown')
                 chip=page.get_by_role('button',name='Build agents')
                 chip.focus()
                 page.keyboard.press('Enter')
@@ -77,15 +79,15 @@ def main():
             page=browser.new_page()
             page.route('**/source_metadata.json',lambda route:route.fulfill(status=503,body='Unavailable'))
             page.goto(url)
-            expect(page.locator('#count')).to_contain_text('24 tools shown')
+            expect(page.locator('#count')).to_contain_text(f'{total} tools shown')
             page.close()
             page=browser.new_page()
             page.route('**/public_examples.json',lambda route:route.fulfill(status=503,body='Unavailable'),times=1)
             page.goto(url)
             expect(page.get_by_role('alert')).to_contain_text('couldn’t load')
             page.get_by_role('button',name='Try again').click()
-            expect(page.locator('#count')).to_contain_text('24 tools shown')
-            print('PASS 24 local profile routes, source links, navigation, optional metadata failure, catalogue failure + retry')
+            expect(page.locator('#count')).to_contain_text(f'{total} tools shown')
+            print(f'PASS {total} local profile routes, source links, navigation, optional metadata failure, catalogue failure + retry')
     finally:
         server.shutdown()
 if __name__=='__main__':

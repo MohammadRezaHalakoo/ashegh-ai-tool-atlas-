@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "note": "24 independently selected public examples with GitHub repository existence checked on 2026-10-19; descriptions are editorial summaries, not security or license audits. No private research registry export.",
+  "note": "Independently selected public GitHub repository examples. Descriptions are editorial summaries of cited public sources, not security, runtime, performance or license-compliance audits. No private research registry export.",
   "review_status": "SOURCE_LINK_VERIFIED_ONLY",
   "items": [
     {
@@ -170,6 +170,41 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/modelcontextprotocol/python-sdk",
       "description": "Python SDK for Model Context Protocol implementations."
+    },
+    {
+      "id": "github:heydamir/unslop",
+      "name": "Unslop",
+      "category": "Interfaces",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A design skill for reviewing and refining AI-generated interfaces."
+    },
+    {
+      "id": "github:nutlope/hallmark",
+      "name": "Hallmark",
+      "category": "Interfaces",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "A design skill that gives coding agents visual design constraints and a browser review workflow."
+    },
+    {
+      "id": "github:meta/astryx",
+      "name": "Astryx",
+      "category": "Interfaces",
+      "url": "https://github.com/meta/astryx",
+      "description": "Meta’s beta design system for React and StyleX, with configurable components and theme primitives."
+    },
+    {
+      "id": "github:lucasmarkes/hairline",
+      "name": "Hairline",
+      "category": "Interfaces",
+      "url": "https://github.com/lucasmarkes/hairline",
+      "description": "A library and design skill for isometric line figures that respond to pointer movement."
+    },
+    {
+      "id": "github:pbakaus/impeccable",
+      "name": "Impeccable",
+      "category": "Interfaces",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "A design skill collection for reviewing typography, layout, and interaction quality in AI-assisted interfaces."
     }
   ]
 }

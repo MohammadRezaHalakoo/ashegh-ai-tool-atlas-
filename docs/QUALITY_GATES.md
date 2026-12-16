@@ -1,6 +1,6 @@
 # Public catalogue quality gates
 
-The public atlas uses 24 independently selected repository examples. No private research registry is exported.
+The public atlas uses independently selected repository examples. No private research registry is exported.
 
 ## Enforced checks
 - Unique public repository IDs and public GitHub source links
