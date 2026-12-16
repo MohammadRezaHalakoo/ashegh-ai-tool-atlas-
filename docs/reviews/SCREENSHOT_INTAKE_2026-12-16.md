@@ -1,0 +1,13 @@
+# Screenshot intake — 2026-12-16
+
+Source-only candidate evidence from eight user-supplied screenshots. Five projects are represented below; three items involving autonomous offensive tooling or keystroke recovery were excluded. No commands from screenshots were used. No installation, execution, account connection, dependency audit or catalogue publication. The public catalogue and Pages are unchanged.
+
+| Project | Disposition | Pinned upstream evidence | Limit / next review |
+|---|---|---|---|
+| Cursor Plugins | NEW_MANUAL_CANDIDATE | [README](https://github.com/cursor/plugins/blob/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108/README.md) · [MIT](https://github.com/cursor/plugins/blob/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108/README.md#license) | Review each plugin's license, privileges, external services and workspace access before enabling it. README declares MIT; no separate root LICENSE found in the checked paths. |
+| Archify | REFRESH_EXISTING_MANUAL_RECORD | [README](https://github.com/tt-a1i/archify/blob/694919b8b402137380e97b4f65f0f9ae244cf622/README.md) · [Apache-2.0](https://github.com/tt-a1i/archify/blob/694919b8b402137380e97b4f65f0f9ae244cf622/LICENSE) | Use synthetic input before assessing host access and export privacy. Pinned root license is Apache-2.0; third-party service or asset rights are separate. |
+| Rusty Teams | NEW_MANUAL_CANDIDATE | [README](https://github.com/danieldaeschle/rusty-teams/blob/1433dfaff82ae7cc8805756bce0791c25c82c6b4/README.md) · [MIT](https://github.com/danieldaeschle/rusty-teams/blob/1433dfaff82ae7cc8805756bce0791c25c82c6b4/LICENSE) | HOLD for use: requires organizational approval and review of identity, token handling, permissions and offline message storage. No work account connected. |
+| Strata | NEW_MANUAL_CANDIDATE | [README](https://github.com/Niko1221/Strata/blob/51c71e19b53e8628e2c54809a497d2d75525a7c5/README.md) · [MIT](https://github.com/Niko1221/Strata/blob/51c71e19b53e8628e2c54809a497d2d75525a7c5/LICENSE) | Verify platform and hardware support, artifact provenance and model-weight licenses separately. No installer or model downloaded. |
+| grad | EVIDENCE_FOR_EXISTING_DISCOVERY_RECORD | [README](https://github.com/Gradiated/grad/blob/be60cb816493475eac012780f3cf269dda710f89/README.md) · [MIT](https://github.com/Gradiated/grad/blob/be60cb816493475eac012780f3cf269dda710f89/LICENSE) | Use only synthetic traces for future evaluation. Review redaction, data retention and training destination before processing any production traces. |
+
+Rollback: revert this intake change. Preserve preexisting tool IDs and their historical evidence.
