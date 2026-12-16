@@ -599,17 +599,23 @@
     "name": "Archify",
     "url": "https://github.com/tt-a1i/archify",
     "proposed_category": "Interfaces",
-    "description": "Creates interactive architecture diagrams from descriptions and code.",
+    "description": "Creates interactive HTML architecture diagrams and project explainers from descriptions or code.",
     "archived": false,
     "license_spdx": "Apache-2.0",
     "review_status": "DISCOVERED_UNREVIEWED",
-    "source_query": "Official GitHub repository, pinned project documentation and root license",
+    "source_query": "2026-12-16 GitTrend screenshot, independently verified against upstream GitHub",
     "source_type": "github_repository",
-    "source_date": "2026-12-15",
+    "source_date": "2026-12-16",
     "risk_notes": [
       "Use synthetic diagrams first; do not upload private repository content.",
-      "Metadata only; upstream commit 3383334ae2d443457af080e4f611e94c26cf12a6; not installed or tested."
-    ]
+      "Use synthetic input before assessing host access and export privacy. Pinned root license is Apache-2.0; do not infer third-party service or asset rights.",
+      "Source review only. No installation, runtime test, account connection or integration."
+    ],
+    "stars_snapshot": null,
+    "repository_id": 1211139949,
+    "sha": "694919b8b402137380e97b4f65f0f9ae244cf622",
+    "readme_url": "https://github.com/tt-a1i/archify/blob/694919b8b402137380e97b4f65f0f9ae244cf622/README.md",
+    "license_url": "https://github.com/tt-a1i/archify/blob/694919b8b402137380e97b4f65f0f9ae244cf622/LICENSE"
   },
   {
     "id": "github:dietrichgebert/ponytail",
@@ -819,5 +825,71 @@
       "Source only; no install, account link, runtime test or promotion.",
       "Pinned upstream commit 034f4bf9902c6adcf3cf39d82f85e6010cb4e094; see intake note."
     ]
+  },
+  {
+    "id": "github:cursor/plugins",
+    "name": "Cursor Plugins",
+    "url": "https://github.com/cursor/plugins",
+    "proposed_category": "MCP, Skills & Plugins",
+    "description": "Official reference for Cursor's plugin manifest and example plugins, including scaffolding and validation.",
+    "stars_snapshot": null,
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "2026-12-16 GitTrend screenshot, independently verified against upstream GitHub",
+    "source_type": "github_repository",
+    "source_date": "2026-12-16",
+    "risk_notes": [
+      "Review each plugin's license, privileges, external services and workspace access before enabling it. README declares MIT; no separate root LICENSE found in the checked paths.",
+      "Source review only. No installation, runtime test, account connection or integration."
+    ],
+    "repository_id": 1140229822,
+    "sha": "ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108",
+    "readme_url": "https://github.com/cursor/plugins/blob/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108/README.md",
+    "license_url": "https://github.com/cursor/plugins/blob/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108/README.md#license"
+  },
+  {
+    "id": "github:danieldaeschle/rusty-teams",
+    "name": "Rusty Teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "proposed_category": "Automation & Integration",
+    "description": "Unofficial native Microsoft Teams client with offline search, according to upstream documentation.",
+    "stars_snapshot": null,
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "2026-12-16 GitTrend screenshot, independently verified against upstream GitHub",
+    "source_type": "github_repository",
+    "source_date": "2026-12-16",
+    "risk_notes": [
+      "HOLD for use: requires organizational approval and review of identity, token handling, permissions and offline message storage. No work account connected.",
+      "Source review only. No installation, runtime test, account connection or integration."
+    ],
+    "repository_id": 1409045630,
+    "sha": "1433dfaff82ae7cc8805756bce0791c25c82c6b4",
+    "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/1433dfaff82ae7cc8805756bce0791c25c82c6b4/README.md",
+    "license_url": "https://github.com/danieldaeschle/rusty-teams/blob/1433dfaff82ae7cc8805756bce0791c25c82c6b4/LICENSE"
+  },
+  {
+    "id": "github:niko1221/strata",
+    "name": "Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "proposed_category": "Local Inference",
+    "description": "Local language-model runner for desktop chat and coding workflows.",
+    "stars_snapshot": null,
+    "archived": false,
+    "license_spdx": "MIT",
+    "review_status": "DISCOVERED_UNREVIEWED",
+    "source_query": "2026-12-16 GitTrend screenshot, independently verified against upstream GitHub",
+    "source_type": "github_repository",
+    "source_date": "2026-12-16",
+    "risk_notes": [
+      "Verify platform and hardware support, artifact provenance and model-weight licenses separately. No installer or model downloaded.",
+      "Source review only. No installation, runtime test, account connection or integration."
+    ],
+    "repository_id": 1385946301,
+    "sha": "51c71e19b53e8628e2c54809a497d2d75525a7c5",
+    "readme_url": "https://github.com/Niko1221/Strata/blob/51c71e19b53e8628e2c54809a497d2d75525a7c5/README.md",
+    "license_url": "https://github.com/Niko1221/Strata/blob/51c71e19b53e8628e2c54809a497d2d75525a7c5/LICENSE"
   }
 ]
