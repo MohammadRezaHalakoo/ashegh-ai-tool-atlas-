@@ -40,3 +40,5 @@
 ## ترکیب پیشنهادی برای طراحی سایت
 
 Spec Kit برای نیازمندی، frontend-design و awesome-design-md برای طرح اصلی، Web Design Guidelines برای بازبینی دسترس‌پذیری، و Playwright CLI برای آزمون مسیر واقعی. Playwright MCP می‌تواند جای CLI را بگیرد؛ برای نمونهٔ اول هر دو لازم نیستند. Webild فقط برای آزمایش اختیاری با محتوای ساختگی است.
+
+انتخاب برای کاتالوگ: graphify، claude-hud، ui-ux-pro-max-skill، ccusage، beads، playwright-mcp، headroom، superpowers، repomix، serena، planning-with-files، context7. سایر موارد به‌عنوان نامزد یا مرجع باقی می‌مانند؛ توکن یا فایل خصوصی وارد سایت نمی‌شود.

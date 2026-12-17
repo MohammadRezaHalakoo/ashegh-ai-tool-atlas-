@@ -68,4 +68,4 @@ Added and deduplicated the manual review intake; recorded 18 source dispositions
 
 ## 2026-12-17 — Claude Code source roundup
 
-Reconciled 26 pinned source identities. 18 additional public queue records and 8 prior references; no change to curated catalogue or Pages content. Reviewed repository references only; no install, integration or runtime testing.
+Reconciled 26 pinned source identities. 18 additional public queue records and 8 prior references; 12 source-link entries selected for the curated catalogue, preserving install and privacy boundaries. Reviewed repository references only; no install, integration or runtime testing.
