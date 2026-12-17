@@ -1,0 +1,247 @@
+{
+  "base_main": "f5e28a32ce2a3e5e4d824157cc2f025068ceecf8",
+  "date": "2026-12-17",
+  "source_scope": "Independent review of additional GitHub public source links; no private fields, identifiers or histories transferred.",
+  "status_counts": {
+    "CURATED_SOURCE_LINK_ONLY": 6,
+    "EXCLUDED_SCOPE": 4,
+    "HOLD_PERMISSIONS": 1,
+    "HOLD_LICENSE": 1
+  },
+  "records": [
+    {
+      "id": "github:0xshug0/audio.cpp",
+      "canonical_repository": "0xShug0/audio.cpp",
+      "source_pin": "7c0253d24a754f77484c2930a1b84e2e1435d3e8",
+      "checked_stars": 4863,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "4e81240c513f45f03d26e5ce69587da1873ba3d2"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "c6d42b5767290fd12683aeb030bf3ae6ba36bac7"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "CURATED_SOURCE_LINK_ONLY",
+      "root_license": "Apache-2.0",
+      "reason": "Canonical public repository, pinned documentation and root license reviewed; no installation, security or benchmark claims."
+    },
+    {
+      "id": "github:juliagpu/metal.jl",
+      "canonical_repository": "JuliaGPU/Metal.jl",
+      "source_pin": "23047bb9fa5697e6c0e00a04abae909019363c3e",
+      "checked_stars": 476,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "74a63251e7462eeea944fcc66cbef387fe1ff791"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "2efd207778dd0625c06368b93b3f848b2fdbb327"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "CURATED_SOURCE_LINK_ONLY",
+      "root_license": "MIT",
+      "reason": "Canonical public repository, pinned documentation and root license reviewed; no installation, security or benchmark claims."
+    },
+    {
+      "id": "github:labsai/eddi",
+      "canonical_repository": "labsai/EDDI",
+      "source_pin": "3cf41d7d34450b08f04e872b45034137dd53869d",
+      "checked_stars": 424,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "d70a3dd0e986b545f1510c07d37361e8b59d968d"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "5e822afd74adda23196eef01b364cc946f8e0226"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "CURATED_SOURCE_LINK_ONLY",
+      "root_license": "Apache-2.0",
+      "reason": "Canonical public repository, pinned documentation and root license reviewed; no installation, security or benchmark claims."
+    },
+    {
+      "id": "github:pierrecinema/ai-music-studio",
+      "canonical_repository": "pierrecinema/ai-music-studio",
+      "source_pin": "a228d325fbe63c3bee1a3bd4fb0011876725b322",
+      "checked_stars": 152,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "57d47727f754d69ca392103bd7c350fcdb84fb45"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "CURATED_SOURCE_LINK_ONLY",
+      "root_license": "GPL-3.0",
+      "reason": "Canonical public repository, pinned documentation and root license reviewed; no installation, security or benchmark claims."
+    },
+    {
+      "id": "github:pytorch/pytorch",
+      "canonical_repository": "pytorch/pytorch",
+      "source_pin": "ce287b1dc1dc1e36192b6cfd0c0db57e2d188c40",
+      "checked_stars": 106071,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "c23172f7aff0254e4f0f163fb2e6e355cbaec5f4"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "ae6c0f4638064efc6d4b5e2223fa5ec06ad292a4"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "CURATED_SOURCE_LINK_ONLY",
+      "root_license": "BSD-3-Clause",
+      "reason": "Canonical public repository, pinned documentation and root license reviewed; no installation, security or benchmark claims."
+    },
+    {
+      "id": "github:artursepp/quantinveststrats",
+      "canonical_repository": "ArturSepp/QuantInvestStrats",
+      "source_pin": "5b8b623ef4aef30c288291d6194c2a3fbc7c81bd",
+      "checked_stars": 677,
+      "root_license_files": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "26294fea5f9b0acf49771811fe44ce94f633d435"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "f4ea48a2a32b396a29d00017e9a3844464953fd1"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "EXCLUDED_SCOPE",
+      "reason": "Quantitative portfolio analytics and backtesting, not a general AI tooling source."
+    },
+    {
+      "id": "github:chrischen667788/wind-comic",
+      "canonical_repository": "ChrisChen667788/wind-comic",
+      "source_pin": "fee06f6294674532f06d2db84a2b8d6f13509409",
+      "checked_stars": 796,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "8ae7d9692619b940e24707c25406f0065e6fcab4"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "4089d52097fe07f22002e94c489e7b9065c95594"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "HOLD_PERMISSIONS",
+      "reason": "External media providers, API credentials and rights to character and voice inputs need separate verification."
+    },
+    {
+      "id": "github:keptaduona/wickline",
+      "canonical_repository": "keptaduona/wickline",
+      "source_pin": "948daa7a901b896fe04a8a5b523cc522f04480ee",
+      "checked_stars": 514,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "f3ecdb4232f1483076459ba7dc4a4064bc005d7e"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "d8db453806016184a373edc48410d74f563c55a6"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "EXCLUDED_SCOPE",
+      "reason": "Market charting and custom strategy backtesting, not a general AI tooling source."
+    },
+    {
+      "id": "github:medusajs/medusa",
+      "canonical_repository": "medusajs/medusa",
+      "source_pin": "d29e96a94f67156316b4e96fe2dc9e3ce15a7b63",
+      "checked_stars": 37742,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "2bc747bf4b0a88864584b033fdeab86012a44c79"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "e4bfecac6a486a6489390d18a20979956d7570ca"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "HOLD_LICENSE",
+      "reason": "Pinned root notice expressly excludes enterprise materials from the MIT grant; edition boundary was not cleared."
+    },
+    {
+      "id": "github:pkjmesra/pkscreener",
+      "canonical_repository": "pkjmesra/PKScreener",
+      "source_pin": "dc88e145cc54ff10a3d3d0e251c7f17eb2ec014a",
+      "checked_stars": 428,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "38af20aec75064f3137ab424dcd68009906bfd48"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "272576221117bd0618fff0a0265736923c627d92"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "EXCLUDED_SCOPE",
+      "reason": "Market screener tuned to a specific securities exchange, not a general AI tooling source."
+    },
+    {
+      "id": "github:villekf/omega",
+      "canonical_repository": "villekf/OMEGA",
+      "source_pin": "1f0bc70e4b6d6e528b5121249991a0b6593e64fe",
+      "checked_stars": 113,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "c071b44b17238ab375238a694cd416d3c73a62d6"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "EXCLUDED_SCOPE",
+      "reason": "Specialized tomographic reconstruction library, not general AI tooling."
+    },
+    {
+      "id": "github:openhands/openhands",
+      "canonical_repository": "OpenHands/OpenHands",
+      "source_pin": "62f5a57719549fab4098c8a32fc8443c8d0d0e07",
+      "checked_stars": 95752,
+      "root_license_files": [
+        {
+          "path": "LICENSE",
+          "blob": "f6f60f52368bcc96f82fbe59ec65049c2c3af9db"
+        }
+      ],
+      "readme": {
+        "path": "README.md",
+        "blob": "bae2ad91476706138bb927f3207d627cda42864c"
+      },
+      "runtime": "NOT_RUN",
+      "decision": "CURATED_SOURCE_LINK_ONLY",
+      "root_license": "MIT",
+      "reason": "Public GitHub redirect from OpenDevin/OpenDevin and fresh pinned upstream evidence resolve the old source hold. No execution or integration authorized."
+    }
+  ]
+}
