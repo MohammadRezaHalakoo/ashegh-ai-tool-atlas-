@@ -83,3 +83,8 @@ Carried reviewed sources from stale draft #37 onto current base, regenerated pag
 ## 2026-12-17 — Main manual queue reconciliation
 
 Recorded source-level dispositions for the visible main manual queue. Curated eligible public references only; held/excluded rows retain exact reasons. Open draft intake and discovery review are separate and not yet complete. No runtime, credential or account access.
+
+
+## 2026-12-17 — Prior draft and open discovery source reconciliation
+
+Recorded one decision for every 23 additional source IDs in draft #33 and 81 discovery IDs marked REVIEW_REQUIRED at the snapshot. Explicit holds/exclusions are dispositioned and not promoted. Catalogue and site profiles regenerated; no untrusted instructions executed. Manual main queue was handled separately. Future runs should use these receipts to avoid reprocessing frozen source facts unless relevant evidence changes.

@@ -625,6 +625,370 @@
       "name": "LLMLingua",
       "category": "Evaluation & Observability",
       "description": "Prompt compression research; output quality and cost not independently measured."
+    },
+    {
+      "id": "github:deusdata/codebase-memory-mcp",
+      "name": "Codebase Memory MCP",
+      "category": "RAG & Search",
+      "description": "Local code indexing and navigation through MCP; authorized repositories only.",
+      "url": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    {
+      "id": "github:codegraphcontext/codegraphcontext",
+      "name": "CodeGraphContext",
+      "category": "RAG & Search",
+      "description": "Builds a queryable source-code graph for repository exploration.",
+      "url": "https://github.com/CodeGraphContext/CodeGraphContext"
+    },
+    {
+      "id": "github:ankitects/anki",
+      "name": "Anki",
+      "category": "Language Learning",
+      "description": "Spaced repetition for recall, not conversation or pronunciation scoring.",
+      "url": "https://github.com/ankitects/anki"
+    },
+    {
+      "id": "github:kterfan/farsi-sub",
+      "name": "FarsiSub",
+      "category": "Speech & Audio",
+      "description": "Persian subtitle generation source; local-only claim not independently tested.",
+      "url": "https://github.com/kterfan/farsi-sub"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "name": "Hermes Agent",
+      "category": "Agent Frameworks",
+      "description": "Agent framework and documentation; no providers or automations enabled.",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "id": "github:langbot-app/langbot",
+      "name": "LangBot",
+      "category": "Agent Frameworks",
+      "description": "Messaging integration framework; no account or endpoint connected.",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "id": "github:ag-ui-protocol/ag-ui",
+      "name": "AG-UI",
+      "category": "Interfaces",
+      "description": "Agent-to-interface event protocol and examples.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "id": "github:tracer-cloud/opensre",
+      "name": "OpenSRE",
+      "category": "Evaluation & Observability",
+      "description": "Operational troubleshooting framework; no production access.",
+      "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "id": "github:pierridotite/mobile-agent-testers",
+      "name": "Mobile Agent Testers",
+      "category": "Evaluation & Observability",
+      "description": "UI testing patterns for authorized mobile builds; runner and account behavior deferred.",
+      "url": "https://github.com/pierridotite/mobile-agent-testers"
+    },
+    {
+      "id": "github:janestreet/agent_skills",
+      "name": "Jane Street Agent Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Source collection of standalone agent skills; no bulk loading.",
+      "url": "https://github.com/janestreet/agent_skills"
+    },
+    {
+      "id": "github:tt-a1i/archify",
+      "name": "Archify",
+      "category": "Interfaces",
+      "description": "Design and visualization source; asset and deployment scope separate.",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "id": "github:rindig/icm-architect",
+      "name": "ICM Architect",
+      "category": "Agent Frameworks",
+      "description": "Reference structure for file-based agent workspaces; no restructuring run.",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "id": "github:niko1221/strata",
+      "name": "Strata",
+      "category": "Local Inference",
+      "description": "Local model hosting workspace; no performance or isolation acceptance.",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "id": "github:agenui/agenui",
+      "name": "AGenUI",
+      "category": "Interfaces",
+      "description": "SDK for native generative UI across mobile platforms.",
+      "url": "https://github.com/AGenUI/AGenUI"
+    },
+    {
+      "id": "github:amitshekhariitbhu/ai-engineering-interview-questions",
+      "name": "AI Engineering Interview Questions",
+      "category": "Language Learning",
+      "description": "Interview preparation reference for AI engineering vocabulary and topics.",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
+    },
+    {
+      "id": "github:anomalyco/hex",
+      "name": "Hex",
+      "category": "Speech & Audio",
+      "description": "Local voice dictation source; microphone and paste behavior not tested.",
+      "url": "https://github.com/anomalyco/hex"
+    },
+    {
+      "id": "github:apache/seatunnel",
+      "name": "Apache SeaTunnel",
+      "category": "Document Processing",
+      "description": "Distributed data integration framework.",
+      "url": "https://github.com/apache/seatunnel"
+    },
+    {
+      "id": "github:arc53/docsgpt",
+      "name": "DocsGPT",
+      "category": "RAG & Search",
+      "description": "Document-grounded assistant framework; no ingestion performed.",
+      "url": "https://github.com/arc53/DocsGPT"
+    },
+    {
+      "id": "github:argoproj/argo-workflows",
+      "name": "Argo Workflows",
+      "category": "Automation & Integration",
+      "description": "Kubernetes job workflow engine; no cluster touched.",
+      "url": "https://github.com/argoproj/argo-workflows"
+    },
+    {
+      "id": "github:bghira/simpletuner",
+      "name": "SimpleTuner",
+      "category": "Serving & MLOps",
+      "description": "Model fine-tuning reference; separate weights and data rights apply.",
+      "url": "https://github.com/bghira/SimpleTuner"
+    },
+    {
+      "id": "github:comet-ml/opik",
+      "name": "Opik",
+      "category": "Evaluation & Observability",
+      "description": "Evaluation and tracing for AI applications; no trace upload.",
+      "url": "https://github.com/comet-ml/opik"
+    },
+    {
+      "id": "github:daugf2527/maiyulao-cad",
+      "name": "Maiyulao CAD",
+      "category": "Interfaces",
+      "description": "Local DWG/DXF viewing and editing source; no project files processed.",
+      "url": "https://github.com/daugf2527/maiyulao-cad"
+    },
+    {
+      "id": "github:embeddings-benchmark/mteb",
+      "name": "MTEB",
+      "category": "Evaluation & Observability",
+      "description": "Benchmarks for embeddings; no benchmark results asserted.",
+      "url": "https://github.com/embeddings-benchmark/mteb"
+    },
+    {
+      "id": "github:eole-nlp/eole",
+      "name": "EOLE",
+      "category": "Serving & MLOps",
+      "description": "Language-model training and serving toolkit.",
+      "url": "https://github.com/eole-nlp/eole"
+    },
+    {
+      "id": "github:expectedparrot/edsl",
+      "name": "Expected Parrot EDSL",
+      "category": "Evaluation & Observability",
+      "description": "Structures model-assisted research exercises and tests.",
+      "url": "https://github.com/expectedparrot/edsl"
+    },
+    {
+      "id": "github:genkit-ai/genkit",
+      "name": "Genkit",
+      "category": "Agent Frameworks",
+      "description": "Framework for app integrations using generative models.",
+      "url": "https://github.com/genkit-ai/genkit"
+    },
+    {
+      "id": "github:gogoymh/auto-ontology-mcp",
+      "name": "Auto Ontology MCP",
+      "category": "RAG & Search",
+      "description": "Source for ontology tooling; integrations not enabled.",
+      "url": "https://github.com/gogoymh/auto-ontology-mcp"
+    },
+    {
+      "id": "github:gogoymh/ontology-anything",
+      "name": "Ontology Anything",
+      "category": "RAG & Search",
+      "description": "Source for structured ontology extraction from documents and media.",
+      "url": "https://github.com/gogoymh/ontology-anything"
+    },
+    {
+      "id": "github:google-deepmind/mujoco",
+      "name": "MuJoCo",
+      "category": "Evaluation & Observability",
+      "description": "General-purpose physics simulation for robotics education and research.",
+      "url": "https://github.com/google-deepmind/mujoco"
+    },
+    {
+      "id": "github:gradiated/grad",
+      "name": "GRAD",
+      "category": "Serving & MLOps",
+      "description": "Training-tool source; hardware and model rights remain separate.",
+      "url": "https://github.com/Gradiated/grad"
+    },
+    {
+      "id": "github:hkuds/lightrag",
+      "name": "LightRAG",
+      "category": "RAG & Search",
+      "description": "Graph-enhanced retrieval source; no user data loaded.",
+      "url": "https://github.com/HKUDS/LightRAG"
+    },
+    {
+      "id": "github:kestra-io/kestra",
+      "name": "Kestra",
+      "category": "Automation & Integration",
+      "description": "Workflow orchestration reference; no scheduler or remote actions configured.",
+      "url": "https://github.com/kestra-io/kestra"
+    },
+    {
+      "id": "github:knowifylab/understand-anything",
+      "name": "Understand Anything",
+      "category": "RAG & Search",
+      "description": "Explores structures in codebases and documents; no private data submitted.",
+      "url": "https://github.com/KnowifyLab/Understand-Anything"
+    },
+    {
+      "id": "github:kubernetes-sigs/lws",
+      "name": "LeaderWorkerSet",
+      "category": "Serving & MLOps",
+      "description": "Kubernetes grouped workload deployment API.",
+      "url": "https://github.com/kubernetes-sigs/lws"
+    },
+    {
+      "id": "github:lance-format/lance",
+      "name": "Lance",
+      "category": "RAG & Search",
+      "description": "Data format for multimodal datasets and vector search.",
+      "url": "https://github.com/lance-format/lance"
+    },
+    {
+      "id": "github:learningcircuit/local-deep-research",
+      "name": "Local Deep Research",
+      "category": "RAG & Search",
+      "description": "Research assistant source; search providers and permissions not enabled.",
+      "url": "https://github.com/LearningCircuit/local-deep-research"
+    },
+    {
+      "id": "github:lightly-ai/lightly-studio",
+      "name": "LightlyStudio",
+      "category": "Document Processing",
+      "description": "Dataset curation interface; annotations and data not uploaded.",
+      "url": "https://github.com/lightly-ai/lightly-studio"
+    },
+    {
+      "id": "github:lucidrains/x-transformers",
+      "name": "x-transformers",
+      "category": "Foundation Models",
+      "description": "Transformer architecture experiments in Python; no model weights implied.",
+      "url": "https://github.com/lucidrains/x-transformers"
+    },
+    {
+      "id": "github:mrnerf/lichtfeld-studio",
+      "name": "LichtFeld Studio",
+      "category": "Interfaces",
+      "description": "3D scene editing and rendering research source.",
+      "url": "https://github.com/MrNeRF/LichtFeld-Studio"
+    },
+    {
+      "id": "github:neuml/txtai",
+      "name": "txtai",
+      "category": "RAG & Search",
+      "description": "Embedding-based search and retrieval framework.",
+      "url": "https://github.com/neuml/txtai"
+    },
+    {
+      "id": "github:newton-physics/newton",
+      "name": "Newton",
+      "category": "Evaluation & Observability",
+      "description": "General-purpose robotics physics simulation source.",
+      "url": "https://github.com/newton-physics/newton"
+    },
+    {
+      "id": "github:open-edge-platform/geti",
+      "name": "Geti",
+      "category": "Evaluation & Observability",
+      "description": "Computer vision project interface for annotation and model workflows.",
+      "url": "https://github.com/open-edge-platform/geti"
+    },
+    {
+      "id": "github:openvinotoolkit/openvino",
+      "name": "OpenVINO",
+      "category": "Local Inference",
+      "description": "Optimizes and runs deep-learning workloads; no benchmarks repeated.",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "id": "github:paperclipai/paperclip",
+      "name": "Paperclip",
+      "category": "Agent Frameworks",
+      "description": "Coordination interface for agent teams; no delegated actions activated.",
+      "url": "https://github.com/paperclipai/paperclip"
+    },
+    {
+      "id": "github:runboubou/boubou",
+      "name": "BouBou",
+      "category": "Speech & Audio",
+      "description": "Local voice AI infrastructure; no calls, audio or credentials sent.",
+      "url": "https://github.com/runboubou/boubou"
+    },
+    {
+      "id": "github:sgl-project/sglang-omni",
+      "name": "SGLang Omni",
+      "category": "Serving & MLOps",
+      "description": "Multimodal serving project; component model licences reviewed separately.",
+      "url": "https://github.com/sgl-project/sglang-omni"
+    },
+    {
+      "id": "github:topoteretes/cognee",
+      "name": "Cognee",
+      "category": "Agent Memory",
+      "description": "Graph and memory infrastructure; no persistent data enabled.",
+      "url": "https://github.com/topoteretes/cognee"
+    },
+    {
+      "id": "github:unslothai/unsloth",
+      "name": "Unsloth",
+      "category": "Serving & MLOps",
+      "description": "Fine-tuning and inference source, separate weights and usage rights.",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "id": "github:vllm-project/vllm-ascend",
+      "name": "vLLM Ascend",
+      "category": "Serving & MLOps",
+      "description": "vLLM serving backend for Ascend hardware.",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "id": "github:vllm-project/vllm-omni",
+      "name": "vLLM Omni",
+      "category": "Serving & MLOps",
+      "description": "Multimodal vLLM extension; models and environments require separate evaluation.",
+      "url": "https://github.com/vllm-project/vllm-omni"
+    },
+    {
+      "id": "github:vortex-data/vortex",
+      "name": "Vortex",
+      "category": "Document Processing",
+      "description": "Columnar data format and processing toolkit.",
+      "url": "https://github.com/vortex-data/vortex"
+    },
+    {
+      "id": "github:zauberzeug/nicegui",
+      "name": "NiceGUI",
+      "category": "Interfaces",
+      "description": "Python UI framework; example integrations are not enabled.",
+      "url": "https://github.com/zauberzeug/nicegui"
     }
   ]
 }
