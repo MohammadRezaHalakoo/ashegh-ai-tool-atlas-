@@ -81,7 +81,15 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "b79d628c4c8dbbd37cfd37bed77aee490a2ed613",
+      "readme_blob_sha": "db937a5033b258c4c589be9d95710fbcbbf5aaba",
+      "source_url": "https://github.com/hesreallyhim/awesome-claude-code/blob/b79d628c4c8dbbd37cfd37bed77aee490a2ed613/README.md",
+      "license": "CC-BY-NC-ND-4.0",
+      "license_url": "https://github.com/hesreallyhim/awesome-claude-code/blob/b79d628c4c8dbbd37cfd37bed77aee490a2ed613/LICENSE",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:punkpeye/awesome-mcp-servers",
@@ -95,7 +103,15 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "b4ccec3f1ba09659fc6603605aa5fc3b5e168393",
+      "readme_blob_sha": "0c5a0a25b68280085cfbe05d8787bb59f03603ef",
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/b4ccec3f1ba09659fc6603605aa5fc3b5e168393/README.md",
+      "license": "MIT index only",
+      "license_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/b4ccec3f1ba09659fc6603605aa5fc3b5e168393/LICENSE",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:superclaude-org/superclaude_framework",
@@ -123,7 +139,15 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "6b6ca0cbc47398fb95d55cf01cc5734d45da1130",
+      "readme_blob_sha": "73060bddd8e75f33eeefb5ffb7d1289b2da77a2d",
+      "source_url": "https://github.com/musistudio/claude-code-router/blob/6b6ca0cbc47398fb95d55cf01cc5734d45da1130/README.md",
+      "license": "MIT",
+      "license_url": "https://github.com/musistudio/claude-code-router/blob/6b6ca0cbc47398fb95d55cf01cc5734d45da1130/LICENSE",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:eyaltoledano/claude-task-master",
@@ -544,5 +568,383 @@
     "source_query": "manual tool submission",
     "source_type": "manual_review",
     "source_date": "2026-12-17"
+  },
+  {
+    "id": "github:bloopai/vibe-kanban",
+    "name": "vibe-kanban",
+    "url": "https://github.com/BloopAI/vibe-kanban",
+    "proposed_category": "ai-coding",
+    "description": "برد وظایف و شاخه‌های کاری ایجنت‌ها",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "Apache-2.0",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+      "readme_blob_sha": "e4752cf31813091f71f11d6a6e83a933c0a21d76",
+      "source_url": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md",
+      "license_url": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:juliusbrussee/caveman",
+    "name": "caveman",
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "proposed_category": "ai-coding",
+    "description": "کوتاه‌سازی پاسخ ایجنت؛ پراکسی فعال نشود",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "Apache-2.0",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "readme_blob_sha": "d4a620ab75fc1bb64e36695a7fc7c3b8109017b3",
+      "source_url": "https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/README.md",
+      "license_url": "https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:jarrodwatts/claude-hud",
+    "name": "claude-hud",
+    "url": "https://github.com/jarrodwatts/claude-hud",
+    "proposed_category": "ai-coding",
+    "description": "نمایش وضعیت نشست و مصرف فضای متن در ترمینال",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "4669accbf2e8530a2dd80bd992787146cc43c987",
+      "readme_blob_sha": "7d9be6465f9541ce4c827cb0784a7784a863fd5c",
+      "source_url": "https://github.com/jarrodwatts/claude-hud/blob/4669accbf2e8530a2dd80bd992787146cc43c987/README.md",
+      "license_url": "https://github.com/jarrodwatts/claude-hud/blob/4669accbf2e8530a2dd80bd992787146cc43c987/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:smtg-ai/claude-squad",
+    "name": "claude-squad",
+    "url": "https://github.com/smtg-ai/claude-squad",
+    "proposed_category": "ai-coding",
+    "description": "مدیریت نشست‌های موازی عامل‌های کدنویسی",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "AGPL-3.0 family",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "070eb9387cda2be2e64aa1a32ee81be160c457a1",
+      "readme_blob_sha": "5c13a39a8e7e65ee05280feba5ac781d899b77a3",
+      "source_url": "https://github.com/smtg-ai/claude-squad/blob/070eb9387cda2be2e64aa1a32ee81be160c457a1/README.md",
+      "license_url": "https://github.com/smtg-ai/claude-squad/blob/070eb9387cda2be2e64aa1a32ee81be160c457a1/LICENSE.md",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:thedotmack/claude-mem",
+    "name": "claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem",
+    "proposed_category": "agent-memory",
+    "description": "حافظهٔ نشست با hook؛ حریم داده جداگانه بررسی شود",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "Apache-2.0 root at pin",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "a4bc98ef6b3e63b12437a17f91529071bf3350ae",
+      "readme_blob_sha": "0f89fe240cfcc9d8e674ebc8e4097e1da4ee3472",
+      "source_url": "https://github.com/thedotmack/claude-mem/blob/a4bc98ef6b3e63b12437a17f91529071bf3350ae/README.md",
+      "license_url": "https://github.com/thedotmack/claude-mem/blob/a4bc98ef6b3e63b12437a17f91529071bf3350ae/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:ccusage/ccusage",
+    "name": "ccusage",
+    "url": "https://github.com/ccusage/ccusage",
+    "proposed_category": "ai-coding",
+    "description": "گزارش مصرف و هزینه از لاگ نشست",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "8b8a9a42de28ceda9f7555cc83f8d786dc682142",
+      "readme_blob_sha": "799fb879fa708d31347bb248f92c6463c67f70eb",
+      "source_url": "https://github.com/ccusage/ccusage/blob/8b8a9a42de28ceda9f7555cc83f8d786dc682142/README.md",
+      "license_url": "https://github.com/ccusage/ccusage/blob/8b8a9a42de28ceda9f7555cc83f8d786dc682142/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:firecrawl/firecrawl",
+    "name": "firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "proposed_category": "data-engineering",
+    "description": "استخراج از صفحات مجاز؛ شرایط ابری و اجزا جداست",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "AGPL-3.0 family root",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "4610879f889832a1df865985c124bb517af9de90",
+      "readme_blob_sha": "fbf0dbe521fa0fb14fe36277224f146efd33f5b6",
+      "source_url": "https://github.com/firecrawl/firecrawl/blob/4610879f889832a1df865985c124bb517af9de90/README.md",
+      "license_url": "https://github.com/firecrawl/firecrawl/blob/4610879f889832a1df865985c124bb517af9de90/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:gastownhall/beads",
+    "name": "beads",
+    "url": "https://github.com/gastownhall/beads",
+    "proposed_category": "ai-coding",
+    "description": "پایش وظایف و وابستگی‌ها با Git",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "4c21ddec803fe9c9c36e23d4605b0eade98af753",
+      "readme_blob_sha": "519df3a47d04c4637657b3e9133724271f016bc6",
+      "source_url": "https://github.com/gastownhall/beads/blob/4c21ddec803fe9c9c36e23d4605b0eade98af753/README.md",
+      "license_url": "https://github.com/gastownhall/beads/blob/4c21ddec803fe9c9c36e23d4605b0eade98af753/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:microsoft/playwright-mcp",
+    "name": "playwright-mcp",
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "proposed_category": "mcp-skills-plugins",
+    "description": "کنترل مرورگر از مسیر MCP برای QA مجاز؛ جدا از CLI",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "Apache-2.0",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "5b6f4fc2ab044b3029b0910bb187e1b2f34241d7",
+      "readme_blob_sha": "e578e651fd7382997e4a0697007cb03b850988e5",
+      "source_url": "https://github.com/microsoft/playwright-mcp/blob/5b6f4fc2ab044b3029b0910bb187e1b2f34241d7/README.md",
+      "license_url": "https://github.com/microsoft/playwright-mcp/blob/5b6f4fc2ab044b3029b0910bb187e1b2f34241d7/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:obra/superpowers",
+    "name": "superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "proposed_category": "ai-coding",
+    "description": "روش برنامه‌ریزی، توسعه، تست و بازبینی",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "readme_blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+      "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+      "license_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:yamadashy/repomix",
+    "name": "repomix",
+    "url": "https://github.com/yamadashy/repomix",
+    "proposed_category": "ai-coding",
+    "description": "مرتب‌سازی متن ریپو برای ورودی مدل؛ گردش داده خصوصی جداگانه",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "5db029fae127c52cd43a4018858fd58d2d69e3f3",
+      "readme_blob_sha": "82f1df905a1dd6b3dd1501480c1d049ba43470ac",
+      "source_url": "https://github.com/yamadashy/repomix/blob/5db029fae127c52cd43a4018858fd58d2d69e3f3/README.md",
+      "license_url": "https://github.com/yamadashy/repomix/blob/5db029fae127c52cd43a4018858fd58d2d69e3f3/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:farion1231/cc-switch",
+    "name": "cc-switch",
+    "url": "https://github.com/farion1231/cc-switch",
+    "proposed_category": "ai-coding",
+    "description": "مدیریت تنظیمات فراهم‌کننده، مدل و MCP",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "94ce2d6971c2e801b3372c57d739dde4ad8dd110",
+      "readme_blob_sha": "63e20f82adf56f12dbdb95ad50b3f9c67fcc19c9",
+      "source_url": "https://github.com/farion1231/cc-switch/blob/94ce2d6971c2e801b3372c57d739dde4ad8dd110/README.md",
+      "license_url": "https://github.com/farion1231/cc-switch/blob/94ce2d6971c2e801b3372c57d739dde4ad8dd110/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:oraios/serena",
+    "name": "serena",
+    "url": "https://github.com/oraios/serena",
+    "proposed_category": "mcp-skills-plugins",
+    "description": "پیمایش معنایی و ویرایش کد با سرویس زبان",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "GPL-3.0-or-later; SolidLSP MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "15c49a362957deeb31adacabe482ec1e32b1667c",
+      "readme_blob_sha": "3370ac7db89c5d89599f869335056e35210058a1",
+      "source_url": "https://github.com/oraios/serena/blob/15c49a362957deeb31adacabe482ec1e32b1667c/README.md",
+      "license_url": "https://github.com/oraios/serena/blob/15c49a362957deeb31adacabe482ec1e32b1667c/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:affaan-m/ecc",
+    "name": "ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "proposed_category": "ai-coding",
+    "description": "مجموعهٔ عامل‌ها، مهارت‌ها و hook؛ نام پیشین Everything Claude Code",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "readme_blob_sha": "239a9207758d564c9e13d4f4f8ff4bbb584fd648",
+      "source_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/README.md",
+      "license_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:othmanadi/planning-with-files",
+    "name": "planning-with-files",
+    "url": "https://github.com/OthmanAdi/planning-with-files",
+    "proposed_category": "mcp-skills-plugins",
+    "description": "برنامه، یافته و پیشرفت ماندگار در فایل برای تحویل کار",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "5ccd672eb06a2cfd339b477bbf65803029127c42",
+      "readme_blob_sha": "58e60c039de98b702207b607e25c479689076c01",
+      "source_url": "https://github.com/OthmanAdi/planning-with-files/blob/5ccd672eb06a2cfd339b477bbf65803029127c42/README.md",
+      "license_url": "https://github.com/OthmanAdi/planning-with-files/blob/5ccd672eb06a2cfd339b477bbf65803029127c42/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:upstash/context7",
+    "name": "context7",
+    "url": "https://github.com/upstash/context7",
+    "proposed_category": "ai-coding",
+    "description": "مستندات نسخه‌دار کتابخانه برای ایجنت",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT repo; hosted terms separate",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "c2b859dde4cb3b207dd6bfda261bddc07e279226",
+      "readme_blob_sha": "4c806dab8b5b7852523be8f07282c0ee134eb8f2",
+      "source_url": "https://github.com/upstash/context7/blob/c2b859dde4cb3b207dd6bfda261bddc07e279226/README.md",
+      "license_url": "https://github.com/upstash/context7/blob/c2b859dde4cb3b207dd6bfda261bddc07e279226/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:github/github-mcp-server",
+    "name": "github-mcp-server",
+    "url": "https://github.com/github/github-mcp-server",
+    "proposed_category": "mcp-skills-plugins",
+    "description": "اتصال رسمی GitHub برای ریپو، ایشو و PR با دسترسی محدود",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "MIT",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "02c1b651d4bb8f72d94929743d69968ed351700b",
+      "readme_blob_sha": "16875e21ff6e27f618227de7190255ef88c2c92c",
+      "source_url": "https://github.com/github/github-mcp-server/blob/02c1b651d4bb8f72d94929743d69968ed351700b/README.md",
+      "license_url": "https://github.com/github/github-mcp-server/blob/02c1b651d4bb8f72d94929743d69968ed351700b/LICENSE",
+      "runtime": "NOT_RUN"
+    }
+  },
+  {
+    "id": "github:composiohq/awesome-claude-skills",
+    "name": "awesome-claude-skills",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "proposed_category": "directories",
+    "description": "دایرکتوری مهارت‌ها؛ شرایط هر مهارت جدا بررسی می‌شود",
+    "stars_snapshot": null,
+    "archived": null,
+    "license_spdx": "NOASSERTION",
+    "source_query": "manual Claude Code tools roundup",
+    "source_type": "manual_review",
+    "source_date": "2026-12-17",
+    "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+    "source_review_2026_12_17": {
+      "upstream_commit_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
+      "readme_blob_sha": "d28b9c3515147fba1242461eb2c11155ffca5bbf",
+      "source_url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md",
+      "license_url": null,
+      "runtime": "NOT_RUN"
+    }
   }
 ]
