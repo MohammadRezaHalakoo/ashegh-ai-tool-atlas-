@@ -78,3 +78,8 @@ Reconciled ten source identities; evidence and dispositions are in the dated rec
 ## 2026-12-17 — Reconciled five prior design reviews
 
 Carried reviewed sources from stale draft #37 onto current base, regenerated pages, kept all existing entries; no installation or runtime claims.
+
+
+## 2026-12-17 — Main manual queue reconciliation
+
+Recorded source-level dispositions for the visible main manual queue. Curated eligible public references only; held/excluded rows retain exact reasons. Open draft intake and discovery review are separate and not yet complete. No runtime, credential or account access.
