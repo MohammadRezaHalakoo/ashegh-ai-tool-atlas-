@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "note": "24 independently selected public examples with GitHub repository existence checked on 2026-10-19; descriptions are editorial summaries, not security or license audits. No private research registry export.",
+  "note": "Source-link examples; descriptions are editorial summaries, not security, license or runtime audits. No private registry export.",
   "review_status": "SOURCE_LINK_VERIFIED_ONLY",
   "items": [
     {
@@ -170,6 +170,41 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/modelcontextprotocol/python-sdk",
       "description": "Python SDK for Model Context Protocol implementations."
+    },
+    {
+      "id": "github:anthropics/skills",
+      "name": "frontend-design",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Design direction, hierarchy and typography for new and existing sites. Per-skill license; not a claim about the full pack."
+    },
+    {
+      "id": "github:leonxlnx/taste-skill",
+      "name": "Taste Skill",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Visual design guidance; current skill declares a command hook. Read as guidance only; do not activate the hook."
+    },
+    {
+      "id": "github:voltagent/awesome-design-md",
+      "name": "awesome-design-md",
+      "category": "Interfaces",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "Unofficial DESIGN.md analyses; inspiration only, not permission to reuse third-party brand assets."
+    },
+    {
+      "id": "github:microsoft/playwright-cli",
+      "name": "Playwright CLI",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "description": "Browser checks and screenshots for authorized UI QA. Separate project from microsoft/playwright and Playwright MCP."
+    },
+    {
+      "id": "github:github/spec-kit",
+      "name": "GitHub Spec Kit",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/github/spec-kit",
+      "description": "Requirements, implementation planning, and testable acceptance criteria."
     }
   ]
 }

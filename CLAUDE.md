@@ -59,3 +59,8 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 - Public scope unchanged: 24 examples in 12 categories, no candidates promoted. No discovery, registry data, schedules, or publish triggers changed. Pages packaging now includes the shared stylesheet.
 - 11/11 local checks pass, including all 31 routes' shared theme and static local paths. Chrome preview walked Home → Profiles → n8n → Compare → RAG → qdrant → Catalogue and showed 24 tools. The previous single-file mockup pointed at live profiles; the replacement ZIP includes every internal route.
 - Rollback: revert this follow-up commit or close draft PR #36. No merge or publication performed.
+
+
+## 2026-12-17 — Design workflow and adjacent source references
+
+Added and deduplicated the manual review intake; recorded 18 source dispositions. Proposed five source-link examples on a review branch, not yet published. Vendor service is recorded at its clean home page only. No installs, account access or runtime results. Human editorial review is required before publication.
