@@ -93,3 +93,12 @@ Recorded one decision for every 23 additional source IDs in draft #33 and 81 dis
 ## 2026-12-17 — Pinned raw public repository cohort
 
 Reconciled the 688 IDs of the pinned public discovery snapshot: 101 already covered and 587 with explicit decisions in the raw-cohort ledger. Replayed the existing discovery threshold; independently rechecked borderline/repairable metadata. Added 10 source links, giving 151 curated links. No installations, runtime claims, or private-data inputs. Deployment requires separate Pages verification.
+
+
+## 2026-12-17 — Additional public repository source decisions
+
+Recorded 12 independently reviewed public-source dispositions. Added 6 source links (157 public tool profiles total), recorded two concrete holds and four scope exclusions. Used public upstream evidence only. No runtime, use-rights clearance, or adoption endorsement.
+
+Included generated profiles for 24 catalogue entries whose routes were present in the sitemap but were not tracked. All 157 profile artifacts now accompany the curated data.
+
+Resolved the historical OpenDevin locator via the upstream GitHub redirect to OpenHands; the new finding supersedes the earlier source hold only.

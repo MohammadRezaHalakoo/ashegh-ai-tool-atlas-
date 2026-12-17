@@ -4,6 +4,13 @@
   "review_status": "SOURCE_LINK_VERIFIED_ONLY",
   "items": [
     {
+      "id": "github:0xshug0/audio.cpp",
+      "name": "audio.cpp",
+      "category": "Speech & Audio",
+      "description": "C++ inference engine for audio-model workflows, including speech recognition and speech activity detection.",
+      "url": "https://github.com/0xShug0/audio.cpp"
+    },
+    {
       "id": "github:addyosmani/agent-skills",
       "name": "Addy Osmani Agent Skills",
       "category": "MCP, Skills & Plugins",
@@ -452,6 +459,13 @@
       "description": "نمایش وضعیت نشست و مصرف فضای متن در ترمینال"
     },
     {
+      "id": "github:juliagpu/metal.jl",
+      "name": "Metal.jl",
+      "category": "AI Infrastructure",
+      "description": "Julia bindings and GPU programming tools for the Apple Metal framework.",
+      "url": "https://github.com/JuliaGPU/Metal.jl"
+    },
+    {
       "id": "github:kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "name": "FFmpeg Skill",
@@ -499,6 +513,13 @@
       "name": "Ghost Editor",
       "category": "Video & Content",
       "description": "Editing workflow for short videos; no assets or accounts supplied."
+    },
+    {
+      "id": "github:labsai/eddi",
+      "name": "EDDI",
+      "category": "Agent Frameworks",
+      "description": "Java platform for managing AI agents with configurable permissions, review steps, and audit records.",
+      "url": "https://github.com/labsai/EDDI"
     },
     {
       "id": "github:lance-format/lance",
@@ -809,6 +830,13 @@
       "description": "Speech recognition model and inference reference."
     },
     {
+      "id": "github:openhands/openhands",
+      "name": "OpenHands",
+      "category": "AI Coding",
+      "description": "Open-source coding agent platform with development environments and reusable agent interfaces. Formerly OpenDevin.",
+      "url": "https://github.com/OpenHands/OpenHands"
+    },
+    {
       "id": "github:openmontageinc/openmontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "name": "OpenMontage",
@@ -851,6 +879,13 @@
       "description": "Design critique and audit vocabulary; no installer or skill execution tested."
     },
     {
+      "id": "github:pierrecinema/ai-music-studio",
+      "name": "AI Music Studio",
+      "category": "Speech & Audio",
+      "description": "Desktop audio workstation that integrates model-based music generation and arrangement tools. Model terms are separate.",
+      "url": "https://github.com/pierrecinema/ai-music-studio"
+    },
+    {
       "id": "github:pierridotite/mobile-agent-testers",
       "name": "Mobile Agent Testers",
       "category": "Evaluation & Observability",
@@ -863,6 +898,13 @@
       "name": "Awesome MCP Servers",
       "category": "MCP, Skills & Plugins",
       "description": "Directory of MCP servers; listed services need individual review."
+    },
+    {
+      "id": "github:pytorch/pytorch",
+      "name": "PyTorch",
+      "category": "Model Training",
+      "description": "Tensor computing and automatic differentiation framework for building and training neural networks.",
+      "url": "https://github.com/pytorch/pytorch"
     },
     {
       "id": "github:qdrant/qdrant",
