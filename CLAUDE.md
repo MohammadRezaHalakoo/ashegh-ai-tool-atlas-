@@ -64,3 +64,8 @@ Reviewed selected root licenses/manifests for 11 repositories (12 candidate link
 ## 2026-12-17 — Design workflow and adjacent source references
 
 Added and deduplicated the manual review intake; recorded 18 source dispositions. Proposed five source-link examples on a review branch, not yet published. Vendor service is recorded at its clean home page only. No installs, account access or runtime results. Human editorial review is required before publication.
+
+
+## 2026-12-17 — Claude Code source roundup
+
+Reconciled 26 pinned source identities. 18 additional public queue records and 8 prior references; 12 source-link entries selected for the curated catalogue, preserving install and privacy boundaries. Reviewed repository references only; no install, integration or runtime testing.

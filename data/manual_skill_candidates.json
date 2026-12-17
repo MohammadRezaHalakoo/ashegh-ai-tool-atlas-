@@ -103,7 +103,16 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "source_review_2026_12_17": {
+        "upstream_commit_sha": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+        "readme_blob_sha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+        "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/b8120d26abb98dd435d8fdc47f780e44475b357b/README.md",
+        "license": "MIT",
+        "license_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/b8120d26abb98dd435d8fdc47f780e44475b357b/LICENSE",
+        "runtime": "NOT_RUN"
+      },
+      "curated_disposition": "SELECTED_AS_SOURCE_LINK_ONLY"
     },
     {
       "id": "github:vercel-labs/agent-skills#skills/web-design-guidelines",
@@ -319,7 +328,16 @@
         "Root LICENSE and pyproject metadata inspected; recursive dependency and CVE audits not completed.",
         "Potential data exposure when ingesting sensitive repositories or enabling optional remote providers.",
         "No installation, external upload or credential access approved."
-      ]
+      ],
+      "source_review_2026_12_17": {
+        "upstream_commit_sha": "08d047a1e1e3f6fb7369e866bc8e335aeb48feb3",
+        "readme_blob_sha": "fc104e63ef7b8dc0dca1a8f428597af0265fb10e",
+        "source_url": "https://github.com/Graphify-Labs/graphify/blob/08d047a1e1e3f6fb7369e866bc8e335aeb48feb3/README.md",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/Graphify-Labs/graphify/blob/08d047a1e1e3f6fb7369e866bc8e335aeb48feb3/LICENSE",
+        "runtime": "NOT_RUN"
+      },
+      "curated_disposition": "SELECTED_AS_SOURCE_LINK_ONLY"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -668,7 +686,15 @@
         "No full transitive dependency/security or sandbox audit performed.",
         "No automatic install into user computer or ChatGPT plugin runtime.",
         "Preserve critical error lines, source quotes, citations, timestamps and test results."
-      ]
+      ],
+      "source_review_2026_12_17": {
+        "upstream_commit_sha": "1201fac19ce26789663c5ba0e6154722612285cf",
+        "readme_blob_sha": "af54e5573684f7a3f24e69db1fa70b661af190eb",
+        "source_url": "https://github.com/rtk-ai/rtk/blob/1201fac19ce26789663c5ba0e6154722612285cf/README.md",
+        "license": "Apache-2.0 core; BUSL-1.1 engine/proxy",
+        "license_url": "https://github.com/rtk-ai/rtk/blob/1201fac19ce26789663c5ba0e6154722612285cf/LICENSE",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:headroomlabs-ai/headroom",
@@ -691,7 +717,16 @@
         "No full transitive dependency/security or sandbox audit performed.",
         "No automatic install into user computer or ChatGPT plugin runtime.",
         "Preserve critical error lines, source quotes, citations, timestamps and test results."
-      ]
+      ],
+      "source_review_2026_12_17": {
+        "upstream_commit_sha": "b6d4a3a5cbac75f71444a94b66939898039673ec",
+        "readme_blob_sha": "7cba3333642d442b8119e30aa0b5f793d901aa17",
+        "source_url": "https://github.com/headroomlabs-ai/headroom/blob/b6d4a3a5cbac75f71444a94b66939898039673ec/README.md",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/headroomlabs-ai/headroom/blob/b6d4a3a5cbac75f71444a94b66939898039673ec/LICENSE",
+        "runtime": "NOT_RUN"
+      },
+      "curated_disposition": "SELECTED_AS_SOURCE_LINK_ONLY"
     },
     {
       "id": "github:microsoft/LLMLingua",
