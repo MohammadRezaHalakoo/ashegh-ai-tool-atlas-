@@ -21,7 +21,18 @@
         "Financial outputs are not verified trading recommendations.",
         "No execution or real-money deployment approved.",
         "Review data provenance, dependency behavior, licensing, and regional compatibility before integration."
-      ]
+      ],
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Trading/data-market compatibility and use boundaries unverified; no signals or broker access.",
+        "canonical_repository": "Jakeschincariol/day-trader-skill",
+        "upstream_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+        "readme_blob": "74984ac15f40c47040aaa8ef1921690508847836",
+        "license_path": "LICENSE",
+        "license_blob": "ac31f09aba721de8d139c7bef3d5024421426472",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Jakeschincariol/instagram-agent-skill",
@@ -40,7 +51,18 @@
       "risk_notes": [
         "No platform publishing or account access validated.",
         "Inspect tool behavior, data handling, licensing, and workflow permissions before installation."
-      ]
+      ],
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "External account and platform publication controls unverified.",
+        "canonical_repository": "Jakeschincariol/instagram-agent-skill",
+        "upstream_commit": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+        "readme_blob": "26a4630274fb05cf5e0206d3fbc64bee655d4210",
+        "license_path": "LICENSE",
+        "license_blob": "ac31f09aba721de8d139c7bef3d5024421426472",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Jakeschincariol/youtube-agent-skill",
@@ -61,7 +83,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "External account, content rights and publication controls unverified.",
+        "canonical_repository": "Jakeschincariol/youtube-agent-skill",
+        "upstream_commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+        "readme_blob": "7889414543d8654abff5eb39f2b8365df52d4ae7",
+        "license_path": "LICENSE",
+        "license_blob": "ac31f09aba721de8d139c7bef3d5024421426472",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:emilkowalski/skills",
@@ -82,7 +115,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Interface and motion guidance for designers and engineers.",
+        "canonical_repository": "emilkowalski/skills",
+        "upstream_commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
+        "readme_blob": "dfbbd72936a85c029e9811ada0330a4580bb07d6",
+        "license_path": "LICENSE",
+        "license_blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -135,7 +179,18 @@
       "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
       "source_pin": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "source_blob_sha": "6e67f6e080d104973fe89a7903464c74d980edca",
-      "source_evidence_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md"
+      "source_evidence_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Nested rules pinned in prior receipt; root redistribution rights not confirmed.",
+        "canonical_repository": null,
+        "upstream_commit": null,
+        "readme_blob": null,
+        "license_path": null,
+        "license_blob": null,
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Leonxlnx/imagegen-skills#skills/brandkit",
@@ -156,7 +211,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Parent and nested skill plus brand asset permissions differ; separate exact component review.",
+        "canonical_repository": null,
+        "upstream_commit": null,
+        "readme_blob": null,
+        "license_path": null,
+        "license_blob": null,
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Manavarya09/design-extract",
@@ -177,7 +243,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Potential screen capture and design-asset rights not cleared for operational use.",
+        "canonical_repository": "Manavarya09/design-extract",
+        "upstream_commit": "a6e441460743aa0db478f01363b2c6876bbd761e",
+        "readme_blob": "1008e9da7f83b540be9328a84883fe3b2c3950f6",
+        "license_path": "LICENSE",
+        "license_blob": "b3301040571a69c1dee504ab0e42edb1f9b4eb46",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Leonxlnx/imagegen-skills#skills/image-to-code",
@@ -198,7 +275,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Parent and nested asset rights/ownership not resolved independently.",
+        "canonical_repository": null,
+        "upstream_commit": null,
+        "readme_blob": null,
+        "license_path": null,
+        "license_blob": null,
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:nidhinjs/prompt-master",
@@ -219,7 +307,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Prompt drafting guidance; advertised retention or saving claims not evaluated.",
+        "canonical_repository": "nidhinjs/prompt-master",
+        "upstream_commit": "b9f82f6173b93bc6a2663c131262aa49150ca045",
+        "readme_blob": "0e5c6cf8719cf00cb0c4bca2bc0208a785b1c560",
+        "license_path": "LICENSE",
+        "license_blob": "03fd69c267451c91f3e02715247c3e9e91af41d6",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:nexu-io/open-design",
@@ -241,7 +340,18 @@
         "Third-party dependencies, runtime and full security review remain unverified.",
         "Executable postinstall hook needs sandbox review."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Design workspace; separate hosted service terms and no activation.",
+        "canonical_repository": "nexu-io/open-design",
+        "upstream_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+        "readme_blob": "79f3134d8e6b30506cc10cc2a97f558e94f66026",
+        "license_path": "LICENSE",
+        "license_blob": "eb79c35bd865477e525b18e56f35d56fbe0f7110",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:remotion-dev/remotion#packages/skills",
@@ -263,7 +373,18 @@
         "Third-party dependencies, runtime and full security review remain unverified.",
         "Commercial license eligibility depends on entity and use."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Nested and commercial use terms remain separate from parent; no broad licence claim.",
+        "canonical_repository": null,
+        "upstream_commit": null,
+        "readme_blob": null,
+        "license_path": null,
+        "license_blob": null,
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -284,7 +405,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Code-driven video composition; browser and external-provider behavior not tested.",
+        "canonical_repository": "heygen-com/hyperframes",
+        "upstream_commit": "04d1c0a31788f8b65bc9c34300fdfc2e36b67a6f",
+        "readme_blob": "bbc3fff86abd69c2cde7e4256b9e8a8eb141a609",
+        "license_path": "LICENSE",
+        "license_blob": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:wheresryan22/anatomy",
@@ -305,7 +437,18 @@
         "User approval required for publication, account access and external actions.",
         "Third-party dependencies, runtime and full security review remain unverified."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "UI-oriented skill; source guidance only, no command execution.",
+        "canonical_repository": "wheresryan22/anatomy",
+        "upstream_commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+        "readme_blob": "fa98bff1a617aa8e5edf1b7b87c866815b6fa1bc",
+        "license_path": "LICENSE",
+        "license_blob": "aa20733917ffc919b6b04834e6a6e22909df7c76",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Graphify-Labs/graphify",
@@ -357,7 +500,18 @@
       "risk_notes": [
         "Capture authorized website workflows and API docs; avoid bypassing access controls.",
         "Dependency CVEs, nested code and permissions not cleared; no installation or deployment."
-      ]
+      ],
+      "curated_disposition": "EXCLUDED_SCOPE",
+      "editorial_review_2026_12_17": {
+        "decision": "EXCLUDED_SCOPE",
+        "reason": "Excluded from catalogue promotion; outside approved operational scope.",
+        "canonical_repository": null,
+        "upstream_commit": null,
+        "readme_blob": null,
+        "license_path": null,
+        "license_blob": null,
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:supabase/agent-skills",
@@ -377,7 +531,18 @@
       "risk_notes": [
         "Can advise database migrations; no live DB changes without approval.",
         "Dependency CVEs, nested code and permissions not cleared; no installation or deployment."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Agent references for Supabase; no database or cloud account connected.",
+        "canonical_repository": "supabase/agent-skills",
+        "upstream_commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "readme_blob": "528beca0861b4a42368c87f8190d6fa96df44900",
+        "license_path": "LICENSE",
+        "license_blob": "d3c9e94fbc6c28f66ecb5a01407d543c99c811b6",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:vercel/vercel",
@@ -397,7 +562,18 @@
       "risk_notes": [
         "Deployment, tokens and billing require explicit permission.",
         "Dependency CVEs, nested code and permissions not cleared; no installation or deployment."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Reference for project deployment tooling; no site deployed through it.",
+        "canonical_repository": "vercel/vercel",
+        "upstream_commit": "1171826449869b98c484b5932583f70cace3f924",
+        "readme_blob": "a73cfdac1f04e910a1f954ecb5741814103c5b06",
+        "license_path": "LICENSE",
+        "license_blob": "5454d6d51eb2918642acd2dc4ebd187e6bbe9496",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:Yeachan-Heo/oh-my-claudecode",
@@ -418,7 +594,18 @@
         "Auto hooks and command execution need sandbox/security review.",
         "Dependency CVEs, nested code and permissions not cleared; no installation or deployment.",
         "2026-11-04: Limited OSV npm lockfile scan reported 17 affected package/version entries, 34 distinct GHSA IDs (409 entries queried). This is an unresolved supply-chain HOLD, not a proof of exploitability. See private registry security receipt; do not install without triage."
-      ]
+      ],
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Do not run; prior dependency advisory review remains unresolved.",
+        "canonical_repository": "Yeachan-Heo/oh-my-claudecode",
+        "upstream_commit": "aca65b747eff6f23a1cff9a3f8007560c2f1e0ad",
+        "readme_blob": "c6a852f06aee1801e35531f4217a20205ae052fd",
+        "license_path": "LICENSE",
+        "license_blob": "949cb44419ca456a7c6183c4c0a359f0fadef57c",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:ChromeDevTools/chrome-devtools-mcp",
@@ -438,7 +625,18 @@
       "risk_notes": [
         "Browser profiles, cookies, private tabs and debugging ports need isolation.",
         "Dependency CVEs, nested code and permissions not cleared; no installation or deployment."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Browser debugging/QA source reference; no connection to real profiles or credentials.",
+        "canonical_repository": "ChromeDevTools/chrome-devtools-mcp",
+        "upstream_commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+        "readme_blob": "5860e9ae5dc6c25549e64b470ef70d6e34f28f79",
+        "license_path": "LICENSE",
+        "license_blob": "54656c4bc3946ccb47d8eabf670a75ae9513ee79",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:msitarzewski/agency-agents",
@@ -458,7 +656,18 @@
       "risk_notes": [
         "Agent prompt collections; individual instructions need review.",
         "Dependency CVEs, nested code and permissions not cleared; no installation or deployment."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Agent role templates for projects; no app or rules imported.",
+        "canonical_repository": "msitarzewski/agency-agents",
+        "upstream_commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+        "readme_blob": "9b27f402cfbfb2cab7a9dca337a6f8c1e1af6106",
+        "license_path": "LICENSE",
+        "license_blob": "523078c01624b9b1b1c551e75054b9d3a9f953ab",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:yt-dlp/yt-dlp",
@@ -479,7 +688,18 @@
         "Media acquisition; obey rights and hosting terms.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution.",
         "Upstream root LICENSE uses Unlicense, not blanket GPL-2.0-or-later; check optional components."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Media metadata and download project; use only with permission and applicable site terms.",
+        "canonical_repository": "yt-dlp/yt-dlp",
+        "upstream_commit": "484e9d210aa1133f5dd59c27276526089cdf71c2",
+        "readme_blob": "76c37f50d900c9e498e258c21f5c9283a6c5aa53",
+        "license_path": "LICENSE",
+        "license_blob": "68a49daad8ff7e35068f2b7a97d643aab440eaec",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:openai/whisper",
@@ -519,7 +739,18 @@
       "risk_notes": [
         "Talking-head editing; source commands and input privacy require checking.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Editing workflow for short videos; no assets or accounts supplied.",
+        "canonical_repository": "kurbaitaev/ghost-editor",
+        "upstream_commit": "3f0fd7dd32f78b1d75542fbc7d3ff9e673b5c130",
+        "readme_blob": "20afedf263604069be0e7624e3488791536fcc6f",
+        "license_path": "LICENSE",
+        "license_blob": "a11c7fae32ea7bec8523112d47ef1f2a719d3f50",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:kajisho5/ffmpeg-skill",
@@ -539,7 +770,18 @@
       "risk_notes": [
         "FFmpeg skill instructions need sandboxed command review.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Media conversion guidance; no binaries run.",
+        "canonical_repository": "kajisho5/ffmpeg-skill",
+        "upstream_commit": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
+        "readme_blob": "28739f847cc98c79eb21a978c53029ffbc696445",
+        "license_path": "LICENSE",
+        "license_blob": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:iart-ai/motion-skills",
@@ -559,7 +801,18 @@
       "risk_notes": [
         "Multiple motion packs; audit nested skills separately.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Motion design references; no asset license inferred.",
+        "canonical_repository": "iart-ai/motion-skills",
+        "upstream_commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+        "readme_blob": "ec664741a37b730ea3c2ab094acb286e50da4cd7",
+        "license_path": "LICENSE",
+        "license_blob": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:agricidaniel/claude-shorts",
@@ -579,7 +832,18 @@
       "risk_notes": [
         "Uses video transcription and rendering; Remotion licensing applies separately.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Short-video workflow references; no source media uploaded.",
+        "canonical_repository": "agricidaniel/claude-shorts",
+        "upstream_commit": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+        "readme_blob": "e981fb291293c6951a060496de635e72d5748519",
+        "license_path": "LICENSE",
+        "license_blob": "d918f209caa86e978322796eee3e84fe1b74b2ea",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:blixvip/MotionClone",
@@ -599,7 +863,18 @@
       "risk_notes": [
         "No root license at common paths; rights for reference videos must be checked.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Motion reference workflow; no rights granted over copied media or identities.",
+        "canonical_repository": "blixvip/MotionClone",
+        "upstream_commit": "b7a83a3ded8d1d1c0cb8264f3e7218f2bbe01b6b",
+        "readme_blob": "cf4d71de44905d72b537a907fd13a72ad36eaeb4",
+        "license_path": "LICENSE",
+        "license_blob": "0276bdbb39a123c06fd93e9adeb42b4876ab8d56",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:cloudai-x/threejs-skills",
@@ -619,7 +894,18 @@
       "risk_notes": [
         "Three.js guidance; verify installed dependency versions.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "3D web development guidance; templates not executed.",
+        "canonical_repository": "cloudai-x/threejs-skills",
+        "upstream_commit": "0e181866f095b5f06d005133876e926515390d95",
+        "readme_blob": "a20a35bbb9c4d2cff145b55df2f8fc15d0d550c9",
+        "license_path": "LICENSE",
+        "license_blob": "a8252c8e6798c6867144edbfb5bbd8df80743d00",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:zhuyansen/awesome-claude-video-skills",
@@ -639,7 +925,18 @@
       "risk_notes": [
         "License covers list only; not linked repositories.",
         "No dependency CVE scan, transitive license review, full source audit, or sandbox execution."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Directory only; rights and safety of listed components vary.",
+        "canonical_repository": "zhuyansen/awesome-claude-video-skills",
+        "upstream_commit": "82c39abf90a68badf3cdc0a6c3c65ce790909576",
+        "readme_blob": "e4fdaa44a8c40d10fa554b4980dad2ef0ad007c3",
+        "license_path": "LICENSE",
+        "license_blob": "59c7f31f26c2f84438e629fab2827139676ebabc",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:AgriciDaniel/claude-seo",
@@ -663,7 +960,18 @@
         "External website crawling, third-party privacy and site permissions require review.",
         "Python >=3.11 per pyproject; full dependencies, nested skill instructions and runtime not audited.",
         "No install, tokens, site mutation, publishing, or authenticated analytics permitted."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Search visibility review guidance; no target sites crawled.",
+        "canonical_repository": "AgriciDaniel/claude-seo",
+        "upstream_commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+        "readme_blob": "f2a7147d25e845f6dd4f72f7a8466f333acf0125",
+        "license_path": "LICENSE",
+        "license_blob": "94fac7465f1e76414fc59f9fd97cdfd2105e030d",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:rtk-ai/rtk",
@@ -693,6 +1001,17 @@
         "source_url": "https://github.com/rtk-ai/rtk/blob/1201fac19ce26789663c5ba0e6154722612285cf/README.md",
         "license": "Apache-2.0 core; BUSL-1.1 engine/proxy",
         "license_url": "https://github.com/rtk-ai/rtk/blob/1201fac19ce26789663c5ba0e6154722612285cf/LICENSE",
+        "runtime": "NOT_RUN"
+      },
+      "curated_disposition": "HOLD",
+      "editorial_review_2026_12_17": {
+        "decision": "HOLD",
+        "reason": "Apache CLI/filter and BUSL engine/proxy have distinct rights; reference promotion needs scoped separation.",
+        "canonical_repository": "rtk-ai/rtk",
+        "upstream_commit": "1201fac19ce26789663c5ba0e6154722612285cf",
+        "readme_blob": "af54e5573684f7a3f24e69db1fa70b661af190eb",
+        "license_path": "LICENSE",
+        "license_blob": "fb19f9923f93b788a02245f9a27f552aa7acb6ef",
         "runtime": "NOT_RUN"
       }
     },
@@ -749,7 +1068,18 @@
         "No full transitive dependency/security or sandbox audit performed.",
         "No automatic install into user computer or ChatGPT plugin runtime.",
         "Preserve critical error lines, source quotes, citations, timestamps and test results."
-      ]
+      ],
+      "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+      "editorial_review_2026_12_17": {
+        "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+        "reason": "Prompt compression research; output quality and cost not independently measured.",
+        "canonical_repository": "microsoft/LLMLingua",
+        "upstream_commit": "2c6af3f84b9a8f85d6b0903ec13dbed26b7dccf8",
+        "readme_blob": "1ca17bc04f61ed8cad86d566a924d7e8f36e030a",
+        "license_path": "LICENSE",
+        "license_blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+        "runtime": "NOT_RUN"
+      }
     },
     {
       "id": "github:anthropics/skills",

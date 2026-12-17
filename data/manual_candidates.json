@@ -11,7 +11,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Research on reducing token use in coding agents; benchmark claims not tested here.",
+      "canonical_repository": "microsoft/TokenEconomizer",
+      "upstream_commit": "91aebaa16b9f9579a1554d9e71f56793cfd378a4",
+      "readme_blob": "71ce9f559d4de706de7013eedb32cb283ab07b80",
+      "license_path": "LICENSE",
+      "license_blob": "9003ea9e9eace590d66dfa2941266e463d75606c",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:anthropics/claude-code",
@@ -25,7 +36,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Proprietary tool and commercial terms; no redistribution or installation recommendation verified.",
+      "canonical_repository": "anthropics/claude-code",
+      "upstream_commit": "6ddcb4a94cd8e65f335fa2f595f687e28b5d2922",
+      "readme_blob": "70754c523454ad5fd94e5ef910cc347cf69e6f6b",
+      "license_path": "LICENSE.md",
+      "license_blob": "645a5d67c6d1e16437bec850dad5bd3b6c81f77c",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:anthropics/claude-cookbooks",
@@ -39,7 +61,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Examples for integrating Claude; provider access and example execution are separate.",
+      "canonical_repository": "anthropics/claude-cookbooks",
+      "upstream_commit": "6456e20168a6041444f863c702f8b742497b27a1",
+      "readme_blob": "9db54e5c33568f3102cd5fec682314489bcfc9fd",
+      "license_path": "LICENSE",
+      "license_blob": "e0d914d8c81feba1a081620902f8c4877ad6313d",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:anthropics/claude-quickstarts",
@@ -53,7 +86,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Reference application starters; no account or deployment review.",
+      "canonical_repository": "anthropics/claude-quickstarts",
+      "upstream_commit": "e8af19b80b483eb805b54e1559a3498a32006535",
+      "readme_blob": "1dd7c26785152cb8098b08ad9fce2426ee84350b",
+      "license_path": "LICENSE",
+      "license_blob": "e0d914d8c81feba1a081620902f8c4877ad6313d",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:anthropics/claude-desktop-extensions",
@@ -67,7 +111,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Listed locator returned 404; exact supported repository and edition need confirmation.",
+      "canonical_repository": "anthropics/claude-desktop-extensions",
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:hesreallyhim/awesome-claude-code",
@@ -88,6 +143,17 @@
       "source_url": "https://github.com/hesreallyhim/awesome-claude-code/blob/b79d628c4c8dbbd37cfd37bed77aee490a2ed613/README.md",
       "license": "CC-BY-NC-ND-4.0",
       "license_url": "https://github.com/hesreallyhim/awesome-claude-code/blob/b79d628c4c8dbbd37cfd37bed77aee490a2ed613/LICENSE",
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Source-linked directory; its content has noncommercial/no-derivatives terms and is not copied.",
+      "canonical_repository": "hesreallyhim/awesome-claude-code",
+      "upstream_commit": "b79d628c4c8dbbd37cfd37bed77aee490a2ed613",
+      "readme_blob": "db937a5033b258c4c589be9d95710fbcbbf5aaba",
+      "license_path": "LICENSE",
+      "license_blob": "24464a29072f0a1a7f59d24df52726dadcb414f9",
       "runtime": "NOT_RUN"
     }
   },
@@ -111,6 +177,17 @@
       "license": "MIT index only",
       "license_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/b4ccec3f1ba09659fc6603605aa5fc3b5e168393/LICENSE",
       "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Directory of MCP servers; listed services need individual review.",
+      "canonical_repository": "punkpeye/awesome-mcp-servers",
+      "upstream_commit": "b4ccec3f1ba09659fc6603605aa5fc3b5e168393",
+      "readme_blob": "0c5a0a25b68280085cfbe05d8787bb59f03603ef",
+      "license_path": "LICENSE",
+      "license_blob": "7f5a6e30ea24860b1528cfb7a54cf777650fd46a",
+      "runtime": "NOT_RUN"
     }
   },
   {
@@ -125,7 +202,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Development workflow references for Claude Code; no skill activation tested.",
+      "canonical_repository": "SuperClaude-Org/SuperClaude_Framework",
+      "upstream_commit": "ad307ed7640ea8a70a973a97343a766afe711154",
+      "readme_blob": "47475adebcffb42f4a32863a18321a94a51c41e9",
+      "license_path": "LICENSE",
+      "license_blob": "2b91da45ca548428d5fbb5d33d13501efa2a3511",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:musistudio/claude-code-router",
@@ -147,6 +235,17 @@
       "license": "MIT",
       "license_url": "https://github.com/musistudio/claude-code-router/blob/6b6ca0cbc47398fb95d55cf01cc5734d45da1130/LICENSE",
       "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Provider routing and credential/data path not bounded for this catalogue.",
+      "canonical_repository": "musistudio/claude-code-router",
+      "upstream_commit": "6b6ca0cbc47398fb95d55cf01cc5734d45da1130",
+      "readme_blob": "73060bddd8e75f33eeefb5ffb7d1289b2da77a2d",
+      "license_path": "LICENSE",
+      "license_blob": "ea7e8ac7eaa03b527619224c56314fec67929101",
+      "runtime": "NOT_RUN"
     }
   },
   {
@@ -161,7 +260,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Organizes coding requirements into tasks and dependencies; provider keys not configured.",
+      "canonical_repository": "eyaltoledano/claude-task-master",
+      "upstream_commit": "c0c98d367c55296bfe69e65680625b6db437af02",
+      "readme_blob": "1bf67c568b7943b01b17263f7ac6226b4c63123f",
+      "license_path": "LICENSE",
+      "license_blob": "037502753df74b2eb192292a4cd6c85f63bc06d8",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:doriandarko/claude-engineer",
@@ -175,7 +285,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Pinned repository resolved but README and root license did not resolve; verify project version/path.",
+      "canonical_repository": "Doriandarko/claude-engineer",
+      "upstream_commit": "0a9e4b309bf6b2eda05dcf073cf5094beb08e0c8",
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:parallaxes/claude-swarm",
@@ -189,7 +310,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Submitted upstream locator not available.",
+      "canonical_repository": "parallaxes/claude-swarm",
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:zebbern/claude-dev-tools",
@@ -203,7 +335,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Submitted upstream locator not available.",
+      "canonical_repository": "zebbern/claude-dev-tools",
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:liuyoshio/mcp-compass",
@@ -217,7 +360,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Directory and recommendation interface; no server or hosted connection reviewed.",
+      "canonical_repository": "liuyoshio/mcp-compass",
+      "upstream_commit": "c7caa5cab78b0247bda17bbccf1ee75cff5912f7",
+      "readme_blob": "87ec77b3232420f9a2e783d25e72e7a5bce0736a",
+      "license_path": "LICENSE",
+      "license_blob": "3d48435454b105021b4f777c11b6b07d8d2ffea3",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:anaisbetts/mcp-installer",
@@ -231,7 +385,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "No root license confirmed and installer changes tool configuration.",
+      "canonical_repository": "anaisbetts/mcp-installer",
+      "upstream_commit": "747fbd88aa2e54368f98252fc9e8d228748dc594",
+      "readme_blob": "125b061197d084016d823e9739589f64e40eb41e",
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:idosal/mcphub",
@@ -245,7 +410,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Submitted upstream locator not available.",
+      "canonical_repository": "idosal/mcpHub",
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:continuedev/continue",
@@ -259,7 +435,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Coding assistant framework; sample configurations are not operational recommendations.",
+      "canonical_repository": "continuedev/continue",
+      "upstream_commit": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+      "readme_blob": "66477d92b4cdb8772a74e28852cef31cd37019e4",
+      "license_path": "LICENSE",
+      "license_blob": "c25dc1768217ba50d454fcc06290d66886512872",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:cline/cline",
@@ -273,7 +460,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Coding agent interface; execution and permissions need local approval.",
+      "canonical_repository": "cline/cline",
+      "upstream_commit": "9989d14323e87ca176c90916100e9437751b9129",
+      "readme_blob": "1b870599c7e12943b5a71b69c975744d61cbc25a",
+      "license_path": "LICENSE",
+      "license_blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:openinterpreter/open-interpreter",
@@ -287,7 +485,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Connector did not return an attributable pin; host execution scope is separately unapproved.",
+      "canonical_repository": "OpenInterpreter/open-interpreter",
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:aider-ai/aider",
@@ -301,7 +510,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Terminal coding collaboration; no model, files or command execution tested.",
+      "canonical_repository": "Aider-AI/aider",
+      "upstream_commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "readme_blob": "816c876cb67021fa9f8d37267c8e57923eabdb07",
+      "license_path": "LICENSE.txt",
+      "license_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:opendevin/opendevin",
@@ -315,7 +535,18 @@
     "review_status": "DISCOVERED_UNREVIEWED",
     "source_query": "user screenshots 2026-11-12",
     "source_type": "screenshot",
-    "source_date": "2026-11-12"
+    "source_date": "2026-11-12",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Old locator did not resolve via connector; possible successor is not merged into this identity without confirmation.",
+      "canonical_repository": "OpenDevin/OpenDevin",
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:voltagent/awesome-design-md",
@@ -369,7 +600,18 @@
     "license_spdx": "MIT OR Apache-2.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Screen capture and local input/model data path not approved; earlier receipt preserves both license files.",
+      "canonical_repository": "lymvista/DeskDive",
+      "upstream_commit": "06ffccdb4049070937b545a6c0feaf7a03aa9ddf",
+      "readme_blob": "173de0e9689de7657608c01b4003bdc6574a4159",
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:openmontageinc/openmontage",
@@ -387,7 +629,18 @@
     "license_spdx": "AGPL-3.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Video production project; AGPL root, outside provider terms independently apply.",
+      "canonical_repository": "OpenMontageInc/OpenMontage",
+      "upstream_commit": "ee02317c6c3e8eb63239dabbe304fecdfeed8987",
+      "readme_blob": "9382420ed938a5e08f01a3abaf61b426e899d9c7",
+      "license_path": "LICENSE",
+      "license_blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:koimsurai/arke",
@@ -405,7 +658,18 @@
     "license_spdx": "AGPL-3.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "File-management interface; no filesystem access or performance measured.",
+      "canonical_repository": "Koimsurai/Arke",
+      "upstream_commit": "2488504b57cdae68ce36e08374b39c6efdc27b37",
+      "readme_blob": "6a2bebc66ff770fa2917f352882cd2dea3691a83",
+      "license_path": "LICENSE",
+      "license_blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:github/spec-kit",
@@ -441,7 +705,18 @@
     "license_spdx": "Apache-2.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Local model inference research; speed and supported hardware not tested.",
+      "canonical_repository": "magnitudedev/magnitude",
+      "upstream_commit": "20d05144044702b535f4528afbf113a5d35c6740",
+      "readme_blob": "e05161570a67e78741fd4d9ac9f3a9650a681fa8",
+      "license_path": "LICENSE",
+      "license_blob": "334d9b89cc24d372ee771cdabb54f55fae574bad",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:mksglu/context-mode",
@@ -459,7 +734,18 @@
     "license_spdx": "Elastic-2.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Elastic License 2.0 plus assistant input/storage/privacy boundaries need review before promotion.",
+      "canonical_repository": "mksglu/context-mode",
+      "upstream_commit": "a8e3eb4361268077faa012fc8a9ccd7dd789f2d9",
+      "readme_blob": "19149dcb2a2f5e0e63678ca9b08009d341a83d1e",
+      "license_path": "LICENSE",
+      "license_blob": "15259beb88afda1c8790d41cdf948c9e0e4f211d",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:lewisorton/tailremote",
@@ -477,7 +763,18 @@
     "license_spdx": "AGPL-3.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Remote screen access held; no connection or account access.",
+      "canonical_repository": null,
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:saadkamal/opensky",
@@ -495,7 +792,18 @@
     "license_spdx": "MIT",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Desktop input, audio and capture permissions are outside approved use.",
+      "canonical_repository": null,
+      "upstream_commit": null,
+      "readme_blob": null,
+      "license_path": null,
+      "license_blob": null,
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:shanraisshan/claude-code-best-practice",
@@ -513,7 +821,18 @@
     "license_spdx": "MIT",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Documentation on coding workflows; no downloaded hooks executed.",
+      "canonical_repository": "shanraisshan/claude-code-best-practice",
+      "upstream_commit": "cee187ab7d46154f86f301749adfafbfdb5cc6c4",
+      "readme_blob": "ea9e7d84a4461fcb9f1bfad9da6910ee3f1157a1",
+      "license_path": "LICENSE",
+      "license_blob": "a618c28c1b7517ced276c5b509ae57ee7a58e612",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:hindsightai/hindsight",
@@ -531,7 +850,18 @@
     "license_spdx": "MIT",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Memory system for agents; no input, storage or retention behavior tested.",
+      "canonical_repository": "hindsightai/hindsight",
+      "upstream_commit": "c48e03cb5a40892b520a85688cea0569a357c4c8",
+      "readme_blob": "2f7a33856ca20af2883c34090ba591b0c9169352",
+      "license_path": "LICENSE",
+      "license_blob": "8dce7b4d4c2632990bdf8b4101694ea19ba6ad46",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:tenderlove/zruby",
@@ -549,7 +879,18 @@
     "license_spdx": "Apache-2.0",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Ruby language implementation in Zig; listed for language-tool research.",
+      "canonical_repository": "tenderlove/zruby",
+      "upstream_commit": "0b11aaf97f6d6f2585de50f191b56a6eb9ab1aea",
+      "readme_blob": "a22c759d61056ba8e1b03d209bf41bb3a8fa8562",
+      "license_path": "LICENSE",
+      "license_blob": "f658955f8fe247b438ca7dfdc7e6b4ebd61964c6",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:rfgplk/fibmalloc",
@@ -567,7 +908,18 @@
     "license_spdx": "MIT",
     "source_query": "manual tool submission",
     "source_type": "manual_review",
-    "source_date": "2026-12-17"
+    "source_date": "2026-12-17",
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Memory allocator library; no performance or memory-safety testing.",
+      "canonical_repository": "rfgplk/fibmalloc",
+      "upstream_commit": "469e8522e92e5886df754ce68990c67d3e2c1fb8",
+      "readme_blob": "e4db32eda84661449819988dedb32678138c6514",
+      "license_path": "LICENSE",
+      "license_blob": "6c6b3d0dcb58bf5014049717370584313b6e1f26",
+      "runtime": "NOT_RUN"
+    }
   },
   {
     "id": "github:bloopai/vibe-kanban",
@@ -587,6 +939,17 @@
       "readme_blob_sha": "e4752cf31813091f71f11d6a6e83a933c0a21d76",
       "source_url": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md",
       "license_url": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/LICENSE",
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Task and worktree coordination; permissions were not configured.",
+      "canonical_repository": "BloopAI/vibe-kanban",
+      "upstream_commit": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+      "readme_blob": "e4752cf31813091f71f11d6a6e83a933c0a21d76",
+      "license_path": "LICENSE",
+      "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
       "runtime": "NOT_RUN"
     }
   },
@@ -608,6 +971,17 @@
       "readme_blob_sha": "d4a620ab75fc1bb64e36695a7fc7c3b8109017b3",
       "source_url": "https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/README.md",
       "license_url": "https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/LICENSE",
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Proxy path not approved; skill-only scope must be separately pinned before promotion.",
+      "canonical_repository": "JuliusBrussee/caveman",
+      "upstream_commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "readme_blob": "d4a620ab75fc1bb64e36695a7fc7c3b8109017b3",
+      "license_path": "LICENSE",
+      "license_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
       "runtime": "NOT_RUN"
     }
   },
@@ -652,6 +1026,17 @@
       "source_url": "https://github.com/smtg-ai/claude-squad/blob/070eb9387cda2be2e64aa1a32ee81be160c457a1/README.md",
       "license_url": "https://github.com/smtg-ai/claude-squad/blob/070eb9387cda2be2e64aa1a32ee81be160c457a1/LICENSE.md",
       "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Manages coding-agent terminal sessions; separate execution permission required.",
+      "canonical_repository": "smtg-ai/claude-squad",
+      "upstream_commit": "070eb9387cda2be2e64aa1a32ee81be160c457a1",
+      "readme_blob": "5c13a39a8e7e65ee05280feba5ac781d899b77a3",
+      "license_path": "LICENSE.md",
+      "license_blob": "c6f01c63aecd27fb7545403e13727b7b88502593",
+      "runtime": "NOT_RUN"
     }
   },
   {
@@ -672,6 +1057,17 @@
       "readme_blob_sha": "0f89fe240cfcc9d8e674ebc8e4097e1da4ee3472",
       "source_url": "https://github.com/thedotmack/claude-mem/blob/a4bc98ef6b3e63b12437a17f91529071bf3350ae/README.md",
       "license_url": "https://github.com/thedotmack/claude-mem/blob/a4bc98ef6b3e63b12437a17f91529071bf3350ae/LICENSE",
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Unresolved capture, retention and deletion of session content; do not activate hooks.",
+      "canonical_repository": "thedotmack/claude-mem",
+      "upstream_commit": "a4bc98ef6b3e63b12437a17f91529071bf3350ae",
+      "readme_blob": "0f89fe240cfcc9d8e674ebc8e4097e1da4ee3472",
+      "license_path": "LICENSE",
+      "license_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
       "runtime": "NOT_RUN"
     }
   },
@@ -715,6 +1111,17 @@
       "readme_blob_sha": "fbf0dbe521fa0fb14fe36277224f146efd33f5b6",
       "source_url": "https://github.com/firecrawl/firecrawl/blob/4610879f889832a1df865985c124bb517af9de90/README.md",
       "license_url": "https://github.com/firecrawl/firecrawl/blob/4610879f889832a1df865985c124bb517af9de90/LICENSE",
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Hosted and component license/use terms separated; no crawling or account approval.",
+      "canonical_repository": "firecrawl/firecrawl",
+      "upstream_commit": "4610879f889832a1df865985c124bb517af9de90",
+      "readme_blob": "fbf0dbe521fa0fb14fe36277224f146efd33f5b6",
+      "license_path": "LICENSE",
+      "license_blob": "c3670aecd9a8bce47d9be8daa62811a99b809113",
       "runtime": "NOT_RUN"
     }
   },
@@ -825,6 +1232,17 @@
       "source_url": "https://github.com/farion1231/cc-switch/blob/94ce2d6971c2e801b3372c57d739dde4ad8dd110/README.md",
       "license_url": "https://github.com/farion1231/cc-switch/blob/94ce2d6971c2e801b3372c57d739dde4ad8dd110/LICENSE",
       "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Provider credentials and model/MCP configuration changes should stay out of public recommendation.",
+      "canonical_repository": "farion1231/cc-switch",
+      "upstream_commit": "815d27005bec4d8cae47778ee4e2e44c006d73f3",
+      "readme_blob": "63e20f82adf56f12dbdb95ad50b3f9c67fcc19c9",
+      "license_path": "LICENSE",
+      "license_blob": "d84c4f73112a9019312a332c1d04218ab1c03be7",
+      "runtime": "NOT_RUN"
     }
   },
   {
@@ -867,6 +1285,17 @@
       "readme_blob_sha": "239a9207758d564c9e13d4f4f8ff4bbb584fd648",
       "source_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/README.md",
       "license_url": "https://github.com/affaan-m/ECC/blob/bf100d562a6643406a67a0ec3c63a6b68058112f/LICENSE",
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "CATALOGUED_SOURCE_LINK_ONLY",
+    "editorial_review_2026_12_17": {
+      "decision": "CATALOGUED_SOURCE_LINK_ONLY",
+      "reason": "Everything Claude Code reference collection; no installed configurations or hooks.",
+      "canonical_repository": "affaan-m/ECC",
+      "upstream_commit": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "readme_blob": "239a9207758d564c9e13d4f4f8ff4bbb584fd648",
+      "license_path": "LICENSE",
+      "license_blob": "b832b6f642312312367c07688dc7426db40a82ed",
       "runtime": "NOT_RUN"
     }
   },
@@ -933,6 +1362,17 @@
       "source_url": "https://github.com/github/github-mcp-server/blob/02c1b651d4bb8f72d94929743d69968ed351700b/README.md",
       "license_url": "https://github.com/github/github-mcp-server/blob/02c1b651d4bb8f72d94929743d69968ed351700b/LICENSE",
       "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "Repository permissions and write capabilities not accepted for this catalogue lane; identity documented.",
+      "canonical_repository": "github/github-mcp-server",
+      "upstream_commit": "02c1b651d4bb8f72d94929743d69968ed351700b",
+      "readme_blob": "16875e21ff6e27f618227de7190255ef88c2c92c",
+      "license_path": "LICENSE",
+      "license_blob": "9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc",
+      "runtime": "NOT_RUN"
     }
   },
   {
@@ -953,6 +1393,17 @@
       "readme_blob_sha": "d28b9c3515147fba1242461eb2c11155ffca5bbf",
       "source_url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md",
       "license_url": null,
+      "runtime": "NOT_RUN"
+    },
+    "curated_disposition": "HOLD",
+    "editorial_review_2026_12_17": {
+      "decision": "HOLD",
+      "reason": "No root license confirmed; all individual skill terms remain separate.",
+      "canonical_repository": "ComposioHQ/awesome-claude-skills",
+      "upstream_commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
+      "readme_blob": "d28b9c3515147fba1242461eb2c11155ffca5bbf",
+      "license_path": null,
+      "license_blob": null,
       "runtime": "NOT_RUN"
     }
   }

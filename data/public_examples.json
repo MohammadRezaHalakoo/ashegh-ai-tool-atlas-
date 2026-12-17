@@ -345,6 +345,286 @@
       "category": "Interfaces",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "Design critique and audit vocabulary; no installer or skill execution tested."
+    },
+    {
+      "id": "github:microsoft/tokeneconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "name": "TokenEconomizer",
+      "category": "Evaluation & Observability",
+      "description": "Research on reducing token use in coding agents; benchmark claims not tested here."
+    },
+    {
+      "id": "github:anthropics/claude-cookbooks",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "name": "Anthropic Claude Cookbooks",
+      "category": "MCP, Skills & Plugins",
+      "description": "Examples for integrating Claude; provider access and example execution are separate."
+    },
+    {
+      "id": "github:anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "name": "Anthropic Claude Quickstarts",
+      "category": "MCP, Skills & Plugins",
+      "description": "Reference application starters; no account or deployment review."
+    },
+    {
+      "id": "github:hesreallyhim/awesome-claude-code",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "name": "Awesome Claude Code",
+      "category": "MCP, Skills & Plugins",
+      "description": "Source-linked directory; its content has noncommercial/no-derivatives terms and is not copied."
+    },
+    {
+      "id": "github:punkpeye/awesome-mcp-servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "name": "Awesome MCP Servers",
+      "category": "MCP, Skills & Plugins",
+      "description": "Directory of MCP servers; listed services need individual review."
+    },
+    {
+      "id": "github:superclaude-org/superclaude_framework",
+      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+      "name": "SuperClaude Framework",
+      "category": "MCP, Skills & Plugins",
+      "description": "Development workflow references for Claude Code; no skill activation tested."
+    },
+    {
+      "id": "github:eyaltoledano/claude-task-master",
+      "url": "https://github.com/eyaltoledano/claude-task-master",
+      "name": "Task Master",
+      "category": "Automation & Integration",
+      "description": "Organizes coding requirements into tasks and dependencies; provider keys not configured."
+    },
+    {
+      "id": "github:liuyoshio/mcp-compass",
+      "url": "https://github.com/liuyoshio/mcp-compass",
+      "name": "MCP Compass",
+      "category": "MCP, Skills & Plugins",
+      "description": "Directory and recommendation interface; no server or hosted connection reviewed."
+    },
+    {
+      "id": "github:continuedev/continue",
+      "url": "https://github.com/continuedev/continue",
+      "name": "Continue",
+      "category": "Interfaces",
+      "description": "Coding assistant framework; sample configurations are not operational recommendations."
+    },
+    {
+      "id": "github:cline/cline",
+      "url": "https://github.com/cline/cline",
+      "name": "Cline",
+      "category": "Interfaces",
+      "description": "Coding agent interface; execution and permissions need local approval."
+    },
+    {
+      "id": "github:aider-ai/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "name": "Aider",
+      "category": "Interfaces",
+      "description": "Terminal coding collaboration; no model, files or command execution tested."
+    },
+    {
+      "id": "github:openmontageinc/openmontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "name": "OpenMontage",
+      "category": "Video & Content",
+      "description": "Video production project; AGPL root, outside provider terms independently apply."
+    },
+    {
+      "id": "github:koimsurai/arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "name": "Arke",
+      "category": "Interfaces",
+      "description": "File-management interface; no filesystem access or performance measured."
+    },
+    {
+      "id": "github:magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "name": "Magnitude",
+      "category": "Local Inference",
+      "description": "Local model inference research; speed and supported hardware not tested."
+    },
+    {
+      "id": "github:shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "name": "Claude Code Best Practice",
+      "category": "MCP, Skills & Plugins",
+      "description": "Documentation on coding workflows; no downloaded hooks executed."
+    },
+    {
+      "id": "github:hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "name": "Hindsight",
+      "category": "Agent Memory",
+      "description": "Memory system for agents; no input, storage or retention behavior tested."
+    },
+    {
+      "id": "github:tenderlove/zruby",
+      "url": "https://github.com/tenderlove/zruby",
+      "name": "ZRuby",
+      "category": "Developer Tooling",
+      "description": "Ruby language implementation in Zig; listed for language-tool research."
+    },
+    {
+      "id": "github:rfgplk/fibmalloc",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "name": "fibmalloc",
+      "category": "Developer Tooling",
+      "description": "Memory allocator library; no performance or memory-safety testing."
+    },
+    {
+      "id": "github:bloopai/vibe-kanban",
+      "url": "https://github.com/BloopAI/vibe-kanban",
+      "name": "Vibe Kanban",
+      "category": "Automation & Integration",
+      "description": "Task and worktree coordination; permissions were not configured."
+    },
+    {
+      "id": "github:smtg-ai/claude-squad",
+      "url": "https://github.com/smtg-ai/claude-squad",
+      "name": "Claude Squad",
+      "category": "Automation & Integration",
+      "description": "Manages coding-agent terminal sessions; separate execution permission required."
+    },
+    {
+      "id": "github:affaan-m/ecc",
+      "url": "https://github.com/affaan-m/ECC",
+      "name": "ECC",
+      "category": "MCP, Skills & Plugins",
+      "description": "Everything Claude Code reference collection; no installed configurations or hooks."
+    },
+    {
+      "id": "github:emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "name": "Emil Kowalski Design Skills",
+      "category": "Interfaces",
+      "description": "Interface and motion guidance for designers and engineers."
+    },
+    {
+      "id": "github:nidhinjs/prompt-master",
+      "url": "https://github.com/nidhinjs/prompt-master",
+      "name": "Prompt Master",
+      "category": "MCP, Skills & Plugins",
+      "description": "Prompt drafting guidance; advertised retention or saving claims not evaluated."
+    },
+    {
+      "id": "github:nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "name": "OpenDesign",
+      "category": "Interfaces",
+      "description": "Design workspace; separate hosted service terms and no activation."
+    },
+    {
+      "id": "github:heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "name": "HyperFrames",
+      "category": "Video & Content",
+      "description": "Code-driven video composition; browser and external-provider behavior not tested."
+    },
+    {
+      "id": "github:wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "name": "Anatomy",
+      "category": "Interfaces",
+      "description": "UI-oriented skill; source guidance only, no command execution."
+    },
+    {
+      "id": "github:supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills",
+      "name": "Supabase Agent Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Agent references for Supabase; no database or cloud account connected."
+    },
+    {
+      "id": "github:vercel/vercel",
+      "url": "https://github.com/vercel/vercel",
+      "name": "Vercel CLI",
+      "category": "Serving & MLOps",
+      "description": "Reference for project deployment tooling; no site deployed through it."
+    },
+    {
+      "id": "github:chromedevtools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "category": "Evaluation & Observability",
+      "description": "Browser debugging/QA source reference; no connection to real profiles or credentials."
+    },
+    {
+      "id": "github:msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "name": "Agency Agents",
+      "category": "MCP, Skills & Plugins",
+      "description": "Agent role templates for projects; no app or rules imported."
+    },
+    {
+      "id": "github:yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "name": "yt-dlp",
+      "category": "Video & Content",
+      "description": "Media metadata and download project; use only with permission and applicable site terms."
+    },
+    {
+      "id": "github:kurbaitaev/ghost-editor",
+      "url": "https://github.com/kurbaitaev/ghost-editor",
+      "name": "Ghost Editor",
+      "category": "Video & Content",
+      "description": "Editing workflow for short videos; no assets or accounts supplied."
+    },
+    {
+      "id": "github:kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "name": "FFmpeg Skill",
+      "category": "Video & Content",
+      "description": "Media conversion guidance; no binaries run."
+    },
+    {
+      "id": "github:iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "name": "Motion Skills",
+      "category": "Video & Content",
+      "description": "Motion design references; no asset license inferred."
+    },
+    {
+      "id": "github:agricidaniel/claude-shorts",
+      "url": "https://github.com/agricidaniel/claude-shorts",
+      "name": "Claude Shorts",
+      "category": "Video & Content",
+      "description": "Short-video workflow references; no source media uploaded."
+    },
+    {
+      "id": "github:blixvip/motionclone",
+      "url": "https://github.com/blixvip/MotionClone",
+      "name": "MotionClone",
+      "category": "Video & Content",
+      "description": "Motion reference workflow; no rights granted over copied media or identities."
+    },
+    {
+      "id": "github:cloudai-x/threejs-skills",
+      "url": "https://github.com/cloudai-x/threejs-skills",
+      "name": "three.js Skills",
+      "category": "Interfaces",
+      "description": "3D web development guidance; templates not executed."
+    },
+    {
+      "id": "github:zhuyansen/awesome-claude-video-skills",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "name": "Awesome Claude Video Skills",
+      "category": "Video & Content",
+      "description": "Directory only; rights and safety of listed components vary."
+    },
+    {
+      "id": "github:agricidaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "name": "Claude SEO",
+      "category": "Interfaces",
+      "description": "Search visibility review guidance; no target sites crawled."
+    },
+    {
+      "id": "github:microsoft/llmlingua",
+      "url": "https://github.com/microsoft/LLMLingua",
+      "name": "LLMLingua",
+      "category": "Evaluation & Observability",
+      "description": "Prompt compression research; output quality and cost not independently measured."
     }
   ]
 }
