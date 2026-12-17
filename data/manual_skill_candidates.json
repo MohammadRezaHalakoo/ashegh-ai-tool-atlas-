@@ -120,12 +120,13 @@
       "license_claimed_by_upstream": "NOASSERTION",
       "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
       "risk_notes": [
-        "No installation, security review, or compatibility validation.",
-        "User approval required for publication, account access and external actions.",
-        "Third-party dependencies, runtime and full security review remain unverified.",
-        "Remote instructions are mutable; pin reviewed revision and confirm license."
+        "Current skill bundles a pinned guidelines snapshot; root redistribution license not confirmed.",
+        "Documentation only. No package execution, runtime audit, or promotion."
       ],
-      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD"
+      "static_assessment": "LIMITED_STATIC_REVIEW_HOLD",
+      "source_pin": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "source_blob_sha": "6e67f6e080d104973fe89a7903464c74d980edca",
+      "source_evidence_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md"
     },
     {
       "id": "github:Leonxlnx/imagegen-skills#skills/brandkit",
@@ -713,6 +714,46 @@
         "No full transitive dependency/security or sandbox audit performed.",
         "No automatic install into user computer or ChatGPT plugin runtime.",
         "Preserve critical error lines, source quotes, citations, timestamps and test results."
+      ]
+    },
+    {
+      "id": "github:anthropics/skills",
+      "name": "frontend-design",
+      "url": "https://github.com/anthropics/skills",
+      "proposed_category": "MCP, Skills & Plugins",
+      "description": "Design direction, hierarchy and typography for new and existing sites. Per-skill license; not a claim about the full pack.",
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+      "source_evidence_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md",
+      "license_evidence_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/LICENSE.txt",
+      "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+      "tags": [
+        "frontend",
+        "web-design"
+      ],
+      "license_claimed_by_upstream": "Apache-2.0",
+      "risk_notes": [
+        "Source reference only. Installation and runtime not assessed."
+      ]
+    },
+    {
+      "id": "github:leonxlnx/taste-skill",
+      "name": "Taste Skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "proposed_category": "MCP, Skills & Plugins",
+      "description": "Visual design guidance; current skill declares a command hook. Read as guidance only; do not activate the hook.",
+      "source_pin": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "source_blob_sha": "7dc7a9fed097364515581a28ec45ef955620eede",
+      "source_evidence_url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill/SKILL.md",
+      "license_evidence_url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/LICENSE",
+      "review_status": "SOURCE_LINK_VERIFIED_UNREVIEWED",
+      "tags": [
+        "frontend",
+        "web-design"
+      ],
+      "license_claimed_by_upstream": "MIT",
+      "risk_notes": [
+        "Source reference only. Installation and runtime not assessed."
       ]
     }
   ]
