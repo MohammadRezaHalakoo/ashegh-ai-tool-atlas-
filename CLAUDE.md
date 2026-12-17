@@ -88,3 +88,8 @@ Recorded source-level dispositions for the visible main manual queue. Curated el
 ## 2026-12-17 — Prior draft and open discovery source reconciliation
 
 Recorded one decision for every 23 additional source IDs in draft #33 and 81 discovery IDs marked REVIEW_REQUIRED at the snapshot. Explicit holds/exclusions are dispositioned and not promoted. Catalogue and site profiles regenerated; no untrusted instructions executed. Manual main queue was handled separately. Future runs should use these receipts to avoid reprocessing frozen source facts unless relevant evidence changes.
+
+
+## 2026-12-17 — Pinned raw public repository cohort
+
+Reconciled the 688 IDs of the pinned public discovery snapshot: 101 already covered and 587 with explicit decisions in the raw-cohort ledger. Replayed the existing discovery threshold; independently rechecked borderline/repairable metadata. Added 10 source links, giving 151 curated links. No installations, runtime claims, or private-data inputs. Deployment requires separate Pages verification.
