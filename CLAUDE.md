@@ -74,3 +74,7 @@ Reconciled 26 pinned source identities. 18 additional public queue records and 8
 ## 2026-12-17 — Claude Code skills screenshot review
 
 Reconciled ten source identities; evidence and dispositions are in the dated receipt. No install or runtime approval; no screenshot popularity metrics imported.
+
+## 2026-12-17 — Reconciled five prior design reviews
+
+Carried reviewed sources from stale draft #37 onto current base, regenerated pages, kept all existing entries; no installation or runtime claims.
