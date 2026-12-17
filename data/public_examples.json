@@ -4,307 +4,6 @@
   "review_status": "SOURCE_LINK_VERIFIED_ONLY",
   "items": [
     {
-      "id": "github:n8n-io/n8n",
-      "name": "n8n",
-      "category": "Automation & Integration",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Workflow automation platform; inspect licensing before deployment."
-    },
-    {
-      "id": "github:langchain-ai/langchain",
-      "name": "LangChain",
-      "category": "Agent Frameworks",
-      "url": "https://github.com/langchain-ai/langchain",
-      "description": "Framework and integrations for LLM-powered applications."
-    },
-    {
-      "id": "github:modelcontextprotocol/servers",
-      "name": "MCP Servers",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/modelcontextprotocol/servers",
-      "description": "Reference and community-oriented MCP server examples."
-    },
-    {
-      "id": "github:vllm-project/vllm",
-      "name": "vLLM",
-      "category": "Serving & MLOps",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "Open-source inference and serving engine for language models."
-    },
-    {
-      "id": "github:microsoft/autogen",
-      "name": "autogen",
-      "category": "Agent Frameworks",
-      "url": "https://github.com/microsoft/autogen",
-      "description": "Framework for multi-agent application development."
-    },
-    {
-      "id": "github:crewaiinc/crewai",
-      "name": "crewAI",
-      "category": "Agent Frameworks",
-      "url": "https://github.com/crewAIInc/crewAI",
-      "description": "Framework for orchestrating role-based AI agents."
-    },
-    {
-      "id": "github:langchain-ai/langgraph",
-      "name": "langgraph",
-      "category": "Agent Frameworks",
-      "url": "https://github.com/langchain-ai/langgraph",
-      "description": "Graph-based workflows for stateful agents."
-    },
-    {
-      "id": "github:run-llama/llama_index",
-      "name": "llama_index",
-      "category": "RAG & Search",
-      "url": "https://github.com/run-llama/llama_index",
-      "description": "Framework for connecting LLM applications with external data."
-    },
-    {
-      "id": "github:chroma-core/chroma",
-      "name": "chroma",
-      "category": "RAG & Search",
-      "url": "https://github.com/chroma-core/chroma",
-      "description": "Embedding-oriented database for retrieval workflows."
-    },
-    {
-      "id": "github:qdrant/qdrant",
-      "name": "qdrant",
-      "category": "RAG & Search",
-      "url": "https://github.com/qdrant/qdrant",
-      "description": "Vector search engine and database."
-    },
-    {
-      "id": "github:ollama/ollama",
-      "name": "ollama",
-      "category": "Local Inference",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Run supported language models locally."
-    },
-    {
-      "id": "github:ggml-org/llama.cpp",
-      "name": "llama.cpp",
-      "category": "Local Inference",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "Efficient C/C++ inference engine for language models."
-    },
-    {
-      "id": "github:huggingface/transformers",
-      "name": "transformers",
-      "category": "Foundation Models",
-      "url": "https://github.com/huggingface/transformers",
-      "description": "Library for pretrained transformer models and tooling."
-    },
-    {
-      "id": "github:openai/whisper",
-      "name": "whisper",
-      "category": "Speech & Audio",
-      "url": "https://github.com/openai/whisper",
-      "description": "Speech recognition model and inference reference."
-    },
-    {
-      "id": "github:systran/faster-whisper",
-      "name": "faster-whisper",
-      "category": "Speech & Audio",
-      "url": "https://github.com/SYSTRAN/faster-whisper",
-      "description": "CTranslate2-based Whisper inference implementation."
-    },
-    {
-      "id": "github:open-webui/open-webui",
-      "name": "open-webui",
-      "category": "Interfaces",
-      "url": "https://github.com/open-webui/open-webui",
-      "description": "Self-hostable web interface for AI systems."
-    },
-    {
-      "id": "github:flowiseai/flowise",
-      "name": "Flowise",
-      "category": "Automation & Integration",
-      "url": "https://github.com/FlowiseAI/Flowise",
-      "description": "Visual builder for LLM and agent workflows."
-    },
-    {
-      "id": "github:browser-use/browser-use",
-      "name": "browser-use",
-      "category": "Agent Frameworks",
-      "url": "https://github.com/browser-use/browser-use",
-      "description": "Browser automation components for AI agents."
-    },
-    {
-      "id": "github:microsoft/markitdown",
-      "name": "markitdown",
-      "category": "Document Processing",
-      "url": "https://github.com/microsoft/markitdown",
-      "description": "Document-to-Markdown conversion utility."
-    },
-    {
-      "id": "github:berriai/litellm",
-      "name": "litellm",
-      "category": "Serving & MLOps",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "Unified gateway and interface for model providers."
-    },
-    {
-      "id": "github:mem0ai/mem0",
-      "name": "mem0",
-      "category": "Agent Memory",
-      "url": "https://github.com/mem0ai/mem0",
-      "description": "Memory layer for AI applications."
-    },
-    {
-      "id": "github:arize-ai/phoenix",
-      "name": "phoenix",
-      "category": "Evaluation & Observability",
-      "url": "https://github.com/Arize-ai/phoenix",
-      "description": "Tracing and evaluation tools for AI applications."
-    },
-    {
-      "id": "github:langfuse/langfuse",
-      "name": "langfuse",
-      "category": "Evaluation & Observability",
-      "url": "https://github.com/langfuse/langfuse",
-      "description": "Open-source observability and evaluation platform."
-    },
-    {
-      "id": "github:modelcontextprotocol/python-sdk",
-      "name": "python-sdk",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/modelcontextprotocol/python-sdk",
-      "description": "Python SDK for Model Context Protocol implementations."
-    },
-    {
-      "id": "github:anthropics/skills",
-      "name": "frontend-design",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Design direction, hierarchy and typography for new and existing sites. Per-skill license; not a claim about the full pack."
-    },
-    {
-      "id": "github:leonxlnx/taste-skill",
-      "name": "Taste Skill",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/Leonxlnx/taste-skill",
-      "description": "Visual design guidance; current skill declares a command hook. Read as guidance only; do not activate the hook."
-    },
-    {
-      "id": "github:voltagent/awesome-design-md",
-      "name": "awesome-design-md",
-      "category": "Interfaces",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "Unofficial DESIGN.md analyses; inspiration only, not permission to reuse third-party brand assets."
-    },
-    {
-      "id": "github:microsoft/playwright-cli",
-      "name": "Playwright CLI",
-      "category": "Evaluation & Observability",
-      "url": "https://github.com/microsoft/playwright-cli",
-      "description": "Browser checks and screenshots for authorized UI QA. Separate project from microsoft/playwright and Playwright MCP."
-    },
-    {
-      "id": "github:github/spec-kit",
-      "name": "GitHub Spec Kit",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/github/spec-kit",
-      "description": "Requirements, implementation planning, and testable acceptance criteria."
-    },
-    {
-      "id": "github:graphify-labs/graphify",
-      "name": "graphify",
-      "category": "RAG & Search",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "description": "گراف روابط کد و اسناد"
-    },
-    {
-      "id": "github:jarrodwatts/claude-hud",
-      "name": "claude-hud",
-      "category": "Evaluation & Observability",
-      "url": "https://github.com/jarrodwatts/claude-hud",
-      "description": "نمایش وضعیت نشست و مصرف فضای متن در ترمینال"
-    },
-    {
-      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
-      "name": "ui-ux-pro-max-skill",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "الگوهای طراحی رابط و سیستم طراحی"
-    },
-    {
-      "id": "github:ccusage/ccusage",
-      "name": "ccusage",
-      "category": "Evaluation & Observability",
-      "url": "https://github.com/ccusage/ccusage",
-      "description": "گزارش مصرف و هزینه از لاگ نشست"
-    },
-    {
-      "id": "github:gastownhall/beads",
-      "name": "beads",
-      "category": "Automation & Integration",
-      "url": "https://github.com/gastownhall/beads",
-      "description": "پایش وظایف و وابستگی‌ها با Git"
-    },
-    {
-      "id": "github:microsoft/playwright-mcp",
-      "name": "playwright-mcp",
-      "category": "Evaluation & Observability",
-      "url": "https://github.com/microsoft/playwright-mcp",
-      "description": "کنترل مرورگر از مسیر MCP برای QA مجاز؛ جدا از CLI"
-    },
-    {
-      "id": "github:headroomlabs-ai/headroom",
-      "name": "headroom",
-      "category": "Agent Memory",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "description": "فشرده‌سازی اطلاعات ورودی ایجنت؛ کیفیت و حریم نیازمند تست"
-    },
-    {
-      "id": "github:obra/superpowers",
-      "name": "superpowers",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/obra/superpowers",
-      "description": "روش برنامه‌ریزی، توسعه، تست و بازبینی"
-    },
-    {
-      "id": "github:yamadashy/repomix",
-      "name": "repomix",
-      "category": "Document Processing",
-      "url": "https://github.com/yamadashy/repomix",
-      "description": "مرتب‌سازی متن ریپو برای ورودی مدل؛ گردش داده خصوصی جداگانه"
-    },
-    {
-      "id": "github:oraios/serena",
-      "name": "serena",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/oraios/serena",
-      "description": "پیمایش معنایی و ویرایش کد با سرویس زبان"
-    },
-    {
-      "id": "github:othmanadi/planning-with-files",
-      "name": "planning-with-files",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/OthmanAdi/planning-with-files",
-      "description": "برنامه، یافته و پیشرفت ماندگار در فایل برای تحویل کار"
-    },
-    {
-      "id": "github:upstash/context7",
-      "name": "context7",
-      "category": "RAG & Search",
-      "url": "https://github.com/upstash/context7",
-      "description": "مستندات نسخه‌دار کتابخانه برای ایجنت"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "name": "Matt Pocock Skills",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Composable engineering skills for scoping, development and testing. MIT root; individual skill behavior not tested."
-    },
-    {
-      "id": "github:dietrichgebert/ponytail",
-      "name": "Ponytail",
-      "category": "MCP, Skills & Plugins",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Agent guidance for small changes and simpler implementation. MIT root; no external skill activation."
-    },
-    {
       "id": "github:addyosmani/agent-skills",
       "name": "Addy Osmani Agent Skills",
       "category": "MCP, Skills & Plugins",
@@ -312,46 +11,67 @@
       "description": "Engineering workflow skills from requirements through review and release. MIT root; behaviors and integrations not tested."
     },
     {
-      "id": "github:heydamir/unslop",
-      "name": "Unslop",
-      "category": "Interfaces",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "UI design critique guidance; source link only. Do not send private screenshots."
+      "id": "github:affaan-m/ecc",
+      "url": "https://github.com/affaan-m/ECC",
+      "name": "ECC",
+      "category": "MCP, Skills & Plugins",
+      "description": "Everything Claude Code reference collection; no installed configurations or hooks."
     },
     {
-      "id": "github:nutlope/hallmark",
-      "name": "Hallmark",
+      "id": "github:ag-ui-protocol/ag-ui",
+      "name": "AG-UI",
       "category": "Interfaces",
-      "url": "https://github.com/Nutlope/hallmark",
-      "description": "Visual design and redesign guidance; no installation tested."
+      "description": "Agent-to-interface event protocol and examples.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
     },
     {
-      "id": "github:meta/astryx",
-      "name": "Astryx",
+      "id": "github:agenui/agenui",
+      "name": "AGenUI",
       "category": "Interfaces",
-      "url": "https://github.com/meta/astryx",
-      "description": "Customizable design system; source reference only."
+      "description": "SDK for native generative UI across mobile platforms.",
+      "url": "https://github.com/AGenUI/AGenUI"
     },
     {
-      "id": "github:lucasmarkes/hairline",
-      "name": "Hairline",
+      "id": "github:agricidaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "name": "Claude SEO",
       "category": "Interfaces",
-      "url": "https://github.com/lucasmarkes/hairline",
-      "description": "Decorative interactive isometric figures, not a workflow engine."
+      "description": "Search visibility review guidance; no target sites crawled."
     },
     {
-      "id": "github:pbakaus/impeccable",
-      "name": "Impeccable",
-      "category": "Interfaces",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "Design critique and audit vocabulary; no installer or skill execution tested."
+      "id": "github:agricidaniel/claude-shorts",
+      "url": "https://github.com/agricidaniel/claude-shorts",
+      "name": "Claude Shorts",
+      "category": "Video & Content",
+      "description": "Short-video workflow references; no source media uploaded."
     },
     {
-      "id": "github:microsoft/tokeneconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "name": "TokenEconomizer",
-      "category": "Evaluation & Observability",
-      "description": "Research on reducing token use in coding agents; benchmark claims not tested here."
+      "id": "github:aider-ai/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "name": "Aider",
+      "category": "Interfaces",
+      "description": "Terminal coding collaboration; no model, files or command execution tested."
+    },
+    {
+      "id": "github:amitshekhariitbhu/ai-engineering-interview-questions",
+      "name": "AI Engineering Interview Questions",
+      "category": "Language Learning",
+      "description": "Interview preparation reference for AI engineering vocabulary and topics.",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
+    },
+    {
+      "id": "github:ankitects/anki",
+      "name": "Anki",
+      "category": "Language Learning",
+      "description": "Spaced repetition for recall, not conversation or pronunciation scoring.",
+      "url": "https://github.com/ankitects/anki"
+    },
+    {
+      "id": "github:anomalyco/hex",
+      "name": "Hex",
+      "category": "Speech & Audio",
+      "description": "Local voice dictation source; microphone and paste behavior not tested.",
+      "url": "https://github.com/anomalyco/hex"
     },
     {
       "id": "github:anthropics/claude-cookbooks",
@@ -368,375 +88,11 @@
       "description": "Reference application starters; no account or deployment review."
     },
     {
-      "id": "github:hesreallyhim/awesome-claude-code",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code",
-      "name": "Awesome Claude Code",
+      "id": "github:anthropics/skills",
+      "name": "frontend-design",
       "category": "MCP, Skills & Plugins",
-      "description": "Source-linked directory; its content has noncommercial/no-derivatives terms and is not copied."
-    },
-    {
-      "id": "github:punkpeye/awesome-mcp-servers",
-      "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "name": "Awesome MCP Servers",
-      "category": "MCP, Skills & Plugins",
-      "description": "Directory of MCP servers; listed services need individual review."
-    },
-    {
-      "id": "github:superclaude-org/superclaude_framework",
-      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-      "name": "SuperClaude Framework",
-      "category": "MCP, Skills & Plugins",
-      "description": "Development workflow references for Claude Code; no skill activation tested."
-    },
-    {
-      "id": "github:eyaltoledano/claude-task-master",
-      "url": "https://github.com/eyaltoledano/claude-task-master",
-      "name": "Task Master",
-      "category": "Automation & Integration",
-      "description": "Organizes coding requirements into tasks and dependencies; provider keys not configured."
-    },
-    {
-      "id": "github:liuyoshio/mcp-compass",
-      "url": "https://github.com/liuyoshio/mcp-compass",
-      "name": "MCP Compass",
-      "category": "MCP, Skills & Plugins",
-      "description": "Directory and recommendation interface; no server or hosted connection reviewed."
-    },
-    {
-      "id": "github:continuedev/continue",
-      "url": "https://github.com/continuedev/continue",
-      "name": "Continue",
-      "category": "Interfaces",
-      "description": "Coding assistant framework; sample configurations are not operational recommendations."
-    },
-    {
-      "id": "github:cline/cline",
-      "url": "https://github.com/cline/cline",
-      "name": "Cline",
-      "category": "Interfaces",
-      "description": "Coding agent interface; execution and permissions need local approval."
-    },
-    {
-      "id": "github:aider-ai/aider",
-      "url": "https://github.com/Aider-AI/aider",
-      "name": "Aider",
-      "category": "Interfaces",
-      "description": "Terminal coding collaboration; no model, files or command execution tested."
-    },
-    {
-      "id": "github:openmontageinc/openmontage",
-      "url": "https://github.com/OpenMontageInc/OpenMontage",
-      "name": "OpenMontage",
-      "category": "Video & Content",
-      "description": "Video production project; AGPL root, outside provider terms independently apply."
-    },
-    {
-      "id": "github:koimsurai/arke",
-      "url": "https://github.com/Koimsurai/Arke",
-      "name": "Arke",
-      "category": "Interfaces",
-      "description": "File-management interface; no filesystem access or performance measured."
-    },
-    {
-      "id": "github:magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "name": "Magnitude",
-      "category": "Local Inference",
-      "description": "Local model inference research; speed and supported hardware not tested."
-    },
-    {
-      "id": "github:shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "name": "Claude Code Best Practice",
-      "category": "MCP, Skills & Plugins",
-      "description": "Documentation on coding workflows; no downloaded hooks executed."
-    },
-    {
-      "id": "github:hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "name": "Hindsight",
-      "category": "Agent Memory",
-      "description": "Memory system for agents; no input, storage or retention behavior tested."
-    },
-    {
-      "id": "github:tenderlove/zruby",
-      "url": "https://github.com/tenderlove/zruby",
-      "name": "ZRuby",
-      "category": "Developer Tooling",
-      "description": "Ruby language implementation in Zig; listed for language-tool research."
-    },
-    {
-      "id": "github:rfgplk/fibmalloc",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "name": "fibmalloc",
-      "category": "Developer Tooling",
-      "description": "Memory allocator library; no performance or memory-safety testing."
-    },
-    {
-      "id": "github:bloopai/vibe-kanban",
-      "url": "https://github.com/BloopAI/vibe-kanban",
-      "name": "Vibe Kanban",
-      "category": "Automation & Integration",
-      "description": "Task and worktree coordination; permissions were not configured."
-    },
-    {
-      "id": "github:smtg-ai/claude-squad",
-      "url": "https://github.com/smtg-ai/claude-squad",
-      "name": "Claude Squad",
-      "category": "Automation & Integration",
-      "description": "Manages coding-agent terminal sessions; separate execution permission required."
-    },
-    {
-      "id": "github:affaan-m/ecc",
-      "url": "https://github.com/affaan-m/ECC",
-      "name": "ECC",
-      "category": "MCP, Skills & Plugins",
-      "description": "Everything Claude Code reference collection; no installed configurations or hooks."
-    },
-    {
-      "id": "github:emilkowalski/skills",
-      "url": "https://github.com/emilkowalski/skills",
-      "name": "Emil Kowalski Design Skills",
-      "category": "Interfaces",
-      "description": "Interface and motion guidance for designers and engineers."
-    },
-    {
-      "id": "github:nidhinjs/prompt-master",
-      "url": "https://github.com/nidhinjs/prompt-master",
-      "name": "Prompt Master",
-      "category": "MCP, Skills & Plugins",
-      "description": "Prompt drafting guidance; advertised retention or saving claims not evaluated."
-    },
-    {
-      "id": "github:nexu-io/open-design",
-      "url": "https://github.com/nexu-io/open-design",
-      "name": "OpenDesign",
-      "category": "Interfaces",
-      "description": "Design workspace; separate hosted service terms and no activation."
-    },
-    {
-      "id": "github:heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "name": "HyperFrames",
-      "category": "Video & Content",
-      "description": "Code-driven video composition; browser and external-provider behavior not tested."
-    },
-    {
-      "id": "github:wheresryan22/anatomy",
-      "url": "https://github.com/wheresryan22/anatomy",
-      "name": "Anatomy",
-      "category": "Interfaces",
-      "description": "UI-oriented skill; source guidance only, no command execution."
-    },
-    {
-      "id": "github:supabase/agent-skills",
-      "url": "https://github.com/supabase/agent-skills",
-      "name": "Supabase Agent Skills",
-      "category": "MCP, Skills & Plugins",
-      "description": "Agent references for Supabase; no database or cloud account connected."
-    },
-    {
-      "id": "github:vercel/vercel",
-      "url": "https://github.com/vercel/vercel",
-      "name": "Vercel CLI",
-      "category": "Serving & MLOps",
-      "description": "Reference for project deployment tooling; no site deployed through it."
-    },
-    {
-      "id": "github:chromedevtools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "name": "Chrome DevTools MCP",
-      "category": "Evaluation & Observability",
-      "description": "Browser debugging/QA source reference; no connection to real profiles or credentials."
-    },
-    {
-      "id": "github:msitarzewski/agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "name": "Agency Agents",
-      "category": "MCP, Skills & Plugins",
-      "description": "Agent role templates for projects; no app or rules imported."
-    },
-    {
-      "id": "github:yt-dlp/yt-dlp",
-      "url": "https://github.com/yt-dlp/yt-dlp",
-      "name": "yt-dlp",
-      "category": "Video & Content",
-      "description": "Media metadata and download project; use only with permission and applicable site terms."
-    },
-    {
-      "id": "github:kurbaitaev/ghost-editor",
-      "url": "https://github.com/kurbaitaev/ghost-editor",
-      "name": "Ghost Editor",
-      "category": "Video & Content",
-      "description": "Editing workflow for short videos; no assets or accounts supplied."
-    },
-    {
-      "id": "github:kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "name": "FFmpeg Skill",
-      "category": "Video & Content",
-      "description": "Media conversion guidance; no binaries run."
-    },
-    {
-      "id": "github:iart-ai/motion-skills",
-      "url": "https://github.com/iart-ai/motion-skills",
-      "name": "Motion Skills",
-      "category": "Video & Content",
-      "description": "Motion design references; no asset license inferred."
-    },
-    {
-      "id": "github:agricidaniel/claude-shorts",
-      "url": "https://github.com/agricidaniel/claude-shorts",
-      "name": "Claude Shorts",
-      "category": "Video & Content",
-      "description": "Short-video workflow references; no source media uploaded."
-    },
-    {
-      "id": "github:blixvip/motionclone",
-      "url": "https://github.com/blixvip/MotionClone",
-      "name": "MotionClone",
-      "category": "Video & Content",
-      "description": "Motion reference workflow; no rights granted over copied media or identities."
-    },
-    {
-      "id": "github:cloudai-x/threejs-skills",
-      "url": "https://github.com/cloudai-x/threejs-skills",
-      "name": "three.js Skills",
-      "category": "Interfaces",
-      "description": "3D web development guidance; templates not executed."
-    },
-    {
-      "id": "github:zhuyansen/awesome-claude-video-skills",
-      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-      "name": "Awesome Claude Video Skills",
-      "category": "Video & Content",
-      "description": "Directory only; rights and safety of listed components vary."
-    },
-    {
-      "id": "github:agricidaniel/claude-seo",
-      "url": "https://github.com/AgriciDaniel/claude-seo",
-      "name": "Claude SEO",
-      "category": "Interfaces",
-      "description": "Search visibility review guidance; no target sites crawled."
-    },
-    {
-      "id": "github:microsoft/llmlingua",
-      "url": "https://github.com/microsoft/LLMLingua",
-      "name": "LLMLingua",
-      "category": "Evaluation & Observability",
-      "description": "Prompt compression research; output quality and cost not independently measured."
-    },
-    {
-      "id": "github:deusdata/codebase-memory-mcp",
-      "name": "Codebase Memory MCP",
-      "category": "RAG & Search",
-      "description": "Local code indexing and navigation through MCP; authorized repositories only.",
-      "url": "https://github.com/DeusData/codebase-memory-mcp"
-    },
-    {
-      "id": "github:codegraphcontext/codegraphcontext",
-      "name": "CodeGraphContext",
-      "category": "RAG & Search",
-      "description": "Builds a queryable source-code graph for repository exploration.",
-      "url": "https://github.com/CodeGraphContext/CodeGraphContext"
-    },
-    {
-      "id": "github:ankitects/anki",
-      "name": "Anki",
-      "category": "Language Learning",
-      "description": "Spaced repetition for recall, not conversation or pronunciation scoring.",
-      "url": "https://github.com/ankitects/anki"
-    },
-    {
-      "id": "github:kterfan/farsi-sub",
-      "name": "FarsiSub",
-      "category": "Speech & Audio",
-      "description": "Persian subtitle generation source; local-only claim not independently tested.",
-      "url": "https://github.com/kterfan/farsi-sub"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "name": "Hermes Agent",
-      "category": "Agent Frameworks",
-      "description": "Agent framework and documentation; no providers or automations enabled.",
-      "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    {
-      "id": "github:langbot-app/langbot",
-      "name": "LangBot",
-      "category": "Agent Frameworks",
-      "description": "Messaging integration framework; no account or endpoint connected.",
-      "url": "https://github.com/langbot-app/LangBot"
-    },
-    {
-      "id": "github:ag-ui-protocol/ag-ui",
-      "name": "AG-UI",
-      "category": "Interfaces",
-      "description": "Agent-to-interface event protocol and examples.",
-      "url": "https://github.com/ag-ui-protocol/ag-ui"
-    },
-    {
-      "id": "github:tracer-cloud/opensre",
-      "name": "OpenSRE",
-      "category": "Evaluation & Observability",
-      "description": "Operational troubleshooting framework; no production access.",
-      "url": "https://github.com/Tracer-Cloud/opensre"
-    },
-    {
-      "id": "github:pierridotite/mobile-agent-testers",
-      "name": "Mobile Agent Testers",
-      "category": "Evaluation & Observability",
-      "description": "UI testing patterns for authorized mobile builds; runner and account behavior deferred.",
-      "url": "https://github.com/pierridotite/mobile-agent-testers"
-    },
-    {
-      "id": "github:janestreet/agent_skills",
-      "name": "Jane Street Agent Skills",
-      "category": "MCP, Skills & Plugins",
-      "description": "Source collection of standalone agent skills; no bulk loading.",
-      "url": "https://github.com/janestreet/agent_skills"
-    },
-    {
-      "id": "github:tt-a1i/archify",
-      "name": "Archify",
-      "category": "Interfaces",
-      "description": "Design and visualization source; asset and deployment scope separate.",
-      "url": "https://github.com/tt-a1i/archify"
-    },
-    {
-      "id": "github:rindig/icm-architect",
-      "name": "ICM Architect",
-      "category": "Agent Frameworks",
-      "description": "Reference structure for file-based agent workspaces; no restructuring run.",
-      "url": "https://github.com/RinDig/icm-architect"
-    },
-    {
-      "id": "github:niko1221/strata",
-      "name": "Strata",
-      "category": "Local Inference",
-      "description": "Local model hosting workspace; no performance or isolation acceptance.",
-      "url": "https://github.com/Niko1221/Strata"
-    },
-    {
-      "id": "github:agenui/agenui",
-      "name": "AGenUI",
-      "category": "Interfaces",
-      "description": "SDK for native generative UI across mobile platforms.",
-      "url": "https://github.com/AGenUI/AGenUI"
-    },
-    {
-      "id": "github:amitshekhariitbhu/ai-engineering-interview-questions",
-      "name": "AI Engineering Interview Questions",
-      "category": "Language Learning",
-      "description": "Interview preparation reference for AI engineering vocabulary and topics.",
-      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
-    },
-    {
-      "id": "github:anomalyco/hex",
-      "name": "Hex",
-      "category": "Speech & Audio",
-      "description": "Local voice dictation source; microphone and paste behavior not tested.",
-      "url": "https://github.com/anomalyco/hex"
+      "url": "https://github.com/anthropics/skills",
+      "description": "Design direction, hierarchy and typography for new and existing sites. Per-skill license; not a claim about the full pack."
     },
     {
       "id": "github:apache/seatunnel",
@@ -760,11 +116,102 @@
       "url": "https://github.com/argoproj/argo-workflows"
     },
     {
+      "id": "github:arize-ai/phoenix",
+      "name": "phoenix",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "description": "Tracing and evaluation tools for AI applications."
+    },
+    {
+      "id": "github:benseverndev-oss/goldenmatch",
+      "name": "GoldenMatch",
+      "category": "Data Engineering",
+      "description": "Entity resolution tooling for linking records and retaining match provenance.",
+      "url": "https://github.com/benseverndev-oss/goldenmatch"
+    },
+    {
+      "id": "github:berriai/litellm",
+      "name": "litellm",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "Unified gateway and interface for model providers."
+    },
+    {
       "id": "github:bghira/simpletuner",
       "name": "SimpleTuner",
       "category": "Serving & MLOps",
       "description": "Model fine-tuning reference; separate weights and data rights apply.",
       "url": "https://github.com/bghira/SimpleTuner"
+    },
+    {
+      "id": "github:blixvip/motionclone",
+      "url": "https://github.com/blixvip/MotionClone",
+      "name": "MotionClone",
+      "category": "Video & Content",
+      "description": "Motion reference workflow; no rights granted over copied media or identities."
+    },
+    {
+      "id": "github:bloopai/vibe-kanban",
+      "url": "https://github.com/BloopAI/vibe-kanban",
+      "name": "Vibe Kanban",
+      "category": "Automation & Integration",
+      "description": "Task and worktree coordination; permissions were not configured."
+    },
+    {
+      "id": "github:browser-use/browser-use",
+      "name": "browser-use",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Browser automation components for AI agents."
+    },
+    {
+      "id": "github:ccusage/ccusage",
+      "name": "ccusage",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/ccusage/ccusage",
+      "description": "گزارش مصرف و هزینه از لاگ نشست"
+    },
+    {
+      "id": "github:chroma-core/chroma",
+      "name": "chroma",
+      "category": "RAG & Search",
+      "url": "https://github.com/chroma-core/chroma",
+      "description": "Embedding-oriented database for retrieval workflows."
+    },
+    {
+      "id": "github:chromedevtools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "category": "Evaluation & Observability",
+      "description": "Browser debugging/QA source reference; no connection to real profiles or credentials."
+    },
+    {
+      "id": "github:cline/cline",
+      "url": "https://github.com/cline/cline",
+      "name": "Cline",
+      "category": "Interfaces",
+      "description": "Coding agent interface; execution and permissions need local approval."
+    },
+    {
+      "id": "github:cloudai-x/threejs-skills",
+      "url": "https://github.com/cloudai-x/threejs-skills",
+      "name": "three.js Skills",
+      "category": "Interfaces",
+      "description": "3D web development guidance; templates not executed."
+    },
+    {
+      "id": "github:clusterzx/paperless-ai",
+      "name": "Paperless-AI",
+      "category": "Document Processing",
+      "description": "Document classification and archive search companion for Paperless-ngx; provider and document access are not configured.",
+      "url": "https://github.com/clusterzx/paperless-ai"
+    },
+    {
+      "id": "github:codegraphcontext/codegraphcontext",
+      "name": "CodeGraphContext",
+      "category": "RAG & Search",
+      "description": "Builds a queryable source-code graph for repository exploration.",
+      "url": "https://github.com/CodeGraphContext/CodeGraphContext"
     },
     {
       "id": "github:comet-ml/opik",
@@ -774,11 +221,46 @@
       "url": "https://github.com/comet-ml/opik"
     },
     {
+      "id": "github:continuedev/continue",
+      "url": "https://github.com/continuedev/continue",
+      "name": "Continue",
+      "category": "Interfaces",
+      "description": "Coding assistant framework; sample configurations are not operational recommendations."
+    },
+    {
+      "id": "github:crewaiinc/crewai",
+      "name": "crewAI",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "description": "Framework for orchestrating role-based AI agents."
+    },
+    {
       "id": "github:daugf2527/maiyulao-cad",
       "name": "Maiyulao CAD",
       "category": "Interfaces",
       "description": "Local DWG/DXF viewing and editing source; no project files processed.",
       "url": "https://github.com/daugf2527/maiyulao-cad"
+    },
+    {
+      "id": "github:deepset-ai/haystack",
+      "name": "Haystack",
+      "category": "RAG & Search",
+      "description": "Framework for composing retrieval and generation pipelines from configurable components.",
+      "url": "https://github.com/deepset-ai/haystack"
+    },
+    {
+      "id": "github:deusdata/codebase-memory-mcp",
+      "name": "Codebase Memory MCP",
+      "category": "RAG & Search",
+      "description": "Local code indexing and navigation through MCP; authorized repositories only.",
+      "url": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    {
+      "id": "github:dietrichgebert/ponytail",
+      "name": "Ponytail",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Agent guidance for small changes and simpler implementation. MIT root; no external skill activation."
     },
     {
       "id": "github:embeddings-benchmark/mteb",
@@ -788,11 +270,25 @@
       "url": "https://github.com/embeddings-benchmark/mteb"
     },
     {
+      "id": "github:emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "name": "Emil Kowalski Design Skills",
+      "category": "Interfaces",
+      "description": "Interface and motion guidance for designers and engineers."
+    },
+    {
       "id": "github:eole-nlp/eole",
       "name": "EOLE",
       "category": "Serving & MLOps",
       "description": "Language-model training and serving toolkit.",
       "url": "https://github.com/eole-nlp/eole"
+    },
+    {
+      "id": "github:epistates/pmetal",
+      "name": "PMetal",
+      "category": "Model Optimization",
+      "description": "Rust framework for model fine-tuning, inference and serving on Apple Silicon.",
+      "url": "https://github.com/Epistates/pmetal"
     },
     {
       "id": "github:expectedparrot/edsl",
@@ -802,11 +298,46 @@
       "url": "https://github.com/expectedparrot/edsl"
     },
     {
+      "id": "github:eyaltoledano/claude-task-master",
+      "url": "https://github.com/eyaltoledano/claude-task-master",
+      "name": "Task Master",
+      "category": "Automation & Integration",
+      "description": "Organizes coding requirements into tasks and dependencies; provider keys not configured."
+    },
+    {
+      "id": "github:flowiseai/flowise",
+      "name": "Flowise",
+      "category": "Automation & Integration",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "description": "Visual builder for LLM and agent workflows."
+    },
+    {
+      "id": "github:gastownhall/beads",
+      "name": "beads",
+      "category": "Automation & Integration",
+      "url": "https://github.com/gastownhall/beads",
+      "description": "پایش وظایف و وابستگی‌ها با Git"
+    },
+    {
       "id": "github:genkit-ai/genkit",
       "name": "Genkit",
       "category": "Agent Frameworks",
       "description": "Framework for app integrations using generative models.",
       "url": "https://github.com/genkit-ai/genkit"
+    },
+    {
+      "id": "github:ggml-org/llama.cpp",
+      "name": "llama.cpp",
+      "category": "Local Inference",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "Efficient C/C++ inference engine for language models."
+    },
+    {
+      "id": "github:github/spec-kit",
+      "name": "GitHub Spec Kit",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/github/spec-kit",
+      "description": "Requirements, implementation planning, and testable acceptance criteria."
     },
     {
       "id": "github:gogoymh/auto-ontology-mcp",
@@ -837,11 +368,95 @@
       "url": "https://github.com/Gradiated/grad"
     },
     {
+      "id": "github:graphify-labs/graphify",
+      "name": "graphify",
+      "category": "RAG & Search",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "گراف روابط کد و اسناد"
+    },
+    {
+      "id": "github:hanyeol/model-compose",
+      "name": "model-compose",
+      "category": "Multimodal AI",
+      "description": "Declarative component pipelines for model, speech, vision and agent workloads.",
+      "url": "https://github.com/hanyeol/model-compose"
+    },
+    {
+      "id": "github:headroomlabs-ai/headroom",
+      "name": "headroom",
+      "category": "Agent Memory",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "description": "فشرده‌سازی اطلاعات ورودی ایجنت؛ کیفیت و حریم نیازمند تست"
+    },
+    {
+      "id": "github:hesreallyhim/awesome-claude-code",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "name": "Awesome Claude Code",
+      "category": "MCP, Skills & Plugins",
+      "description": "Source-linked directory; its content has noncommercial/no-derivatives terms and is not copied."
+    },
+    {
+      "id": "github:heydamir/unslop",
+      "name": "Unslop",
+      "category": "Interfaces",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "UI design critique guidance; source link only. Do not send private screenshots."
+    },
+    {
+      "id": "github:heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "name": "HyperFrames",
+      "category": "Video & Content",
+      "description": "Code-driven video composition; browser and external-provider behavior not tested."
+    },
+    {
+      "id": "github:hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "name": "Hindsight",
+      "category": "Agent Memory",
+      "description": "Memory system for agents; no input, storage or retention behavior tested."
+    },
+    {
       "id": "github:hkuds/lightrag",
       "name": "LightRAG",
       "category": "RAG & Search",
       "description": "Graph-enhanced retrieval source; no user data loaded.",
       "url": "https://github.com/HKUDS/LightRAG"
+    },
+    {
+      "id": "github:huggingface/transformers",
+      "name": "transformers",
+      "category": "Foundation Models",
+      "url": "https://github.com/huggingface/transformers",
+      "description": "Library for pretrained transformer models and tooling."
+    },
+    {
+      "id": "github:iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "name": "Motion Skills",
+      "category": "Video & Content",
+      "description": "Motion design references; no asset license inferred."
+    },
+    {
+      "id": "github:janestreet/agent_skills",
+      "name": "Jane Street Agent Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Source collection of standalone agent skills; no bulk loading.",
+      "url": "https://github.com/janestreet/agent_skills"
+    },
+    {
+      "id": "github:jarrodwatts/claude-hud",
+      "name": "claude-hud",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/jarrodwatts/claude-hud",
+      "description": "نمایش وضعیت نشست و مصرف فضای متن در ترمینال"
+    },
+    {
+      "id": "github:kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "name": "FFmpeg Skill",
+      "category": "Video & Content",
+      "description": "Media conversion guidance; no binaries run."
     },
     {
       "id": "github:kestra-io/kestra",
@@ -858,11 +473,32 @@
       "url": "https://github.com/KnowifyLab/Understand-Anything"
     },
     {
+      "id": "github:koimsurai/arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "name": "Arke",
+      "category": "Interfaces",
+      "description": "File-management interface; no filesystem access or performance measured."
+    },
+    {
+      "id": "github:kterfan/farsi-sub",
+      "name": "FarsiSub",
+      "category": "Speech & Audio",
+      "description": "Persian subtitle generation source; local-only claim not independently tested.",
+      "url": "https://github.com/kterfan/farsi-sub"
+    },
+    {
       "id": "github:kubernetes-sigs/lws",
       "name": "LeaderWorkerSet",
       "category": "Serving & MLOps",
       "description": "Kubernetes grouped workload deployment API.",
       "url": "https://github.com/kubernetes-sigs/lws"
+    },
+    {
+      "id": "github:kurbaitaev/ghost-editor",
+      "url": "https://github.com/kurbaitaev/ghost-editor",
+      "name": "Ghost Editor",
+      "category": "Video & Content",
+      "description": "Editing workflow for short videos; no assets or accounts supplied."
     },
     {
       "id": "github:lance-format/lance",
@@ -872,11 +508,53 @@
       "url": "https://github.com/lance-format/lance"
     },
     {
+      "id": "github:langbot-app/langbot",
+      "name": "LangBot",
+      "category": "Agent Frameworks",
+      "description": "Messaging integration framework; no account or endpoint connected.",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "id": "github:langchain-ai/langchain",
+      "name": "LangChain",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description": "Framework and integrations for LLM-powered applications."
+    },
+    {
+      "id": "github:langchain-ai/langgraph",
+      "name": "langgraph",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description": "Graph-based workflows for stateful agents."
+    },
+    {
+      "id": "github:langfuse/langfuse",
+      "name": "langfuse",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/langfuse/langfuse",
+      "description": "Open-source observability and evaluation platform."
+    },
+    {
       "id": "github:learningcircuit/local-deep-research",
       "name": "Local Deep Research",
       "category": "RAG & Search",
       "description": "Research assistant source; search providers and permissions not enabled.",
       "url": "https://github.com/LearningCircuit/local-deep-research"
+    },
+    {
+      "id": "github:leonxlnx/taste-skill",
+      "name": "Taste Skill",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Visual design guidance; current skill declares a command hook. Read as guidance only; do not activate the hook."
+    },
+    {
+      "id": "github:librechat-ai/librechat",
+      "name": "LibreChat",
+      "category": "Interfaces",
+      "description": "Self-hosted chat interface that connects to multiple model providers; this entry does not connect any account.",
+      "url": "https://github.com/LibreChat-AI/LibreChat"
     },
     {
       "id": "github:lightly-ai/lightly-studio",
@@ -886,6 +564,20 @@
       "url": "https://github.com/lightly-ai/lightly-studio"
     },
     {
+      "id": "github:liuyoshio/mcp-compass",
+      "url": "https://github.com/liuyoshio/mcp-compass",
+      "name": "MCP Compass",
+      "category": "MCP, Skills & Plugins",
+      "description": "Directory and recommendation interface; no server or hosted connection reviewed."
+    },
+    {
+      "id": "github:lucasmarkes/hairline",
+      "name": "Hairline",
+      "category": "Interfaces",
+      "url": "https://github.com/lucasmarkes/hairline",
+      "description": "Decorative interactive isometric figures, not a workflow engine."
+    },
+    {
       "id": "github:lucidrains/x-transformers",
       "name": "x-transformers",
       "category": "Foundation Models",
@@ -893,11 +585,137 @@
       "url": "https://github.com/lucidrains/x-transformers"
     },
     {
+      "id": "github:magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "name": "Magnitude",
+      "category": "Local Inference",
+      "description": "Local model inference research; speed and supported hardware not tested."
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "name": "Matt Pocock Skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Composable engineering skills for scoping, development and testing. MIT root; individual skill behavior not tested."
+    },
+    {
+      "id": "github:mem0ai/mem0",
+      "name": "mem0",
+      "category": "Agent Memory",
+      "url": "https://github.com/mem0ai/mem0",
+      "description": "Memory layer for AI applications."
+    },
+    {
+      "id": "github:meta/astryx",
+      "name": "Astryx",
+      "category": "Interfaces",
+      "url": "https://github.com/meta/astryx",
+      "description": "Customizable design system; source reference only."
+    },
+    {
+      "id": "github:microsoft/autogen",
+      "name": "autogen",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/microsoft/autogen",
+      "description": "Framework for multi-agent application development."
+    },
+    {
+      "id": "github:microsoft/llmlingua",
+      "url": "https://github.com/microsoft/LLMLingua",
+      "name": "LLMLingua",
+      "category": "Evaluation & Observability",
+      "description": "Prompt compression research; output quality and cost not independently measured."
+    },
+    {
+      "id": "github:microsoft/markitdown",
+      "name": "markitdown",
+      "category": "Document Processing",
+      "url": "https://github.com/microsoft/markitdown",
+      "description": "Document-to-Markdown conversion utility."
+    },
+    {
+      "id": "github:microsoft/playwright-cli",
+      "name": "Playwright CLI",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "description": "Browser checks and screenshots for authorized UI QA. Separate project from microsoft/playwright and Playwright MCP."
+    },
+    {
+      "id": "github:microsoft/playwright-mcp",
+      "name": "playwright-mcp",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "description": "کنترل مرورگر از مسیر MCP برای QA مجاز؛ جدا از CLI"
+    },
+    {
+      "id": "github:microsoft/tokeneconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "name": "TokenEconomizer",
+      "category": "Evaluation & Observability",
+      "description": "Research on reducing token use in coding agents; benchmark claims not tested here."
+    },
+    {
+      "id": "github:mlflow/mlflow",
+      "name": "MLflow",
+      "category": "Evaluation & Observability",
+      "description": "Tracks and evaluates machine-learning and agent experiments, including run and artifact metadata.",
+      "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+      "id": "github:modelcloud/gptqmodel",
+      "name": "GPT-QModel",
+      "category": "Model Optimization",
+      "description": "Quantization toolkit for compressing and evaluating language models across supported accelerators.",
+      "url": "https://github.com/ModelCloud/GPTQModel"
+    },
+    {
+      "id": "github:modelcontextprotocol/python-sdk",
+      "name": "python-sdk",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "description": "Python SDK for Model Context Protocol implementations."
+    },
+    {
+      "id": "github:modelcontextprotocol/servers",
+      "name": "MCP Servers",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "description": "Reference and community-oriented MCP server examples."
+    },
+    {
+      "id": "github:modelscope/mcore-bridge",
+      "name": "MCore-Bridge",
+      "category": "Model Training",
+      "description": "Model definitions and integration tooling for training with Megatron-Core.",
+      "url": "https://github.com/modelscope/mcore-bridge"
+    },
+    {
       "id": "github:mrnerf/lichtfeld-studio",
       "name": "LichtFeld Studio",
       "category": "Interfaces",
       "description": "3D scene editing and rendering research source.",
       "url": "https://github.com/MrNeRF/LichtFeld-Studio"
+    },
+    {
+      "id": "github:msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "name": "Agency Agents",
+      "category": "MCP, Skills & Plugins",
+      "description": "Agent role templates for projects; no app or rules imported."
+    },
+    {
+      "id": "github:n8n-io/n8n",
+      "name": "n8n",
+      "category": "Automation & Integration",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Workflow automation platform; inspect licensing before deployment."
+    },
+    {
+      "id": "github:naufalrizqullah/opensource-clipping",
+      "name": "OpenSource Clipping",
+      "category": "Multimodal AI",
+      "description": "Video clipping and subtitle tooling; no platform publishing, accounts or source-media rights are included.",
+      "url": "https://github.com/NaufalRizqullah/opensource-clipping"
     },
     {
       "id": "github:neuml/txtai",
@@ -914,11 +732,88 @@
       "url": "https://github.com/newton-physics/newton"
     },
     {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "الگوهای طراحی رابط و سیستم طراحی"
+    },
+    {
+      "id": "github:nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "name": "OpenDesign",
+      "category": "Interfaces",
+      "description": "Design workspace; separate hosted service terms and no activation."
+    },
+    {
+      "id": "github:nidhinjs/prompt-master",
+      "url": "https://github.com/nidhinjs/prompt-master",
+      "name": "Prompt Master",
+      "category": "MCP, Skills & Plugins",
+      "description": "Prompt drafting guidance; advertised retention or saving claims not evaluated."
+    },
+    {
+      "id": "github:niko1221/strata",
+      "name": "Strata",
+      "category": "Local Inference",
+      "description": "Local model hosting workspace; no performance or isolation acceptance.",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "name": "Hermes Agent",
+      "category": "Agent Frameworks",
+      "description": "Agent framework and documentation; no providers or automations enabled.",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "id": "github:nutlope/hallmark",
+      "name": "Hallmark",
+      "category": "Interfaces",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Visual design and redesign guidance; no installation tested."
+    },
+    {
+      "id": "github:obra/superpowers",
+      "name": "superpowers",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/obra/superpowers",
+      "description": "روش برنامه‌ریزی، توسعه، تست و بازبینی"
+    },
+    {
+      "id": "github:ollama/ollama",
+      "name": "ollama",
+      "category": "Local Inference",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Run supported language models locally."
+    },
+    {
       "id": "github:open-edge-platform/geti",
       "name": "Geti",
       "category": "Evaluation & Observability",
       "description": "Computer vision project interface for annotation and model workflows.",
       "url": "https://github.com/open-edge-platform/geti"
+    },
+    {
+      "id": "github:open-webui/open-webui",
+      "name": "open-webui",
+      "category": "Interfaces",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "Self-hostable web interface for AI systems."
+    },
+    {
+      "id": "github:openai/whisper",
+      "name": "whisper",
+      "category": "Speech & Audio",
+      "url": "https://github.com/openai/whisper",
+      "description": "Speech recognition model and inference reference."
+    },
+    {
+      "id": "github:openmontageinc/openmontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "name": "OpenMontage",
+      "category": "Video & Content",
+      "description": "Video production project; AGPL root, outside provider terms independently apply."
     },
     {
       "id": "github:openvinotoolkit/openvino",
@@ -928,11 +823,74 @@
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
+      "id": "github:oraios/serena",
+      "name": "serena",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/oraios/serena",
+      "description": "پیمایش معنایی و ویرایش کد با سرویس زبان"
+    },
+    {
+      "id": "github:othmanadi/planning-with-files",
+      "name": "planning-with-files",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "description": "برنامه، یافته و پیشرفت ماندگار در فایل برای تحویل کار"
+    },
+    {
       "id": "github:paperclipai/paperclip",
       "name": "Paperclip",
       "category": "Agent Frameworks",
       "description": "Coordination interface for agent teams; no delegated actions activated.",
       "url": "https://github.com/paperclipai/paperclip"
+    },
+    {
+      "id": "github:pbakaus/impeccable",
+      "name": "Impeccable",
+      "category": "Interfaces",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "Design critique and audit vocabulary; no installer or skill execution tested."
+    },
+    {
+      "id": "github:pierridotite/mobile-agent-testers",
+      "name": "Mobile Agent Testers",
+      "category": "Evaluation & Observability",
+      "description": "UI testing patterns for authorized mobile builds; runner and account behavior deferred.",
+      "url": "https://github.com/pierridotite/mobile-agent-testers"
+    },
+    {
+      "id": "github:punkpeye/awesome-mcp-servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "name": "Awesome MCP Servers",
+      "category": "MCP, Skills & Plugins",
+      "description": "Directory of MCP servers; listed services need individual review."
+    },
+    {
+      "id": "github:qdrant/qdrant",
+      "name": "qdrant",
+      "category": "RAG & Search",
+      "url": "https://github.com/qdrant/qdrant",
+      "description": "Vector search engine and database."
+    },
+    {
+      "id": "github:rfgplk/fibmalloc",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "name": "fibmalloc",
+      "category": "Developer Tooling",
+      "description": "Memory allocator library; no performance or memory-safety testing."
+    },
+    {
+      "id": "github:rindig/icm-architect",
+      "name": "ICM Architect",
+      "category": "Agent Frameworks",
+      "description": "Reference structure for file-based agent workspaces; no restructuring run.",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "id": "github:run-llama/llama_index",
+      "name": "llama_index",
+      "category": "RAG & Search",
+      "url": "https://github.com/run-llama/llama_index",
+      "description": "Framework for connecting LLM applications with external data."
     },
     {
       "id": "github:runboubou/boubou",
@@ -949,6 +907,48 @@
       "url": "https://github.com/sgl-project/sglang-omni"
     },
     {
+      "id": "github:shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "name": "Claude Code Best Practice",
+      "category": "MCP, Skills & Plugins",
+      "description": "Documentation on coding workflows; no downloaded hooks executed."
+    },
+    {
+      "id": "github:smtg-ai/claude-squad",
+      "url": "https://github.com/smtg-ai/claude-squad",
+      "name": "Claude Squad",
+      "category": "Automation & Integration",
+      "description": "Manages coding-agent terminal sessions; separate execution permission required."
+    },
+    {
+      "id": "github:supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills",
+      "name": "Supabase Agent Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Agent references for Supabase; no database or cloud account connected."
+    },
+    {
+      "id": "github:superclaude-org/superclaude_framework",
+      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+      "name": "SuperClaude Framework",
+      "category": "MCP, Skills & Plugins",
+      "description": "Development workflow references for Claude Code; no skill activation tested."
+    },
+    {
+      "id": "github:systran/faster-whisper",
+      "name": "faster-whisper",
+      "category": "Speech & Audio",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "description": "CTranslate2-based Whisper inference implementation."
+    },
+    {
+      "id": "github:tenderlove/zruby",
+      "url": "https://github.com/tenderlove/zruby",
+      "name": "ZRuby",
+      "category": "Developer Tooling",
+      "description": "Ruby language implementation in Zig; listed for language-tool research."
+    },
+    {
       "id": "github:topoteretes/cognee",
       "name": "Cognee",
       "category": "Agent Memory",
@@ -956,11 +956,46 @@
       "url": "https://github.com/topoteretes/cognee"
     },
     {
+      "id": "github:tracer-cloud/opensre",
+      "name": "OpenSRE",
+      "category": "Evaluation & Observability",
+      "description": "Operational troubleshooting framework; no production access.",
+      "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "id": "github:tt-a1i/archify",
+      "name": "Archify",
+      "category": "Interfaces",
+      "description": "Design and visualization source; asset and deployment scope separate.",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
       "id": "github:unslothai/unsloth",
       "name": "Unsloth",
       "category": "Serving & MLOps",
       "description": "Fine-tuning and inference source, separate weights and usage rights.",
       "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "id": "github:upstash/context7",
+      "name": "context7",
+      "category": "RAG & Search",
+      "url": "https://github.com/upstash/context7",
+      "description": "مستندات نسخه‌دار کتابخانه برای ایجنت"
+    },
+    {
+      "id": "github:vercel/vercel",
+      "url": "https://github.com/vercel/vercel",
+      "name": "Vercel CLI",
+      "category": "Serving & MLOps",
+      "description": "Reference for project deployment tooling; no site deployed through it."
+    },
+    {
+      "id": "github:vllm-project/vllm",
+      "name": "vLLM",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "Open-source inference and serving engine for language models."
     },
     {
       "id": "github:vllm-project/vllm-ascend",
@@ -977,6 +1012,13 @@
       "url": "https://github.com/vllm-project/vllm-omni"
     },
     {
+      "id": "github:voltagent/awesome-design-md",
+      "name": "awesome-design-md",
+      "category": "Interfaces",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "Unofficial DESIGN.md analyses; inspiration only, not permission to reuse third-party brand assets."
+    },
+    {
       "id": "github:vortex-data/vortex",
       "name": "Vortex",
       "category": "Document Processing",
@@ -984,11 +1026,39 @@
       "url": "https://github.com/vortex-data/vortex"
     },
     {
+      "id": "github:wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "name": "Anatomy",
+      "category": "Interfaces",
+      "description": "UI-oriented skill; source guidance only, no command execution."
+    },
+    {
+      "id": "github:yamadashy/repomix",
+      "name": "repomix",
+      "category": "Document Processing",
+      "url": "https://github.com/yamadashy/repomix",
+      "description": "مرتب‌سازی متن ریپو برای ورودی مدل؛ گردش داده خصوصی جداگانه"
+    },
+    {
+      "id": "github:yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "name": "yt-dlp",
+      "category": "Video & Content",
+      "description": "Media metadata and download project; use only with permission and applicable site terms."
+    },
+    {
       "id": "github:zauberzeug/nicegui",
       "name": "NiceGUI",
       "category": "Interfaces",
       "description": "Python UI framework; example integrations are not enabled.",
       "url": "https://github.com/zauberzeug/nicegui"
+    },
+    {
+      "id": "github:zhuyansen/awesome-claude-video-skills",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "name": "Awesome Claude Video Skills",
+      "category": "Video & Content",
+      "description": "Directory only; rights and safety of listed components vary."
     }
   ]
 }

@@ -17,3 +17,8 @@ Expanded public GitHub discovery from eight to 24 topic domains with rate-limit-
 - Public scope unchanged: 24 examples in 12 categories, no candidates promoted. No discovery, registry data, schedules, or publish triggers changed. Pages packaging now includes the shared stylesheet.
 - 11/11 local checks pass, including all 31 routes' shared theme and static local paths. Chrome preview walked Home → Profiles → n8n → Compare → RAG → qdrant → Catalogue and showed 24 tools. The previous single-file mockup pointed at live profiles; the replacement ZIP includes every internal route.
 - Rollback: revert this follow-up commit or close draft PR #36. No merge or publication performed.
+
+
+## 2026-12-17 — Pinned raw public repository cohort
+
+Reconciled the 688 IDs of the pinned public discovery snapshot: 101 already covered and 587 with explicit decisions in the raw-cohort ledger. Replayed the existing discovery threshold; independently rechecked borderline/repairable metadata. Added 10 source links, giving 151 curated links. No installations, runtime claims, or private-data inputs. Deployment requires separate Pages verification.
