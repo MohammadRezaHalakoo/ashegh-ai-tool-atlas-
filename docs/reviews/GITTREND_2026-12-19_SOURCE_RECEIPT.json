@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "scope": "Manually supplied GitTrend list, public upstream identity and pinned documentation only. No installation, runtime, privacy audit, operational approval, or private publication.",
+  "records": [
+    {
+      "id": "github:jonathanmuller/nomodem",
+      "name": "NoModem",
+      "position": 1,
+      "source_pin": null,
+      "description": "LTE firmware for embedded hardware; outside the AI tooling catalogue.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [],
+      "public": "OUT_OF_SCOPE"
+    },
+    {
+      "id": "github:deepseek-ai/deepseek-harness",
+      "name": "DeepSeek Harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "position": 2,
+      "source_repository_id": 1333065091,
+      "source_pin": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b",
+      "description": "Plugin-oriented agent harness from DeepSeek with a local web interface. Plugin permissions and execution not assessed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "7941e30f7bdca9391befe39b9115d211157fa42d",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c1f7a78e89e4e4dc7b86664c3b3c76eb5eee1785",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "name": "Cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "position": 3,
+      "source_repository_id": 1393935935,
+      "source_pin": "ba59853731b5c1a8053fcdc979120f62921ce040",
+      "description": "Motion-design skill for scripting, animating, and rendering videos with coding agents. Render behavior and asset rights not assessed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "63f3be774152681519663a04bdcebe37d70d3090",
+          "url": "https://github.com/Leonxlnx/cinetic/blob/ba59853731b5c1a8053fcdc979120f62921ce040/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "48a2f6640b81ff8eca9ce7f6a96337692713ef5b",
+          "url": "https://github.com/Leonxlnx/cinetic/blob/ba59853731b5c1a8053fcdc979120f62921ce040/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:google-gemini/gemini-skills",
+      "name": "Gemini API Skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "position": 4,
+      "source_repository_id": 1151113612,
+      "source_pin": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "description": "Google-maintained skills for building with the Gemini API and SDKs. API calls, credentials, quotas, and behavior not tested.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "b09f21a56f311ae4ee165c7c76b1d6d304917812",
+          "url": "https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:lymvista/deskdive",
+      "name": "DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "position": 5,
+      "source_repository_id": 1497571407,
+      "source_pin": "8b20a6ca69eae199b72306b45a228c126d6f108b",
+      "description": "Existing private desktop automation reference. Public hold remains for screen capture, input permissions, and model data flows.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "24b37541f3978994098d6a0d5dca4f4aaec62ac5",
+          "url": "https://github.com/lymvista/DeskDive/blob/8b20a6ca69eae199b72306b45a228c126d6f108b/README.md"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/lymvista/DeskDive/blob/8b20a6ca69eae199b72306b45a228c126d6f108b/LICENSE-APACHE"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "blob_sha": "57f79bff8c9334ade5547c28836f5aef8c564e13",
+          "url": "https://github.com/lymvista/DeskDive/blob/8b20a6ca69eae199b72306b45a228c126d6f108b/LICENSE-MIT"
+        }
+      ],
+      "observed_root_terms": "MIT OR Apache-2.0",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "name": "Anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "position": 6,
+      "source_repository_id": 900550981,
+      "source_pin": "2e694f11e1b28c880c89f39e83f639e0ae9fd174",
+      "description": "Local-first meeting notepad with transcription and summaries; enterprise components have separate terms. Recording consent and data flows not assessed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "1c7354cc9e3fda02dcfe03a5b8c5c1663e19db17",
+          "url": "https://github.com/fastrepl/anarlog/blob/2e694f11e1b28c880c89f39e83f639e0ae9fd174/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ba16e1f5cd2e7bbe4ab64b6eff901c57f94ac20e",
+          "url": "https://github.com/fastrepl/anarlog/blob/2e694f11e1b28c880c89f39e83f639e0ae9fd174/LICENSE"
+        },
+        {
+          "path": "LICENSE.enterprise",
+          "blob_sha": "2b0afdfb9d3ac25879a2bef54722e28130babb24",
+          "url": "https://github.com/fastrepl/anarlog/blob/2e694f11e1b28c880c89f39e83f639e0ae9fd174/LICENSE.enterprise"
+        }
+      ],
+      "observed_root_terms": "MIT (root); separate enterprise terms",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:libjpeg-turbo/libjpeg-turbo",
+      "name": "libjpeg-turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo",
+      "position": 7,
+      "source_repository_id": 39760454,
+      "source_pin": "a09e1684e478f24a7d37b2413e4e4367b0157541",
+      "description": "SIMD-accelerated JPEG codec and preprocessing dependency for vision pipelines. Component license terms are documented separately.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "4fa5473a87633a15341d684f1301abc126c95216",
+          "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/blob/a09e1684e478f24a7d37b2413e4e4367b0157541/README.md"
+        },
+        {
+          "path": "LICENSE.md",
+          "blob_sha": "37a489b245eeb16c9ad8fae217b54f07ca00a65c",
+          "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/blob/a09e1684e478f24a7d37b2413e4e4367b0157541/LICENSE.md"
+        }
+      ],
+      "observed_root_terms": "Multiple BSD-style terms; see LICENSE.md",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "name": "Hermes Agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "position": 8,
+      "source_repository_id": 1024554267,
+      "source_pin": "62d8d8523fc091b4e6c6458f672d04248b8a4690",
+      "description": "Self-hostable agent framework with memory and reusable skills. Existing entries retained; no runtime revalidation.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/62d8d8523fc091b4e6c6458f672d04248b8a4690/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/62d8d8523fc091b4e6c6458f672d04248b8a4690/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "id": "github:unitycatalog/unitycatalog",
+      "name": "Unity Catalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "position": 9,
+      "source_repository_id": 814708478,
+      "source_pin": "60e4a4afaa68c81daa1f73ee8772a511717d4be5",
+      "description": "Open catalogue for governing data and AI assets. Integrations and governance behavior not tested.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "092d7e00da1014107cccb60d83daf4ac39dcb23c",
+          "url": "https://github.com/unitycatalog/unitycatalog/blob/60e4a4afaa68c81daa1f73ee8772a511717d4be5/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "url": "https://github.com/unitycatalog/unitycatalog/blob/60e4a4afaa68c81daa1f73ee8772a511717d4be5/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:nvidia/physicsnemo",
+      "name": "NVIDIA PhysicsNeMo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "position": 10,
+      "source_repository_id": 593782352,
+      "source_pin": "c34108443f3bb5f491d4e4d587606cfcb1ad3322",
+      "description": "PyTorch framework for training and deploying physics-informed machine learning models. External assets and GPU workflows not evaluated.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "8d54c23ffc4b11ba3230123b80c8f34939cff21e",
+          "url": "https://github.com/NVIDIA/physicsnemo/blob/c34108443f3bb5f491d4e4d587606cfcb1ad3322/README.md"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob_sha": "65ac3f2e4e9ce26d0af083631ce405888c749ce7",
+          "url": "https://github.com/NVIDIA/physicsnemo/blob/c34108443f3bb5f491d4e4d587606cfcb1ad3322/LICENSE.txt"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    }
+  ]
+}
