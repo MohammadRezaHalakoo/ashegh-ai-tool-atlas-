@@ -73,3 +73,8 @@ Added and deduplicated the manual review intake; recorded 18 source dispositions
 ## 2026-12-19 — GitTrend manual source batch
 
 Reconciled ten original identities and verified nine pinned documentation and root-terms sets, with no tool execution or operational approval. NoModem is out of catalogue scope; DeskDive remains a private reference on public hold, and Hermes Agent was already listed. See `docs/reviews/GITTREND_2026-12-19_SOURCE_RECEIPT.json`. Seven additional public source references and generated profiles; no private registry imported.
+
+
+## 2026-12-19 — Claude and code tooling manual intake
+
+Reconciled ten source identities and pinned README/root terms; Graft redirects to Trail Code without a second private entry. Claude Code Router keeps its existing hold; Token Optimizer is held for its conditional license and session-data handling. See `docs/reviews/CLAUDE_AND_CODE_TOOLS_2026-12-19_SOURCE_RECEIPT.json`. Five public source links with generated profiles. No private data exported. No upstream code or scanners executed.
