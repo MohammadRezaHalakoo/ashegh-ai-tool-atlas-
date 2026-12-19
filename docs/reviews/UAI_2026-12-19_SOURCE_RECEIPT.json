@@ -1,0 +1,29 @@
+{
+  "id": "github:51bodila/all-uncensored-ai",
+  "name": "uai (all-uncensored-ai)",
+  "description": "CLI that checks GPU, RAM and disk to select a compatible local language model and configure its context window with Ollama. Supports original and modified model variants. Documentation reference only: installer, optional remote bridge and benchmarks not independently tested.",
+  "schema_version": 1,
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "source_pin": "c16c1dc50e15bd20ef69f8ce6bc60c0affdf9832",
+  "evidence": [
+    {
+      "path": "README.md",
+      "blob_sha": "8e74d96c4bf1979ce391b21a717b8dee0cd92b70",
+      "url": "https://github.com/51bodila/all-uncensored-ai/blob/c16c1dc50e15bd20ef69f8ce6bc60c0affdf9832/README.md"
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "b44e16cbe08c0d3b8531b05d9b1ac4b241a2967e",
+      "url": "https://github.com/51bodila/all-uncensored-ai/blob/c16c1dc50e15bd20ef69f8ce6bc60c0affdf9832/LICENSE"
+    }
+  ],
+  "observed_root_license": "MIT",
+  "model_and_dependency_licenses": "NOT_REVIEWED",
+  "scope": "Source-link and pinned documentation only",
+  "runtime": "NOT_RUN",
+  "security_audit": "NOT_RUN",
+  "installation_approved": false,
+  "remote_bridge": "NOT_ENABLED",
+  "benchmark": "Publisher-reported on Windows 11 / RTX 3060 12 GB: 38.5–41 tokens/s with a specific 9B quantized model and 32K context; not independently reproduced.",
+  "notes": "Local inference after setup does not imply network-free installation or use of optional remote integrations. The root MIT text is not the license of every model."
+}
