@@ -31,3 +31,8 @@ Recorded 12 independently reviewed public-source dispositions. Added 6 source li
 Included generated profiles for 24 catalogue entries whose routes were present in the sitemap but were not tracked. All 157 profile artifacts now accompany the curated data.
 
 Resolved the historical OpenDevin locator via the upstream GitHub redirect to OpenHands; the new finding supersedes the earlier source hold only.
+
+
+## 2026-12-19 — GitTrend manual source batch
+
+Reconciled ten original identities and verified nine pinned documentation and root-terms sets, with no tool execution or operational approval. NoModem is out of catalogue scope; DeskDive remains a private reference on public hold, and Hermes Agent was already listed. See `docs/reviews/GITTREND_2026-12-19_SOURCE_RECEIPT.json`. Seven additional public source references and generated profiles; no private registry imported.

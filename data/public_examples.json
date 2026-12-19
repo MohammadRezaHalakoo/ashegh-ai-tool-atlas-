@@ -249,6 +249,13 @@
       "url": "https://github.com/daugf2527/maiyulao-cad"
     },
     {
+      "id": "github:deepseek-ai/deepseek-harness",
+      "name": "DeepSeek Harness",
+      "category": "Agent Frameworks",
+      "description": "Plugin-oriented agent harness from DeepSeek with a local web interface. Plugin permissions and execution not assessed.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness"
+    },
+    {
       "id": "github:deepset-ai/haystack",
       "name": "Haystack",
       "category": "RAG & Search",
@@ -312,6 +319,13 @@
       "description": "Organizes coding requirements into tasks and dependencies; provider keys not configured."
     },
     {
+      "id": "github:fastrepl/anarlog",
+      "name": "Anarlog",
+      "category": "Speech & Audio",
+      "description": "Local-first meeting notepad with transcription and summaries; enterprise components have separate terms. Recording consent and data flows not assessed.",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
       "id": "github:flowiseai/flowise",
       "name": "Flowise",
       "category": "Automation & Integration",
@@ -366,6 +380,13 @@
       "category": "Evaluation & Observability",
       "description": "General-purpose physics simulation for robotics education and research.",
       "url": "https://github.com/google-deepmind/mujoco"
+    },
+    {
+      "id": "github:google-gemini/gemini-skills",
+      "name": "Gemini API Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Google-maintained skills for building with the Gemini API and SDKs. API calls, credentials, quotas, and behavior not tested.",
+      "url": "https://github.com/google-gemini/gemini-skills"
     },
     {
       "id": "github:gradiated/grad",
@@ -564,11 +585,25 @@
       "url": "https://github.com/LearningCircuit/local-deep-research"
     },
     {
+      "id": "github:leonxlnx/cinetic",
+      "name": "Cinetic",
+      "category": "Video & Content",
+      "description": "Motion-design skill for scripting, animating, and rendering videos with coding agents. Render behavior and asset rights not assessed.",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
       "id": "github:leonxlnx/taste-skill",
       "name": "Taste Skill",
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Visual design guidance; current skill declares a command hook. Read as guidance only; do not activate the hook."
+    },
+    {
+      "id": "github:libjpeg-turbo/libjpeg-turbo",
+      "name": "libjpeg-turbo",
+      "category": "Developer Tooling",
+      "description": "SIMD-accelerated JPEG codec and preprocessing dependency for vision pipelines. Component license terms are documented separately.",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo"
     },
     {
       "id": "github:librechat-ai/librechat",
@@ -795,6 +830,13 @@
       "description": "Visual design and redesign guidance; no installation tested."
     },
     {
+      "id": "github:nvidia/physicsnemo",
+      "name": "NVIDIA PhysicsNeMo",
+      "category": "Model Training",
+      "description": "PyTorch framework for training and deploying physics-informed machine learning models. External assets and GPU workflows not evaluated.",
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
       "id": "github:obra/superpowers",
       "name": "superpowers",
       "category": "MCP, Skills & Plugins",
@@ -1010,6 +1052,13 @@
       "category": "Interfaces",
       "description": "Design and visualization source; asset and deployment scope separate.",
       "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "id": "github:unitycatalog/unitycatalog",
+      "name": "Unity Catalog",
+      "category": "Data Engineering",
+      "description": "Open catalogue for governing data and AI assets. Integrations and governance behavior not tested.",
+      "url": "https://github.com/unitycatalog/unitycatalog"
     },
     {
       "id": "github:unslothai/unsloth",
