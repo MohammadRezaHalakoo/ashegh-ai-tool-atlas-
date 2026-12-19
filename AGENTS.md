@@ -78,3 +78,8 @@ Reconciled ten original identities and verified nine pinned documentation and ro
 ## 2026-12-19 — Claude and code tooling manual intake
 
 Reconciled ten source identities and pinned README/root terms; Graft redirects to Trail Code without a second private entry. Claude Code Router keeps its existing hold; Token Optimizer is held for its conditional license and session-data handling. See `docs/reviews/CLAUDE_AND_CODE_TOOLS_2026-12-19_SOURCE_RECEIPT.json`. Five public source links with generated profiles. No private data exported. No upstream code or scanners executed.
+
+
+## 2026-12-19 — uai local inference source intake
+
+Added a source-only entry for the hardware-aware Ollama setup CLI. Verified pinned README and root MIT license; model terms, installation, optional remote bridge and benchmarks were not validated. See `docs/reviews/UAI_2026-12-19_SOURCE_RECEIPT.json`. Generated a public profile from upstream metadata only.
