@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "scope": "Ten named public upstream identities in the user-supplied screenshots (including Snyk Agent Scan named in the caption); static pinned documentation and root-terms evidence only. No account connection, installation, scanning, or operational approval.",
+  "records": [
+    {
+      "id": "github:msitarzewski/agency-agents",
+      "name": "Agency Agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "position": 1,
+      "source_repository_id": 1075372545,
+      "source_pin": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+      "description": "Agent role templates for assisted workflows; installers and automations were not assessed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "9b27f402cfbfb2cab7a9dca337a6f8c1e1af6106",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "523078c01624b9b1b1c551e75054b9d3a9f953ab",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "id": "github:deusdata/codebase-memory-mcp",
+      "name": "Codebase Memory MCP",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "position": 2,
+      "source_repository_id": 1166102148,
+      "source_pin": "4980b78917b53e13b3f0354950fa764d4fd9f89f",
+      "description": "Local codebase indexing and graph navigation for coding agents; benchmark and package claims not tested.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "81d84dacfc128813e2b2bd818ee4ac5b50087249",
+          "url": "https://github.com/DeusData/codebase-memory-mcp/blob/4980b78917b53e13b3f0354950fa764d4fd9f89f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0b95352746a97a8cf2d1f3ba568bc7bb5e514d1f",
+          "url": "https://github.com/DeusData/codebase-memory-mcp/blob/4980b78917b53e13b3f0354950fa764d4fd9f89f/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "id": "github:openmontageinc/openmontage",
+      "name": "OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "position": 3,
+      "source_repository_id": 1195360525,
+      "source_pin": "4daa0566053be270ee6109dee0b0c940bcce7301",
+      "description": "Agent-oriented video production source; hosted integrations and third-party media rights not assessed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "9382420ed938a5e08f01a3abaf61b426e899d9c7",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/LICENSE"
+        }
+      ],
+      "observed_root_terms": "AGPL-3.0",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "id": "github:nvidia/skillspector",
+      "name": "NVIDIA SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "position": 4,
+      "source_repository_id": 1187630119,
+      "source_pin": "c41a67a6e4a1832d0af964e4880f3f930863f602",
+      "description": "Defensive scanner for reviewing agent skills before installation. No scanning, model calls, or accuracy validation performed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "c22af3ab1ef3720e7cde8b83635585d204bf928f",
+          "url": "https://github.com/NVIDIA/SkillSpector/blob/c41a67a6e4a1832d0af964e4880f3f930863f602/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "48afca9e235dc4e1c05cf1aca7b111328ce6fa86",
+          "url": "https://github.com/NVIDIA/SkillSpector/blob/c41a67a6e4a1832d0af964e4880f3f930863f602/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:musistudio/claude-code-router",
+      "name": "Claude Code Router",
+      "url": "https://github.com/musistudio/claude-code-router",
+      "position": 5,
+      "source_repository_id": 938468965,
+      "source_pin": "6b6ca0cbc47398fb95d55cf01cc5734d45da1130",
+      "description": "Existing private hold. Third-party model routing can affect credentials and request data; provider routes were not validated.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "73060bddd8e75f33eeefb5ffb7d1289b2da77a2d",
+          "url": "https://github.com/musistudio/claude-code-router/blob/6b6ca0cbc47398fb95d55cf01cc5734d45da1130/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ea7e8ac7eaa03b527619224c56314fec67929101",
+          "url": "https://github.com/musistudio/claude-code-router/blob/6b6ca0cbc47398fb95d55cf01cc5734d45da1130/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:trailhq/trail-code",
+      "name": "Trail Code (formerly Graft)",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "position": 6,
+      "source_repository_id": 1288325627,
+      "source_pin": "66c3e55a72e2894670ec3c1063264cfdc9c26b0b",
+      "description": "Codebase mapping and context tooling for coding assistants, previously called Graft. Telemetry and savings claims were not tested.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "fbc2da2aa49872a4c8fcfb819f48afadc9950cff",
+          "url": "https://github.com/trailhq/Trail-Code/blob/66c3e55a72e2894670ec3c1063264cfdc9c26b0b/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "09273d286f8661ac4468483b02ac4c1e505e38bf",
+          "url": "https://github.com/trailhq/Trail-Code/blob/66c3e55a72e2894670ec3c1063264cfdc9c26b0b/LICENSE"
+        }
+      ],
+      "submitted_alias": "https://github.com/nanonets/graft",
+      "observed_root_terms": "MIT",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:alexgreensh/token-optimizer",
+      "name": "Token Optimizer",
+      "url": "https://github.com/alexgreensh/token-optimizer",
+      "position": 7,
+      "source_repository_id": 1167791343,
+      "source_pin": "356c23e4bc0ee90a4024466579c8efb8666c4254",
+      "description": "Session and context inspection tooling. Separate small-business terms and hooks that handle session data require review before use.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "a557e29626a6cedb24cd48a128e855b3285fbe29",
+          "url": "https://github.com/alexgreensh/token-optimizer/blob/356c23e4bc0ee90a4024466579c8efb8666c4254/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "4a6dc91bfb9c1d90cdf1277f478fe84528c247d6",
+          "url": "https://github.com/alexgreensh/token-optimizer/blob/356c23e4bc0ee90a4024466579c8efb8666c4254/LICENSE"
+        },
+        {
+          "path": "LICENSE-SMALL-BUSINESS.md",
+          "blob_sha": "a0889a52109273fe03581440d6959a02fa2376fb",
+          "url": "https://github.com/alexgreensh/token-optimizer/blob/356c23e4bc0ee90a4024466579c8efb8666c4254/LICENSE-SMALL-BUSINESS.md"
+        }
+      ],
+      "observed_root_terms": "PolyForm-Noncommercial-1.0.0 + small-business addendum",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:claudioemmanuel/squeez",
+      "name": "Squeez",
+      "url": "https://github.com/claudioemmanuel/squeez",
+      "position": 8,
+      "source_repository_id": 1189487703,
+      "source_pin": "6c705087e852f723010a69676cabdd74e3312abf",
+      "description": "Terminal output filtering for coding workflows. No token-savings benchmark or command integration performed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "37d6e62ead610927ce1453c2526031cf1d34e11c",
+          "url": "https://github.com/claudioemmanuel/squeez/blob/6c705087e852f723010a69676cabdd74e3312abf/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "10d3dbdbb95b00136c7ffb0ddf48dea0d86df333",
+          "url": "https://github.com/claudioemmanuel/squeez/blob/6c705087e852f723010a69676cabdd74e3312abf/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:khendzel/skills-janitor",
+      "name": "Skills Janitor",
+      "url": "https://github.com/khendzel/skills-janitor",
+      "position": 9,
+      "source_repository_id": 1189461004,
+      "source_pin": "4b42f391fd537b791d1c09c7825be0bc641fd41c",
+      "description": "Reports usage of agent skills; no session history was inspected and no files were removed.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "2778a281343b8b84b97b9852c683c4f6d950c81f",
+          "url": "https://github.com/khendzel/skills-janitor/blob/4b42f391fd537b791d1c09c7825be0bc641fd41c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b43112ff9a968712c8de3993355e93d06da891d9",
+          "url": "https://github.com/khendzel/skills-janitor/blob/4b42f391fd537b791d1c09c7825be0bc641fd41c/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    },
+    {
+      "id": "github:snyk/agent-scan",
+      "name": "Snyk Agent Scan",
+      "url": "https://github.com/snyk/agent-scan",
+      "position": 10,
+      "source_repository_id": 962024783,
+      "source_pin": "32a9920ee0e887379efa0358831fa333a38e58cc",
+      "description": "Defensive inventory and security review reference for installed agent components. No local configuration, skills or logs were scanned or shared.",
+      "runtime": "NOT_RUN",
+      "security_audit": "NOT_RUN",
+      "license_dependency_audit": "NOT_RUN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "ccfb16cb7fbe5dac447d0a0c2d59475b3206bfa6",
+          "url": "https://github.com/snyk/agent-scan/blob/32a9920ee0e887379efa0358831fa333a38e58cc/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d52abd5e8ea48a32e177502544a6c30dc6b86fe2",
+          "url": "https://github.com/snyk/agent-scan/blob/32a9920ee0e887379efa0358831fa333a38e58cc/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "CURATED_SOURCE_LINK_ONLY"
+    }
+  ]
+}

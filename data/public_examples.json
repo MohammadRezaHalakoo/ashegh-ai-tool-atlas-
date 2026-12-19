@@ -193,6 +193,13 @@
       "description": "Browser debugging/QA source reference; no connection to real profiles or credentials."
     },
     {
+      "id": "github:claudioemmanuel/squeez",
+      "name": "Squeez",
+      "category": "Model Optimization",
+      "description": "Terminal output filtering for coding workflows. No token-savings benchmark or command integration performed.",
+      "url": "https://github.com/claudioemmanuel/squeez"
+    },
+    {
       "id": "github:cline/cline",
       "url": "https://github.com/cline/cline",
       "name": "Cline",
@@ -499,6 +506,13 @@
       "category": "Automation & Integration",
       "description": "Workflow orchestration reference; no scheduler or remote actions configured.",
       "url": "https://github.com/kestra-io/kestra"
+    },
+    {
+      "id": "github:khendzel/skills-janitor",
+      "name": "Skills Janitor",
+      "category": "MCP, Skills & Plugins",
+      "description": "Reports usage of agent skills; no session history was inspected and no files were removed.",
+      "url": "https://github.com/khendzel/skills-janitor"
     },
     {
       "id": "github:knowifylab/understand-anything",
@@ -837,6 +851,13 @@
       "url": "https://github.com/NVIDIA/physicsnemo"
     },
     {
+      "id": "github:nvidia/skillspector",
+      "name": "NVIDIA SkillSpector",
+      "category": "Evaluation & Observability",
+      "description": "Defensive scanner for reviewing agent skills before installation. No scanning, model calls, or accuracy validation performed.",
+      "url": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
       "id": "github:obra/superpowers",
       "name": "superpowers",
       "category": "MCP, Skills & Plugins",
@@ -1005,6 +1026,13 @@
       "description": "Manages coding-agent terminal sessions; separate execution permission required."
     },
     {
+      "id": "github:snyk/agent-scan",
+      "name": "Snyk Agent Scan",
+      "category": "Evaluation & Observability",
+      "description": "Defensive inventory and security review reference for installed agent components. No local configuration, skills or logs were scanned or shared.",
+      "url": "https://github.com/snyk/agent-scan"
+    },
+    {
       "id": "github:supabase/agent-skills",
       "url": "https://github.com/supabase/agent-skills",
       "name": "Supabase Agent Skills",
@@ -1045,6 +1073,13 @@
       "category": "Evaluation & Observability",
       "description": "Operational troubleshooting framework; no production access.",
       "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "id": "github:trailhq/trail-code",
+      "name": "Trail Code (formerly Graft)",
+      "category": "RAG & Search",
+      "description": "Codebase mapping and context tooling for coding assistants, previously called Graft. Telemetry and savings claims were not tested.",
+      "url": "https://github.com/trailhq/Trail-Code"
     },
     {
       "id": "github:tt-a1i/archify",
