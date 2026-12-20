@@ -46,6 +46,8 @@ jobs:
           cp -r free-ai-api _site/free-ai-api
           test -s _site/free-ai-api/index.html
           python -m json.tool _site/data/free_ai_model_api.json > /dev/null
+          cp -r project-bootstrap _site/project-bootstrap
+          test -s _site/project-bootstrap/index.html
           cp -r compare _site/compare
           cp -r tools _site/tools
           test -s _site/tools/index.html

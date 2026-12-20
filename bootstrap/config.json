@@ -1,0 +1,161 @@
+{
+  "private": false,
+  "scope": {
+    "en": "Public learning guide",
+    "fa": "راهنمای عمومی"
+  },
+  "boundary": {
+    "en": "v1.1 concepts are documented; the private installer and templates are not publicly distributed. This page generates educational commands only. v1.2 is a roadmap.",
+    "fa": "مفاهیم v1.1 مستند هستند؛ نصب‌کننده و قالب‌ها عمومی نیستند. این صفحه فقط دستور آموزشی می‌سازد. v1.2 نقشه راه است."
+  },
+  "sourceLabel": {
+    "en": "Reviewed local skill folder (absolute path)",
+    "fa": "مسیر مطلق پوشه Skill بررسی‌شده"
+  },
+  "registryNote": {
+    "en": "Capability categories only, not a downloadable or installed skill bundle. Find a reviewed skill independently and verify its SKILL.md, license and dependencies.",
+    "fa": "فهرست حوزه‌های مهارتی، نه بسته قابل دانلود یا نصب‌شده. Skill را مستقل بررسی کنید؛ SKILL.md، مجوز و وابستگی‌ها را احراز کنید."
+  },
+  "profiles": {
+    "fullstack": [
+      "frontend",
+      "backend",
+      "database",
+      "security"
+    ],
+    "frontend": [
+      "frontend"
+    ],
+    "backend": [
+      "backend",
+      "database",
+      "security"
+    ],
+    "database": [
+      "database"
+    ],
+    "ai": [
+      "agent harness",
+      "LLM evaluation",
+      "security"
+    ],
+    "devops": [
+      "reliability",
+      "security"
+    ],
+    "security": [
+      "security"
+    ],
+    "core": [
+      "orchestration",
+      "testing evidence"
+    ]
+  },
+  "profileLabels": {
+    "fullstack": {
+      "en": "Full stack",
+      "fa": "فول‌استک"
+    },
+    "frontend": {
+      "en": "Frontend",
+      "fa": "رابط کاربری"
+    },
+    "backend": {
+      "en": "Backend",
+      "fa": "بک‌اند"
+    },
+    "database": {
+      "en": "Database",
+      "fa": "دیتابیس"
+    },
+    "ai": {
+      "en": "AI / LLM",
+      "fa": "هوش مصنوعی"
+    },
+    "devops": {
+      "en": "DevOps",
+      "fa": "زیرساخت"
+    },
+    "security": {
+      "en": "Security",
+      "fa": "امنیت"
+    },
+    "core": {
+      "en": "Core",
+      "fa": "پایه"
+    }
+  },
+  "registry": [
+    "LLM evaluation",
+    "agent harness",
+    "backend",
+    "database",
+    "frontend",
+    "orchestration",
+    "reliability",
+    "security",
+    "testing evidence"
+  ],
+  "modules": [
+    {
+      "title": {
+        "en": "Installation guide · v1.1",
+        "fa": "راهنمای نصب · v1.1"
+      },
+      "text": {
+        "en": "Install Codex from official instructions if missing. Review an existing local SKILL.md directory, copy only after approval into .agents/skills or ~/.agents/skills. Start a new session and check /skills. No private installer or bundle is available here.",
+        "fa": "در صورت نیاز Codex را از راهنمای رسمی نصب کنید. پوشه محلی دارای SKILL.md را بازبینی کنید؛ فقط پس از تأیید در .agents/skills یا ~/.agents/skills کپی کنید. جلسه جدید و /skills. نصب‌کننده خصوصی اینجا ارائه نمی‌شود."
+      }
+    },
+    {
+      "title": {
+        "en": "Harness engineering",
+        "fa": "مهندسی هارنس"
+      },
+      "text": {
+        "en": "Keep initialization small, route only relevant tools, bound retries, verify with reproducible tests and save checkpoints. Reference pattern, not a fully integrated runtime.",
+        "fa": "شروع فشرده، انتخاب ابزار ضروری، محدودیت تلاش مجدد، تست قابل تکرار و Checkpoint. الگوی معماری، نه موتور اجرایی کامل."
+      }
+    },
+    {
+      "title": {
+        "en": "ATIA / Token intelligence",
+        "fa": "ATIA / هوش توکن"
+      },
+      "text": {
+        "en": "Architecture topic: progressive disclosure, selective context, cache and trace. No measured token savings; compare fixed tasks with real telemetry.",
+        "fa": "موضوع معماری: بارگذاری انتخابی، Context، Cache و Trace. صرفه‌جویی اندازه‌گیری نشده؛ با وظیفه ثابت و تله‌متری واقعی مقایسه شود."
+      }
+    },
+    {
+      "title": {
+        "en": "Doctor & audit",
+        "fa": "Doctor و Audit"
+      },
+      "text": {
+        "en": "Check native discovery with /skills, verify the expected path and enabled state, record invocation and task artifacts separately. Do not equate discovery with use.",
+        "fa": "شناسایی Native با /skills، مسیر صحیح و وضعیت فعال؛ ثبت جداگانه فراخوانی و شواهد وظیفه. شناسایی معادل اجرا نیست."
+      }
+    },
+    {
+      "title": {
+        "en": "Benchmark",
+        "fa": "بنچمارک"
+      },
+      "text": {
+        "en": "Planned acceptance: same model, task and baseline; compare quality, actual tokens, latency and retries. No benchmark results claimed.",
+        "fa": "پذیرش پیشنهادی: مدل، وظیفه و Baseline یکسان؛ مقایسه کیفیت، توکن واقعی، زمان و تلاش مجدد. نتیجه‌ای ادعا نشده."
+      }
+    },
+    {
+      "title": {
+        "en": "v1.2 roadmap",
+        "fa": "نقشه راه v1.2"
+      },
+      "text": {
+        "en": "Proposed unified init, resume, doctor, sync, audit and benchmark CLI. Not implemented or released as v1.2.",
+        "fa": "CLI یکپارچه init، resume، doctor، sync، audit و benchmark پیشنهادی است؛ v1.2 پیاده‌سازی یا منتشر نشده."
+      }
+    }
+  ]
+}
