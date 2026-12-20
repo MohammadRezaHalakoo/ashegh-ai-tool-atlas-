@@ -18,3 +18,8 @@ Public references: [Codex skills](https://developers.openai.com/codex/skills), [
 Reused the published Atlas forest/cream/mint theme, compass brand, navigation, subhero, field/card/button components and responsive layout. Added translated navigation and RTL prompt handling; generator and deterministic regression checks updated. No profile, registry, command logic or runtime status changed. Local Python/Node checks passed; verify exact-head CI and live deployment before declaring release. Rollback: revert this isolated design commit.
 
 Live browser smoke revealed a stale shared CSS cache after Pages deploy. Bootstrap generator now emits a content-hash CSS query version; regression test verifies the exact hash.
+
+
+## 2026-12-20 — Public acceptance guidance
+
+The bilingual Bootstrap adds a scope-only acceptance card in the existing design. It separates locked installation, native discovery, demonstrated invocation and production acceptance. The three exercise types are illustrative; no internal paths, inputs, receipts, token results, or installer bundle are published. Rebuild the public page deterministically.

@@ -100,3 +100,8 @@ See `docs/reviews/CREATIVE_FOLLOWUP_2026-12-20.json` for OpenSEO, Magnitude, Vib
 ## 2026-12-20 — Ecosystem reconciliation
 
 See `docs/reviews/ECOSYSTEM_PUBLIC_SOURCES_2026-12-20.json`. Canonical IDs then public source URL aliases; preserved existing permissions and source dispositions. Public ecosystem index generated from curated public catalogue/API manifests only, with five independently pinned public references. No account linking, paid inference, installation, or runtime acceptance.
+
+
+## 2026-12-20 — Public acceptance guidance
+
+The bilingual Bootstrap adds a scope-only acceptance card in the existing design. It separates locked installation, native discovery, demonstrated invocation and production acceptance. The three exercise types are illustrative; no internal paths, inputs, receipts, token results, or installer bundle are published. Rebuild the public page deterministically.
