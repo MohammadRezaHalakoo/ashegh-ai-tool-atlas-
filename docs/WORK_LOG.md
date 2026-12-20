@@ -90,3 +90,8 @@ See `docs/reviews/GITTREND_2026-12-20_SOURCE_RECEIPT.json` for ten dispositions:
 ## 2026-12-20 — Creative intake and public domain coverage
 
 See `docs/reviews/CREATIVE_INTAKE_AND_DOMAINS_2026-12-20.json` for ten image titles and three separate historical chart/backtest candidates. Outcomes: 6 HOLD, 5 ADDED_REFERENCE, 1 EXCLUDED_SCOPE, 1 ALREADY_LISTED. Existing statuses and identities preserved. Source-link scope only; no install, media/data processing, execution, or trading operations. Public trading research and education categories with direct catalogue filters; see docs/PUBLIC_DOMAIN_CROSSWALK.md.
+
+
+## 2026-12-20 — Five follow-up images
+
+See `docs/reviews/CREATIVE_FOLLOWUP_2026-12-20.json` for OpenSEO, Magnitude, Vibe-Trading, plus duplicate OpenMAIC and VoiceStudio. One new source-only reference; existing records and holds preserved. Public SEO & AI Visibility groups OpenSEO with two already listed SEO references. No account linking, data ingestion, spending or execution.

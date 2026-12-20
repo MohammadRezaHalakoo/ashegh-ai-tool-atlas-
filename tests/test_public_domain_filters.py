@@ -13,8 +13,8 @@ class PublicDomainFilters(unittest.TestCase):
   for name in ('index.html','tools/index.html'):
    s=(ROOT/name).read_text()
    links=re.findall(r'data-domain-label="([^"]+)" href="([^"]+)"',s)
-   self.assertEqual(len(links),10)
-   self.assertEqual(len({n for n,_ in links}),10)
+   self.assertEqual(len(links),11)
+   self.assertEqual(len({n for n,_ in links}),11)
    for label,link in links:
     url=urlsplit(unescape(link))
     self.assertEqual(url.fragment,'catalogue')

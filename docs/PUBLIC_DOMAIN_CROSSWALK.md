@@ -31,3 +31,5 @@ The public catalogue uses primary categories on reviewed source-level references
 | Free AI Model & API | Separate [Free AI Model & API Atlas](../free-ai-api/index.html) |
 
 Cross-cutting education: **Learning & Education** covers interactive lessons; the existing **Language Learning** category remains distinct. **Trading Research & Backtesting** includes historical OHLC/chart visualization and backtest frameworks, not signals, returns validation, broker automation or private strategies. Commercial rights, model weights, media ownership, market-data licensing, dependencies and operational use are separate review gates.
+
+Cross-cutting search visibility: **SEO & AI Visibility** groups technical SEO, generative search visibility and related analytics; paid data services must be checked separately.
