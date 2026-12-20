@@ -10,3 +10,34 @@
 @media(max-width:670px){.detail,.detail-grid{grid-template-columns:minmax(0,1fr)}}
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Project Bootstrap: shared Atlas components plus scoped form and output layout. */
+.bootstrap-hero h1{max-width:28ch}
+.bootstrap-hero .scope{display:flex;flex-wrap:wrap;gap:.45rem;margin-block:.6rem}
+.bootstrap-hero .scope .pill{background:#244a3f;color:var(--mint);border:1px solid #78998b}
+.bootstrap-hero .boundary{max-width:76ch;color:#deeee2;margin-top:.85rem;font-size:.92rem}
+.bootstrap-main{display:grid;gap:1rem}
+.bootstrap-main .card{padding:clamp(1rem,2.4vw,1.4rem)}
+.bootstrap-main .card h2{font:500 clamp(1.45rem,3vw,2rem)/1.15 Georgia,serif}
+.bootstrap-main .card h3{margin-top:.75rem}
+.bootstrap-main .field label{margin-top:.65rem}
+.bootstrap-main .field select[multiple]{min-height:12rem}
+.bootstrap-main .field small{display:block;color:var(--muted);margin-top:.35rem}
+.bootstrap-main .detail-grid{align-items:start}
+.bootstrap-main textarea{font: .85rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;width:100%;min-height:17rem;resize:vertical;border:1px solid #849b8e;border-radius:.52rem;background:#fff;color:var(--ink);padding:.75rem;direction:ltr;text-align:left}
+.bootstrap-main textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.bootstrap-main .copy{align-self:start;margin-top:.3rem}
+.bootstrap-main #copy-status:empty{display:none}
+.bootstrap-main #copy-status{color:var(--link);font-weight:650}
+.bootstrap-main #skill-list,.bootstrap-main #registry{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style:none;margin:0}
+.bootstrap-main #skill-list li,.bootstrap-main #registry li{background:#e6f0e2;color:#235441;border:1px solid var(--line);border-radius:.35rem;padding:.3rem .55rem;overflow-wrap:anywhere;max-width:100%;font-size:.84rem}
+.bootstrap-main #modules .card{height:100%}
+.bootstrap-main #modules .card h2{font-size:1.35rem}
+.bootstrap-main #project,.bootstrap-main #source{direction:ltr;text-align:left}
+.bootstrap-main .checklist{overflow-wrap:anywhere}
+.bootstrap-language{background:transparent;color:var(--mint);border-color:#78998b}
+.bootstrap-language:focus-visible{outline-color:var(--mint)}
+[dir=rtl] .bootstrap-hero h1,[dir=rtl] .bootstrap-main h2{font-family:system-ui,sans-serif;letter-spacing:normal}
+[dir=rtl] .bootstrap-hero .eyebrow{letter-spacing:normal}
+[dir=rtl] .bootstrap-main #prompt{direction:rtl;text-align:right;font-family:system-ui,sans-serif}
+@media(max-width:540px){.bootstrap-main textarea{min-height:14rem}.bootstrap-language{margin-inline-start:auto}.bootstrap-hero h1{font-size:clamp(2rem,8vw,2.8rem)}}
