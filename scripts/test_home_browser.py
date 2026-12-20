@@ -1,6 +1,8 @@
 """Optional reproducible Chromium smoke, never deploys. Requires Playwright and Chromium."""
 import argparse
 import functools
+import json
+import re
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import os
 from pathlib import Path
@@ -19,6 +21,16 @@ def main():
     parser.add_argument('--screenshots', type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parents[1]
+    items=json.loads((root/'data/public_examples.json').read_text())['items']
+    size=len(items)
+    def matches(query,category=None):
+        def norm(text):
+            return re.sub(r'[^\w]+',' ',text.lower().replace('_',' ')).strip()
+        found=sum((category is None or x['category']==category)
+                  and all(t in norm(' '.join(x[k] for k in ('name','description','category','id')))
+                          for t in norm(query).split()) for x in items)
+        return f'{found} {"tool" if found==1 else "tools"} shown'
+
     subprocess.run([sys.executable, str(root/'scripts/build_tool_pages.py')], check=True)
     server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root.parent)))
     threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -32,33 +44,33 @@ def main():
                 page.on('pageerror', lambda e: errors.append(str(e)))
                 page.goto(url)
                 count=page.locator('#count')
-                expect(count).to_contain_text('24 tools shown')
+                expect(count).to_contain_text(matches(''))
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
-                assert page.locator('#cards article').count()==24
+                assert page.locator('#cards article').count()==size
                 if args.screenshots and width in (390,1440):
                     args.screenshots.mkdir(parents=True,exist_ok=True)
                     page.screenshot(path=str(args.screenshots/('Atlas-mobile.png' if width==390 else 'Atlas-desktop.png')))
                 q=page.get_by_role('searchbox', name='Search tools')
                 q.fill('n8n')
-                expect(count).to_contain_text('1 tool shown')
+                expect(count).to_contain_text(matches('n8n'))
                 expect(page.get_by_role('heading',name='n8n',exact=True)).to_be_visible()
                 q.fill('recognition whisper')
-                assert 1 <= page.locator('#cards article').count() <= 2
+                expect(count).to_contain_text(matches('recognition whisper'))
                 q.fill('not-an-atlas-tool-987')
                 expect(page.get_by_text('No matching tools.',exact=True)).to_be_visible()
                 page.get_by_role('button',name='Show all tools').click()
                 expect(q).to_be_focused()
-                expect(count).to_contain_text('24 tools shown')
+                expect(count).to_contain_text(matches(''))
                 chip=page.get_by_role('button',name='Build agents')
                 chip.focus()
                 page.keyboard.press('Enter')
                 expect(chip).to_have_attribute('aria-pressed','true')
-                expect(count).to_contain_text('5 tools shown')
+                expect(count).to_contain_text(matches('', 'Agent Frameworks'))
                 assert parse_qs(urlparse(page.url).query)['category']==['Agent Frameworks']
                 page.reload()
-                expect(count).to_contain_text('5 tools shown')
+                expect(count).to_contain_text(matches('', 'Agent Frameworks'))
                 q.fill('lang')
-                expect(count).to_contain_text('2 tools shown')
+                expect(count).to_contain_text(matches('lang','Agent Frameworks'))
                 page.locator('#sort').select_option('category')
                 q.fill('');page.locator('#category').select_option('')
                 cats=page.locator('.card .pill').all_text_contents()
@@ -71,21 +83,28 @@ def main():
                         assert (a.get_attribute('href') or '').startswith('https://github.com/')
                     assert page.request.get(url+'compare/index.html').ok
                     assert page.request.get(url+'tools/index.html').ok
+                domains=page.locator('#browse-domains').locator('..')
+                domains.get_by_role('link', name=re.compile('Trading research')).click()
+                expect(page.locator('#category')).to_have_value('Trading Research & Backtesting')
+                expect(page.locator('#count')).to_contain_text('2 tools shown')
+                expect(page.get_by_role('heading',name='Backtrader',exact=True)).to_be_visible()
+                expect(page.get_by_role('heading',name='mplfinance',exact=True)).to_be_visible()
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
                 assert not errors,errors
                 page.close()
                 print(f'PASS {width}px responsive, search, reset, keyboard, filters, URL restoration, sort')
             page=browser.new_page()
             page.route('**/source_metadata.json',lambda route:route.fulfill(status=503,body='Unavailable'))
             page.goto(url)
-            expect(page.locator('#count')).to_contain_text('24 tools shown')
+            expect(page.locator('#count')).to_contain_text(matches(''))
             page.close()
             page=browser.new_page()
             page.route('**/public_examples.json',lambda route:route.fulfill(status=503,body='Unavailable'),times=1)
             page.goto(url)
             expect(page.get_by_role('alert')).to_contain_text('couldn’t load')
             page.get_by_role('button',name='Try again').click()
-            expect(page.locator('#count')).to_contain_text('24 tools shown')
-            print('PASS 24 local profile routes, source links, navigation, optional metadata failure, catalogue failure + retry')
+            expect(page.locator('#count')).to_contain_text(matches(''))
+            print(f'PASS {size} local profile routes, source links, navigation, optional metadata failure, catalogue failure + retry')
     finally:
         server.shutdown()
 if __name__=='__main__':

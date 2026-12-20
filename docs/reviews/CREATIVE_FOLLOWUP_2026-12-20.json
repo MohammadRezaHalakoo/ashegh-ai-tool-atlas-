@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "scope": "Five further user screenshots; two duplicate titles from the earlier batch. Source-only, not installation or execution.",
+  "records": [
+    {
+      "id": "github:every-app/open-seo",
+      "title": "OpenSEO",
+      "source_repository_id": 1168753718,
+      "source_pin": "90ec204eea64ac7ee6347f01ddd50f3c8edbd246",
+      "url": "https://github.com/every-app/open-seo",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "d7d884f16474e989ff443e080f6e0d1ddb42c444",
+          "url": "https://github.com/every-app/open-seo/blob/90ec204eea64ac7ee6347f01ddd50f3c8edbd246/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "49563056ac78192baa96e3a3fb35ba74320c3a36",
+          "url": "https://github.com/every-app/open-seo/blob/90ec204eea64ac7ee6347f01ddd50f3c8edbd246/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE",
+      "reason": "MIT root license and verified repository documentation; provider API costs and hosted terms are independent."
+    },
+    {
+      "id": "github:magnitudedev/magnitude",
+      "title": "Magnitude",
+      "source_repository_id": 1267145484,
+      "source_pin": "00fe9bead73ec1649b7473d3dd7aeecd298c4a85",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "334d9b89cc24d372ee771cdabb54f55fae574bad",
+          "url": "https://github.com/magnitudedev/magnitude/blob/00fe9bead73ec1649b7473d3dd7aeecd298c4a85/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "e05161570a67e78741fd4d9ac9f3a9650a681fa8",
+          "url": "https://github.com/magnitudedev/magnitude/blob/00fe9bead73ec1649b7473d3dd7aeecd298c4a85/README.md"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "runtime": "NOT_RUN",
+      "public": "ALREADY_LISTED",
+      "reason": "Same source and local inference purpose; hardware and speed claims not validated."
+    },
+    {
+      "title": "Vibe-Trading",
+      "runtime": "NOT_RUN",
+      "public": "HOLD",
+      "reason": "Repository documents live broker integration; no authorization, broker controls or operational acceptance. The root MIT grant and bundled Apache notices do not clear data or trading use."
+    },
+    {
+      "id": "github:thu-maic/openmaic",
+      "title": "OpenMAIC",
+      "public": "DUPLICATE_PRIOR_ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "reason": "Repeated screenshot in previous intake, no duplicate record."
+    },
+    {
+      "title": "VoiceStudio",
+      "public": "DUPLICATE_PRIOR_HOLD",
+      "runtime": "NOT_RUN",
+      "reason": "Repeated screenshot in previous intake, no duplicate record."
+    }
+  ],
+  "recategorized_public_ids": [
+    "github:agricidaniel/claude-seo",
+    "github:zubair-trabzada/geo-seo-claude"
+  ]
+}
