@@ -603,7 +603,7 @@
           "url": "https://github.com/twentyhq/twenty/blob/e9f8331a6cdb9f4e448f8e9fd5b63d3d3f6d2e80/LICENSE"
         }
       ],
-      "observed_root_terms": "AGPL-3.0 with separately licensed enterprise components",
+      "observed_root_terms": "AGPL-3.0 by default; designated enterprise files under commercial terms and specified packages under MIT",
       "public": "ADDED_REFERENCE"
     },
     {
@@ -651,8 +651,13 @@
           "url": "https://github.com/Graphify-Labs/graphify/blob/05849b4d4fca94a4cba8b70501346720246106ed/LICENSE-MIT"
         }
       ],
-      "observed_root_terms": "Apache-2.0 OR MIT",
-      "public": "ALREADY_LISTED"
+      "observed_root_terms": "Apache-2.0; pre-relicensing MIT contributions retain their original terms",
+      "public": "ALREADY_LISTED",
+      "terms_clarification": {
+        "path": "NOTICE",
+        "blob_sha": "791bf88bb1e50572902dbbe9228153ea29846adf",
+        "url": "https://github.com/Graphify-Labs/graphify/blob/05849b4d4fca94a4cba8b70501346720246106ed/NOTICE"
+      }
     },
     {
       "title": "Understand Anything",
