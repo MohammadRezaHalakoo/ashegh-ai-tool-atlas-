@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "scope": "Ten screenshot titles and three historical trading research candidates. Source documentation only, no screenshots redistributed and no tool executed.",
+  "dispositions": {
+    "HOLD": 6,
+    "ADDED_REFERENCE": 5,
+    "EXCLUDED_SCOPE": 1,
+    "ALREADY_LISTED": 1
+  },
+  "records": [
+    {
+      "title": "sleepytoken",
+      "scope": "images",
+      "description": "Schedules agent work from notes; usage limits and workspace permissions were not verified.",
+      "runtime": "NOT_RUN",
+      "reason": "Unattended work reads notes and can consume provider quota; permissions and billing unverified.",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:kunchenguid/reav",
+      "title": "reav",
+      "scope": "images",
+      "description": "Video-editing analysis skill for media you own or have permission to use.",
+      "url": "https://github.com/kunchenguid/reav",
+      "source_repository_id": 1493648523,
+      "source_pin": "47d114553590e635e307c5e730adf52bfeeb77f6",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "a21bac45ec6989cf693016c495907583024a10dd",
+          "url": "https://github.com/kunchenguid/reav/blob/47d114553590e635e307c5e730adf52bfeeb77f6/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "a83d4118ff31e2135cecaa6f92b0d434dd093140",
+          "url": "https://github.com/kunchenguid/reav/blob/47d114553590e635e307c5e730adf52bfeeb77f6/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Owlr",
+      "scope": "images",
+      "description": "VS Code visualization of coding-agent edits; extension and workspace data handling were not audited.",
+      "runtime": "NOT_RUN",
+      "reason": "Agent hooks and access to workspace edits/commands are not independently audited; existing private hold preserved.",
+      "public": "HOLD"
+    },
+    {
+      "title": "Freefall",
+      "scope": "images",
+      "description": "Voice and screen desktop assistant.",
+      "runtime": "NOT_RUN",
+      "reason": "Microphone, screen, remote processing and desktop actions not verified.",
+      "public": "HOLD"
+    },
+    {
+      "title": "DroidPod",
+      "scope": "images",
+      "description": "Remote Android interface for an agent.",
+      "runtime": "NOT_RUN",
+      "reason": "Notification and messaging access and authentication not verified.",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:tielixir/blender-anything",
+      "title": "Blender Anything",
+      "scope": "images",
+      "description": "Agent skill for reconstructing editable Blender scenes from authorized video.",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "source_repository_id": 1499238862,
+      "source_pin": "8469b2a9404c86e91ce37c18ca13325ec6aaa247",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "ff2542a97507a3e0a736c55f6d299f0fc1322833",
+          "url": "https://github.com/TiElixir/blender-anything/blob/8469b2a9404c86e91ce37c18ca13325ec6aaa247/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "e5929d04552ea43384fce3c5be442ad99798cc70",
+          "url": "https://github.com/TiElixir/blender-anything/blob/8469b2a9404c86e91ce37c18ca13325ec6aaa247/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "God’s Eye View",
+      "scope": "images",
+      "public": "EXCLUDED_SCOPE",
+      "reason": "Sensitive live tracking; recorded exclusion without functional review.",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:paperclipai/paperclip",
+      "title": "Paperclip",
+      "scope": "images",
+      "description": "Coordination framework for task and budget management across agent teams.",
+      "url": "https://github.com/paperclipai/paperclip",
+      "source_repository_id": 1170821064,
+      "source_pin": "c5baa10ae6579a0066cde81570e3e41342882281",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "a63594a5150d0ae00c3ddc36b61fa8f708c3ca8c",
+          "url": "https://github.com/paperclipai/paperclip/blob/c5baa10ae6579a0066cde81570e3e41342882281/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "c08be4a02ebc46fbd759f2c11d593db3decc24dc",
+          "url": "https://github.com/paperclipai/paperclip/blob/c5baa10ae6579a0066cde81570e3e41342882281/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "runtime": "NOT_RUN",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "id": "github:thu-maic/openmaic",
+      "title": "OpenMAIC",
+      "scope": "images",
+      "description": "Interactive teaching and lesson generation from authorized materials.",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "source_repository_id": 1178737655,
+      "source_pin": "36aa75ebbcfdaebda6627f2efe643299741493ea",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "76abc5f13261e94fc0382b33ac8c101555288083",
+          "url": "https://github.com/THU-MAIC/OpenMAIC/blob/36aa75ebbcfdaebda6627f2efe643299741493ea/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "4636fa0376d225fd78fca3c4c7519dfbc52f7652",
+          "url": "https://github.com/THU-MAIC/OpenMAIC/blob/36aa75ebbcfdaebda6627f2efe643299741493ea/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "VoiceStudio",
+      "scope": "images",
+      "description": "Desktop audio production, dubbing and transcription; only consented source material.",
+      "runtime": "NOT_RUN",
+      "reason": "Speaker consent, model terms and selected local/cloud data flow were not verified.",
+      "public": "HOLD"
+    },
+    {
+      "title": "vectorbt",
+      "scope": "trading-section",
+      "description": "Historical portfolio simulation and analysis; no live orders or performance claims.",
+      "runtime": "NOT_RUN",
+      "reason": "Root Commons Clause imposes a restriction on sale; existing license hold preserved.",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:matplotlib/mplfinance",
+      "title": "mplfinance",
+      "scope": "trading-section",
+      "description": "Historical OHLC and volume charting in Python.",
+      "url": "https://github.com/matplotlib/mplfinance",
+      "source_repository_id": 226144726,
+      "source_pin": "493811dac9a203de7ec148fb95504e7d3f400ba5",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "2c1d88e27f829739bb9c32ef20c4ee26484e117d",
+          "url": "https://github.com/matplotlib/mplfinance/blob/493811dac9a203de7ec148fb95504e7d3f400ba5/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "391b8c586d38fb07b957eb4082234f9eb61e3f55",
+          "url": "https://github.com/matplotlib/mplfinance/blob/493811dac9a203de7ec148fb95504e7d3f400ba5/README.md"
+        }
+      ],
+      "observed_root_terms": "Matplotlib Development Team License",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:mementum/backtrader",
+      "title": "Backtrader",
+      "scope": "trading-section",
+      "description": "Event-driven historical backtesting reference; live integrations not reviewed.",
+      "url": "https://github.com/mementum/backtrader",
+      "source_repository_id": 29050338,
+      "source_pin": "b853d7c90b6721476eb5a5ea3135224e33db1f14",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "ef7e7efc09c9d471c391f05b9567966928085840",
+          "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/LICENSE"
+        },
+        {
+          "path": "README.rst",
+          "blob_sha": "56c664e45365dbd7e87b664d38a3c90e4831735d",
+          "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst"
+        }
+      ],
+      "observed_root_terms": "GPL-3.0",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    }
+  ]
+}
