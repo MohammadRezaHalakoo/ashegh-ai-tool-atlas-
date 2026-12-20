@@ -137,3 +137,8 @@ See `docs/reviews/CREATIVE_FOLLOWUP_2026-12-20.json` for OpenSEO, Magnitude, Vib
 
 ## 2026-12-20 — Public catalogue count reconciliation
 README count reconciled to 216 items in public data/public_examples.json (blob 3c5e9f5eef16a6056662f44bfc0ba2da15cd780f). Documentation only; no new promotion, private export, runtime acceptance or site deployment claim. CI required before merge.
+
+
+## 2026-12-20 — Ecosystem reconciliation
+
+See `docs/reviews/ECOSYSTEM_PUBLIC_SOURCES_2026-12-20.json`. Canonical IDs then public source URL aliases; preserved existing permissions and source dispositions. Public ecosystem index generated from curated public catalogue/API manifests only, with five independently pinned public references. No account linking, paid inference, installation, or runtime acceptance.

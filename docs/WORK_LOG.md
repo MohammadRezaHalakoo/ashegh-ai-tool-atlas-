@@ -95,3 +95,8 @@ See `docs/reviews/CREATIVE_INTAKE_AND_DOMAINS_2026-12-20.json` for ten image tit
 ## 2026-12-20 — Five follow-up images
 
 See `docs/reviews/CREATIVE_FOLLOWUP_2026-12-20.json` for OpenSEO, Magnitude, Vibe-Trading, plus duplicate OpenMAIC and VoiceStudio. One new source-only reference; existing records and holds preserved. Public SEO & AI Visibility groups OpenSEO with two already listed SEO references. No account linking, data ingestion, spending or execution.
+
+
+## 2026-12-20 — Ecosystem reconciliation
+
+See `docs/reviews/ECOSYSTEM_PUBLIC_SOURCES_2026-12-20.json`. Canonical IDs then public source URL aliases; preserved existing permissions and source dispositions. Public ecosystem index generated from curated public catalogue/API manifests only, with five independently pinned public references. No account linking, paid inference, installation, or runtime acceptance.
