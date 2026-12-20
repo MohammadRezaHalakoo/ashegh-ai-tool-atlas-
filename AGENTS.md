@@ -93,3 +93,5 @@ Reconciled all 60 titles with canonical repository identities and pinned documen
 ## 2026-12-20 — Follow-up ten-image Atlas intake
 
 Reconciled 60 additional cards (53 distinct, 32 already encountered in the first set). See `docs/reviews/TEAM_SKILLS_FOLLOWUP_2026-12-20_SOURCE_RECEIPT.json` for title-level source and status. Generated the new public profiles with no private registry export. No installation, runtime testing or access to connected accounts.
+
+Source receipt erratum: Graphify is Apache-2.0 with retained MIT terms only for pre-relicensing contributions (pinned NOTICE checked); Twenty also identifies individually licensed MIT packages. No listing, registry row or snapshot changed.
