@@ -156,6 +156,16 @@
         "en": "Proposed unified init, resume, doctor, sync, audit and benchmark CLI. Not implemented or released as v1.2.",
         "fa": "CLI یکپارچه init، resume، doctor، sync، audit و benchmark پیشنهادی است؛ v1.2 پیاده‌سازی یا منتشر نشده."
       }
+    },
+    {
+      "title": {
+        "en": "Acceptance: verify before activation",
+        "fa": "پذیرش: پیش از فعال‌سازی راستی‌آزمایی کن"
+      },
+      "text": {
+        "en": "Check profile selection, locked installation, native discovery, actual invocation and acceptance separately. Isolated fixture checks cover a full-stack read, scoped retrieval and repository recovery; they do not prove model invocation on your host. Token and cost comparisons require a fixed task, approved model and real telemetry. No token savings are claimed.",
+        "fa": "انتخاب پروفایل، نصب با قفل، شناسایی Native، فراخوانی واقعی و پذیرش را جدا بررسی کن. آزمون‌های ایزوله شامل خواندن در برنامهٔ فول‌استک، بازیابی محدود و بازیابی مخزن هستند؛ این آزمون‌ها اجرای مدل روی سیستم تو را ثابت نمی‌کنند. مقایسهٔ توکن و هزینه نیازمند وظیفهٔ ثابت، مدل مجاز و دادهٔ واقعی است؛ کاهش مصرف ادعا نشده است."
+      }
     }
   ]
 }
