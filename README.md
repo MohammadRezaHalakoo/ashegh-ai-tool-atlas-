@@ -48,3 +48,7 @@ See [comparison methodology](docs/COMPARISON_METHODOLOGY.md) for evidence limita
 - 06:45 UTC / 10:15 Tehran: rebuild and deploy static public site.
 - GitHub scheduled workflows are best-effort and can be delayed or fail. Check Actions for real results. No guarantee of new published tools every day; review is required before publishing new candidates.
 
+
+## Free AI Model & API Atlas
+
+Explore the [public API directory](free-ai-api/index.html), [reference notes](docs/FREE_AI_MODEL_API.md), and [machine-readable data](data/free_ai_model_api.json). The directory distinguishes officially documented free access from community candidates; no endpoint is live-tested or approved for private data. Daily GitHub discovery includes `topic:free-llm-api` and remains review gated.

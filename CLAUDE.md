@@ -102,3 +102,8 @@ Recorded 12 independently reviewed public-source dispositions. Added 6 source li
 Included generated profiles for 24 catalogue entries whose routes were present in the sitemap but were not tracked. All 157 profile artifacts now accompany the curated data.
 
 Resolved the historical OpenDevin locator via the upstream GitHub redirect to OpenHands; the new finding supersedes the earlier source hold only.
+
+
+## 2026-12-20 — Free AI Model & API Atlas
+
+Added a separate source-reference registry (23 provider watchlist entries, 17 exact documented model endpoints, one dynamic free router). Five providers have official free-access documentation; other entries are community candidates or non-API exclusions. Daily GitHub taxonomy extended to 25 domains with `topic:free-llm-api`; no automatic provider trust, live model calls, credentials, billing, or benchmark claims. Public-only data, separate directory route and Pages packaging; no private registry imported. Rollback: close this review branch or revert its isolated commit. Verify CI before merge; scheduled discovery and runtime access not demonstrated.

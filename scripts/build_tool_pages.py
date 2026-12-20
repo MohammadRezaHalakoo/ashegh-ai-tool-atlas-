@@ -20,6 +20,7 @@ def directory(home):
         .replace('href="assets/atlas.css"', 'href="../assets/atlas.css"')
         .replace('href="./"', 'href="../index.html"')
         .replace('href="compare/index.html"', 'href="../compare/index.html"')
+        .replace('href="free-ai-api/index.html"', 'href="../free-ai-api/index.html"')
         .replace('<a href="tools/index.html">Profiles</a>', '<a href="index.html" aria-current="page">Profiles</a>')
         .replace('href="tools/index.html"', 'href="index.html"')
         .replace('<body>', '<body class="browse-only">')
@@ -66,7 +67,7 @@ def build():
     (OUT / "index.html").write_text(listing + "\n", encoding="utf-8")
     for x in entries:
         (OUT / (slug(x) + ".html")).write_text(profile(nav, x) + "\n", encoding="utf-8")
-    routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/"]
+    routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/"]
     routes += ["tools/" + slug(x) + ".html" for x in entries]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{route}</loc></url>" for route in routes) + "\n</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")

@@ -95,3 +95,8 @@ Reconciled all 60 titles with canonical repository identities and pinned documen
 Reconciled 60 additional cards (53 distinct, 32 already encountered in the first set). See `docs/reviews/TEAM_SKILLS_FOLLOWUP_2026-12-20_SOURCE_RECEIPT.json` for title-level source and status. Generated the new public profiles with no private registry export. No installation, runtime testing or access to connected accounts.
 
 Source receipt erratum: Graphify is Apache-2.0 with retained MIT terms only for pre-relicensing contributions (pinned NOTICE checked); Twenty also identifies individually licensed MIT packages. No listing, registry row or snapshot changed.
+
+
+## 2026-12-20 — Free AI Model & API Atlas
+
+Added a separate source-reference registry (23 provider watchlist entries, 17 exact documented model endpoints, one dynamic free router). Five providers have official free-access documentation; other entries are community candidates or non-API exclusions. Daily GitHub taxonomy extended to 25 domains with `topic:free-llm-api`; no automatic provider trust, live model calls, credentials, billing, or benchmark claims. Public-only data, separate directory route and Pages packaging; no private registry imported. Rollback: close this review branch or revert its isolated commit. Verify CI before merge; scheduled discovery and runtime access not demonstrated.
