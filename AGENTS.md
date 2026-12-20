@@ -113,3 +113,6 @@ Only five official-documentation provider references and the 17 exact documented
 ### 2026-12-20 — Free AI Model & API Atlas Phase 2
 - 19 additional documented model routes; 36 total; 9 provider records including 9 official providers. Trials distinguished from recurring free plans. Exact provider/model identity; community sources remain leads.
 - Six weighted evaluation dimensions, all NOT_RUN; no activation, no keys, no inference, no confidential data. Daily metadata collector reconciles known exact IDs and flags missing free variants for review; fixture tests added, runtime/scheduled execution remains unverified until receipts.
+
+## 2026-12-20 — Bootstrap design-system integration
+Reused the published Atlas forest/cream/mint theme, compass brand, navigation, subhero, field/card/button components and responsive layout. Added translated navigation and RTL prompt handling; generator and deterministic regression checks updated. No profile, registry, command logic or runtime status changed. Local Python/Node checks passed; verify exact-head CI and live deployment before declaring release. Rollback: revert this isolated design commit.

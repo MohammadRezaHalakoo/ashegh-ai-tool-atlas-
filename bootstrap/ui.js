@@ -32,12 +32,14 @@ if(typeof document!=='undefined'){
  }
  function localize(){
    const prev=selected();document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('language').textContent=lang==='fa'?'English':'فارسی';
+   const shell=lang==='fa'?{'skip':'رفتن به تنظیم پروژه','crumb-current':'آماده‌سازی پروژه','hero-kicker':'مهندسی پروژه','start':'تنظیم پروژه','browse-skills':'مشاهده مهارت‌ها','nav-catalogue':'کاتالوگ','nav-compare':'مقایسه','nav-profiles':'پروفایل‌ها','nav-bootstrap':'آماده‌سازی پروژه','nav-guide':'راهنما'}:{'skip':'Skip to configurator','crumb-current':'Project Bootstrap','hero-kicker':'Project engineering','start':'Configure project','browse-skills':'Browse skills','nav-catalogue':'Catalogue','nav-compare':'Compare','nav-profiles':'Profiles','nav-bootstrap':'Project Bootstrap','nav-guide':'Guide'};
+   for(const [id,value] of Object.entries(shell)){if($(id))$(id).textContent=value}
    const dict=labels[lang];for(const k of Object.keys(dict)){const id=k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase());$(id).textContent=dict[k]}
    $('scope-badge').textContent=config.scope[lang];$('boundary').textContent=config.boundary[lang];$('source-label').textContent=config.sourceLabel[lang];$('registry-note').textContent=config.registryNote[lang];
    $('mode').options[0].textContent=lang==='fa'?'پروژه جدید':'New project';$('mode').options[1].textContent=lang==='fa'?'ادامه پروژه':'Resume project';
    $('profiles').replaceChildren(...Object.keys(config.profiles).map(p=>{const o=document.createElement('option');o.value=p;o.textContent=(config.profileLabels[p]?.[lang]||p)+' · '+p;o.selected=prev.length?prev.includes(p):p==='fullstack';return o}));
    $('registry').replaceChildren(...config.registry.map(v=>{const li=document.createElement('li');li.textContent=v;return li}));
-   $('modules').replaceChildren(...config.modules.map(m=>{const sec=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');h.textContent=m.title[lang];p.textContent=m.text[lang];sec.append(h,p);return sec}));
+   $('modules').replaceChildren(...config.modules.map(m=>{const sec=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');sec.className='card';h.textContent=m.title[lang];p.textContent=m.text[lang];sec.append(h,p);return sec}));
    document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();
  }
  $('language').addEventListener('click',()=>{lang=lang==='en'?'fa':'en';localize()});
@@ -45,3 +47,4 @@ if(typeof document!=='undefined'){
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.value);$('copy-status').textContent=lang==='fa'?'کپی شد':'Copied'}catch{el.focus();el.select();$('copy-status').textContent=lang==='fa'?'متن را دستی کپی کنید':'Copy the selected text manually'}}));
  localize();
 }
+

@@ -13,3 +13,6 @@ This is a public educational capability guide, not a software distribution, benc
 نوع پروژه و پروفایل‌ها را انتخاب کنید. مسیر پروژه و پوشه Skill بررسی‌شده را وارد کنید. دستور نصب کامنت‌شده را پس از بررسی مجوز، امنیت و وابستگی‌ها اجرا کنید. در جلسه جدید Codex از /skills استفاده کنید و شواهد فراخوانی و اجرای واقعی را جداگانه ثبت کنید. v1.2 صرفاً نقشه راه است؛ بسته خصوصی منتشر نشده است.
 
 Public references: [Codex skills](https://developers.openai.com/codex/skills), [AGENTS.md](https://developers.openai.com/codex/guides/agents-md), [Agent Skills specification](https://agentskills.io/specification), [Context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents), [Harness evaluation](https://developer.nvidia.com/blog/tracing-agent-harness-behavior-with-nvidia-nemo-relay).
+
+## 2026-12-20 — Bootstrap design-system integration
+Reused the published Atlas forest/cream/mint theme, compass brand, navigation, subhero, field/card/button components and responsive layout. Added translated navigation and RTL prompt handling; generator and deterministic regression checks updated. No profile, registry, command logic or runtime status changed. Local Python/Node checks passed; verify exact-head CI and live deployment before declaring release. Rollback: revert this isolated design commit.
