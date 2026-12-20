@@ -1,4 +1,4 @@
-import json, subprocess, unittest, sys
+import hashlib, json, subprocess, unittest, sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 class BootstrapTests(unittest.TestCase):
@@ -39,7 +39,7 @@ class BootstrapTests(unittest.TestCase):
             self.assertIn('href="index.html"',page)
         else:
             css=(ROOT/'assets/atlas.css').read_text()
-            self.assertIn('href="../assets/atlas.css"',page)
+            self.assertIn('href="../assets/atlas.css?v='+hashlib.sha256((ROOT/'assets/atlas.css').read_bytes()).hexdigest()[:12]+'"',page)
             for route in ('../#catalogue','../compare/index.html','../tools/index.html','../project-bootstrap/index.html'):
                 self.assertIn('href="'+route+'"',page)
         for marker in ('--forest-2:#102e27','--cream:#f7f6ed','--mint:#c3efaa','@media(max-width:540px)','[dir=rtl] .bootstrap-main #prompt'):
