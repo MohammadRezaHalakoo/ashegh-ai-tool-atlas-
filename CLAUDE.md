@@ -124,3 +124,8 @@ Added public-only bilingual project configurator, reviewed local skill folder in
 ### 2026-12-20 — Free AI Model & API Atlas Phase 2
 - 19 additional documented model routes; 36 total; 9 provider records including 9 official providers. Trials distinguished from recurring free plans. Exact provider/model identity; community sources remain leads.
 - Six weighted evaluation dimensions, all NOT_RUN; no activation, no keys, no inference, no confidential data. Daily metadata collector reconciles known exact IDs and flags missing free variants for review; fixture tests added, runtime/scheduled execution remains unverified until receipts.
+
+
+## 2026-12-20 — GitTrend Top 10 source intake
+
+See `docs/reviews/GITTREND_2026-12-20_SOURCE_RECEIPT.json` for ten dispositions: 6 ADDED_REFERENCE, 2 HOLD, 1 ALREADY_LISTED, 1 EXCLUDED_SCOPE. Root-source evidence is pinned; no activation, model download, permissions approval, or benchmark. Existing public profiles retained; rebuild profiles and sitemap using the standard generator.
