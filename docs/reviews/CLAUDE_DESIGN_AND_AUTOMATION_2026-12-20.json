@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "scope": "20 cards, 19 repository identities. Compare canonical IDs; cite pinned upstream documentation for new or specifically resolved rows. No third-party execution, install, account link, spend or claims of runtime/security acceptance.",
+  "dispositions": {
+    "ALREADY_LISTED": 11,
+    "PROFILE_UPDATED": 1,
+    "ADDED_REFERENCE": 2,
+    "NOT_LISTED": 6
+  },
+  "records": [
+    {
+      "card": 6,
+      "title": "UI UX Pro Max",
+      "runtime": "NOT_RUN",
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 7,
+      "title": "Taste",
+      "runtime": "NOT_RUN",
+      "id": "github:leonxlnx/taste-skill",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 8,
+      "title": "Impeccable",
+      "runtime": "NOT_RUN",
+      "id": "github:pbakaus/impeccable",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 9,
+      "title": "Hallmark",
+      "runtime": "NOT_RUN",
+      "id": "github:nutlope/hallmark",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 10,
+      "title": "frontend-design",
+      "runtime": "NOT_RUN",
+      "repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "license_scope": "component",
+      "observed_spdx": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "plugins/frontend-design/.claude-plugin/plugin.json",
+          "blob_sha": "d53dbb38a17bf896630efaedbd2421ab9132ca51",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/frontend-design/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/LICENSE"
+        },
+        {
+          "path": "plugins/frontend-design/README.md",
+          "blob_sha": "00cd435c88bc23614422a12494488bd5b3bd255b",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/README.md"
+        }
+      ],
+      "id": "github:anthropics/claude-plugins-official",
+      "outcome": "PROFILE_UPDATED"
+    },
+    {
+      "card": 36,
+      "title": "Agency Agents",
+      "runtime": "NOT_RUN",
+      "id": "github:msitarzewski/agency-agents",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 37,
+      "title": "wshobson Agents",
+      "runtime": "NOT_RUN",
+      "id": "github:wshobson/agents",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 38,
+      "title": "Claude Code Templates",
+      "runtime": "NOT_RUN",
+      "repository_id": 1013480284,
+      "source_pin": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
+      "license_scope": "root",
+      "observed_spdx": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+          "url": "https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "55391b3303d4a948a821c7c42b6dde60aefa7a68",
+          "url": "https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/README.md"
+        }
+      ],
+      "id": "github:davila7/claude-code-templates",
+      "outcome": "ADDED_REFERENCE"
+    },
+    {
+      "card": 39,
+      "title": "Awesome Subagents",
+      "runtime": "NOT_RUN",
+      "id": "github:voltagent/awesome-claude-code-subagents",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 40,
+      "title": "SuperClaude",
+      "runtime": "NOT_RUN",
+      "id": "github:superclaude-org/superclaude_framework",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 41,
+      "title": "GitHub MCP",
+      "runtime": "NOT_RUN",
+      "reason": "The connector can access repository data and perform writes; account scopes and operation were not approved.",
+      "outcome": "NOT_LISTED"
+    },
+    {
+      "card": 42,
+      "title": "n8n-MCP",
+      "runtime": "NOT_RUN",
+      "id": "github:czlonkowski/n8n-mcp",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 43,
+      "title": "Task Master",
+      "runtime": "NOT_RUN",
+      "id": "github:eyaltoledano/claude-task-master",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 44,
+      "title": "Code Router",
+      "runtime": "NOT_RUN",
+      "reason": "Provider routing can expose prompts or credentials to additional services; no external data-flow approval.",
+      "outcome": "NOT_LISTED"
+    },
+    {
+      "card": 45,
+      "title": "ralph-loop",
+      "runtime": "NOT_RUN",
+      "reason": "A stop hook can repeat the session; iteration limits, cost, write scope, and recovery were not validated.",
+      "outcome": "NOT_LISTED"
+    },
+    {
+      "card": 46,
+      "title": "T3 Code",
+      "runtime": "NOT_RUN",
+      "reason": "Remote control and account permissions have not been independently reviewed.",
+      "outcome": "NOT_LISTED"
+    },
+    {
+      "card": 47,
+      "title": "Magpie",
+      "runtime": "NOT_RUN",
+      "reason": "Subscription routing and account/data handling were not cleared; no provider-terms assumption.",
+      "outcome": "NOT_LISTED"
+    },
+    {
+      "card": 48,
+      "title": "ccusage",
+      "runtime": "NOT_RUN",
+      "id": "github:ccusage/ccusage",
+      "outcome": "ALREADY_LISTED"
+    },
+    {
+      "card": 49,
+      "title": "ccstatusline",
+      "runtime": "NOT_RUN",
+      "repository_id": 1034425196,
+      "source_pin": "0c94df755665ed7794f082863821fd5f428cdf60",
+      "license_scope": "root",
+      "observed_spdx": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "0b95978063b7e71f197c97cbe91a4b1bbaf4d6ff",
+          "url": "https://github.com/sirmalloc/ccstatusline/blob/0c94df755665ed7794f082863821fd5f428cdf60/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "f9706f6ab3412176b457c63369de2c69454d7a37",
+          "url": "https://github.com/sirmalloc/ccstatusline/blob/0c94df755665ed7794f082863821fd5f428cdf60/README.md"
+        }
+      ],
+      "id": "github:sirmalloc/ccstatusline",
+      "outcome": "ADDED_REFERENCE"
+    },
+    {
+      "card": 50,
+      "title": "Community Plugins",
+      "runtime": "NOT_RUN",
+      "reason": "The upstream README explicitly deprecates this GitHub mirror; it is not promoted as a current marketplace.",
+      "outcome": "NOT_LISTED"
+    }
+  ]
+}

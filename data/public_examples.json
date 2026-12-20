@@ -140,7 +140,7 @@
       "id": "github:anthropics/claude-plugins-official",
       "name": "Official Plugins",
       "category": "MCP, Skills & Plugins",
-      "description": "Anthropic's directory of plugins; a listing is not blanket approval of components.",
+      "description": "Anthropic’s own Claude Code plugins, including frontend-design, a skill for UI/UX implementation. Repository and component documentation only.",
       "url": "https://github.com/anthropics/claude-plugins-official"
     },
     {
@@ -387,6 +387,13 @@
       "category": "Interfaces",
       "description": "Local DWG/DXF viewing and editing source; no project files processed.",
       "url": "https://github.com/daugf2527/maiyulao-cad"
+    },
+    {
+      "id": "github:davila7/claude-code-templates",
+      "name": "Claude Code Templates",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "description": "An open registry of Claude Code agents, commands, skills, hooks and MCP configurations; reference only, with individual components and permissions unreviewed."
     },
     {
       "id": "github:deepseek-ai/deepseek-harness",
@@ -1304,6 +1311,13 @@
       "name": "Claude Code Best Practice",
       "category": "MCP, Skills & Plugins",
       "description": "Documentation on coding workflows; no downloaded hooks executed."
+    },
+    {
+      "id": "github:sirmalloc/ccstatusline",
+      "name": "ccstatusline",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/sirmalloc/ccstatusline",
+      "description": "A customizable terminal status line for Claude Code that displays model, branch and token-usage information. Custom commands and installation were not reviewed."
     },
     {
       "id": "github:smtg-ai/claude-squad",
