@@ -71,3 +71,7 @@ Daily discovery now also runs a keyless GET-only collector against the documente
 
 ### Public publication boundary
 Only five official-documentation provider references and the 17 exact documented model endpoints are in the deployable data file. The 18 community reports (including two non-public-API exclusions) are in `data/free_ai_api_provider_watchlist.json`; neither that file nor automated candidate snapshots are packaged by Pages. New candidates require official-source review before promotion. Source-only listings are not API/runtime or privacy approval.
+
+
+## Project bootstrap public educational section — 2026-12-20
+Added public-only bilingual project configurator, reviewed local skill folder instructions, Linux commands and Codex prompt, lifecycle guidance and v1.2 roadmap; no private installer, template package, proprietary data or internal identifiers exported. Integrated static generator, homepage navigation, directory relative links, sitemap and Pages packaging. Local Python and Node tests passed; browser runtime not yet verified (missing local Chromium binary). CI, deployment and live route remain gates. Rollback: revert the feature PR.
