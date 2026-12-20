@@ -67,6 +67,27 @@
       "description": "Terminal coding collaboration; no model, files or command execution tested."
     },
     {
+      "id": "github:alchaincyf/huashu-design",
+      "name": "Huashu Design",
+      "category": "Interfaces",
+      "description": "Design workflows for page, app and presentation prototypes.",
+      "url": "https://github.com/alchaincyf/huashu-design"
+    },
+    {
+      "id": "github:alchaincyf/nuwa-skill",
+      "name": "Nuwa Skill",
+      "category": "RAG & Search",
+      "description": "Drafts reusable workflows from a documented body of expertise; attribution and source rights are separate.",
+      "url": "https://github.com/alchaincyf/nuwa-skill"
+    },
+    {
+      "id": "github:alibaba/open-code-review",
+      "name": "Open Code Review",
+      "category": "AI Coding",
+      "description": "Coding-agent review workflow for changed lines and structured findings.",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
       "id": "github:amitshekhariitbhu/ai-engineering-interview-questions",
       "name": "AI Engineering Interview Questions",
       "category": "Language Learning",
@@ -93,6 +114,13 @@
       "name": "Anthropic Claude Cookbooks",
       "category": "MCP, Skills & Plugins",
       "description": "Examples for integrating Claude; provider access and example execution are separate."
+    },
+    {
+      "id": "github:anthropics/claude-plugins-official",
+      "name": "Official Plugins",
+      "category": "MCP, Skills & Plugins",
+      "description": "Anthropic's directory of plugins; a listing is not blanket approval of components.",
+      "url": "https://github.com/anthropics/claude-plugins-official"
     },
     {
       "id": "github:anthropics/claude-quickstarts",
@@ -137,6 +165,20 @@
       "description": "Tracing and evaluation tools for AI applications."
     },
     {
+      "id": "github:ayghri/i-have-adhd",
+      "name": "I Have ADHD",
+      "category": "MCP, Skills & Plugins",
+      "description": "Structures written answers to put the key point first.",
+      "url": "https://github.com/ayghri/i-have-adhd"
+    },
+    {
+      "id": "github:backnotprop/plannotator",
+      "name": "Plannotator",
+      "category": "AI Coding",
+      "description": "Visual review and annotations for coding-agent plans.",
+      "url": "https://github.com/backnotprop/plannotator"
+    },
+    {
       "id": "github:benseverndev-oss/goldenmatch",
       "name": "GoldenMatch",
       "category": "Data Engineering",
@@ -158,6 +200,13 @@
       "url": "https://github.com/bghira/SimpleTuner"
     },
     {
+      "id": "github:blader/humanizer",
+      "name": "Humanizer",
+      "category": "Video & Content",
+      "description": "Editing guidance for clearer and more natural prose.",
+      "url": "https://github.com/blader/humanizer"
+    },
+    {
       "id": "github:blixvip/motionclone",
       "url": "https://github.com/blixvip/MotionClone",
       "name": "MotionClone",
@@ -177,6 +226,13 @@
       "category": "Agent Frameworks",
       "url": "https://github.com/browser-use/browser-use",
       "description": "Browser automation components for AI agents."
+    },
+    {
+      "id": "github:cathrynlavery/diagram-design",
+      "name": "Diagram Design",
+      "category": "Interfaces",
+      "description": "Editorial guidance for clear diagrams using HTML and SVG.",
+      "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
       "id": "github:ccusage/ccusage",
@@ -221,6 +277,13 @@
       "description": "3D web development guidance; templates not executed."
     },
     {
+      "id": "github:cloudflare/security-audit-skill",
+      "name": "Security Audit",
+      "category": "Evaluation & Observability",
+      "description": "Defensive review reference for assessing code you are authorized to maintain; no audit was run.",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
       "id": "github:clusterzx/paperless-ai",
       "name": "Paperless-AI",
       "category": "Document Processing",
@@ -247,6 +310,13 @@
       "name": "Continue",
       "category": "Interfaces",
       "description": "Coding assistant framework; sample configurations are not operational recommendations."
+    },
+    {
+      "id": "github:coreyhaines31/marketingskills",
+      "name": "Marketing Skills",
+      "category": "Automation & Integration",
+      "description": "Marketing, copywriting, conversion and search-optimization guidelines.",
+      "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "id": "github:crewaiinc/crewai",
@@ -340,11 +410,25 @@
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
+      "id": "github:firecrawl/firecrawl",
+      "name": "Firecrawl",
+      "category": "Data Engineering",
+      "description": "Web content extraction and conversion for authorized sources.",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
       "id": "github:flowiseai/flowise",
       "name": "Flowise",
       "category": "Automation & Integration",
       "url": "https://github.com/FlowiseAI/Flowise",
       "description": "Visual builder for LLM and agent workflows."
+    },
+    {
+      "id": "github:garrytan/gstack",
+      "name": "gstack",
+      "category": "Evaluation & Observability",
+      "description": "Engineering workflows for review, test and release, including command guards.",
+      "url": "https://github.com/garrytan/gstack"
     },
     {
       "id": "github:gastownhall/beads",
@@ -366,6 +450,13 @@
       "category": "Local Inference",
       "url": "https://github.com/ggml-org/llama.cpp",
       "description": "Efficient C/C++ inference engine for language models."
+    },
+    {
+      "id": "github:github/awesome-copilot",
+      "name": "Awesome Copilot",
+      "category": "MCP, Skills & Plugins",
+      "description": "Community resources for GitHub Copilot agents and workflows.",
+      "url": "https://github.com/github/awesome-copilot"
     },
     {
       "id": "github:github/spec-kit",
@@ -401,6 +492,20 @@
       "category": "MCP, Skills & Plugins",
       "description": "Google-maintained skills for building with the Gemini API and SDKs. API calls, credentials, quotas, and behavior not tested.",
       "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "id": "github:google-labs-code/stitch-skills",
+      "name": "Stitch Skills",
+      "category": "Interfaces",
+      "description": "Skills for design workflows with Google Stitch; no account or service was connected.",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "id": "github:googlechrome/modern-web-guidance",
+      "name": "Modern Web Guidance",
+      "category": "Interfaces",
+      "description": "Chrome team guidance for implementing modern web features.",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance"
     },
     {
       "id": "github:gradiated/grad",
@@ -459,6 +564,13 @@
       "description": "Memory system for agents; no input, storage or retention behavior tested."
     },
     {
+      "id": "github:hkuds/cli-anything",
+      "name": "CLI-Anything",
+      "category": "AI Coding",
+      "description": "Tooling to build command-line interfaces for authorized applications.",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
       "id": "github:hkuds/lightrag",
       "name": "LightRAG",
       "category": "RAG & Search",
@@ -478,6 +590,13 @@
       "name": "Motion Skills",
       "category": "Video & Content",
       "description": "Motion design references; no asset license inferred."
+    },
+    {
+      "id": "github:jakeschincariol/instagram-agent-skill",
+      "name": "Instagram Agent",
+      "category": "Video & Content",
+      "description": "Social content workflows; account access and publishing were not enabled.",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
       "id": "github:janestreet/agent_skills",
@@ -781,6 +900,13 @@
       "description": "Agent role templates for projects; no app or rules imported."
     },
     {
+      "id": "github:mvanhorn/last30days-skill",
+      "name": "Last 30 Days",
+      "category": "Automation & Integration",
+      "description": "Recent public discussions research across supported sources; access and API terms are separate.",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
       "id": "github:n8n-io/n8n",
       "name": "n8n",
       "category": "Automation & Integration",
@@ -872,6 +998,13 @@
       "description": "روش برنامه‌ریزی، توسعه، تست و بازبینی"
     },
     {
+      "id": "github:obsidianmd/obsidian-skills",
+      "name": "Obsidian Skills",
+      "category": "Automation & Integration",
+      "description": "Skills for Obsidian Markdown, related file formats and workflows.",
+      "url": "https://github.com/obsidianmd/obsidian-skills"
+    },
+    {
       "id": "github:ollama/ollama",
       "name": "ollama",
       "category": "Local Inference",
@@ -926,6 +1059,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/oraios/serena",
       "description": "پیمایش معنایی و ویرایش کد با سرویس زبان"
+    },
+    {
+      "id": "github:orchestra-research/ai-research-skills",
+      "name": "AI Research Skills",
+      "category": "RAG & Search",
+      "description": "Reference collection for AI research and engineering workflows, not evaluated individually.",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs"
     },
     {
       "id": "github:othmanadi/planning-with-files",
@@ -1117,6 +1257,13 @@
       "description": "مستندات نسخه‌دار کتابخانه برای ایجنت"
     },
     {
+      "id": "github:vercel-labs/agent-browser",
+      "name": "Agent Browser",
+      "category": "AI Coding",
+      "description": "Browser automation CLI for authorized testing and interaction.",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
       "id": "github:vercel/vercel",
       "url": "https://github.com/vercel/vercel",
       "name": "Vercel CLI",
@@ -1152,6 +1299,13 @@
       "description": "Unofficial DESIGN.md analyses; inspiration only, not permission to reuse third-party brand assets."
     },
     {
+      "id": "github:voltagent/claude-code-skills",
+      "name": "Claude Code Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Curated index of Claude Code skills; included components were not installed or evaluated.",
+      "url": "https://github.com/VoltAgent/claude-code-skills"
+    },
+    {
       "id": "github:vortex-data/vortex",
       "name": "Vortex",
       "category": "Document Processing",
@@ -1164,6 +1318,13 @@
       "name": "Anatomy",
       "category": "Interfaces",
       "description": "UI-oriented skill; source guidance only, no command execution."
+    },
+    {
+      "id": "github:wshobson/agents",
+      "name": "Agents Pack",
+      "category": "MCP, Skills & Plugins",
+      "description": "Modular agents, plugins and skill patterns; individual components are not approved.",
+      "url": "https://github.com/wshobson/agents"
     },
     {
       "id": "github:yamadashy/repomix",
@@ -1180,11 +1341,25 @@
       "description": "Media metadata and download project; use only with permission and applicable site terms."
     },
     {
+      "id": "github:yusufkaraaslan/skill_seekers",
+      "name": "Skill Seekers",
+      "category": "MCP, Skills & Plugins",
+      "description": "Drafts skill packages from authorized documentation and repositories.",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
+    },
+    {
       "id": "github:zauberzeug/nicegui",
       "name": "NiceGUI",
       "category": "Interfaces",
       "description": "Python UI framework; example integrations are not enabled.",
       "url": "https://github.com/zauberzeug/nicegui"
+    },
+    {
+      "id": "github:zhouxiaoka/autoclip",
+      "name": "AutoClip",
+      "category": "Video & Content",
+      "description": "Workflow for extracting short clips from longer videos.",
+      "url": "https://github.com/zhouxiaoka/autoclip"
     },
     {
       "id": "github:zhuyansen/awesome-claude-video-skills",
