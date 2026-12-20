@@ -200,6 +200,13 @@
       "description": "Tracing and evaluation tools for AI applications."
     },
     {
+      "id": "github:assafelovic/gpt-researcher",
+      "name": "GPT Researcher",
+      "category": "RAG & Search",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "description": "Research-agent framework for assembling source-linked research reports; findings and tool execution not reproduced."
+    },
+    {
       "id": "github:ayghri/i-have-adhd",
       "name": "I Have ADHD",
       "category": "MCP, Skills & Plugins",
@@ -261,6 +268,20 @@
       "category": "Agent Frameworks",
       "url": "https://github.com/browser-use/browser-use",
       "description": "Browser automation components for AI agents."
+    },
+    {
+      "id": "github:bytedance/deer-flow",
+      "name": "DeerFlow",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "Agent harness reference with sandbox, memory and tool orchestration; no tool, integration or sandbox acceptance."
+    },
+    {
+      "id": "github:canner/wrenai",
+      "name": "Wren AI",
+      "category": "Data Engineering",
+      "url": "https://github.com/Canner/WrenAI",
+      "description": "Text-to-SQL and analytics reference with path-specific licensing; no database connection or SQL correctness tested."
     },
     {
       "id": "github:career-ops-hq/career-ops",
@@ -424,6 +445,13 @@
       "description": "Agent guidance for small changes and simpler implementation. MIT root; no external skill activation."
     },
     {
+      "id": "github:dzhng/deep-research",
+      "name": "Open Deep Research",
+      "category": "RAG & Search",
+      "url": "https://github.com/dzhng/deep-research",
+      "description": "Research example that combines search, retrieval and iterative synthesis. External search and model services are not validated."
+    },
+    {
       "id": "github:embeddings-benchmark/mteb",
       "name": "MTEB",
       "category": "Evaluation & Observability",
@@ -508,6 +536,20 @@
       "description": "پایش وظایف و وابستگی‌ها با Git"
     },
     {
+      "id": "github:geeeekexplorer/nano-vllm",
+      "name": "Nano vLLM",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/GeeeekExplorer/nano-vllm",
+      "description": "Compact research implementation of a language-model inference engine; benchmark figures not reproduced."
+    },
+    {
+      "id": "github:gemini-cli-extensions/conductor",
+      "name": "Google Conductor",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/gemini-cli-extensions/conductor",
+      "description": "Spec-driven development plugin that stores plans and context in project files. Google documents Antigravity CLI support; not independently run."
+    },
+    {
       "id": "github:genkit-ai/genkit",
       "name": "Genkit",
       "category": "Agent Frameworks",
@@ -548,6 +590,13 @@
       "category": "RAG & Search",
       "description": "Source for structured ontology extraction from documents and media.",
       "url": "https://github.com/gogoymh/ontology-anything"
+    },
+    {
+      "id": "github:going-doer/paper2code",
+      "name": "Paper2Code",
+      "category": "Learning & Education",
+      "url": "https://github.com/going-doer/Paper2Code",
+      "description": "ML research project for generating implementation code from papers. Source rights and accuracy are separate."
     },
     {
       "id": "github:google-deepmind/mujoco",
@@ -690,6 +739,13 @@
       "description": "Self-hosted photo and video management with machine-learning search."
     },
     {
+      "id": "github:infiniflow/ragflow",
+      "name": "RAGFlow",
+      "category": "RAG & Search",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "Retrieval and document-processing engine for agent workflows; no service or corpus was connected."
+    },
+    {
       "id": "github:jakeschincariol/instagram-agent-skill",
       "name": "Instagram Agent",
       "category": "Video & Content",
@@ -725,6 +781,20 @@
       "description": "Media conversion guidance; no binaries run."
     },
     {
+      "id": "github:karpathy/llm.c",
+      "name": "llm.c",
+      "category": "Model Training",
+      "url": "https://github.com/karpathy/llm.c",
+      "description": "Educational language-model training in C and CUDA; no benchmark reproduced."
+    },
+    {
+      "id": "github:karpathy/nanochat",
+      "name": "nanochat",
+      "category": "Model Training",
+      "url": "https://github.com/karpathy/nanochat",
+      "description": "Educational end-to-end language-model training and chat implementation; illustrative compute cost not validated."
+    },
+    {
       "id": "github:kestra-io/kestra",
       "name": "Kestra",
       "category": "Automation & Integration",
@@ -739,6 +809,13 @@
       "url": "https://github.com/khendzel/skills-janitor"
     },
     {
+      "id": "github:khoj-ai/khoj",
+      "name": "Khoj",
+      "category": "RAG & Search",
+      "url": "https://github.com/khoj-ai/khoj",
+      "description": "Personal knowledge assistant for searching documents and the web with local or hosted model choices."
+    },
+    {
       "id": "github:knowifylab/understand-anything",
       "name": "Understand Anything",
       "category": "RAG & Search",
@@ -751,6 +828,13 @@
       "name": "Arke",
       "category": "Interfaces",
       "description": "File-management interface; no filesystem access or performance measured."
+    },
+    {
+      "id": "github:koljab/realtimevoicechat",
+      "name": "RealtimeVoiceChat",
+      "category": "Speech & Audio",
+      "url": "https://github.com/KoljaB/RealtimeVoiceChat",
+      "description": "Real-time spoken conversation research example. Audio handling, models and providers were not exercised."
     },
     {
       "id": "github:kterfan/farsi-sub",
@@ -935,6 +1019,13 @@
       "description": "Framework for multi-agent application development."
     },
     {
+      "id": "github:microsoft/graphrag",
+      "name": "Microsoft GraphRAG",
+      "category": "RAG & Search",
+      "url": "https://github.com/microsoft/graphrag",
+      "description": "Research implementation for converting text corpora into a graph-backed retrieval and query index."
+    },
+    {
       "id": "github:microsoft/llmlingua",
       "url": "https://github.com/microsoft/LLMLingua",
       "name": "LLMLingua",
@@ -968,6 +1059,13 @@
       "name": "TokenEconomizer",
       "category": "Evaluation & Observability",
       "description": "Research on reducing token use in coding agents; benchmark claims not tested here."
+    },
+    {
+      "id": "github:mintplex-labs/anything-llm",
+      "name": "AnythingLLM",
+      "category": "RAG & Search",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "description": "Workspace for document chat and retrieval with local or configured model providers."
     },
     {
       "id": "github:mlflow/mlflow",
@@ -1271,6 +1369,13 @@
       "description": "Terminal coding agent maintained by the Qwen project; configuration, billing, and permissions are not reviewed."
     },
     {
+      "id": "github:rasbt/llms-from-scratch",
+      "name": "Build a Large Language Model (From Scratch)",
+      "category": "Learning & Education",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "description": "Educational PyTorch code and experiments for understanding language-model training. Book, datasets and weights have separate rights."
+    },
+    {
       "id": "github:rfgplk/fibmalloc",
       "url": "https://github.com/rfgplk/fibmalloc",
       "name": "fibmalloc",
@@ -1283,6 +1388,13 @@
       "category": "Agent Frameworks",
       "description": "Reference structure for file-based agent workspaces; no restructuring run.",
       "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "id": "github:ritonchain/opentick",
+      "name": "OpenTick",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Self-hosted charting, bar replay and paper-trading reference. No broker connection, gold coverage or performance validation."
     },
     {
       "id": "github:run-llama/llama_index",
@@ -1334,6 +1446,20 @@
       "url": "https://github.com/snyk/agent-scan"
     },
     {
+      "id": "github:srbhr/resume-matcher",
+      "name": "Resume Matcher",
+      "category": "Learning & Education",
+      "url": "https://github.com/srbhr/Resume-Matcher",
+      "description": "Resume and cover-letter authoring with configurable model providers. Review personal-data handling before use."
+    },
+    {
+      "id": "github:stanford-oval/storm",
+      "name": "Stanford STORM",
+      "category": "RAG & Search",
+      "url": "https://github.com/stanford-oval/storm",
+      "description": "Knowledge-curation research system for outlining and writing reports with citations."
+    },
+    {
       "id": "github:supabase/agent-skills",
       "url": "https://github.com/supabase/agent-skills",
       "name": "Supabase Agent Skills",
@@ -1360,6 +1486,13 @@
       "name": "ZRuby",
       "category": "Developer Tooling",
       "description": "Ruby language implementation in Zig; listed for language-tool research."
+    },
+    {
+      "id": "github:the-pr-agent/pr-agent",
+      "name": "PR Agent",
+      "category": "AI Coding",
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "description": "Open-source automated pull-request review project, distinct from a hosted provider plan. Repository permissions were not granted."
     },
     {
       "id": "github:thu-maic/openmaic",
@@ -1535,6 +1668,13 @@
       "category": "MCP, Skills & Plugins",
       "description": "Drafts skill packages from authorized documentation and repositories.",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
+    },
+    {
+      "id": "github:zackriya-solutions/meetily",
+      "name": "Meetily",
+      "category": "Speech & Audio",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "description": "Meeting transcription and notes with on-device options. Recording permission and storage policy are separate."
     },
     {
       "id": "github:zauberzeug/nicegui",
