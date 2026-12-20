@@ -105,3 +105,8 @@ See `docs/reviews/ECOSYSTEM_PUBLIC_SOURCES_2026-12-20.json`. Canonical IDs then 
 ## 2026-12-20 — Public acceptance guidance
 
 The bilingual Bootstrap adds a scope-only acceptance card in the existing design. It separates locked installation, native discovery, demonstrated invocation and production acceptance. The three exercise types are illustrative; no internal paths, inputs, receipts, token results, or installer bundle are published. Rebuild the public page deterministically.
+
+
+## 2026-12-20 — Claude design, agents, automation and terminal entries
+
+20 card dispositions (19 repository identities) are tracked in `docs/reviews/CLAUDE_DESIGN_AND_AUTOMATION_2026-12-20.json`. Add two source-only profiles and clarify frontend-design under the existing official repository without a duplicate. Existing profiles are preserved; deprecated, permission-sensitive and unbounded workflows are not promoted. No screenshots or private registry exports.
