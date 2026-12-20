@@ -1,0 +1,1509 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "scope": "Ten follow-up screenshots, 60 cards, 53 distinct tools, 32 overlaps with the first 60-title batch. Source links only; nothing executed.",
+  "prior_receipt": "docs/reviews/TEAM_SKILLS_2026-12-20_SOURCE_RECEIPT.json",
+  "coverage": {
+    "cards": 60,
+    "distinct_titles_followup": 53,
+    "overlap_with_first": 32,
+    "distinct_titles_both": 81
+  },
+  "dispositions": {
+    "ALREADY_LISTED": 35,
+    "EXCLUDED_SCOPE": 2,
+    "HOLD": 7,
+    "ADDED_REFERENCE": 9
+  },
+  "cards": [
+    {
+      "position": 1,
+      "group": "Expert",
+      "label": "Security Audit",
+      "canonical_title": "Security Audit"
+    },
+    {
+      "position": 2,
+      "group": "Expert",
+      "label": "BugHunter",
+      "canonical_title": "BugHunter"
+    },
+    {
+      "position": 3,
+      "group": "Expert",
+      "label": "Plannotator",
+      "canonical_title": "Plannotator"
+    },
+    {
+      "position": 4,
+      "group": "Expert",
+      "label": "LLM Council",
+      "canonical_title": "LLM Council"
+    },
+    {
+      "position": 5,
+      "group": "Expert",
+      "label": "The Agency",
+      "canonical_title": "The Agency"
+    },
+    {
+      "position": 6,
+      "group": "Expert",
+      "label": "100+ Subagents",
+      "canonical_title": "100+ Subagents"
+    },
+    {
+      "position": 7,
+      "group": "Office",
+      "label": "Anthropic Skills",
+      "canonical_title": "Anthropic Skills"
+    },
+    {
+      "position": 8,
+      "group": "Office",
+      "label": "Knowledge Work",
+      "canonical_title": "Knowledge Work"
+    },
+    {
+      "position": 9,
+      "group": "Office",
+      "label": "Composio",
+      "canonical_title": "Composio"
+    },
+    {
+      "position": 10,
+      "group": "Office",
+      "label": "n8n MCP",
+      "canonical_title": "n8n MCP"
+    },
+    {
+      "position": 11,
+      "group": "Office",
+      "label": "Twenty",
+      "canonical_title": "Twenty"
+    },
+    {
+      "position": 12,
+      "group": "Office",
+      "label": "Caveman",
+      "canonical_title": "Caveman"
+    },
+    {
+      "position": 13,
+      "group": "Memory",
+      "label": "Claude-Mem",
+      "canonical_title": "Claude-Mem"
+    },
+    {
+      "position": 14,
+      "group": "Memory",
+      "label": "Graphify",
+      "canonical_title": "Graphify"
+    },
+    {
+      "position": 15,
+      "group": "Memory",
+      "label": "Understand Anything",
+      "canonical_title": "Understand Anything"
+    },
+    {
+      "position": 16,
+      "group": "Memory",
+      "label": "Archify",
+      "canonical_title": "Archify"
+    },
+    {
+      "position": 17,
+      "group": "Memory",
+      "label": "Obsidian Skills",
+      "canonical_title": "Obsidian Skills"
+    },
+    {
+      "position": 18,
+      "group": "Memory",
+      "label": "Diagram Design",
+      "canonical_title": "Diagram Design"
+    },
+    {
+      "position": 19,
+      "group": "Studio",
+      "label": "HyperFrames",
+      "canonical_title": "HyperFrames"
+    },
+    {
+      "position": 20,
+      "group": "Studio",
+      "label": "Remotion",
+      "canonical_title": "Remotion"
+    },
+    {
+      "position": 21,
+      "group": "Studio",
+      "label": "Opuscar",
+      "canonical_title": "Opuscar"
+    },
+    {
+      "position": 22,
+      "group": "Studio",
+      "label": "AutoClip",
+      "canonical_title": "AutoClip"
+    },
+    {
+      "position": 23,
+      "group": "Studio",
+      "label": "FFmpeg Skill",
+      "canonical_title": "FFmpeg Skill"
+    },
+    {
+      "position": 24,
+      "group": "Studio",
+      "label": "Postiz",
+      "canonical_title": "Postiz"
+    },
+    {
+      "position": 25,
+      "group": "Growth",
+      "label": "Last 30 Days",
+      "canonical_title": "Last 30 Days"
+    },
+    {
+      "position": 26,
+      "group": "Growth",
+      "label": "Marketing Skills",
+      "canonical_title": "Marketing Skills"
+    },
+    {
+      "position": 27,
+      "group": "Growth",
+      "label": "Humanizer",
+      "canonical_title": "Humanizer"
+    },
+    {
+      "position": 28,
+      "group": "Growth",
+      "label": "Claude SEO",
+      "canonical_title": "Claude SEO"
+    },
+    {
+      "position": 29,
+      "group": "Growth",
+      "label": "GEO-SEO",
+      "canonical_title": "GEO-SEO"
+    },
+    {
+      "position": 30,
+      "group": "Growth",
+      "label": "Claude Ads",
+      "canonical_title": "Claude Ads"
+    },
+    {
+      "position": 31,
+      "group": "Web",
+      "label": "Firecrawl",
+      "canonical_title": "Firecrawl"
+    },
+    {
+      "position": 32,
+      "group": "Web",
+      "label": "Agent Reach",
+      "canonical_title": "Agent Reach"
+    },
+    {
+      "position": 33,
+      "group": "Web",
+      "label": "Browser Use",
+      "canonical_title": "Browser Use"
+    },
+    {
+      "position": 34,
+      "group": "Web",
+      "label": "Chrome DevTools",
+      "canonical_title": "Chrome DevTools"
+    },
+    {
+      "position": 35,
+      "group": "Web",
+      "label": "Agent Browser",
+      "canonical_title": "Agent Browser"
+    },
+    {
+      "position": 36,
+      "group": "Web",
+      "label": "Playwright MCP",
+      "canonical_title": "Playwright MCP"
+    },
+    {
+      "position": 37,
+      "group": "Design",
+      "label": "UI UX Pro Max",
+      "canonical_title": "UI UX Pro Max"
+    },
+    {
+      "position": 38,
+      "group": "Design",
+      "label": "Awesome DESIGN.md",
+      "canonical_title": "Awesome DESIGN.md"
+    },
+    {
+      "position": 39,
+      "group": "Design",
+      "label": "Taste",
+      "canonical_title": "Taste Skill"
+    },
+    {
+      "position": 40,
+      "group": "Design",
+      "label": "Impeccable",
+      "canonical_title": "Impeccable"
+    },
+    {
+      "position": 41,
+      "group": "Design",
+      "label": "Hallmark",
+      "canonical_title": "Hallmark"
+    },
+    {
+      "position": 42,
+      "group": "Design",
+      "label": "Astryx",
+      "canonical_title": "Astryx"
+    },
+    {
+      "position": 43,
+      "group": "Coding",
+      "label": "Superpowers",
+      "canonical_title": "Superpowers"
+    },
+    {
+      "position": 44,
+      "group": "Coding",
+      "label": "gstack",
+      "canonical_title": "gstack"
+    },
+    {
+      "position": 45,
+      "group": "Coding",
+      "label": "Addy Osmani Skills",
+      "canonical_title": "Addy Osmani Skills"
+    },
+    {
+      "position": 46,
+      "group": "Coding",
+      "label": "Ponytail",
+      "canonical_title": "Ponytail"
+    },
+    {
+      "position": 47,
+      "group": "Coding",
+      "label": "CLI-Anything",
+      "canonical_title": "CLI-Anything"
+    },
+    {
+      "position": 48,
+      "group": "Coding",
+      "label": "Context7",
+      "canonical_title": "Context7"
+    },
+    {
+      "position": 49,
+      "group": "Research",
+      "label": "REA",
+      "canonical_title": "REA"
+    },
+    {
+      "position": 50,
+      "group": "Research",
+      "label": "Graphify",
+      "canonical_title": "Graphify"
+    },
+    {
+      "position": 51,
+      "group": "Research",
+      "label": "Agent Reach",
+      "canonical_title": "Agent Reach"
+    },
+    {
+      "position": 52,
+      "group": "Research",
+      "label": "Career Ops",
+      "canonical_title": "Career Ops"
+    },
+    {
+      "position": 53,
+      "group": "Research",
+      "label": "Headroom",
+      "canonical_title": "Headroom"
+    },
+    {
+      "position": 54,
+      "group": "Research",
+      "label": "Last 30 Days",
+      "canonical_title": "Last 30 Days"
+    },
+    {
+      "position": 55,
+      "group": "Content",
+      "label": "Skills by Anthropic",
+      "canonical_title": "Anthropic Skills"
+    },
+    {
+      "position": 56,
+      "group": "Content",
+      "label": "HyperFrames",
+      "canonical_title": "HyperFrames"
+    },
+    {
+      "position": 57,
+      "group": "Content",
+      "label": "OpenMontage",
+      "canonical_title": "OpenMontage"
+    },
+    {
+      "position": 58,
+      "group": "Content",
+      "label": "PPT Master",
+      "canonical_title": "PPT Master"
+    },
+    {
+      "position": 59,
+      "group": "Content",
+      "label": "Humanizer",
+      "canonical_title": "Humanizer"
+    },
+    {
+      "position": 60,
+      "group": "Content",
+      "label": "Marketing Skills",
+      "canonical_title": "Marketing Skills"
+    }
+  ],
+  "records": [
+    {
+      "title": "Security Audit",
+      "description": "Defensive review reference for assessing code you are authorized to maintain; no audit was run.",
+      "runtime": "NOT_RUN",
+      "id": "github:cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source_repository_id": 1273427276,
+      "source_pin": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "da519562d48a336abaff3fc51f677dc469fb5aa3",
+          "url": "https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6dbc9ecb3a5b9080e95b962869e8c7ab16cfdc20",
+          "url": "https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "BugHunter",
+      "description": "Not catalogued as an operational tool; no testing or distribution.",
+      "runtime": "NOT_RUN",
+      "public": "EXCLUDED_SCOPE",
+      "prior_receipt": "team-skills-2026-12-20",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Plannotator",
+      "description": "Visual review and annotations for coding-agent plans.",
+      "runtime": "NOT_RUN",
+      "id": "github:backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "source_repository_id": 1123956658,
+      "source_pin": "e5f3eea790bb9ede7db317c0f07ec06105b9d732",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "3e6a78f070cf67096affa7c25291ef3cd558a118",
+          "url": "https://github.com/backnotprop/plannotator/blob/e5f3eea790bb9ede7db317c0f07ec06105b9d732/README.md"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "blob_sha": "550f124a90a91725e1dba003f173e9897c79a1b2",
+          "url": "https://github.com/backnotprop/plannotator/blob/e5f3eea790bb9ede7db317c0f07ec06105b9d732/LICENSE-APACHE"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "blob_sha": "48813a3220ab7a39d8a0478b9073da137bdd99ed",
+          "url": "https://github.com/backnotprop/plannotator/blob/e5f3eea790bb9ede7db317c0f07ec06105b9d732/LICENSE-MIT"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0 OR MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "LLM Council",
+      "description": "Compares answers from multiple language models for a second opinion; external calls, cost and data handling not verified.",
+      "runtime": "NOT_RUN",
+      "id": "github:karpathy/llm-council",
+      "observed_root_terms": "NOASSERTION",
+      "public": "HOLD",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "The Agency",
+      "description": "Collection of agent role templates across product, design and engineering.",
+      "runtime": "NOT_RUN",
+      "id": "github:msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "source_repository_id": 1075372545,
+      "source_pin": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "9b27f402cfbfb2cab7a9dca337a6f8c1e1af6106",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "523078c01624b9b1b1c551e75054b9d3a9f953ab",
+          "url": "https://github.com/msitarzewski/agency-agents/blob/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "100+ Subagents",
+      "description": "Directory of specialized agent roles; individual roles are not reviewed or installed.",
+      "runtime": "NOT_RUN",
+      "id": "github:voltagent/awesome-claude-code-subagents",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "source_repository_id": 1029036679,
+      "source_pin": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "57b1b0fc0d06247bad32baf5442cbb12ffa3c3b5",
+          "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/d58092ecba03def44ffe690bd7deeecef6f01a07/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d0d77b4b2054f2e2ac448150dc1ac6acc4112281",
+          "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/d58092ecba03def44ffe690bd7deeecef6f01a07/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Anthropic Skills",
+      "description": "Anthropic's example agent skills; terms may differ by component.",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md"
+        }
+      ],
+      "observed_root_terms": "NOASSERTION",
+      "reason": "Root terms absent, restrictive, or not conclusive in the source snapshot; no public promotion.",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Knowledge Work",
+      "description": "Anthropic's workplace workflow plugins for supported business functions; account and data permissions are separate.",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "source_repository_id": 1140828898,
+      "source_pin": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "5c69913c6dab9967ad0ab52226c323d359aa6f35",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "f53c679acba79cbb292961fd9fb9e87ca20eab22",
+          "url": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Composio",
+      "description": "Integration toolkit for connecting authorized applications to agents without granting any access here.",
+      "runtime": "NOT_RUN",
+      "id": "github:composiohq/composio",
+      "url": "https://github.com/ComposioHQ/composio",
+      "source_repository_id": 762304524,
+      "source_pin": "5b4d2d89979a59184b314b99c234b1702893ea9b",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "621a4d4b33c10f2e6cc342bd3aaaed7e225c3b70",
+          "url": "https://github.com/ComposioHQ/composio/blob/5b4d2d89979a59184b314b99c234b1702893ea9b/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "61479ac154a8e5b534361973fdfa0cce3775de9d",
+          "url": "https://github.com/ComposioHQ/composio/blob/5b4d2d89979a59184b314b99c234b1702893ea9b/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "n8n MCP",
+      "description": "Documentation and workflow construction support for n8n via MCP.",
+      "runtime": "NOT_RUN",
+      "id": "github:czlonkowski/n8n-mcp",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "source_repository_id": 997890921,
+      "source_pin": "35d8d6ab0f73d6e927846ac348e157b2a0a710aa",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "3a568f467b449f2212a9a9fe36961ca31e530392",
+          "url": "https://github.com/czlonkowski/n8n-mcp/blob/35d8d6ab0f73d6e927846ac348e157b2a0a710aa/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "2eeea8b3c11c62001ccc2c1bb3e6dd852f7f7dad",
+          "url": "https://github.com/czlonkowski/n8n-mcp/blob/35d8d6ab0f73d6e927846ac348e157b2a0a710aa/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Twenty",
+      "description": "Open-source customer relationship management platform.",
+      "runtime": "NOT_RUN",
+      "id": "github:twentyhq/twenty",
+      "url": "https://github.com/twentyhq/twenty",
+      "source_repository_id": 572984571,
+      "source_pin": "e9f8331a6cdb9f4e448f8e9fd5b63d3d3f6d2e80",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "605057a02b589219b746a371f9f88107feac2658",
+          "url": "https://github.com/twentyhq/twenty/blob/e9f8331a6cdb9f4e448f8e9fd5b63d3d3f6d2e80/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "7f79939e3b656404b49a480db698955b93c7cf37",
+          "url": "https://github.com/twentyhq/twenty/blob/e9f8331a6cdb9f4e448f8e9fd5b63d3d3f6d2e80/LICENSE"
+        }
+      ],
+      "observed_root_terms": "AGPL-3.0 with separately licensed enterprise components",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Caveman",
+      "description": "Concise-response skill; token-savings claims have not been independently measured.",
+      "runtime": "NOT_RUN",
+      "id": "github:juliusbrussee/caveman",
+      "observed_root_terms": "Apache-2.0",
+      "public": "HOLD",
+      "prior_receipt": "team-skills-2026-12-20",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Claude-Mem",
+      "description": "Persistence of coding-agent context across sessions; not a clearance to store project data.",
+      "runtime": "NOT_RUN",
+      "id": "github:thedotmack/claude-mem",
+      "observed_root_terms": "Apache-2.0",
+      "public": "HOLD",
+      "prior_receipt": "team-skills-2026-12-20",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Graphify",
+      "description": "Builds a searchable relationship map for a codebase or document collection.",
+      "runtime": "NOT_RUN",
+      "id": "github:graphify-labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "source_repository_id": 1200597263,
+      "source_pin": "05849b4d4fca94a4cba8b70501346720246106ed",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "fc104e63ef7b8dc0dca1a8f428597af0265fb10e",
+          "url": "https://github.com/Graphify-Labs/graphify/blob/05849b4d4fca94a4cba8b70501346720246106ed/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/Graphify-Labs/graphify/blob/05849b4d4fca94a4cba8b70501346720246106ed/LICENSE"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "blob_sha": "b1d9746fb5c6c39fd502e2ebe432a12ad9a097f3",
+          "url": "https://github.com/Graphify-Labs/graphify/blob/05849b4d4fca94a4cba8b70501346720246106ed/LICENSE-MIT"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0 OR MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "Understand Anything",
+      "description": "Represents a codebase as a graph for exploration and onboarding.",
+      "runtime": "NOT_RUN",
+      "id": "github:knowifylab/understand-anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "source_repository_id": 1182081931,
+      "source_pin": "a8e7295a024648a918c4b6da1e3baed26c7d1a77",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "ab8c4e9900393eeffc7da67186b4aba784483f6a",
+          "url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5df102e8a2e29cdfb881ae7ec5040f2766564680",
+          "url": "https://github.com/KnowifyLab/Understand-Anything/blob/a8e7295a024648a918c4b6da1e3baed26c7d1a77/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Archify",
+      "description": "Builds interactive visual explanations and one-page guides.",
+      "runtime": "NOT_RUN",
+      "id": "github:tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "source_repository_id": 1211139949,
+      "source_pin": "7b8bf79125ce839b775cb5d538976f041ebaa3e2",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "21b58de0c344598a8c4ea3ed3b9ae37f64d0d860",
+          "url": "https://github.com/tt-a1i/archify/blob/7b8bf79125ce839b775cb5d538976f041ebaa3e2/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/tt-a1i/archify/blob/7b8bf79125ce839b775cb5d538976f041ebaa3e2/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Obsidian Skills",
+      "description": "Skills for Obsidian Markdown, related file formats and workflows.",
+      "runtime": "NOT_RUN",
+      "id": "github:obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "source_repository_id": 1126947080,
+      "source_pin": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "b959bae4bd7e4f07bec34d5dcbca7d55dadbba25",
+          "url": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "33d692ee84f4464f575f2d1e927f19cf1c8ccc57",
+          "url": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Diagram Design",
+      "description": "Editorial guidance for clear diagrams using HTML and SVG.",
+      "runtime": "NOT_RUN",
+      "id": "github:cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source_repository_id": 1212769188,
+      "source_pin": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "2100b73717f9c063e09736eda90672f7742d1f8c",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/95425ddeaa260935288e498ac36f1a8a7cbd90e6/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5270ecfc40942fc2da652a7a2f3e687fc6851ba3",
+          "url": "https://github.com/cathrynlavery/diagram-design/blob/95425ddeaa260935288e498ac36f1a8a7cbd90e6/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "HyperFrames",
+      "description": "Framework for composing and rendering videos with web technologies.",
+      "runtime": "NOT_RUN",
+      "id": "github:heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source_repository_id": 1177402105,
+      "source_pin": "0d3311732fed7533ec5594e64daf9b20efc52fae",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "bbc3fff86abd69c2cde7e4256b9e8a8eb141a609",
+          "url": "https://github.com/heygen-com/hyperframes/blob/0d3311732fed7533ec5594e64daf9b20efc52fae/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+          "url": "https://github.com/heygen-com/hyperframes/blob/0d3311732fed7533ec5594e64daf9b20efc52fae/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Remotion",
+      "description": "Programmatic video framework; commercial-use terms apply separately.",
+      "runtime": "NOT_RUN",
+      "id": "github:remotion-dev/remotion",
+      "observed_root_terms": "LicenseRef-Remotion",
+      "public": "HOLD",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Opuscar",
+      "description": "Film-direction references and visual planning for video production.",
+      "runtime": "NOT_RUN",
+      "id": "github:lemomo-ai/lemo-opuscar",
+      "observed_root_terms": "LicenseRef-Creative-Commons-Noncommercial",
+      "public": "HOLD",
+      "prior_receipt": "team-skills-2026-12-20",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "AutoClip",
+      "description": "Workflow for extracting short clips from longer videos.",
+      "runtime": "NOT_RUN",
+      "id": "github:zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source_repository_id": 1015815983,
+      "source_pin": "27bdcb89cc9832a2c00ff07f35ed1ef934287338",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "4e4ac04421946769c2a34cc29a96909569975bae",
+          "url": "https://github.com/zhouxiaoka/autoclip/blob/27bdcb89cc9832a2c00ff07f35ed1ef934287338/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6d07ecf60f56a8198218da1ebcc5d292016d635b",
+          "url": "https://github.com/zhouxiaoka/autoclip/blob/27bdcb89cc9832a2c00ff07f35ed1ef934287338/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "FFmpeg Skill",
+      "description": "FFmpeg workflow skill for common local media processing tasks.",
+      "runtime": "NOT_RUN",
+      "id": "github:kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "source_repository_id": 1356077516,
+      "source_pin": "69925be3fd4041630b760909738442b5b3cdc516",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "d8093ca682fea655b7670e459ccde40f42ba4c33",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/blob/69925be3fd4041630b760909738442b5b3cdc516/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/blob/69925be3fd4041630b760909738442b5b3cdc516/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Postiz",
+      "description": "Social media content planning and scheduling; no accounts or publishing configured.",
+      "runtime": "NOT_RUN",
+      "id": "github:gitroomhq/postiz-app",
+      "observed_root_terms": "AGPL-3.0",
+      "public": "HOLD",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Last 30 Days",
+      "description": "Recent public discussions research across supported sources; access and API terms are separate.",
+      "runtime": "NOT_RUN",
+      "id": "github:mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source_repository_id": 1140843380,
+      "source_pin": "827d1080b3dfde26158dc8705176d3dfbef8061c",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "97c0a8b3ad64cad17bde4878efec377eb46bcaf3",
+          "url": "https://github.com/mvanhorn/last30days-skill/blob/827d1080b3dfde26158dc8705176d3dfbef8061c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c7d2838bcc549a5cda7b7a3556a422e0074e56a5",
+          "url": "https://github.com/mvanhorn/last30days-skill/blob/827d1080b3dfde26158dc8705176d3dfbef8061c/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Marketing Skills",
+      "description": "Marketing, copywriting, conversion and search-optimization guidelines.",
+      "runtime": "NOT_RUN",
+      "id": "github:coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "source_repository_id": 1135212071,
+      "source_pin": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "d197be772be926d06fb45e68984fe2fcc8849873",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Humanizer",
+      "description": "Editing guidance for clearer and more natural prose.",
+      "runtime": "NOT_RUN",
+      "id": "github:blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "source_repository_id": 1136666433,
+      "source_pin": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "1091cc352b6e9204e1407b0b1db814517e1c3977",
+          "url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "625297fb778f32eb39d3a5b97e3e3b611b7304d6",
+          "url": "https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Claude SEO",
+      "description": "SEO review workflows; no site was crawled or assessed.",
+      "runtime": "NOT_RUN",
+      "id": "github:agricidaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "source_repository_id": 1152014594,
+      "source_pin": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "f2a7147d25e845f6dd4f72f7a8466f333acf0125",
+          "url": "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "94fac7465f1e76414fc59f9fd97cdfd2105e030d",
+          "url": "https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "GEO-SEO",
+      "description": "Auditing guidance for website visibility in search and AI-generated answers.",
+      "runtime": "NOT_RUN",
+      "id": "github:zubair-trabzada/geo-seo-claude",
+      "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "source_repository_id": 1160693255,
+      "source_pin": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "22ca0b035622b6606d4b33879daa5519249bfec5",
+          "url": "https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "29ee5a8fcf6955a864e044eab4d34b7dcbdc3912",
+          "url": "https://github.com/zubair-trabzada/geo-seo-claude/blob/989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Claude Ads",
+      "description": "Advertising account audit guidance; no accounts accessed, campaigns changed, or spend authorized.",
+      "runtime": "NOT_RUN",
+      "id": "github:agricidaniel/claude-ads",
+      "url": "https://github.com/AgriciDaniel/claude-ads",
+      "source_repository_id": 1155383451,
+      "source_pin": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "3a70ece6bf3acaa90ddd0cae334e5ce99a1796e8",
+          "url": "https://github.com/AgriciDaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "b5bcd5600b8a948254250cfa0a71570e9b2fc7a7",
+          "url": "https://github.com/AgriciDaniel/claude-ads/blob/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Firecrawl",
+      "description": "Web content extraction and conversion for authorized sources.",
+      "runtime": "NOT_RUN",
+      "id": "github:firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source_repository_id": 787076358,
+      "source_pin": "6a7f7f1209c6a5c4419285c0af8c2cd789bd29fc",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "fbf0dbe521fa0fb14fe36277224f146efd33f5b6",
+          "url": "https://github.com/firecrawl/firecrawl/blob/6a7f7f1209c6a5c4419285c0af8c2cd789bd29fc/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "c3670aecd9a8bce47d9be8daa62811a99b809113",
+          "url": "https://github.com/firecrawl/firecrawl/blob/6a7f7f1209c6a5c4419285c0af8c2cd789bd29fc/LICENSE"
+        }
+      ],
+      "observed_root_terms": "AGPL-3.0",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Agent Reach",
+      "description": "Public-platform research toolkit; account, data and platform access boundaries were not cleared.",
+      "runtime": "NOT_RUN",
+      "id": "github:panniantong/agent-reach",
+      "observed_root_terms": "MIT",
+      "public": "HOLD",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Browser Use",
+      "description": "Browser automation framework for authorized tasks; no browser action performed.",
+      "runtime": "NOT_RUN",
+      "id": "github:browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "source_repository_id": 881458615,
+      "source_pin": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "1249d334774f17a6d3be233b8341a0f683b0d4a0",
+          "url": "https://github.com/browser-use/browser-use/blob/68dd14f0b5203a086dac0f50acee6b3322e4bd7f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "1ea3836ce58a4cd32c90c0b4f4e736d840d23780",
+          "url": "https://github.com/browser-use/browser-use/blob/68dd14f0b5203a086dac0f50acee6b3322e4bd7f/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "Chrome DevTools",
+      "description": "Browser debugging and inspection via Chrome DevTools for authorized QA.",
+      "runtime": "NOT_RUN",
+      "id": "github:chromedevtools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_repository_id": 1054793726,
+      "source_pin": "a14ac44b81cbfbdd98be13913bcfa86859a15a2c",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "5860e9ae5dc6c25549e64b470ef70d6e34f28f79",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "54656c4bc3946ccb47d8eabf670a75ae9513ee79",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/LICENSE"
+        }
+      ],
+      "observed_root_terms": "BSD-3-Clause",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Agent Browser",
+      "description": "Browser automation CLI for authorized testing and interaction.",
+      "runtime": "NOT_RUN",
+      "id": "github:vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "source_repository_id": 1132001614,
+      "source_pin": "bd5d91b1a0c56ea784a2198fb2e55b228d1c2559",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "a9274711b317ebcc3067f55582787680532f49dd",
+          "url": "https://github.com/vercel-labs/agent-browser/blob/bd5d91b1a0c56ea784a2198fb2e55b228d1c2559/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "8226d363f88a734e52cc79ead7a5588cc55e76f7",
+          "url": "https://github.com/vercel-labs/agent-browser/blob/bd5d91b1a0c56ea784a2198fb2e55b228d1c2559/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Playwright MCP",
+      "description": "Playwright browser automation through MCP for authorized website testing.",
+      "runtime": "NOT_RUN",
+      "id": "github:microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "source_repository_id": 952688112,
+      "source_pin": "8725bb0ab6791d126c60561ba9c78b2782fe7779",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "61252352aa374543cb0755381cc881cb3ea004ba",
+          "url": "https://github.com/microsoft/playwright-mcp/blob/8725bb0ab6791d126c60561ba9c78b2782fe7779/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "cefe596afef12e19a8e5e923f1a04c7da3188760",
+          "url": "https://github.com/microsoft/playwright-mcp/blob/8725bb0ab6791d126c60561ba9c78b2782fe7779/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "UI UX Pro Max",
+      "description": "Interface and UX guidelines, pattern references and design assistance.",
+      "runtime": "NOT_RUN",
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_repository_id": 1106996539,
+      "source_pin": "8509e35047841af7ea840330e6b583047bdbb724",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8509e35047841af7ea840330e6b583047bdbb724/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/8509e35047841af7ea840330e6b583047bdbb724/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Awesome DESIGN.md",
+      "description": "Curated examples of design-system specification files; individual assets and brand rights are separate.",
+      "runtime": "NOT_RUN",
+      "id": "github:voltagent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source_repository_id": 1197515131,
+      "source_pin": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "cb87e4641eb933668270ca1536caa1c25b121146",
+          "url": "https://github.com/VoltAgent/awesome-design-md/blob/f263c872e7ca1d41581cfee762df0017ce9018cc/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "5cea5d78a41df83eafe1fb9fc0710675a5b7acf6",
+          "url": "https://github.com/VoltAgent/awesome-design-md/blob/f263c872e7ca1d41581cfee762df0017ce9018cc/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Taste Skill",
+      "description": "Art-direction references for interface and visual refinement.",
+      "runtime": "NOT_RUN",
+      "id": "github:leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "source_repository_id": 1162099055,
+      "source_pin": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "2ee01ec895d8bf14eab1f1d27597ec29d9b39dbf",
+          "url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "48a2f6640b81ff8eca9ce7f6a96337692713ef5b",
+          "url": "https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Impeccable",
+      "description": "Design heuristics and workflows for reviewing and refining interfaces.",
+      "runtime": "NOT_RUN",
+      "id": "github:pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source_repository_id": 1097346685,
+      "source_pin": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c",
+          "url": "https://github.com/pbakaus/impeccable/blob/ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+          "url": "https://github.com/pbakaus/impeccable/blob/ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Hallmark",
+      "description": "UI design and review guidance for consistent interfaces.",
+      "runtime": "NOT_RUN",
+      "id": "github:nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "source_repository_id": 1222917575,
+      "source_pin": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "2568bb6f51284bc3feeea6a3098d31f6743ec623",
+          "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "f4bfc53d8d773d3b10d95c2d58a5773dd4e2f3aa",
+          "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Astryx",
+      "description": "Open design system and React components with reusable interface patterns.",
+      "runtime": "NOT_RUN",
+      "id": "github:meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "source_repository_id": 1131202426,
+      "source_pin": "c21de88bfe464be33b9237e89b4d96bd1703257a",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+          "url": "https://github.com/meta/astryx/blob/c21de88bfe464be33b9237e89b4d96bd1703257a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "72c89ba095197227858894e8e6ce5e9be9e25515",
+          "url": "https://github.com/meta/astryx/blob/c21de88bfe464be33b9237e89b4d96bd1703257a/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Superpowers",
+      "description": "Coding workflow skills for planning, implementation, review and tests.",
+      "runtime": "NOT_RUN",
+      "id": "github:obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source_repository_id": 1073224795,
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+          "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+          "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "gstack",
+      "description": "Engineering workflows for review, test and release, including command guards.",
+      "runtime": "NOT_RUN",
+      "id": "github:garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "source_repository_id": 1179264259,
+      "source_pin": "12b890b254ae1072f95ca999e8a2ccc25e7c3a2d",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "b08fa2ed83eb31a93039cb9f3f2daa1b2d55f869",
+          "url": "https://github.com/garrytan/gstack/blob/12b890b254ae1072f95ca999e8a2ccc25e7c3a2d/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "35029511144443297cad2d26e4bac17d0e352f93",
+          "url": "https://github.com/garrytan/gstack/blob/12b890b254ae1072f95ca999e8a2ccc25e7c3a2d/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Addy Osmani Skills",
+      "description": "Engineering workflow skills and quality checks for coding agents.",
+      "runtime": "NOT_RUN",
+      "id": "github:addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "source_repository_id": 1158722119,
+      "source_pin": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+          "url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+          "url": "https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Ponytail",
+      "description": "Engineering skill that favors small, maintainable implementations.",
+      "runtime": "NOT_RUN",
+      "id": "github:dietrichgebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source_repository_id": 1266797999,
+      "source_pin": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "4df5632b4a071f1148c5967deb75a5d722584f5f",
+          "url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "715d483338cea4365f0d91a27799cf61226d6bcf",
+          "url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "CLI-Anything",
+      "description": "Tooling to build command-line interfaces for authorized applications.",
+      "runtime": "NOT_RUN",
+      "id": "github:hkuds/cli-anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source_repository_id": 1176011916,
+      "source_pin": "34f519533bc175d2fe287ab8316b0dd99bb9cc43",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "8a78b5420911eff5e7cc219bf1ecb2a12b562874",
+          "url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "ee86799f79a1dd41bd82923f4dbf40cfb336684d",
+          "url": "https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED",
+      "prior_receipt": "team-skills-2026-12-20"
+    },
+    {
+      "title": "Context7",
+      "description": "Retrieves library documentation for coding assistants; service access not tested.",
+      "runtime": "NOT_RUN",
+      "id": "github:upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "source_repository_id": 955620917,
+      "source_pin": "c06841ef69327d3007203e249266ce7597d96f79",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "4c806dab8b5b7852523be8f07282c0ee134eb8f2",
+          "url": "https://github.com/upstash/context7/blob/c06841ef69327d3007203e249266ce7597d96f79/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "17900de42d69131467aaa7a53fa88b92d238dc63",
+          "url": "https://github.com/upstash/context7/blob/c06841ef69327d3007203e249266ce7597d96f79/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "REA",
+      "description": "Not reviewed for operational or public use.",
+      "public": "EXCLUDED_SCOPE",
+      "runtime": "NOT_RUN",
+      "reason": "Not listed publicly; see the scope or review disposition."
+    },
+    {
+      "title": "Career Ops",
+      "description": "Job discovery and personal application preparation; access, personal-data handling and any submission require separate review.",
+      "runtime": "NOT_RUN",
+      "id": "github:career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "source_repository_id": 1201476594,
+      "source_pin": "494a5b645a7c1d624fd80f003126aeab1f3c573b",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "b5963ef53e241cbd47ef2919ef4a6067e0f73acb",
+          "url": "https://github.com/career-ops-hq/career-ops/blob/494a5b645a7c1d624fd80f003126aeab1f3c573b/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "89c4ce0ad6b1db98d827ddd9725da5efdff55997",
+          "url": "https://github.com/career-ops-hq/career-ops/blob/494a5b645a7c1d624fd80f003126aeab1f3c573b/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "Headroom",
+      "description": "Context compaction reference; token savings and behavior were not independently tested.",
+      "runtime": "NOT_RUN",
+      "id": "github:headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source_repository_id": 1129940957,
+      "source_pin": "9cc1fe63bca863fcb161fc87d10f7fc5e677ec72",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "7cba3333642d442b8119e30aa0b5f793d901aa17",
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/9cc1fe63bca863fcb161fc87d10f7fc5e677ec72/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "6ee2620b190c4340d3f18e4ccc5ee111847b1ee3",
+          "url": "https://github.com/headroomlabs-ai/headroom/blob/9cc1fe63bca863fcb161fc87d10f7fc5e677ec72/LICENSE"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "OpenMontage",
+      "description": "Workflow reference for composing and editing video assets.",
+      "runtime": "NOT_RUN",
+      "id": "github:openmontageinc/openmontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "source_repository_id": 1195360525,
+      "source_pin": "4daa0566053be270ee6109dee0b0c940bcce7301",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "9382420ed938a5e08f01a3abaf61b426e899d9c7",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+          "url": "https://github.com/OpenMontageInc/OpenMontage/blob/4daa0566053be270ee6109dee0b0c940bcce7301/LICENSE"
+        }
+      ],
+      "observed_root_terms": "AGPL-3.0",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "title": "PPT Master",
+      "description": "Creates editable PowerPoint materials from supported input documents.",
+      "runtime": "NOT_RUN",
+      "id": "github:hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "source_repository_id": 1113573066,
+      "source_pin": "73ced775da71a3d7bf3490ce7f7daefb031da5b5",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "b58e2ff4bc61590d240923cb5e5b7c991a54d49c",
+          "url": "https://github.com/hugohe3/ppt-master/blob/73ced775da71a3d7bf3490ce7f7daefb031da5b5/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "9c261c3d9a1d3249fa8f18611c950d719d288560",
+          "url": "https://github.com/hugohe3/ppt-master/blob/73ced775da71a3d7bf3490ce7f7daefb031da5b5/LICENSE"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "public": "ADDED_REFERENCE"
+    }
+  ]
+}
