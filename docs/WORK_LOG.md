@@ -75,3 +75,8 @@ Only five official-documentation provider references and the 17 exact documented
 
 ## Project bootstrap public educational section — 2026-12-20
 Added public-only bilingual project configurator, reviewed local skill folder instructions, Linux commands and Codex prompt, lifecycle guidance and v1.2 roadmap; no private installer, template package, proprietary data or internal identifiers exported. Integrated static generator, homepage navigation, directory relative links, sitemap and Pages packaging. Local Python and Node tests passed; browser runtime not yet verified (missing local Chromium binary). CI, deployment and live route remain gates. Rollback: revert the feature PR.
+
+
+### 2026-12-20 — Free AI Model & API Atlas Phase 2
+- 19 additional documented model routes; 36 total; 9 provider records including 9 official providers. Trials distinguished from recurring free plans. Exact provider/model identity; community sources remain leads.
+- Six weighted evaluation dimensions, all NOT_RUN; no activation, no keys, no inference, no confidential data. Daily metadata collector reconciles known exact IDs and flags missing free variants for review; fixture tests added, runtime/scheduled execution remains unverified until receipts.

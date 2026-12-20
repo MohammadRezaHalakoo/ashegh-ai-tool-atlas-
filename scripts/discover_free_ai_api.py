@@ -44,7 +44,11 @@ def candidate(provider, model, source):
             "runtime_status":"NOT_RUN", "approved_for_execution":False,
             "note":"Reported zero input/output price; account, other charges, privacy and capability require official review."}
 
-def collect(models, router, community):
+def modalities(values):
+    allowed = {"text", "image", "audio", "video", "pdf", "file"}
+    return sorted({v for v in values if isinstance(v, str) and v in allowed}) if isinstance(values, list) else None
+
+def collect(models, router, community, curated=None):
     if not isinstance(models, dict) or not models:
         raise ValueError("unexpected models.dev schema")
     rows = {}
@@ -62,6 +66,8 @@ def collect(models, router, community):
             cost = detail.get("cost")
             if isinstance(cost, dict) and zero(cost.get("input")) and zero(cost.get("output")):
                 c = candidate(provider, model, MODELS)
+                c["reported_input_modalities"] = modalities(detail.get("modalities", {}).get("input") if isinstance(detail.get("modalities"), dict) else None)
+                c["reported_tool_calling"] = detail.get("tool_call") if type(detail.get("tool_call")) is bool else None
                 rows[c["id"]] = c
     if not seen_model_objects:
         raise ValueError("no valid model objects")
@@ -74,6 +80,10 @@ def collect(models, router, community):
         pricing = item.get("pricing")
         if safe_id(model) and model.endswith(":free") and isinstance(pricing, dict) and zero(pricing.get("prompt")) and zero(pricing.get("completion")):
             c = candidate("openrouter", model, ROUTER)
+            arch = item.get("architecture")
+            c["reported_input_modalities"] = modalities(arch.get("input_modalities") if isinstance(arch, dict) else None)
+            params = item.get("supported_parameters")
+            c["reported_tool_calling"] = "tools" in params if isinstance(params, list) else None
             rows[c["id"]] = c
     if not isinstance(community, dict) or not isinstance(community.get("providers"), list) or not community["providers"]:
         raise ValueError("unexpected FreeLLM schema")
@@ -88,14 +98,19 @@ def collect(models, router, community):
                                "state":"COMMUNITY_REPORT_ONLY", "approved_for_execution":False}
     if not providers:
         raise ValueError("no valid community provider rows")
-    return {"schema_version":"1.0", "state":"METADATA_ONLY", "checked_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    known = {m["id"] for m in (curated or {}).get("models", [])}
+    # Reconciliation by exact provider and model ID only; no weight/alias guesses.
+    matches = sorted(known.intersection(rows))
+    missing = sorted(k for k in known if k.startswith("openrouter:") and k.endswith(":free") and k not in rows)
+    return {"schema_version":"1.0", "reviewed_matches":matches, "recheck_required":missing, "state":"METADATA_ONLY", "checked_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "source_catalog_date":community.get("catalog_updated_at") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(community.get("catalog_updated_at"))) else None,
-            "models":sorted(rows.values(),key=lambda x:x["id"]), "provider_reports":sorted(providers.values(),key=lambda x:x["id"]),
+            "models":sorted((r for k,r in rows.items() if k not in known),key=lambda x:x["id"]), "provider_reports":sorted(providers.values(),key=lambda x:x["id"]),
             "policy":"No automatic promotion, activation, account access, inference, or free-price guarantee."}
 
 def main():
     # Entire refresh is atomic: any source/format failure preserves the previous queue.
-    result = collect(read_source(MODELS), read_source(ROUTER), read_source(COMMUNITY))
+    curated = json.loads((ROOT / "data/free_ai_model_api.json").read_text(encoding="utf-8"))
+    result = collect(read_source(MODELS), read_source(ROUTER), read_source(COMMUNITY), curated)
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(result, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
     tmp.replace(OUT)

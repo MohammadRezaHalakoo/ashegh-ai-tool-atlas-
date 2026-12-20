@@ -38,3 +38,14 @@ class FreeApiWatchTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 watch.read_source("https://example.com/")
             opener.assert_not_called()
+
+    def test_curated_dedup_and_recheck(self):
+        models, router, community = self.fixtures()
+        router["data"][0]["architecture"] = {"input_modalities":["text","image","unknown"]}
+        router["data"][0]["supported_parameters"] = ["tools"]
+        result = watch.collect(models, router, community, {"models":[{"id":"nvidia:new-model"},{"id":"openrouter:lab/gone:free"}]})
+        self.assertEqual(result["reviewed_matches"], ["nvidia:new-model"])
+        self.assertEqual(result["recheck_required"], ["openrouter:lab/gone:free"])
+        self.assertEqual(len(result["models"]), 1)
+        self.assertEqual(result["models"][0]["reported_input_modalities"], ["image","text"])
+        self.assertTrue(result["models"][0]["reported_tool_calling"])

@@ -33,3 +33,14 @@ class FreeApiAtlasTests(unittest.TestCase):
         self.assertFalse({x["id"] for x in pending["providers"]} & {x["id"] for x in self.data["providers"]})
         self.assertNotIn("free_ai_api_provider_watchlist.json",(ROOT/".github/workflows/pages.yml").read_text())
         self.assertNotIn("free_ai_api_discovery_candidates.json",(ROOT/".github/workflows/pages.yml").read_text())
+
+    def test_phase_two_rubric_and_trial_separation(self):
+        d = self.data
+        self.assertEqual(sum(c["weight"] for c in d["evaluation"]["criteria"]), 100)
+        self.assertIsNone(d["evaluation"]["score"])
+        for model in d["models"]:
+            self.assertIsNone(model["evaluation_score"])
+            if model["provider"] in ("cerebras","alibaba"):
+                self.assertIn(model["access"], ("TRIAL_CREDITS","NEW_USER_QUOTA"))
+                self.assertNotIn("price_usd_per_million", model)
+        self.assertTrue({"google-gemini","zai","cerebras","alibaba"} <= {p["id"] for p in d["providers"]})
