@@ -139,3 +139,7 @@ See `docs/reviews/CREATIVE_INTAKE_AND_DOMAINS_2026-12-20.json` for ten image tit
 ## 2026-12-20 — Five follow-up images
 
 See `docs/reviews/CREATIVE_FOLLOWUP_2026-12-20.json` for OpenSEO, Magnitude, Vibe-Trading, plus duplicate OpenMAIC and VoiceStudio. One new source-only reference; existing records and holds preserved. Public SEO & AI Visibility groups OpenSEO with two already listed SEO references. No account linking, data ingestion, spending or execution.
+
+
+## 2026-12-20 — Public catalogue count reconciliation
+README count reconciled to 216 items in public data/public_examples.json (blob 3c5e9f5eef16a6056662f44bfc0ba2da15cd780f). Documentation only; no new promotion, private export, runtime acceptance or site deployment claim. CI required before merge.
