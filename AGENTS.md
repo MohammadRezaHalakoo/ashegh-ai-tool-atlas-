@@ -152,3 +152,8 @@ The bilingual Bootstrap adds a scope-only acceptance card in the existing design
 ## 2026-12-20 — Claude design, agents, automation and terminal entries
 
 20 card dispositions (19 repository identities) are tracked in `docs/reviews/CLAUDE_DESIGN_AND_AUTOMATION_2026-12-20.json`. Add two source-only profiles and clarify frontend-design under the existing official repository without a duplicate. Existing profiles are preserved; deprecated, permission-sensitive and unbounded workflows are not promoted. No screenshots or private registry exports.
+
+
+## 2026-12-20 — Six-image AI projects and workflows intake
+
+See `docs/reviews/SIX_IMAGE_AI_PROJECTS_2026-12-20.json` for 36 identity-level decisions and the separate workflow and token-review guide. Public profiles are pinned documentation references; services and restricted entries are not promoted to tool profiles. No private records or screenshots exported.
