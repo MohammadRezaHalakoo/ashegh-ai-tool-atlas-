@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-20",
+  "scope": "Public-source review only. No private registry export, installation, runtime or dependency audit.",
+  "base_public": "529aa03ea76379f88015a83c89a34d91b4b3eab0",
+  "records": [
+    {
+      "id": "github:openai/codex",
+      "title": "OpenAI Codex",
+      "canonical_repository": "openai/codex",
+      "repository_id": 965415649,
+      "source_pin": "ad29dc197acc3e38c27f01969b6826214825e188",
+      "evidence": [
+        {
+          "path": "README.md",
+          "sha": "06b02fced7db972084bf0188cb03f60375b51c1c",
+          "url": "https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha": "4606e72e042564097e8780d66c1d4dcb611869bd",
+          "url": "https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/LICENSE"
+        }
+      ],
+      "root_terms": "Apache-2.0",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:openai/openai-cookbook",
+      "title": "OpenAI Cookbook",
+      "canonical_repository": "openai/openai-cookbook",
+      "repository_id": 468576060,
+      "source_pin": "e072c7cf5ba84d0a63ca509ecb797e194715c4e9",
+      "evidence": [
+        {
+          "path": "README.md",
+          "sha": "a76d489711dfabe040cf8f635678d1a80584da83",
+          "url": "https://github.com/openai/openai-cookbook/blob/e072c7cf5ba84d0a63ca509ecb797e194715c4e9/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha": "e5ad2c5aa30343f143a5c418004ca1a8d2cfaff4",
+          "url": "https://github.com/openai/openai-cookbook/blob/e072c7cf5ba84d0a63ca509ecb797e194715c4e9/LICENSE"
+        }
+      ],
+      "root_terms": "MIT",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:huggingface/diffusers",
+      "title": "Hugging Face Diffusers",
+      "canonical_repository": "huggingface/diffusers",
+      "repository_id": 498011141,
+      "source_pin": "0a0bdb377aa7716a1f5033faaa370c088f6903a8",
+      "evidence": [
+        {
+          "path": "README.md",
+          "sha": "715a34ab431179937d83dd1d847cbb8105efd2c6",
+          "url": "https://github.com/huggingface/diffusers/blob/0a0bdb377aa7716a1f5033faaa370c088f6903a8/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha": "038e32f6445e8f265bde482613cf0d2f43d86dbc",
+          "url": "https://github.com/huggingface/diffusers/blob/0a0bdb377aa7716a1f5033faaa370c088f6903a8/LICENSE"
+        }
+      ],
+      "root_terms": "Apache-2.0",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:qwenlm/qwen-code",
+      "title": "Qwen Code",
+      "canonical_repository": "QwenLM/qwen-code",
+      "repository_id": 1008713177,
+      "source_pin": "d7e1b342430c06c9ce70e7c9e36e1ec86f2f1765",
+      "evidence": [
+        {
+          "path": "README.md",
+          "sha": "4cfb1c9d50474d1f71487321cea472273702e17d",
+          "url": "https://github.com/QwenLM/qwen-code/blob/d7e1b342430c06c9ce70e7c9e36e1ec86f2f1765/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha": "2d4f1fee82272cbad5f22394dc064e621f668aac",
+          "url": "https://github.com/QwenLM/qwen-code/blob/d7e1b342430c06c9ce70e7c9e36e1ec86f2f1765/LICENSE"
+        }
+      ],
+      "root_terms": "Apache-2.0",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pytorch/executorch",
+      "title": "ExecuTorch",
+      "canonical_repository": "pytorch/executorch",
+      "repository_id": 463628495,
+      "source_pin": "a1430ab3ca05a27b02f90735cb89bc97acd82e18",
+      "evidence": [
+        {
+          "path": "README.md",
+          "sha": "e09fdade3044915980f0b237586a1245e8c32972",
+          "url": "https://github.com/pytorch/executorch/blob/a1430ab3ca05a27b02f90735cb89bc97acd82e18/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha": "c16e59652bbf3e8b83d6750fa0294657902b7eaf",
+          "url": "https://github.com/pytorch/executorch/blob/a1430ab3ca05a27b02f90735cb89bc97acd82e18/LICENSE"
+        }
+      ],
+      "root_terms": "BSD-3-Clause root text; third-party terms separate",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "publication_review_base": "0a6705c761fec1c65ec325575a6b8cc00ba4240d",
+  "public_docs_only_change": "README/AGENTS/CLAUDE; published dataset and source-review inputs unchanged"
+}

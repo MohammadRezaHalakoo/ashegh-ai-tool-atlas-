@@ -8,7 +8,7 @@ A community-oriented catalogue of AI agent frameworks, MCP servers, LLM infrastr
 AI tooling changes quickly. This project aims to make discovery reproducible and transparent, rather than treating stars or popularity as proof of safety.
 
 ## Coverage
-216 public catalogue records spanning multiple categories, with source links and a searchable dashboard. A broader taxonomy exists in private research, but is not published here. The private research repository is **not** part of this public distribution.
+The [public ecosystem map](https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/) gives the current generated counts and direct category links. A broader taxonomy exists in private research, but is not published here. The private research repository is **not** part of this public distribution.
 
 ## Important limitations
 - Discovery is not a security audit, endorsement, or compatibility guarantee.
@@ -32,7 +32,7 @@ Please propose tools with canonical source URLs, use cases, licenses and evidenc
 Maintained by [MohammadRezaHalakoo](https://github.com/MohammadRezaHalakoo).
 
 ## Public demo
-A self-contained [searchable HTML demo](index.html) and [public example dataset](data/public_examples.json) are available. The public demo contains 216 public catalogue records and is intentionally not a copy of the private research registry. To view the demo, download `index.html` and open it locally; GitHub Pages is enabled and has been deployed successfully. More public records require review before release.
+A self-contained [searchable HTML demo](index.html) and [public example dataset](data/public_examples.json) are available. The public directory contains independently selected source references and is intentionally not a copy of the private research registry. Open the published [catalogue](https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/tools/) to use search, or serve this checkout over a local static HTTP server. The catalogue fetches public JSON, so opening the HTML through file:// is not the supported route. More public records require review before release.
 
 ## Comparison guides
 - [Agent frameworks](compare/agent-frameworks.html)

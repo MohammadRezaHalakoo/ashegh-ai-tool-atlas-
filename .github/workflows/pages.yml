@@ -48,6 +48,8 @@ jobs:
           python -m json.tool _site/data/free_ai_model_api.json > /dev/null
           cp -r project-bootstrap _site/project-bootstrap
           test -s _site/project-bootstrap/index.html
+          cp -r ecosystem _site/ecosystem
+          test -s _site/ecosystem/index.html
           cp -r compare _site/compare
           cp -r tools _site/tools
           test -s _site/tools/index.html

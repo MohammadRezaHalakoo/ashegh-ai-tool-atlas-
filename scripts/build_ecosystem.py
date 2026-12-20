@@ -1,0 +1,57 @@
+"""Generate the public ecosystem index from public deployment datasets only."""
+import html
+import json
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlencode
+
+ROOT=Path(__file__).resolve().parents[1]
+def read(name):
+    return json.loads((ROOT/'data'/name).read_text(encoding='utf-8'))
+
+def build():
+    items=read('public_examples.json')['items']
+    api=read('free_ai_model_api.json')
+    categories=Counter(v['category'] for v in items)
+    if len({v['id'].lower() for v in items})!=len(items):
+        raise ValueError('Duplicate public catalogue IDs')
+    if any(v.get('approved_for_execution') is not False for key in ('providers','models','routes') for v in api[key]):
+        raise ValueError('Public API references cannot signal execution approval')
+    esc=html.escape
+    def filt(name):return '../tools/?'+esc(urlencode({'category':name}),quote=True)+'#catalogue'
+    titles={'Trading Research & Backtesting':'پژوهش ترید و بک‌تست','Learning & Education':'آموزش تعاملی','SEO & AI Visibility':'سئو و دیده‌شدن در AI','MCP, Skills & Plugins':'اسکیل‌ها و MCP','AI Coding':'کدنویسی با AI','RAG & Search':'بازیابی دانش و جست‌وجو'}
+    cards=[]
+    for n,c in sorted(categories.items(),key=lambda x:x[0].casefold()):
+        desc=titles.get(n)
+        cards.append(f'<article class="card" data-category="{esc(n,quote=True)}"><h3><a href="{filt(n)}">{esc(n)}</a></h3>'
+                     +(f'<p lang="fa" dir="rtl">{esc(desc)}</p>' if desc else '')
+                     +f'<p><strong>{c}</strong> source-linked {"tool" if c==1 else "tools"}</p></article>')
+    home=(ROOT/'index.html').read_text(encoding='utf-8')
+    start=home.index('<svg',home.index('class="brand"')); end=home.index('</svg>',start)+6
+    logo=home[start:end]
+    out=f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
+<body><a class="skip" href="#content">Skip to ecosystem</a><header class="dark top"><nav class="wrap nav" aria-label="Site navigation">
+<a href="../index.html" class="brand">{logo}Ashegh AI Tool Atlas</a><div class="navlinks"><a href="../tools/">Catalogue</a><a href="../compare/">Compare</a><a href="../project-bootstrap/">Project Bootstrap</a><a href="./" aria-current="page">Ecosystem</a></div>
+</nav></header>
+<header class="hero dark"><div class="wrap subhero"><p class="eyebrow">Catalogue map <span lang="fa" dir="rtl">| نقشهٔ اطلس</span></p><h1>Atlas ecosystem</h1>
+<p class="lede">One public map for tools, model/API references, research categories and project skill guides.</p></div></header>
+<main id="content" class="wrap main document-body" tabindex="-1">
+<section class="notice" aria-labelledby="public-surfaces"><h2 id="public-surfaces">Public sections <span lang="fa" dir="rtl">| بخش‌های عمومی</span></h2>
+<ul class="checklist"><li><a href="../tools/">Tool catalogue</a>: <strong id="public-count">{len(items)}</strong> source-linked tools in <strong id="category-count">{len(categories)}</strong> categories.</li>
+<li><a href="../project-bootstrap/">Project Bootstrap &amp; Native Skills</a>: bilingual educational guide, not an installed skill bundle.</li>
+<li><a href="../free-ai-api/">Free AI Model &amp; API Atlas</a>: <strong>{len(api['providers'])}</strong> providers, <strong>{len(api['models'])}</strong> documented model endpoints and <strong>{len(api['routes'])}</strong> dynamic router. Runtime and free access are not verified.</li>
+<li><a href="../compare/">Comparison guides</a>: model serving, retrieval, agent frameworks and MCP.</li></ul></section>
+<section class="notice"><h2>How to read the listings</h2><p>Source review, local installation, native skill discovery and task acceptance are separate. Historical trading research lists charting and backtesting references only. The site does not publish private registry rows, unpublished research, or live trading instructions.</p>
+<p lang="fa" dir="rtl">ثبت منبع به معنی نصب، اجرای اسکیل یا تأیید امنیت نیست. بخش ترید فقط برای چارت تاریخی و بک‌تست است.</p></section>
+<section aria-labelledby="all-categories"><div class="headrow"><h2 id="all-categories">All catalogue categories <span lang="fa" dir="rtl">| همهٔ دسته‌ها</span></h2></div><div class="grid">{''.join(cards)}</div></section>
+</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer></body></html>
+"""
+    dest=ROOT/'ecosystem'/'index.html'
+    dest.parent.mkdir(exist_ok=True)
+    dest.write_text(out,encoding='utf-8')
+    return len(items),len(categories)
+
+if __name__=='__main__':
+    print('Generated ecosystem index:',build())

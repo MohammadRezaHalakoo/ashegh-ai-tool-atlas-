@@ -648,6 +648,13 @@
       "url": "https://github.com/HKUDS/LightRAG"
     },
     {
+      "id": "github:huggingface/diffusers",
+      "name": "Hugging Face Diffusers",
+      "category": "Multimodal AI",
+      "url": "https://github.com/huggingface/diffusers",
+      "description": "Python diffusion-model tooling and pipelines; model and dataset rights are separate."
+    },
+    {
       "id": "github:huggingface/transformers",
       "name": "transformers",
       "category": "Foundation Models",
@@ -1131,6 +1138,20 @@
       "description": "Self-hostable web interface for AI systems."
     },
     {
+      "id": "github:openai/codex",
+      "name": "OpenAI Codex",
+      "category": "AI Coding",
+      "url": "https://github.com/openai/codex",
+      "description": "Official source repository for the Codex coding agent and CLI; a catalogue reference, not an installation."
+    },
+    {
+      "id": "github:openai/openai-cookbook",
+      "name": "OpenAI Cookbook",
+      "category": "Developer Tooling",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and reference material for building with OpenAI APIs; examples may require paid API access."
+    },
+    {
       "id": "github:openai/whisper",
       "name": "whisper",
       "category": "Speech & Audio",
@@ -1215,6 +1236,13 @@
       "description": "Directory of MCP servers; listed services need individual review."
     },
     {
+      "id": "github:pytorch/executorch",
+      "name": "ExecuTorch",
+      "category": "Local Inference",
+      "url": "https://github.com/pytorch/executorch",
+      "description": "PyTorch edge inference runtime for devices; platform support and performance not independently tested."
+    },
+    {
       "id": "github:pytorch/pytorch",
       "name": "PyTorch",
       "category": "Model Training",
@@ -1227,6 +1255,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/qdrant/qdrant",
       "description": "Vector search engine and database."
+    },
+    {
+      "id": "github:qwenlm/qwen-code",
+      "name": "Qwen Code",
+      "category": "AI Coding",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "Terminal coding agent maintained by the Qwen project; configuration, billing, and permissions are not reviewed."
     },
     {
       "id": "github:rfgplk/fibmalloc",
