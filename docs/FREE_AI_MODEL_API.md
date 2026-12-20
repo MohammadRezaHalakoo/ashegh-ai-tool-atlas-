@@ -61,3 +61,7 @@ OpenRouter's [free router](https://openrouter.ai/docs/cookbook/get-started/free-
 - Prohibit unofficial reverse-engineered chat endpoints, shared/leaked keys, rate-limit circumvention, paid fallback and private prompts. API trial != open weights != free production rights.
 - OpenCode integration: consult [current provider docs](https://opencode.ai/docs/providers); use exact provider ID, native or compatible API and local environment keys. No credentials in the registry. Never automatically activate a candidate. Validate using synthetic text/image/tool-call tests only after explicit account and cost checks.
 
+
+
+### Metadata watch addition
+Daily discovery now also runs a keyless GET-only collector against the documented Models.dev catalogue, OpenRouter model metadata and FreeLLM community status JSON. It records explicitly zero input/output model prices as **unreviewed candidates**, not approved endpoints. It never calls model inference or promotes entries. Any source/schema failure preserves the prior queue; the step warns without blocking the existing GitHub discovery. Queue: `data/free_ai_api_discovery_candidates.json`. Initial state NOT_RUN; fixture tests only, actual scheduled run still needs confirmation. Community data is never proof of current price. Pages does not package the candidate queue.
