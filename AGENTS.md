@@ -83,3 +83,8 @@ Reconciled ten source identities and pinned README/root terms; Graft redirects t
 ## 2026-12-19 — uai local inference source intake
 
 Added a source-only entry for the hardware-aware Ollama setup CLI. Verified pinned README and root MIT license; model terms, installation, optional remote bridge and benchmarks were not validated. See `docs/reviews/UAI_2026-12-19_SOURCE_RECEIPT.json`. Generated a public profile from upstream metadata only.
+
+
+## 2026-12-20 — Ten-card-group manual skill intake
+
+Reconciled all 60 titles with canonical repository identities and pinned documentation. Scope exclusions and review holds are accounted for without promotion. See `docs/reviews/TEAM_SKILLS_2026-12-20_SOURCE_RECEIPT.json`. Only curated source links and generated profiles; no private registry data exported. No installation, runtime, or third-party access.
