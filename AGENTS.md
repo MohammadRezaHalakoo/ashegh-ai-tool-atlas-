@@ -108,3 +108,8 @@ Daily discovery now also runs a keyless GET-only collector against the documente
 
 ### Public publication boundary
 Only five official-documentation provider references and the 17 exact documented model endpoints are in the deployable data file. The 18 community reports (including two non-public-API exclusions) are in `data/free_ai_api_provider_watchlist.json`; neither that file nor automated candidate snapshots are packaged by Pages. New candidates require official-source review before promotion. Source-only listings are not API/runtime or privacy approval.
+
+
+### 2026-12-20 — Free AI Model & API Atlas Phase 2
+- 19 additional documented model routes; 36 total; 9 provider records including 9 official providers. Trials distinguished from recurring free plans. Exact provider/model identity; community sources remain leads.
+- Six weighted evaluation dimensions, all NOT_RUN; no activation, no keys, no inference, no confidential data. Daily metadata collector reconciles known exact IDs and flags missing free variants for review; fixture tests added, runtime/scheduled execution remains unverified until receipts.

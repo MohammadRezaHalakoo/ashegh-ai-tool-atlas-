@@ -73,6 +73,65 @@
       "runtime_status": "NOT_RUN",
       "privacy": "UNVERIFIED",
       "approved_for_execution": false
+    },
+    {
+      "id": "google-gemini",
+      "name": "Google Gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "key_url": "https://aistudio.google.com/app/apikey",
+      "source_url": "https://aistudio.google.com/docs/pricing",
+      "access": "FREE_PLAN",
+      "limits": "Eligible free-tier projects; model-specific limits and regional terms; extra features may cost money.",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "privacy_note": "Unpaid data-use rules vary by region; EEA/UK/Swiss paid-service data rules apply even to unpaid quota; API clients offered to users in those regions require paid services. No confidential data pending review.",
+      "privacy_source": "https://aistudio.google.com/docs/terms"
+    },
+    {
+      "id": "zai",
+      "name": "Z.AI",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "key_url": null,
+      "source_url": "https://docs.z.ai/guides/overview/pricing",
+      "access": "FREE_PLAN",
+      "limits": "Selected Flash models only; other models billed. Quota and eligibility unverified.",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "base_url": "https://api.cerebras.ai/v1",
+      "key_url": "https://cloud.cerebras.ai/",
+      "source_url": "https://inference-docs.cerebras.ai/console/account-billing",
+      "access": "TRIAL_CREDITS",
+      "limits": "One-time $5 trial credit, expires after 30 days; verified payment method required. Not a recurring free plan.",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED"
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba Cloud Model Studio",
+      "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "key_url": null,
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "access": "NEW_USER_QUOTA",
+      "limits": "Selected models: 1M initial tokens in Singapore international region, 90 days; paid overage possible. Free Quota Only setting must be independently verified before use.",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "quota_source": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota"
     }
   ],
   "models": [
@@ -94,7 +153,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "nvidia:minimaxai/minimax-m3.1-flash",
@@ -115,7 +176,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "nvidia:nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -136,7 +199,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "nvidia:stepfun-ai/step-5-preview",
@@ -156,7 +221,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "nvidia:nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -175,7 +242,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:deepseek-v4.1-flash-free",
@@ -192,7 +261,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:nemotron-3.5-super-vl-free",
@@ -209,7 +280,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:nemotron-3.5-lightning-free",
@@ -226,7 +299,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:flint-v1.1-free",
@@ -243,7 +318,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:mimo-v2.6-flash-free",
@@ -260,7 +337,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:hy4-flash-free",
@@ -277,7 +356,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:subq-savant-1.4-free",
@@ -294,7 +375,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:tidepool-alpha-free",
@@ -311,7 +394,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "opencode:iceman-free",
@@ -328,7 +413,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "groq:openai/gpt-oss-120b",
@@ -345,7 +432,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "groq:openai/gpt-oss-20b",
@@ -362,7 +451,9 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
     },
     {
       "id": "groq:qwen/qwen3.8-27b",
@@ -379,7 +470,490 @@
       "evidence": "OFFICIAL_DOCUMENTATION",
       "runtime_status": "NOT_RUN",
       "approved_for_execution": false,
-      "privacy": "UNVERIFIED"
+      "privacy": "UNVERIFIED",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "nvidia:thinkingmachines/inkling-2-mini",
+      "provider": "nvidia",
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Coding, architecture, multimodal agent",
+      "source_url": "https://build.nvidia.com/thinkingmachines/inkling-2-mini",
+      "access": "PROTOTYPE_FREE_ENDPOINT",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Prototype endpoint; quota and account availability unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "nvidia:thinkingmachines/inkling-2-small",
+      "provider": "nvidia",
+      "model_id": "thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Coding, architecture, multimodal agent",
+      "source_url": "https://build.nvidia.com/thinkingmachines/inkling-2-small",
+      "access": "PROTOTYPE_FREE_ENDPOINT",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Prototype endpoint; quota and account availability unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "nvidia:poolside/laguna-xs-2.1",
+      "provider": "nvidia",
+      "model_id": "poolside/laguna-xs-2.1",
+      "name": "Laguna XS 2.1",
+      "input_modalities": [
+        "text"
+      ],
+      "context": "262K",
+      "tool_calling": true,
+      "intended_use": "Coding and tool use",
+      "source_url": "https://build.nvidia.com/poolside/laguna-xs-2.1",
+      "access": "PROTOTYPE_FREE_ENDPOINT",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Prototype endpoint; quota and account availability unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "nvidia:nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "nvidia",
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "Nemotron 3 Ultra",
+      "input_modalities": [
+        "text"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Architecture, reasoning and coding",
+      "source_url": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b",
+      "access": "PROTOTYPE_FREE_ENDPOINT",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Prototype endpoint; quota and account availability unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "nvidia:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "provider": "nvidia",
+      "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "name": "Nemotron 3 Nano Omni",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "context": "262K",
+      "tool_calling": true,
+      "intended_use": "Multimodal QA, OCR, audio and video",
+      "source_url": "https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "access": "PROTOTYPE_FREE_ENDPOINT",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Prototype endpoint; quota and account availability unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "nvidia:z-ai/glm-5.3-flash",
+      "provider": "nvidia",
+      "model_id": "z-ai/glm-5.3-flash",
+      "name": "GLM 5.3 Flash",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Coding, vision and agentic workflows",
+      "source_url": "https://build.nvidia.com/z-ai/glm-5.3-flash",
+      "access": "PROTOTYPE_FREE_ENDPOINT",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Prototype endpoint; quota and account availability unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "google-gemini:gemini-4-hydrogen",
+      "provider": "google-gemini",
+      "model_id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "file"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Coding, architecture, document and multimodal QA",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+      "access": "FREE_PLAN",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://aistudio.google.com/docs/pricing",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_note": "Eligible free tier; no grounding or paid features implied.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "google-gemini:gemini-3.8-flash",
+      "provider": "google-gemini",
+      "model_id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Coding, multimodal reasoning and tool use",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
+      "access": "FREE_PLAN",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://aistudio.google.com/docs/pricing",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_note": "Eligible free tier; no grounding or paid features implied.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "google-gemini:gemini-helium",
+      "provider": "google-gemini",
+      "model_id": "gemini-helium",
+      "name": "Gemini Helium",
+      "input_modalities": null,
+      "context": null,
+      "tool_calling": null,
+      "intended_use": "Reasoning and coding evaluation candidate",
+      "source_url": "https://aistudio.google.com/docs/models/gemini-helium",
+      "access": "FREE_PLAN",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://aistudio.google.com/docs/pricing",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_note": "Eligible free tier; no grounding or paid features implied.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "openrouter",
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "Nemotron 3 Ultra (free)",
+      "input_modalities": [
+        "text"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Architecture and coding; provider-specific route",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "access": "FREE_VARIANTS",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Documented zero input/output token price; rate limits, additional charges and provider privacy not validated.",
+      "price_source": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "provider": "openrouter",
+      "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "Nemotron 3 Nano Omni (free)",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "context": "256K",
+      "tool_calling": true,
+      "intended_use": "Multimodal QA; provider-specific route",
+      "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "access": "FREE_VARIANTS",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Documented zero input/output token price; rate limits, additional charges and provider privacy not validated.",
+      "price_source": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "openrouter:qwen/qwen3-coder:free",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3-coder:free",
+      "name": "Qwen3 Coder (free)",
+      "input_modalities": [
+        "text"
+      ],
+      "context": "1M",
+      "tool_calling": true,
+      "intended_use": "Coding and repository agent",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder:free",
+      "access": "FREE_VARIANTS",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "cost_note": "Documented zero input/output token price; rate limits, additional charges and provider privacy not validated.",
+      "price_source": "https://openrouter.ai/qwen/qwen3-coder:free",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "zai:glm-4.7-flash",
+      "provider": "zai",
+      "model_id": "glm-4.7-flash",
+      "name": "GLM 4.7 Flash",
+      "input_modalities": [
+        "text"
+      ],
+      "context": "200K",
+      "tool_calling": null,
+      "intended_use": "Coding and frontend/backend evaluation",
+      "source_url": "https://docs.z.ai/guides/llm/glm-4.7",
+      "access": "FREE_PLAN",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://docs.z.ai/guides/overview/pricing",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_note": "Documented free Flash token pricing; quota and account eligibility unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "zai:glm-4.6v-flash",
+      "provider": "zai",
+      "model_id": "glm-4.6v-flash",
+      "name": "GLM 4.6V Flash",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "context": "128K",
+      "tool_calling": null,
+      "intended_use": "Visual QA, OCR, documents and frontend",
+      "source_url": "https://docs.z.ai/guides/vlm/glm-4.6v",
+      "access": "FREE_PLAN",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://docs.z.ai/guides/overview/pricing",
+      "price_usd_per_million": {
+        "input": 0,
+        "output": 0
+      },
+      "cost_note": "Documented free Flash token pricing; quota and account eligibility unverified.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "cerebras:inkling-2-small",
+      "provider": "cerebras",
+      "model_id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "input_modalities": null,
+      "context": "64K",
+      "tool_calling": null,
+      "intended_use": "Coding and architecture trial evaluation candidate",
+      "source_url": "https://inference-docs.cerebras.ai/models/overview",
+      "access": "TRIAL_CREDITS",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://inference-docs.cerebras.ai/console/account-billing",
+      "cost_note": "Trial credits only (not $0 token pricing); payment verification required.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "cerebras:gpt-oss-120b",
+      "provider": "cerebras",
+      "model_id": "gpt-oss-120b",
+      "name": "GPT OSS 120B",
+      "input_modalities": null,
+      "context": "65K",
+      "tool_calling": null,
+      "intended_use": "Coding and architecture trial evaluation candidate",
+      "source_url": "https://inference-docs.cerebras.ai/models/overview",
+      "access": "TRIAL_CREDITS",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://inference-docs.cerebras.ai/console/account-billing",
+      "cost_note": "Trial credits only (not $0 token pricing); payment verification required.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "cerebras:qwen-3.8-27b",
+      "provider": "cerebras",
+      "model_id": "qwen-3.8-27b",
+      "name": "Qwen 3.8 27B",
+      "input_modalities": null,
+      "context": "64K",
+      "tool_calling": null,
+      "intended_use": "Coding and architecture trial evaluation candidate",
+      "source_url": "https://inference-docs.cerebras.ai/models/overview",
+      "access": "TRIAL_CREDITS",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://inference-docs.cerebras.ai/console/account-billing",
+      "cost_note": "Trial credits only (not $0 token pricing); payment verification required.",
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null
+    },
+    {
+      "id": "alibaba:qwen4-max",
+      "provider": "alibaba",
+      "model_id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "input_modalities": null,
+      "context": null,
+      "tool_calling": null,
+      "intended_use": "Architecture and coding trial evaluation candidate",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "access": "NEW_USER_QUOTA",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "cost_note": "1M initial tokens, 90 days, Singapore international; paid overage possible.",
+      "after_quota_usd_per_million": {
+        "input": 1.5,
+        "output": 4.5
+      },
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null,
+      "quota_source": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota"
+    },
+    {
+      "id": "alibaba:qwen3.8-max",
+      "provider": "alibaba",
+      "model_id": "qwen3.8-max",
+      "name": "Qwen3.8 Max",
+      "input_modalities": null,
+      "context": null,
+      "tool_calling": null,
+      "intended_use": "Architecture and coding trial evaluation candidate",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "access": "NEW_USER_QUOTA",
+      "last_checked": "2026-12-20",
+      "evidence": "OFFICIAL_DOCUMENTATION",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "privacy": "UNVERIFIED",
+      "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "cost_note": "1M initial tokens, 90 days, Singapore international; paid overage possible.",
+      "after_quota_usd_per_million": {
+        "input": 2,
+        "output": 6
+      },
+      "evaluation_status": "NOT_RUN",
+      "evaluation_score": null,
+      "quota_source": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota"
     }
   ],
   "routes": [
@@ -429,6 +1003,87 @@
     {
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "kind": "official provider pricing"
+    },
+    {
+      "url": "https://github.com/mnk-works/opencode-free-providers",
+      "kind": "COMMUNITY_REPORT_ONLY — discovery lead, no execution or price guarantee"
+    },
+    {
+      "url": "https://github.com/reqsgjh/free-coding-agent-models",
+      "kind": "COMMUNITY_REPORT_ONLY — discovery lead, no execution or price guarantee"
+    },
+    {
+      "url": "https://github.com/ai-gateways/awesome-free-ai-providers",
+      "kind": "COMMUNITY_REPORT_ONLY — discovery lead, no execution or price guarantee"
+    },
+    {
+      "url": "https://github.com/6yte96/freebuffet",
+      "kind": "COMMUNITY_REPORT_ONLY — discovery lead, no execution or price guarantee"
+    },
+    {
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "kind": "COMMUNITY_REPORT_ONLY — discovery lead, no execution or price guarantee"
+    },
+    {
+      "url": "https://aistudio.google.com/docs/pricing",
+      "kind": "official provider pricing or billing"
+    },
+    {
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "kind": "official provider pricing or billing"
+    },
+    {
+      "url": "https://inference-docs.cerebras.ai/console/account-billing",
+      "kind": "official provider pricing or billing"
+    },
+    {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "kind": "official provider pricing or billing"
     }
-  ]
+  ],
+  "evaluation": {
+    "status": "NOT_RUN",
+    "score": null,
+    "method": "Weighted score only after reproducible, synthetic fixture evaluation. Unknown capabilities are not a pass. No automatic activation.",
+    "criteria": [
+      {
+        "id": "coding",
+        "weight": 25,
+        "method": "Hidden functional tests, regression fixes, repository edits and test pass rate."
+      },
+      {
+        "id": "architecture",
+        "weight": 20,
+        "method": "Constraint adherence, design trade-offs, security boundaries, maintainability and integration."
+      },
+      {
+        "id": "multimodal",
+        "weight": 15,
+        "method": "Synthetic Persian OCR/document and screenshot QA; modality-specific accuracy, unsupported input marked not applicable."
+      },
+      {
+        "id": "tool_calling",
+        "weight": 15,
+        "method": "Schema validity, correct tool selection, multi-turn results and refusal of unauthorized actions."
+      },
+      {
+        "id": "cost",
+        "weight": 15,
+        "method": "Verify both token prices, extra charges, quota, expiration, region and account; fail closed on unknown charges or paid fallback."
+      },
+      {
+        "id": "privacy",
+        "weight": 10,
+        "method": "Verify applicable terms, retention, training, region and organization approval; no confidential prompts."
+      }
+    ],
+    "gates": [
+      "Explicit account/quota and cost check; no paid fallback",
+      "Provider-specific privacy and terms review",
+      "Synthetic or public fixtures only; no secrets",
+      "Exact model ID and reproducible receipt; no inference until separately approved"
+    ],
+    "opencode": "Consult native or compatible provider documentation and confirm exact model ID and modalities; no automatic configuration or key access."
+  },
+  "phase": "2"
 }
