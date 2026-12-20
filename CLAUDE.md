@@ -111,3 +111,7 @@ Added a separate source-reference registry (23 provider watchlist entries, 17 ex
 
 ### Metadata watch addition
 Daily discovery now also runs a keyless GET-only collector against the documented Models.dev catalogue, OpenRouter model metadata and FreeLLM community status JSON. It records explicitly zero input/output model prices as **unreviewed candidates**, not approved endpoints. It never calls model inference or promotes entries. Any source/schema failure preserves the prior queue; the step warns without blocking the existing GitHub discovery. Queue: `data/free_ai_api_discovery_candidates.json`. Initial state NOT_RUN; fixture tests only, actual scheduled run still needs confirmation. Community data is never proof of current price. Pages does not package the candidate queue.
+
+
+### Public publication boundary
+Only five official-documentation provider references and the 17 exact documented model endpoints are in the deployable data file. The 18 community reports (including two non-public-API exclusions) are in `data/free_ai_api_provider_watchlist.json`; neither that file nor automated candidate snapshots are packaged by Pages. New candidates require official-source review before promotion. Source-only listings are not API/runtime or privacy approval.

@@ -2,7 +2,7 @@
 
 Snapshot: 2026-12-20. **Reference-only; no inference requests or API keys tested.** This is a separate provider/model registry, not a second tool repository inventory. No zero-cost or production-use guarantee.
 
-## Provider watchlist
+## Official provider references
 
 | Provider | Status | Quota / conditions | Source |
 |---|---|---|---|
@@ -11,24 +11,8 @@ Snapshot: 2026-12-20. **Reference-only; no inference requests or API keys tested
 | OpenRouter | FREE_VARIANTS | 20 RPM and 50 requests/day without credit purchase; only :free variants; limits and provider availability may change. | [Evidence](https://openrouter.ai/collections/free-models) |
 | Groq | FREE_PLAN | Model-specific limits; actual account quota must be checked. | [Evidence](https://console.groq.com/docs/rate-limits) |
 | Cloudflare Workers AI | FREE_ALLOCATION | 10,000 neurons/day on Workers Free; some frontier models require paid billing; account-scoped endpoint. | [Evidence](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
-| ModelScope | COMMUNITY_CANDIDATE | Check official API terms and eligible models. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Google Gemini | COMMUNITY_CANDIDATE | Check official free-tier eligibility, supported models and data use. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Kilo Code | COMMUNITY_CANDIDATE | Check gateway terms, API availability and model pricing. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| LLM7.io | COMMUNITY_CANDIDATE | Check terms, key requirements and provider provenance. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Mistral AI | COMMUNITY_CANDIDATE | Credits and metered billing may apply. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Cohere | COMMUNITY_CANDIDATE | Check trial key restrictions and endpoint compatibility. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| OVHcloud AI Endpoints | COMMUNITY_CANDIDATE | Confirm any anonymous or free allocation. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Agnes AI | COMMUNITY_CANDIDATE | Check official API and pricing. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Aion Labs | COMMUNITY_CANDIDATE | Native REST; OpenCode compatibility unverified. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Gonka Broker | COMMUNITY_CANDIDATE | Check pricing, terms, and endpoint ownership. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Z.AI | COMMUNITY_CANDIDATE | Check regional and model-specific free eligibility. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Chutes.ai | COMMUNITY_CANDIDATE | Check current free vs paid plan. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| GLHF | COMMUNITY_CANDIDATE | Check current availability and quota. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| xAI | COMMUNITY_CANDIDATE | Credits claimed by community; no free entitlement confirmed. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| SiliconFlow | COMMUNITY_CANDIDATE | Check free models and region. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Ollama Cloud | COMMUNITY_CANDIDATE | Check cloud free quota separately from local Ollama. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Perch AI | NOT_PUBLIC_API_REPORTED | Excluded from API shortlist: community reports chat workbench only. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
-| Cline | NOT_PUBLIC_API_REPORTED | Excluded: community reports free promotional models are IDE/CLI only. | [Evidence](https://github.com/open-free-llm-api/awesome-freellm-apis/blob/main/status.json) |
+
+18 additional reports (including two non-API exclusions) remain in `data/free_ai_api_provider_watchlist.json`, which is not packaged into the public site. They require official-source review before publication.
 
 ## Provider-specific model IDs
 

@@ -51,4 +51,4 @@ See [comparison methodology](docs/COMPARISON_METHODOLOGY.md) for evidence limita
 
 ## Free AI Model & API Atlas
 
-Explore the [public API directory](free-ai-api/index.html), [reference notes](docs/FREE_AI_MODEL_API.md), and [machine-readable data](data/free_ai_model_api.json). The directory distinguishes officially documented free access from community candidates; no endpoint is live-tested or approved for private data. Daily GitHub discovery includes `topic:free-llm-api` and remains review gated.
+Explore the [public API directory](free-ai-api/index.html), [reference notes](docs/FREE_AI_MODEL_API.md), and [machine-readable data](data/free_ai_model_api.json). The directory lists official-source references only; community candidates are kept separately and not deployed; no endpoint is live-tested or approved for private data. Daily GitHub discovery includes `topic:free-llm-api` and remains review gated.
