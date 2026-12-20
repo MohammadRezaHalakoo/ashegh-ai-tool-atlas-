@@ -30,7 +30,8 @@ QUERIES={
  "Knowledge Graphs":"topic:knowledge-graph",
  "Synthetic Data":"topic:synthetic-data",
  "Robotics":"topic:robotics",
- "AI Infrastructure":"topic:mlops"
+ "AI Infrastructure":"topic:mlops",
+ "Free AI Model & API":"topic:free-llm-api"
 }
 HEADERS={"Accept":"application/vnd.github+json","User-Agent":"ashegh-atlas-public-discovery"}
 if os.environ.get("GITHUB_TOKEN"):HEADERS["Authorization"]="Bearer "+os.environ["GITHUB_TOKEN"]

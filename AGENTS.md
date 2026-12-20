@@ -95,3 +95,16 @@ Reconciled all 60 titles with canonical repository identities and pinned documen
 Reconciled 60 additional cards (53 distinct, 32 already encountered in the first set). See `docs/reviews/TEAM_SKILLS_FOLLOWUP_2026-12-20_SOURCE_RECEIPT.json` for title-level source and status. Generated the new public profiles with no private registry export. No installation, runtime testing or access to connected accounts.
 
 Source receipt erratum: Graphify is Apache-2.0 with retained MIT terms only for pre-relicensing contributions (pinned NOTICE checked); Twenty also identifies individually licensed MIT packages. No listing, registry row or snapshot changed.
+
+
+## 2026-12-20 — Free AI Model & API Atlas
+
+Added a separate source-reference registry (23 provider watchlist entries, 17 exact documented model endpoints, one dynamic free router). Five providers have official free-access documentation; other entries are community candidates or non-API exclusions. Daily GitHub taxonomy extended to 25 domains with `topic:free-llm-api`; no automatic provider trust, live model calls, credentials, billing, or benchmark claims. Public-only data, separate directory route and Pages packaging; no private registry imported. Rollback: close this review branch or revert its isolated commit. Verify CI before merge; scheduled discovery and runtime access not demonstrated.
+
+
+### Metadata watch addition
+Daily discovery now also runs a keyless GET-only collector against the documented Models.dev catalogue, OpenRouter model metadata and FreeLLM community status JSON. It records explicitly zero input/output model prices as **unreviewed candidates**, not approved endpoints. It never calls model inference or promotes entries. Any source/schema failure preserves the prior queue; the step warns without blocking the existing GitHub discovery. Queue: `data/free_ai_api_discovery_candidates.json`. Initial state NOT_RUN; fixture tests only, actual scheduled run still needs confirmation. Community data is never proof of current price. Pages does not package the candidate queue.
+
+
+### Public publication boundary
+Only five official-documentation provider references and the 17 exact documented model endpoints are in the deployable data file. The 18 community reports (including two non-public-API exclusions) are in `data/free_ai_api_provider_watchlist.json`; neither that file nor automated candidate snapshots are packaged by Pages. New candidates require official-source review before promotion. Source-only listings are not API/runtime or privacy approval.

@@ -42,6 +42,10 @@ jobs:
           mkdir -p _site/data
           cp data/public_examples.json _site/data/public_examples.json
           if [ -f data/source_metadata.json ]; then cp data/source_metadata.json _site/data/source_metadata.json; fi
+          cp data/free_ai_model_api.json _site/data/free_ai_model_api.json
+          cp -r free-ai-api _site/free-ai-api
+          test -s _site/free-ai-api/index.html
+          python -m json.tool _site/data/free_ai_model_api.json > /dev/null
           cp -r compare _site/compare
           cp -r tools _site/tools
           test -s _site/tools/index.html
