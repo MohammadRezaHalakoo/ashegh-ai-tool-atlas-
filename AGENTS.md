@@ -118,3 +118,8 @@ Only five official-documentation provider references and the 17 exact documented
 Reused the published Atlas forest/cream/mint theme, compass brand, navigation, subhero, field/card/button components and responsive layout. Added translated navigation and RTL prompt handling; generator and deterministic regression checks updated. No profile, registry, command logic or runtime status changed. Local Python/Node checks passed; verify exact-head CI and live deployment before declaring release. Rollback: revert this isolated design commit.
 
 Live browser smoke revealed a stale shared CSS cache after Pages deploy. Bootstrap generator now emits a content-hash CSS query version; regression test verifies the exact hash.
+
+
+## 2026-12-20 — GitTrend Top 10 source intake
+
+See `docs/reviews/GITTREND_2026-12-20_SOURCE_RECEIPT.json` for ten dispositions: 6 ADDED_REFERENCE, 2 HOLD, 1 ALREADY_LISTED, 1 EXCLUDED_SCOPE. Root-source evidence is pinned; no activation, model download, permissions approval, or benchmark. Existing public profiles retained; rebuild profiles and sitemap using the standard generator.

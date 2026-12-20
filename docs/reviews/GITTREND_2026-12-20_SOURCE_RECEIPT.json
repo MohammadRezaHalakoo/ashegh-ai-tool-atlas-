@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "scope": "Ten titles on the submitted GitTrend summary card; nine with upstream identity and pinned root evidence; one scope exclusion. No screenshots or tool execution.",
+  "dispositions": {
+    "ADDED_REFERENCE": 6,
+    "HOLD": 2,
+    "ALREADY_LISTED": 1,
+    "EXCLUDED_SCOPE": 1
+  },
+  "records": [
+    {
+      "id": "github:ace-music/ace-music-v1-flash",
+      "title": "ACE Music V1 Flash",
+      "description": "Local music generation research; model and output rights are separate.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source_repository_id": 1492178819,
+      "source_pin": "122a39098aa0854cdb6e2b439d959b79a4b018d7",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/122a39098aa0854cdb6e2b439d959b79a4b018d7/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "6e7bb0742188f4c7a6de0340d8d9938128349f14",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/122a39098aa0854cdb6e2b439d959b79a4b018d7/README.md"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "limit": "Root Apache-2.0 is not a clearance of weights, recordings, or rights in generated music.",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "T3 Code",
+      "description": "Desktop and mobile interface for supervising coding agents and reviewing changes.",
+      "limit": "No compatibility, dependency, security, or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "reason": "Remote approvals and workspace access were not verified; MIT covers code, not branding.",
+      "public": "HOLD"
+    },
+    {
+      "title": "Dive Makeup",
+      "description": "Desktop tutoring and annotation; screen and microphone data handling not verified.",
+      "limit": "No compatibility, dependency, security, or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "reason": "Screen and microphone capture, provider data handling and control permissions were not verified.",
+      "public": "HOLD"
+    },
+    {
+      "id": "github:google/gnm",
+      "title": "GNM",
+      "description": "Research reference for parametric three-dimensional human head geometry.",
+      "url": "https://github.com/google/GNM",
+      "source_repository_id": 1189671154,
+      "source_pin": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "4a7b3523e1405d867e2fc65e3d58c3346b565236",
+          "url": "https://github.com/google/GNM/blob/90ba15b0d4ab97c32414a363463f66e8e9215b18/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "03b2c62f858ac9bbce3a1575070ce699d0b9289a",
+          "url": "https://github.com/google/GNM/blob/90ba15b0d4ab97c32414a363463f66e8e9215b18/README.md"
+        }
+      ],
+      "observed_root_terms": "Apache-2.0",
+      "limit": "Source reference only; use of real faces, model assets and third-party data was not assessed.",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:antirez/ds4",
+      "title": "ds4",
+      "description": "Local inference engine for DeepSeek V4 models.",
+      "url": "https://github.com/antirez/ds4",
+      "source_repository_id": 1231148626,
+      "source_pin": "dd23541a2df726dae82fbba1cbb4fb233a6e5f02",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "c5b10d432f8b1ce00e1f666f30be04b63cc46dd6",
+          "url": "https://github.com/antirez/ds4/blob/dd23541a2df726dae82fbba1cbb4fb233a6e5f02/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "eafda00ba754cdbe4b726733e6b9556eb568cb4d",
+          "url": "https://github.com/antirez/ds4/blob/dd23541a2df726dae82fbba1cbb4fb233a6e5f02/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "limit": "Model terms and upstream performance claims were not independently tested.",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:anomalyco/rune",
+      "title": "Rune",
+      "description": "Rust UI framework with a native GPU renderer and headless rendering.",
+      "url": "https://github.com/anomalyco/rune",
+      "source_repository_id": 1429303647,
+      "source_pin": "6d8d488df6c7bcca2739521cb2569a0445c0d94f",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "66aed1269d38e8aa2c090fbe20c52775e0fa9b32",
+          "url": "https://github.com/anomalyco/rune/blob/6d8d488df6c7bcca2739521cb2569a0445c0d94f/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "0122e9a4a58b038197461f8d2a7d8645b81f4476",
+          "url": "https://github.com/anomalyco/rune/blob/6d8d488df6c7bcca2739521cb2569a0445c0d94f/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "limit": "No compatibility, dependency, security, or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "title": "Superpowers",
+      "description": "Software development workflows structured as reusable agent skills.",
+      "url": "https://github.com/obra/superpowers",
+      "source_repository_id": 1073224795,
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+          "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+          "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "limit": "No compatibility, dependency, security, or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "public": "ALREADY_LISTED"
+    },
+    {
+      "id": "github:v3sr/chonk.cpp",
+      "title": "chonk.cpp",
+      "description": "llama.cpp-derived experimental CUDA inference optimizations.",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source_repository_id": 1501868908,
+      "source_pin": "18c72893f4c44b520a93840b260b1ea29c7e1ce7",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "c6261032d9a9d73697e214018ade5670cd3b99ba",
+          "url": "https://github.com/V3sr/chonk.cpp/blob/18c72893f4c44b520a93840b260b1ea29c7e1ce7/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "b6ce13254a1988ecccab402472bf56c597f1eaff",
+          "url": "https://github.com/V3sr/chonk.cpp/blob/18c72893f4c44b520a93840b260b1ea29c7e1ce7/README.md"
+        }
+      ],
+      "observed_root_terms": "MIT",
+      "limit": "Model terms and upstream performance claims were not independently tested.",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:immich-app/immich",
+      "title": "Immich",
+      "description": "Self-hosted photo and video management with machine-learning search.",
+      "url": "https://github.com/immich-app/immich",
+      "source_repository_id": 455229168,
+      "source_pin": "57b42822b1d63d013e46cf47fe9d1dcaf47e54af",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "94ae15a0fcbd45872c6d01efe11b6ed2a5746b37",
+          "url": "https://github.com/immich-app/immich/blob/57b42822b1d63d013e46cf47fe9d1dcaf47e54af/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "193a72d1b010787afc308648721f126bac0b5148",
+          "url": "https://github.com/immich-app/immich/blob/57b42822b1d63d013e46cf47fe9d1dcaf47e54af/README.md"
+        }
+      ],
+      "observed_root_terms": "AGPL-3.0",
+      "limit": "No personal media ingested; companion model terms and deployment were not audited.",
+      "runtime": "NOT_RUN",
+      "public": "ADDED_REFERENCE"
+    },
+    {
+      "title": "HexStrike AI",
+      "public": "EXCLUDED_SCOPE",
+      "reason": "Autonomous offensive security tooling is outside catalogue scope; no upstream lookup, link or operational review.",
+      "runtime": "NOT_RUN"
+    }
+  ]
+}
