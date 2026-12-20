@@ -1,0 +1,1096 @@
+{
+  "date": "2026-12-21",
+  "scope": "10 screenshots, including two exact repeats. 10 visible curriculum headings only; the advertised 150 concepts are not visible. No private content, third-party scripts or service accounts used.",
+  "records": [
+    {
+      "title": "OpenBar",
+      "kind": "repository",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:margbug01/openbar",
+      "source": "https://github.com/margbug01/OpenBar",
+      "source_repository_id": 1434024108,
+      "source_pin": "2bb318aa6524b493ceb73a2e2505ec37a30a805b",
+      "root_terms": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "c9cb71d2c4c46f75d11daa84c81fb6dd18e2e0b0",
+          "annotation": "MIT",
+          "identity": null,
+          "url": "https://github.com/margbug01/OpenBar/blob/2bb318aa6524b493ceb73a2e2505ec37a30a805b/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "31118311b5eef047607a60289f05a8ba71551d2b",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/margbug01/OpenBar/blob/2bb318aa6524b493ceb73a2e2505ec37a30a805b/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "OpenBB Open Data Platform",
+      "kind": "repository",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:openbq-org/openbb",
+      "source": "https://github.com/openbq-org/OpenBB",
+      "source_repository_id": 323048702,
+      "source_pin": "97d575ea360144bafb71e986040f27f9df5d6cef",
+      "root_terms": "Apache-2.0 (root text)",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "8e8cca33304520693be306cad3b55cba0c358676",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/openbq-org/OpenBB/blob/97d575ea360144bafb71e986040f27f9df5d6cef/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "50b697682036bd8de1ace483ed7ded872add87e7",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/openbq-org/OpenBB/blob/97d575ea360144bafb71e986040f27f9df5d6cef/README.md"
+        }
+      ],
+      "note": "OpenBB assets were handed to OpenBQ; use the verified canonical repository.",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Backtesting.py",
+      "kind": "repository",
+      "public_disposition": "NOT_LISTED",
+      "runtime": "NOT_RUN",
+      "note": "Existing hold preserved; root AGPL terms checked, with execution and reuse not approved.",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Freqtrade",
+      "kind": "repository",
+      "public_disposition": "NOT_LISTED",
+      "runtime": "NOT_RUN",
+      "note": "Existing hold preserved; exchange linking, credentials and trade execution not approved.",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "NautilusTrader",
+      "kind": "repository",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:nautechsystems/nautilus_trader",
+      "source": "https://github.com/nautechsystems/nautilus_trader",
+      "source_repository_id": 138552196,
+      "source_pin": "715fd0d57fc28cd8dcd379475626198b11af15aa",
+      "root_terms": "LGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "5550e2db15f239ea8d3cf54bfa3b035eab8d3174",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/nautechsystems/nautilus_trader/blob/715fd0d57fc28cd8dcd379475626198b11af15aa/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "b94d762098ef258527d88b627e5211f07a7446fa",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/nautechsystems/nautilus_trader/blob/715fd0d57fc28cd8dcd379475626198b11af15aa/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "TradeNote",
+      "kind": "repository",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:eleven-trading/tradenote",
+      "source": "https://github.com/Eleven-Trading/TradeNote",
+      "source_repository_id": 378445599,
+      "source_pin": "56eb096631f95c1cdf5d9ef416e7d0115c56465e",
+      "root_terms": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/Eleven-Trading/TradeNote/blob/56eb096631f95c1cdf5d9ef416e7d0115c56465e/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "aff2d6f7bab8f1629cec8031dca3e2846025ef0e",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/Eleven-Trading/TradeNote/blob/56eb096631f95c1cdf5d9ef416e7d0115c56465e/README.md"
+        }
+      ],
+      "note": "Use Eleven-Trading upstream linked from the mirrored README, not a copied repository.",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "TradingAgents",
+      "kind": "repository",
+      "public_disposition": "NOT_LISTED",
+      "runtime": "NOT_RUN",
+      "note": "Existing source-only research status preserved; no performance evaluation or live setup.",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Claude-Mem / mem-search",
+      "kind": "repository",
+      "public_disposition": "NOT_LISTED",
+      "runtime": "NOT_RUN",
+      "note": "Existing hold preserved; session capture, retention and data boundaries not approved.",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Context7",
+      "kind": "repository",
+      "public_disposition": "ALREADY_LISTED",
+      "runtime": "NOT_RUN",
+      "id": "github:upstash/context7",
+      "source": "https://github.com/upstash/context7",
+      "source_repository_id": 955620917,
+      "source_pin": "c06841ef69327d3007203e249266ce7597d96f79",
+      "root_terms": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "17900de42d69131467aaa7a53fa88b92d238dc63",
+          "annotation": "MIT",
+          "identity": null,
+          "url": "https://github.com/upstash/context7/blob/c06841ef69327d3007203e249266ce7597d96f79/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "4c806dab8b5b7852523be8f07282c0ee134eb8f2",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/upstash/context7/blob/c06841ef69327d3007203e249266ce7597d96f79/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Google Conductor",
+      "kind": "repository",
+      "public_disposition": "ALREADY_LISTED",
+      "runtime": "NOT_RUN",
+      "id": "github:gemini-cli-extensions/conductor",
+      "source": "https://github.com/gemini-cli-extensions/conductor",
+      "source_repository_id": 1117942206,
+      "source_pin": "6e8f9a860bcdd6a2c423473c12e745200688c633",
+      "root_terms": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/gemini-cli-extensions/conductor/blob/6e8f9a860bcdd6a2c423473c12e745200688c633/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "b095ba6b8fadd3ae42674fcaa6aeb0ddf135d710",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/gemini-cli-extensions/conductor/blob/6e8f9a860bcdd6a2c423473c12e745200688c633/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Superpowers",
+      "kind": "repository",
+      "public_disposition": "ALREADY_LISTED",
+      "runtime": "NOT_RUN",
+      "id": "github:obra/superpowers",
+      "source": "https://github.com/obra/superpowers",
+      "source_repository_id": 1073224795,
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "root_terms": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+          "annotation": "MIT",
+          "identity": null,
+          "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "Anthropic Skills",
+      "kind": "repository",
+      "public_disposition": "ALREADY_LISTED",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "root_terms": "UNKNOWN",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_ROOT_README_COMPONENT_TERMS_SEPARATE"
+    },
+    {
+      "title": "Anthropic Official Plugins",
+      "kind": "repository",
+      "public_disposition": "ALREADY_LISTED",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/claude-plugins-official",
+      "source": "https://github.com/anthropics/claude-plugins-official",
+      "source_repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "root_terms": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "5a5c942035dc451b226bb146ed9762c21a3beed0",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/README.md"
+        }
+      ],
+      "note": "",
+      "static_check": "PINNED_README_AND_ROOT_TERMS"
+    },
+    {
+      "title": "skill-creator",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/skill-creator/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/LICENSE.txt"
+        },
+        {
+          "path": "skills/skill-creator/SKILL.md",
+          "blob_sha": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+          "annotation": null,
+          "identity": "skill-creator",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md"
+        }
+      ],
+      "component": "skills/skill-creator/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "docx",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/docx/LICENSE.txt",
+          "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/LICENSE.txt"
+        },
+        {
+          "path": "skills/docx/SKILL.md",
+          "blob_sha": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
+          "annotation": null,
+          "identity": "docx",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/SKILL.md"
+        }
+      ],
+      "component": "skills/docx/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "pptx",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/pptx/LICENSE.txt",
+          "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/LICENSE.txt"
+        },
+        {
+          "path": "skills/pptx/SKILL.md",
+          "blob_sha": "6857031b6d9942039b9fe1871887910e8f5c5ff5",
+          "annotation": null,
+          "identity": "pptx",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/SKILL.md"
+        }
+      ],
+      "component": "skills/pptx/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "xlsx",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/xlsx/LICENSE.txt",
+          "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/LICENSE.txt"
+        },
+        {
+          "path": "skills/xlsx/SKILL.md",
+          "blob_sha": "419ecd344b776826107eef93a9727af3772cb755",
+          "annotation": null,
+          "identity": "xlsx",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/SKILL.md"
+        }
+      ],
+      "component": "skills/xlsx/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "pdf",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/pdf/LICENSE.txt",
+          "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt"
+        },
+        {
+          "path": "skills/pdf/SKILL.md",
+          "blob_sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+          "annotation": null,
+          "identity": "pdf",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/SKILL.md"
+        }
+      ],
+      "component": "skills/pdf/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "frontend-design",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/frontend-design/LICENSE.txt",
+          "blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/LICENSE.txt"
+        },
+        {
+          "path": "skills/frontend-design/SKILL.md",
+          "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+          "annotation": null,
+          "identity": "frontend-design",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md"
+        }
+      ],
+      "component": "skills/frontend-design/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "mcp-builder",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/mcp-builder/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/LICENSE.txt"
+        },
+        {
+          "path": "skills/mcp-builder/SKILL.md",
+          "blob_sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+          "annotation": null,
+          "identity": "mcp-builder",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/SKILL.md"
+        }
+      ],
+      "component": "skills/mcp-builder/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "webapp-testing",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/webapp-testing/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/LICENSE.txt"
+        },
+        {
+          "path": "skills/webapp-testing/SKILL.md",
+          "blob_sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+          "annotation": null,
+          "identity": "webapp-testing",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/SKILL.md"
+        }
+      ],
+      "component": "skills/webapp-testing/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "canvas-design",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/canvas-design/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design/LICENSE.txt"
+        },
+        {
+          "path": "skills/canvas-design/SKILL.md",
+          "blob_sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+          "annotation": null,
+          "identity": "canvas-design",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design/SKILL.md"
+        }
+      ],
+      "component": "skills/canvas-design/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "algorithmic-art",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/algorithmic-art/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/LICENSE.txt"
+        },
+        {
+          "path": "skills/algorithmic-art/SKILL.md",
+          "blob_sha": "634f6fa42e4e697fa6afd293acd7fb8246574876",
+          "annotation": null,
+          "identity": "algorithmic-art",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/SKILL.md"
+        }
+      ],
+      "component": "skills/algorithmic-art/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "brand-guidelines",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/brand-guidelines/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines/LICENSE.txt"
+        },
+        {
+          "path": "skills/brand-guidelines/SKILL.md",
+          "blob_sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+          "annotation": null,
+          "identity": "brand-guidelines",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines/SKILL.md"
+        }
+      ],
+      "component": "skills/brand-guidelines/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "theme-factory",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/theme-factory/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory/LICENSE.txt"
+        },
+        {
+          "path": "skills/theme-factory/SKILL.md",
+          "blob_sha": "90dfceaf2ecdc191a4dcfb0069768a9560638998",
+          "annotation": null,
+          "identity": "theme-factory",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory/SKILL.md"
+        }
+      ],
+      "component": "skills/theme-factory/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "web-artifacts-builder",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/web-artifacts-builder/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder/LICENSE.txt"
+        },
+        {
+          "path": "skills/web-artifacts-builder/SKILL.md",
+          "blob_sha": "8b39b19f259b4216ecb07574741dd8eaa9863a07",
+          "annotation": null,
+          "identity": "web-artifacts-builder",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder/SKILL.md"
+        }
+      ],
+      "component": "skills/web-artifacts-builder/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "slack-gif-creator",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/slack-gif-creator/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator/LICENSE.txt"
+        },
+        {
+          "path": "skills/slack-gif-creator/SKILL.md",
+          "blob_sha": "16660d8ceb77af47986bba1c9176c2ff3f287a91",
+          "annotation": null,
+          "identity": "slack-gif-creator",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator/SKILL.md"
+        }
+      ],
+      "component": "skills/slack-gif-creator/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "internal-comms",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/internal-comms/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms/LICENSE.txt"
+        },
+        {
+          "path": "skills/internal-comms/SKILL.md",
+          "blob_sha": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
+          "annotation": null,
+          "identity": "internal-comms",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms/SKILL.md"
+        }
+      ],
+      "component": "skills/internal-comms/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "doc-coauthoring",
+      "kind": "skill",
+      "public_disposition": "NOT_LISTED",
+      "runtime": "NOT_RUN",
+      "note": "Individual component license not located; identity only, no redistribution or installation.",
+      "static_check": "PINNED_COMPONENT_NAME_ONLY"
+    },
+    {
+      "title": "claude-api",
+      "kind": "skill",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/skills",
+      "source": "https://github.com/anthropics/skills",
+      "source_repository_id": 1061953414,
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidence": [
+        {
+          "path": "skills/claude-api/LICENSE.txt",
+          "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/LICENSE.txt"
+        },
+        {
+          "path": "skills/claude-api/SKILL.md",
+          "blob_sha": "7b446b48691ed450680cb45b3f48a53e40f037b4",
+          "annotation": null,
+          "identity": "claude-api",
+          "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/SKILL.md"
+        }
+      ],
+      "component": "skills/claude-api/SKILL.md",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "hookify",
+      "kind": "plugin",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/claude-plugins-official",
+      "source": "https://github.com/anthropics/claude-plugins-official",
+      "source_repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "evidence": [
+        {
+          "path": "plugins/hookify/.claude-plugin/plugin.json",
+          "blob_sha": "b92c749e112917cb15b09b968692dff30769d7f9",
+          "annotation": null,
+          "identity": "hookify",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/hookify/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/hookify/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/hookify/LICENSE"
+        },
+        {
+          "path": "plugins/hookify/README.md",
+          "blob_sha": "1aca6cdfb71bbf67da11074f22b53c00d2ef4452",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/hookify/README.md"
+        }
+      ],
+      "component": "plugins/hookify/.claude-plugin/plugin.json",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No hooks, external repository reviews or security acceptance.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "ralph-loop",
+      "kind": "plugin",
+      "public_disposition": "NOT_LISTED",
+      "runtime": "NOT_RUN",
+      "note": "Existing component hold preserved; run limits, spending and write scope were not validated.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "code-simplifier",
+      "kind": "plugin",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/claude-plugins-official",
+      "source": "https://github.com/anthropics/claude-plugins-official",
+      "source_repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "evidence": [
+        {
+          "path": "plugins/code-simplifier/.claude-plugin/plugin.json",
+          "blob_sha": "e8edbae4330809cc9202951db1c9d5f27c39ed76",
+          "annotation": null,
+          "identity": "code-simplifier",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-simplifier/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/code-simplifier/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-simplifier/LICENSE"
+        }
+      ],
+      "component": "plugins/code-simplifier/.claude-plugin/plugin.json",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "frontend-design",
+      "kind": "plugin",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/claude-plugins-official",
+      "source": "https://github.com/anthropics/claude-plugins-official",
+      "source_repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "evidence": [
+        {
+          "path": "plugins/frontend-design/.claude-plugin/plugin.json",
+          "blob_sha": "d53dbb38a17bf896630efaedbd2421ab9132ca51",
+          "annotation": null,
+          "identity": "frontend-design",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/frontend-design/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/LICENSE"
+        },
+        {
+          "path": "plugins/frontend-design/README.md",
+          "blob_sha": "00cd435c88bc23614422a12494488bd5b3bd255b",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/README.md"
+        }
+      ],
+      "component": "plugins/frontend-design/.claude-plugin/plugin.json",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No component was installed, invoked or copied.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "security-guidance",
+      "kind": "plugin",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/claude-plugins-official",
+      "source": "https://github.com/anthropics/claude-plugins-official",
+      "source_repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "evidence": [
+        {
+          "path": "plugins/security-guidance/.claude-plugin/plugin.json",
+          "blob_sha": "f5f9165cf88f7aebe78cdb317d37fed3a392716f",
+          "annotation": null,
+          "identity": "security-guidance",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/security-guidance/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/security-guidance/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/security-guidance/LICENSE"
+        },
+        {
+          "path": "plugins/security-guidance/README.md",
+          "blob_sha": "25379318e13203d481dd45fe330c9f64bff72f3e",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/security-guidance/README.md"
+        }
+      ],
+      "component": "plugins/security-guidance/.claude-plugin/plugin.json",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No hooks, external repository reviews or security acceptance.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "code-review",
+      "kind": "plugin",
+      "public_disposition": "COMPONENT_REFERENCE",
+      "runtime": "NOT_RUN",
+      "id": "github:anthropics/claude-plugins-official",
+      "source": "https://github.com/anthropics/claude-plugins-official",
+      "source_repository_id": 1100776768,
+      "source_pin": "c9308d8f85c0dd11919e9c9620743e5246980241",
+      "evidence": [
+        {
+          "path": "plugins/code-review/.claude-plugin/plugin.json",
+          "blob_sha": "85fbd7c6855c8574db6f60ca811cd1cf49d37829",
+          "annotation": null,
+          "identity": "code-review",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-review/.claude-plugin/plugin.json"
+        },
+        {
+          "path": "plugins/code-review/LICENSE",
+          "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "annotation": "Apache-2.0",
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-review/LICENSE"
+        },
+        {
+          "path": "plugins/code-review/README.md",
+          "blob_sha": "42cc8095cd2c54e043f9276224df408dca4f48cc",
+          "annotation": null,
+          "identity": null,
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-review/README.md"
+        }
+      ],
+      "component": "plugins/code-review/.claude-plugin/plugin.json",
+      "component_terms": "Apache-2.0",
+      "note": "Documentation reference only. No hooks, external repository reviews or security acceptance.",
+      "static_check": "PINNED_COMPONENT_NAME_AND_LICENSE"
+    },
+    {
+      "title": "Bloomberg Terminal",
+      "kind": "comparison",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://professional.bloomberg.com/products/bloomberg-terminal",
+      "note": "Commercial market data and research workspace.",
+      "runtime_scope": "No product activation or price verification",
+      "static_check": "OFFICIAL_PRODUCT_PAGE"
+    },
+    {
+      "title": "AmiBroker Professional",
+      "kind": "comparison",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://www.amibroker.com/",
+      "note": "Commercial charting and backtesting software.",
+      "runtime_scope": "No product activation or price verification",
+      "static_check": "OFFICIAL_PRODUCT_PAGE"
+    },
+    {
+      "title": "3Commas",
+      "kind": "comparison",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://3commas.io/",
+      "note": "Commercial automated-trading service. No account, trading bot, connection or subscription configured.",
+      "runtime_scope": "No product activation or price verification",
+      "static_check": "OFFICIAL_PRODUCT_PAGE"
+    },
+    {
+      "title": "MultiCharts",
+      "kind": "comparison",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://www.multicharts.com/",
+      "note": "Commercial charting and system backtesting platform; edition and price not asserted.",
+      "runtime_scope": "No product activation or price verification",
+      "static_check": "OFFICIAL_PRODUCT_PAGE"
+    },
+    {
+      "title": "TradeZella",
+      "kind": "comparison",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://www.tradezella.com/",
+      "note": "Commercial trading journal and analytics service.",
+      "runtime_scope": "No product activation or price verification",
+      "static_check": "OFFICIAL_PRODUCT_PAGE"
+    },
+    {
+      "title": "Signal groups",
+      "kind": "comparison",
+      "public_disposition": "NOT_IDENTIFIED",
+      "runtime": "NOT_RUN",
+      "source": null,
+      "note": "A generic category, not an identifiable service. Excluded from tool listings.",
+      "runtime_scope": "No product activation or price verification",
+      "static_check": "IDENTITY_NOT_SPECIFIED"
+    },
+    {
+      "title": "CodeRabbit",
+      "kind": "service",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://docs.coderabbit.ai/faq",
+      "note": "Already reviewed as a hosted code-review service; no repository grant.",
+      "static_check": "OFFICIAL_SERVICE_DOCS"
+    },
+    {
+      "title": "Mobbin MCP",
+      "kind": "service",
+      "public_disposition": "COMPARISON_ONLY",
+      "runtime": "NOT_RUN",
+      "source": "https://mobbin.com/mcp",
+      "note": "Already reviewed as a hosted design-reference service; no content redistribution.",
+      "static_check": "OFFICIAL_SERVICE_DOCS"
+    }
+  ],
+  "roadmap": [
+    {
+      "topic": "Python و بک‌اند",
+      "exercise": "ساخت یک API کوچک و تست ورودی نامعتبر.",
+      "category": "Developer Tooling"
+    },
+    {
+      "topic": "مبانی مدل زبانی",
+      "exercise": "مقایسهٔ توکن‌سازی و طول زمینه روی ورودی یکسان.",
+      "category": "Foundation Models"
+    },
+    {
+      "topic": "API مدل و زمینه",
+      "exercise": "ثبت سناریوی خطا، حدود دسترسی و هزینهٔ درخواست.",
+      "category": "Model Optimization"
+    },
+    {
+      "topic": "بازیابی دانش و RAG",
+      "exercise": "آزمودن بازیابی و استناد با یک مجموعهٔ کوچک.",
+      "category": "RAG & Search"
+    },
+    {
+      "topic": "ایجنت هوش مصنوعی",
+      "exercise": "محصورکردن ابزارهای یک ایجنت به کار مشخص.",
+      "category": "Agent Frameworks"
+    },
+    {
+      "topic": "تیم ایجنت‌ها",
+      "exercise": "تفکیک نقش اجرا و بازبینی و تعریف تحویل.",
+      "category": "Agent Frameworks"
+    },
+    {
+      "topic": "MCP",
+      "exercise": "طراحی ابزار خواندنی با ورودی، خروجی و دامنهٔ روشن.",
+      "category": "MCP, Skills & Plugins"
+    },
+    {
+      "topic": "ارزیابی و ردیابی",
+      "exercise": "ثبت ورودی، نتیجه و خطا و ساخت موارد آزمون.",
+      "category": "Evaluation & Observability"
+    },
+    {
+      "topic": "امنیت و کنترل‌ها",
+      "exercise": "بررسی دفاعی دسترسی و توقف امن با دادهٔ مصنوعی.",
+      "category": "Developer Tooling"
+    },
+    {
+      "topic": "تنظیم مدل و استقرار",
+      "exercise": "اندازه‌گیری کیفیت، زمان و حافظه قبل و بعد تغییر.",
+      "category": "Model Training"
+    }
+  ]
+}

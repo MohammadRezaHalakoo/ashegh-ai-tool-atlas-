@@ -163,3 +163,8 @@ The bilingual Bootstrap adds a scope-only acceptance card in the existing design
 ## 2026-12-20 — Six-image AI projects and workflows intake
 
 See `docs/reviews/SIX_IMAGE_AI_PROJECTS_2026-12-20.json` for 36 identity-level decisions and the separate workflow and token-review guide. Public profiles are pinned documentation references; services and restricted entries are not promoted to tool profiles. No private records or screenshots exported.
+
+
+## 2026-12-21 — Trading and agent skills image intake
+
+See `docs/reviews/TRADING_AND_SKILLS_INTAKE_2026-12-21.json` for per-item official-source and component checks. Add four research-only GitHub profiles and extend the existing AI build guide with commercial-reference, skills and curriculum sections. No deployment of upstream tools or redistribution.
