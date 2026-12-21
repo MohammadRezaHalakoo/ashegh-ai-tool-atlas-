@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "record": {
+    "id": "github:anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "canonical_repository": "anomalyco/opencode",
+    "repository_id": 975734319,
+    "upstream_commit": "54841556e655c8f619389a8b44f0e241ee65b845",
+    "evidence": [
+      {
+        "path": "README.md",
+        "blob_sha": "0184babab2f1daa14beeb0f15af1ca3c8534933e",
+        "url": "https://github.com/anomalyco/opencode/blob/54841556e655c8f619389a8b44f0e241ee65b845/README.md"
+      },
+      {
+        "path": "LICENSE",
+        "blob_sha": "6439474beed8e0271df9862eff97ffd70ec2464c",
+        "url": "https://github.com/anomalyco/opencode/blob/54841556e655c8f619389a8b44f0e241ee65b845/LICENSE"
+      },
+      {
+        "path": "SECURITY.md",
+        "blob_sha": "e7e59f4a27ac2bd2ed5005f8851dcb946c08f914",
+        "url": "https://github.com/anomalyco/opencode/blob/54841556e655c8f619389a8b44f0e241ee65b845/SECURITY.md"
+      }
+    ],
+    "root_license": "MIT",
+    "publication": "SOURCE_LINK_ONLY",
+    "runtime": "NOT_RUN",
+    "operational_approval": false,
+    "notes": "OpenCode runs on the host. Model access, billing and privacy depend on the configured provider. No integration, package execution or benchmark was performed."
+  },
+  "scope": "Manually requested coding agent; pinned public documentation only."
+}
