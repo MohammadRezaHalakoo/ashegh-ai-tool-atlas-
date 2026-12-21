@@ -192,3 +192,8 @@ See `docs/reviews/RECHECKED_PUBLIC_MEDIA_AND_DATA_SOURCES_2026-12-21.json` for 1
 ## 2026-12-21 — MCP and agent skills source intake
 
 See `docs/reviews/MCP_AND_SKILLS_REFERENCES_2026-12-21.json`. Reuse existing categories and deduplicate repositories. Source references only; no service connection or upstream code execution.
+
+
+## 2026-12-21 — Engineering and research source profiles
+
+See `docs/reviews/RECHECKED_PUBLIC_ENGINEERING_SOURCES_2026-12-21.json` for six reviewed public reference links. No software or dependency was installed or executed.
