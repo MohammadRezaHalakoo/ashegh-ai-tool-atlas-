@@ -120,3 +120,8 @@ See `docs/reviews/SIX_IMAGE_AI_PROJECTS_2026-12-20.json` for 36 identity-level d
 ## 2026-12-21 — Trading and agent skills image intake
 
 See `docs/reviews/TRADING_AND_SKILLS_INTAKE_2026-12-21.json` for per-item official-source and component checks. Add four research-only GitHub profiles and extend the existing AI build guide with commercial-reference, skills and curriculum sections. No deployment of upstream tools or redistribution.
+
+
+## 2026-12-21 — Manual Atlas recheck
+
+OpenCode, a separately requested coding agent, is recorded as a pinned source reference in `docs/reviews/MANUAL_ATLAS_RECHECK_2026-12-21.json`. Use the existing profile and ecosystem builders. No private data exported.
