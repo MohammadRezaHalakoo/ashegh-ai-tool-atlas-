@@ -188,3 +188,8 @@ See `docs/reviews/RECHECKED_PUBLIC_SOURCES_2026-12-21.json`. Add 49 active publi
 ## 2026-12-21 — Full inventory continuation
 
 See `docs/reviews/RECHECKED_PUBLIC_SOURCES_CONTINUATION_2026-12-21.json`: 29 additional separately verified public reference profiles. Existing categories kept; private registry, holds and Discovery cursor unchanged. No runtime or operational approval.
+
+
+## 2026-12-21 — Media and data reference profiles
+
+See `docs/reviews/RECHECKED_PUBLIC_MEDIA_AND_DATA_SOURCES_2026-12-21.json` for 10 newly reviewed public source-link profiles. Existing categories retained. No third-party code executed, installed or benchmarked.
