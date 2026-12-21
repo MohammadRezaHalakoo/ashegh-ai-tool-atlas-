@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-21",
+  "scope": "Source references. No runtime testing, service permissions or external actions.",
+  "new_profiles": [
+    {
+      "id": "github:alirezarezvani/claude-skills",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/alirezarezvani/claude-skills",
+      "revision": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "documentation": {
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/README.md",
+        "path": "README.md",
+        "blob": "5f8c7679357b31956c7c84a1023a8d58f9d1bf67"
+      },
+      "root_terms": {
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE",
+        "path": "LICENSE",
+        "blob": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:antfu/skills",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/antfu/skills",
+      "revision": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "documentation": {
+        "url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/README.md",
+        "path": "README.md",
+        "blob": "b569ec647c0e36b703e10a48a50625b2a23e5e96"
+      },
+      "root_terms": {
+        "url": "https://github.com/antfu/skills/blob/33347c73b1227a4e15ee653fc4d617ac2e820b86/LICENSE.md",
+        "path": "LICENSE.md",
+        "blob": "29f64e0a93476a23cb4e5864696f673bf05caa43"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:apify/apify-mcp-server",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/apify/apify-mcp-server",
+      "revision": "bdc1d3ab0f4b6e3808f566edb254278ef99f30a2",
+      "documentation": {
+        "url": "https://github.com/apify/apify-mcp-server/blob/bdc1d3ab0f4b6e3808f566edb254278ef99f30a2/README.md",
+        "path": "README.md",
+        "blob": "49e3792e91f4dd2426e1245822cb2e4e53b0d104"
+      },
+      "root_terms": {
+        "url": "https://github.com/apify/apify-mcp-server/blob/bdc1d3ab0f4b6e3808f566edb254278ef99f30a2/LICENSE.md",
+        "path": "LICENSE.md",
+        "blob": "a1497c18d547083cf361eb5c44bdea6c7372c4c2"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:awslabs/mcp",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/awslabs/mcp",
+      "revision": "ac981a94f315bd815f0635dce201786fceb35b90",
+      "documentation": {
+        "url": "https://github.com/awslabs/mcp/blob/ac981a94f315bd815f0635dce201786fceb35b90/README.md",
+        "path": "README.md",
+        "blob": "9a6069c300151ae4c744cb5b8b19c5610b99e5e1"
+      },
+      "root_terms": {
+        "url": "https://github.com/awslabs/mcp/blob/ac981a94f315bd815f0635dce201786fceb35b90/LICENSE",
+        "path": "LICENSE",
+        "blob": "67db8588217f266eb561f75fae738656325deac9"
+      },
+      "license_label": "Apache-2.0",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:bitwize-music-studio/claude-ai-music-skills",
+      "category": "Video & Content",
+      "source": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+      "revision": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+      "documentation": {
+        "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/f43666fb5885981e3a6bda3f40c59d3295124cea/README.md",
+        "path": "README.md",
+        "blob": "da3ff1ea158f950a13e7e4dd1e8931ff246d9df1"
+      },
+      "root_terms": {
+        "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/f43666fb5885981e3a6bda3f40c59d3295124cea/LICENSE",
+        "path": "LICENSE",
+        "blob": "4594fb738451be2147f68c09954732d7a306727e"
+      },
+      "license_label": "CC0-1.0",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:charlie947/social-media-skills",
+      "category": "Video & Content",
+      "source": "https://github.com/charlie947/social-media-skills",
+      "revision": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b",
+      "documentation": {
+        "url": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/README.md",
+        "path": "README.md",
+        "blob": "d78265d732fec629b6c4ade6f95de27a85227201"
+      },
+      "root_terms": {
+        "url": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/LICENSE",
+        "path": "LICENSE",
+        "blob": "82feab771185584190c5050ffc244a22cdd6f4f9"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:cosmoblk/email-marketing-bible",
+      "category": "SEO & AI Visibility",
+      "source": "https://github.com/cosmoblk/email-marketing-bible",
+      "revision": "09467c2c45772a8c45341d75011ddfc780094c38",
+      "documentation": {
+        "url": "https://github.com/cosmoblk/email-marketing-bible/blob/09467c2c45772a8c45341d75011ddfc780094c38/README.md",
+        "path": "README.md",
+        "blob": "f3bd796d3b11755e474d072f3f0a20cdfd2b355b"
+      },
+      "root_terms": {
+        "url": "https://github.com/cosmoblk/email-marketing-bible/blob/09467c2c45772a8c45341d75011ddfc780094c38/LICENSE",
+        "path": "LICENSE",
+        "blob": "9c5539e68575aa926d117a6544197f9024df308e"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:digitalsamba/agent-video-toolkit",
+      "category": "Video & Content",
+      "source": "https://github.com/digitalsamba/agent-video-toolkit",
+      "revision": "eb5923ca9de8879c3855fd64f3384162a3357b7d",
+      "documentation": {
+        "url": "https://github.com/digitalsamba/agent-video-toolkit/blob/eb5923ca9de8879c3855fd64f3384162a3357b7d/README.md",
+        "path": "README.md",
+        "blob": "ece81c3c83e201ccbfd49a0919d891609c1c4e52"
+      },
+      "root_terms": {
+        "url": "https://github.com/digitalsamba/agent-video-toolkit/blob/eb5923ca9de8879c3855fd64f3384162a3357b7d/LICENSE",
+        "path": "LICENSE",
+        "blob": "09859d8077a8d3f22e13ef42afb0ebed1b1737fe"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:firecrawl/firecrawl-mcp-server",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "revision": "ea0bad168a7f42a89092c698315457594ab30beb",
+      "documentation": {
+        "url": "https://github.com/firecrawl/firecrawl-mcp-server/blob/ea0bad168a7f42a89092c698315457594ab30beb/README.md",
+        "path": "README.md",
+        "blob": "884bf4e73a39e8e1499d15bcc95687735c57a7e0"
+      },
+      "root_terms": {
+        "url": "https://github.com/firecrawl/firecrawl-mcp-server/blob/ea0bad168a7f42a89092c698315457594ab30beb/LICENSE",
+        "path": "LICENSE",
+        "blob": "73fc2690f9c5c9443b4b7a1b883c4a08d03546ca"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:freshtechbro/claudedesignskills",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/freshtechbro/claudedesignskills",
+      "revision": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+      "documentation": {
+        "url": "https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/README.md",
+        "path": "README.md",
+        "blob": "5e85d1c911805f1ff5a9dc3ff0ada454eeb0aadb"
+      },
+      "root_terms": {
+        "url": "https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/LICENSE",
+        "path": "LICENSE",
+        "blob": "c5ebb88eecbd2483b8b7c7b3c18a98e501d061cb"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:glebis/claude-skills",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/glebis/claude-skills",
+      "revision": "6445d5845e6e15394cf9e37a9568555b0ebe9f74",
+      "documentation": {
+        "url": "https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/README.md",
+        "path": "README.md",
+        "blob": "2c8485e8cebfb90f7818cc01fc8e633db8c10e33"
+      },
+      "root_terms": {
+        "url": "https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/LICENSE",
+        "path": "LICENSE",
+        "blob": "0d3b5232c9be2fb6eca545d64d9d8e3cabce1693"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:glips/figma-context-mcp",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/GLips/Figma-Context-MCP",
+      "revision": "7591d31afb610c013b070a799fc82eb777bdf9bb",
+      "documentation": {
+        "url": "https://github.com/GLips/Figma-Context-MCP/blob/7591d31afb610c013b070a799fc82eb777bdf9bb/README.md",
+        "path": "README.md",
+        "blob": "eac0637295235c41551f5437bc7b8f99946bf07b"
+      },
+      "root_terms": {
+        "url": "https://github.com/GLips/Figma-Context-MCP/blob/7591d31afb610c013b070a799fc82eb777bdf9bb/LICENSE",
+        "path": "LICENSE",
+        "blob": "16d9efe869af2a005a332b21ec66adcc2429a59a"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:joeseesun/qiaomu-anything-to-notebooklm",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
+      "revision": "cea6ceee8cdcd01a573af5ae75c2d3cffc20650b",
+      "documentation": {
+        "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm/blob/cea6ceee8cdcd01a573af5ae75c2d3cffc20650b/README.md",
+        "path": "README.md",
+        "blob": "1576aa2def6ceedf6b7603a191cfd87bda0293e5"
+      },
+      "root_terms": {
+        "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm/blob/cea6ceee8cdcd01a573af5ae75c2d3cffc20650b/LICENSE",
+        "path": "LICENSE",
+        "blob": "395b13e8e5e7d1b264f7bed048e9db72d9edf1b3"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:meodai/skill.color-expert",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/meodai/skill.color-expert",
+      "revision": "5bf7c7704d56bccc6aeea38c36bcf449abe56a6c",
+      "documentation": {
+        "url": "https://github.com/meodai/skill.color-expert/blob/5bf7c7704d56bccc6aeea38c36bcf449abe56a6c/README.md",
+        "path": "README.md",
+        "blob": "a30c1267486618bfcf1f8d8dda6a9451381062dc"
+      },
+      "root_terms": {
+        "url": "https://github.com/meodai/skill.color-expert/blob/5bf7c7704d56bccc6aeea38c36bcf449abe56a6c/LICENSE",
+        "path": "LICENSE",
+        "blob": "10fabd90118f7ce38bb2e4753e105e744442a429"
+      },
+      "license_label": "CC-BY-4.0",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:muthuishere/hand-drawn-diagrams",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/muthuishere/hand-drawn-diagrams",
+      "revision": "c8ffd6c3febbc0e745ab6691ea81c8703a9829c8",
+      "documentation": {
+        "url": "https://github.com/muthuishere/hand-drawn-diagrams/blob/c8ffd6c3febbc0e745ab6691ea81c8703a9829c8/README.md",
+        "path": "README.md",
+        "blob": "05596d33660e77d825f57ed0baecc29c4b2cbad4"
+      },
+      "root_terms": {
+        "url": "https://github.com/muthuishere/hand-drawn-diagrams/blob/c8ffd6c3febbc0e745ab6691ea81c8703a9829c8/LICENSE",
+        "path": "LICENSE",
+        "blob": "efe761e283fcc1965d9a86ff8d6fb2bb28dd9d55"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:opensetlabs/openset-llm",
+      "category": "Local Inference",
+      "source": "https://github.com/opensetlabs/openset-llm",
+      "revision": "e817f14b0a6cf2f8678f19e978cc237fc1e25474",
+      "documentation": {
+        "url": "https://github.com/opensetlabs/openset-llm/blob/e817f14b0a6cf2f8678f19e978cc237fc1e25474/README.md",
+        "path": "README.md",
+        "blob": "dc03831fc63ad6323881fb523800392cd012753f"
+      },
+      "root_terms": {
+        "url": "https://github.com/opensetlabs/openset-llm/blob/e817f14b0a6cf2f8678f19e978cc237fc1e25474/LICENSE",
+        "path": "LICENSE",
+        "blob": "7877a3b7f46f7d8288284f91625a4c6a00f0d64c"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:phuryn/pm-skills",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/phuryn/pm-skills",
+      "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "documentation": {
+        "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/README.md",
+        "path": "README.md",
+        "blob": "f0d0d5156d6f85d28290a9a57951a98686e84f80"
+      },
+      "root_terms": {
+        "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE",
+        "path": "LICENSE",
+        "blob": "f6eca502b7f3fd6a3f0b024e4c98a3dcf5611cee"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:sawyerhood/dev-browser",
+      "category": "Developer Tooling",
+      "source": "https://github.com/sawyerhood/dev-browser",
+      "revision": "520ba5cb4fa2856a501376cd8a62fe54a6576549",
+      "documentation": {
+        "url": "https://github.com/sawyerhood/dev-browser/blob/520ba5cb4fa2856a501376cd8a62fe54a6576549/README.md",
+        "path": "README.md",
+        "blob": "89f778f82dcd380f6df85179856dcfa209f406df"
+      },
+      "root_terms": {
+        "url": "https://github.com/sawyerhood/dev-browser/blob/520ba5cb4fa2856a501376cd8a62fe54a6576549/LICENSE",
+        "path": "LICENSE",
+        "blob": "32e04613a9a2907034f9e80174fbce594a0ef6db"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:scarletkc/vexor",
+      "category": "RAG & Search",
+      "source": "https://github.com/scarletkc/vexor",
+      "revision": "eae0d6d85af8cbcce5dfd6dd4aa94d25f2c50776",
+      "documentation": {
+        "url": "https://github.com/scarletkc/vexor/blob/eae0d6d85af8cbcce5dfd6dd4aa94d25f2c50776/README.md",
+        "path": "README.md",
+        "blob": "648516f6981bfc3894e6af23add18d7d0da6261e"
+      },
+      "root_terms": {
+        "url": "https://github.com/scarletkc/vexor/blob/eae0d6d85af8cbcce5dfd6dd4aa94d25f2c50776/LICENSE",
+        "path": "LICENSE",
+        "blob": "5252d9a8ef4288f981341a21ba3d5140f9da6b91"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:uditgoenka/autoresearch",
+      "category": "AI Coding",
+      "source": "https://github.com/uditgoenka/autoresearch",
+      "revision": "3b18f5e030bb55a46ba4bab3b397e2bf49465cb0",
+      "documentation": {
+        "url": "https://github.com/uditgoenka/autoresearch/blob/3b18f5e030bb55a46ba4bab3b397e2bf49465cb0/README.md",
+        "path": "README.md",
+        "blob": "c8a2dda1847d1bbbca32c1016ec73b0b0de58beb"
+      },
+      "root_terms": {
+        "url": "https://github.com/uditgoenka/autoresearch/blob/3b18f5e030bb55a46ba4bab3b397e2bf49465cb0/LICENSE",
+        "path": "LICENSE",
+        "blob": "faeff86b0a3a8ebf9cbc42e825a3f3b7034cd893"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:wondelai/skills",
+      "category": "MCP, Skills & Plugins",
+      "source": "https://github.com/wondelai/skills",
+      "revision": "a060189f9381540537d899f44761ed08e5e7fa53",
+      "documentation": {
+        "url": "https://github.com/wondelai/skills/blob/a060189f9381540537d899f44761ed08e5e7fa53/README.md",
+        "path": "README.md",
+        "blob": "3fef42439e83253d80717173c51f68743860898c"
+      },
+      "root_terms": {
+        "url": "https://github.com/wondelai/skills/blob/a060189f9381540537d899f44761ed08e5e7fa53/LICENSE",
+        "path": "LICENSE",
+        "blob": "9b62238504f0feb80cf3b390f181cef476c60d9e"
+      },
+      "license_label": "MIT",
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "component_links": {
+    "Frontend Design": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md",
+    "Daydream": "https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/daydream/SKILL.md",
+    "Voice Builder": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/skills/voice-builder/SKILL.md",
+    "Post Scorer": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/skills/post-scorer/SKILL.md",
+    "YouTube Thumbnail": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/skills/youtube-thumbnail/SKILL.md",
+    "Hook Generator": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/skills/hook-generator/SKILL.md",
+    "GPT Image 2 Skill": "https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/gpt-image-2/SKILL.md",
+    "Canvas Design": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design/SKILL.md",
+    "Algorithmic Art": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/SKILL.md",
+    "Evidence Dialogue": "https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/balanced/SKILL.md",
+    "JTBD Interview Tool": "https://github.com/glebis/claude-skills/blob/6445d5845e6e15394cf9e37a9568555b0ebe9f74/skill-studio/SKILL.md"
+  }
+}
