@@ -193,3 +193,8 @@ See `docs/reviews/RECHECKED_PUBLIC_SOURCES_CONTINUATION_2026-12-21.json`: 29 add
 ## 2026-12-21 — Media and data reference profiles
 
 See `docs/reviews/RECHECKED_PUBLIC_MEDIA_AND_DATA_SOURCES_2026-12-21.json` for 10 newly reviewed public source-link profiles. Existing categories retained. No third-party code executed, installed or benchmarked.
+
+
+## 2026-12-21 — MCP and agent skills source intake
+
+See `docs/reviews/MCP_AND_SKILLS_REFERENCES_2026-12-21.json`. Reuse existing categories and deduplicate repositories. Source references only; no service connection or upstream code execution.
