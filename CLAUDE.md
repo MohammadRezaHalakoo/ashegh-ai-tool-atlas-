@@ -173,3 +173,8 @@ See `docs/reviews/TRADING_AND_SKILLS_INTAKE_2026-12-21.json` for per-item offici
 ## 2026-12-21 — Manual Atlas recheck
 
 OpenCode, a separately requested coding agent, is recorded as a pinned source reference in `docs/reviews/MANUAL_ATLAS_RECHECK_2026-12-21.json`. Use the existing profile and ecosystem builders. No private data exported.
+
+
+## 2026-12-21 — Research and evaluation source references
+
+See `docs/reviews/RESEARCH_WORKFLOW_SOURCES_2026-12-21.json`. Add four independently verified public documentation references to existing categories. Rebuild public profiles, ecosystem and sitemap; no private data exported.
