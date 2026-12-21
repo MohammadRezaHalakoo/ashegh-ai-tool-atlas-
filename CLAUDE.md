@@ -178,3 +178,8 @@ OpenCode, a separately requested coding agent, is recorded as a pinned source re
 ## 2026-12-21 — Research and evaluation source references
 
 See `docs/reviews/RESEARCH_WORKFLOW_SOURCES_2026-12-21.json`. Add four independently verified public documentation references to existing categories. Rebuild public profiles, ecosystem and sitemap; no private data exported.
+
+
+## 2026-12-21 — Full Atlas inventory checkpoint
+
+See `docs/reviews/RECHECKED_PUBLIC_SOURCES_2026-12-21.json`. Add 49 active public repository references with independently pinned evidence. Existing categories are sufficient; preserve current pages and rebuild site. No private data or raw crawler export.

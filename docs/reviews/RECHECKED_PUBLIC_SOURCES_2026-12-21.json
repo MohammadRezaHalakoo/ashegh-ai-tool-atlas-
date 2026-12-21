@@ -1,0 +1,986 @@
+{
+  "date": "2026-12-21",
+  "scope": "Public repository identity, pinned upstream README and root terms; no runtime, rights to dependencies/data/models or security approval.",
+  "records": [
+    {
+      "id": "github:3b1b/manim",
+      "public_source": "https://github.com/3b1b/manim",
+      "category": "Video & Content",
+      "revision": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+      "public_repository_id": 32689863,
+      "readme": {
+        "path": "README.md",
+        "blob": "fdbcfd7d98b9a9d99a885a24c1f8755d9ef17898",
+        "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE.md",
+        "blob": "8a472c0f3b7773aa93c40c96a469bb30b60cd187",
+        "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/LICENSE.md",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:adbar/trafilatura",
+      "public_source": "https://github.com/adbar/trafilatura",
+      "category": "Document Processing",
+      "revision": "a127766501e450eafaccfffdd8561ba577428d0c",
+      "public_repository_id": 180136168,
+      "readme": {
+        "path": "README.md",
+        "blob": "bc6dd0dbfe0b2c06caa28ed15b003be03495fdab",
+        "url": "https://github.com/adbar/trafilatura/blob/a127766501e450eafaccfffdd8561ba577428d0c/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+        "url": "https://github.com/adbar/trafilatura/blob/a127766501e450eafaccfffdd8561ba577428d0c/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:agentscope-ai/agentscope",
+      "public_source": "https://github.com/agentscope-ai/agentscope",
+      "category": "Agent Frameworks",
+      "revision": "ac1312625d3b948b42227621494c0ebbd4f9b8a4",
+      "public_repository_id": 742244656,
+      "readme": {
+        "path": "README.md",
+        "blob": "3820fb3a39b5c5ff47cea04beef2f98ff083a0fa",
+        "url": "https://github.com/agentscope-ai/agentscope/blob/ac1312625d3b948b42227621494c0ebbd4f9b8a4/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "2f2f2f25ea6019e5a51213c4e8a4df0c67a6ea2a",
+        "url": "https://github.com/agentscope-ai/agentscope/blob/ac1312625d3b948b42227621494c0ebbd4f9b8a4/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ai-hypercomputer/maxtext",
+      "public_source": "https://github.com/AI-Hypercomputer/maxtext",
+      "category": "Model Training",
+      "revision": "37727ce71de0cc697d97f55e02d82f580e474921",
+      "public_repository_id": 607845880,
+      "readme": {
+        "path": "README.md",
+        "blob": "b5d57ec5f1677017d5b8f15c5c8334f1924762a8",
+        "url": "https://github.com/AI-Hypercomputer/maxtext/blob/37727ce71de0cc697d97f55e02d82f580e474921/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "645ad997ced4eb0c188fba478e7440bfa5de7adb",
+        "url": "https://github.com/AI-Hypercomputer/maxtext/blob/37727ce71de0cc697d97f55e02d82f580e474921/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:apache/airflow",
+      "public_source": "https://github.com/apache/airflow",
+      "category": "Automation & Integration",
+      "revision": "9b3d06eec9360c63edaa77388ad923ce8a5826aa",
+      "public_repository_id": 33884891,
+      "readme": {
+        "path": "README.md",
+        "blob": "c3ba5419ec12f7ae4bfe76bfa38dd5d7dd775844",
+        "url": "https://github.com/apache/airflow/blob/9b3d06eec9360c63edaa77388ad923ce8a5826aa/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "cda7cffa6aa85bc22615d650bbb52026a8863d21",
+        "url": "https://github.com/apache/airflow/blob/9b3d06eec9360c63edaa77388ad923ce8a5826aa/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:chainner-org/chainner",
+      "public_source": "https://github.com/chaiNNer-org/chaiNNer",
+      "category": "Interfaces",
+      "revision": "f223edb6abaef9ba0343e025270c92bca7a5ffdf",
+      "public_repository_id": 404144554,
+      "readme": {
+        "path": "README.md",
+        "blob": "0207ea1fa6ad9019f22a2765f8c01ef23c258a62",
+        "url": "https://github.com/chaiNNer-org/chaiNNer/blob/f223edb6abaef9ba0343e025270c92bca7a5ffdf/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/chaiNNer-org/chaiNNer/blob/f223edb6abaef9ba0343e025270c92bca7a5ffdf/LICENSE",
+        "identification": "GPL-3.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:comfy-org/comfyui",
+      "public_source": "https://github.com/Comfy-Org/ComfyUI",
+      "category": "Interfaces",
+      "revision": "d01a94788a03b30ee1772a764e438686dcdc0408",
+      "public_repository_id": 589831718,
+      "readme": {
+        "path": "README.md",
+        "blob": "2de691bdb3483b221553d83a553650c323235110",
+        "url": "https://github.com/Comfy-Org/ComfyUI/blob/d01a94788a03b30ee1772a764e438686dcdc0408/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/Comfy-Org/ComfyUI/blob/d01a94788a03b30ee1772a764e438686dcdc0408/LICENSE",
+        "identification": "GPL-3.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:datajuicer/data-juicer",
+      "public_source": "https://github.com/datajuicer/data-juicer",
+      "category": "Data Engineering",
+      "revision": "5307b4beb2396b636d85598e810ef3e6ef9630dc",
+      "public_repository_id": 673277958,
+      "readme": {
+        "path": "README.md",
+        "blob": "b887414679bc68e139c752bdf790d6cbf0d3fa70",
+        "url": "https://github.com/datajuicer/data-juicer/blob/5307b4beb2396b636d85598e810ef3e6ef9630dc/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "5033caeeee52688915bba9ec8a1231fe791cfb83",
+        "url": "https://github.com/datajuicer/data-juicer/blob/5307b4beb2396b636d85598e810ef3e6ef9630dc/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:fla-org/flash-linear-attention",
+      "public_source": "https://github.com/fla-org/flash-linear-attention",
+      "category": "Model Optimization",
+      "revision": "a2bb746c1291ef3b5e5ae03cc70630178d6c933d",
+      "public_repository_id": 733802106,
+      "readme": {
+        "path": "README.md",
+        "blob": "6fc3fb16fd5b5f81ccf9333ee8ddd198b7ece137",
+        "url": "https://github.com/fla-org/flash-linear-attention/blob/a2bb746c1291ef3b5e5ae03cc70630178d6c933d/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "7ced50191b7f5f0eec4e14114d2bc613922bc3b2",
+        "url": "https://github.com/fla-org/flash-linear-attention/blob/a2bb746c1291ef3b5e5ae03cc70630178d6c933d/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:flashinfer-ai/flashinfer",
+      "public_source": "https://github.com/flashinfer-ai/flashinfer",
+      "category": "Serving & MLOps",
+      "revision": "c574dfdbb4f9213d1b30de3898ef83f0c07651ca",
+      "public_repository_id": 669331976,
+      "readme": {
+        "path": "README.md",
+        "blob": "9d967c1089f85f9ed1a3975b994a2b51f15a5275",
+        "url": "https://github.com/flashinfer-ai/flashinfer/blob/c574dfdbb4f9213d1b30de3898ef83f0c07651ca/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "31b8706f4b3d85ae00f84df8e9a8f306a570ccb9",
+        "url": "https://github.com/flashinfer-ai/flashinfer/blob/c574dfdbb4f9213d1b30de3898ef83f0c07651ca/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ggml-org/whisper.cpp",
+      "public_source": "https://github.com/ggml-org/whisper.cpp",
+      "category": "Speech & Audio",
+      "revision": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+      "public_repository_id": 541269386,
+      "readme": {
+        "path": "README.md",
+        "blob": "2717ce978e086bc492b76f1a0a1737b31f530966",
+        "url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "e7dca554bcb802f98408383a864404e3aa4eacca",
+        "url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:hexgrad/kokoro",
+      "public_source": "https://github.com/hexgrad/kokoro",
+      "category": "Speech & Audio",
+      "revision": "dfb907a02bba8152ca444717ca5d78747ccb4bec",
+      "public_repository_id": 915054134,
+      "readme": {
+        "path": "README.md",
+        "blob": "765dcc77ff656885225fd882d3e7c3c67545325b",
+        "url": "https://github.com/hexgrad/kokoro/blob/dfb907a02bba8152ca444717ca5d78747ccb4bec/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/hexgrad/kokoro/blob/dfb907a02bba8152ca444717ca5d78747ccb4bec/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:invoke-ai/invokeai",
+      "public_source": "https://github.com/invoke-ai/InvokeAI",
+      "category": "Interfaces",
+      "revision": "a043c5d86921a826d8da86b09df00260e55ca013",
+      "public_repository_id": 525592995,
+      "readme": {
+        "path": "README.md",
+        "blob": "dfc97615576a929172fb030938ae41eb1f6cf004",
+        "url": "https://github.com/invoke-ai/InvokeAI/blob/a043c5d86921a826d8da86b09df00260e55ca013/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "fac28ea6b9eaf841ce1ed073647deca53c5c1290",
+        "url": "https://github.com/invoke-ai/InvokeAI/blob/a043c5d86921a826d8da86b09df00260e55ca013/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:kubeflow/pipelines",
+      "public_source": "https://github.com/kubeflow/pipelines",
+      "category": "Serving & MLOps",
+      "revision": "5e332452b7b0dc60cd8f4e71ab191827f7211eef",
+      "public_repository_id": 133100880,
+      "readme": {
+        "path": "README.md",
+        "blob": "5cd7ba1563d01c299b5c86df6ea25f9b75ff49fb",
+        "url": "https://github.com/kubeflow/pipelines/blob/5e332452b7b0dc60cd8f4e71ab191827f7211eef/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/kubeflow/pipelines/blob/5e332452b7b0dc60cd8f4e71ab191827f7211eef/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:langwatch/langwatch",
+      "public_source": "https://github.com/langwatch/langwatch",
+      "category": "Evaluation & Observability",
+      "revision": "87232d8d98476780511703909440c1dc1ed04a06",
+      "public_repository_id": 689299900,
+      "readme": {
+        "path": "README.md",
+        "blob": "5d6e80c553c06354d3c1c4c90578471ea6eb0a5a",
+        "url": "https://github.com/langwatch/langwatch/blob/87232d8d98476780511703909440c1dc1ed04a06/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE.md",
+        "blob": "bda6316a95a37987bf84a3ca9fbb2c7584fcd67f",
+        "url": "https://github.com/langwatch/langwatch/blob/87232d8d98476780511703909440c1dc1ed04a06/LICENSE.md",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:lovell/sharp",
+      "public_source": "https://github.com/lovell/sharp",
+      "category": "Developer Tooling",
+      "revision": "c9234b9b5c8a70b272a5468b008a2c86558039c0",
+      "public_repository_id": 12226786,
+      "readme": {
+        "path": "README.md",
+        "blob": "7db7edda0c1c3ef47956a1c77a92994b0664f102",
+        "url": "https://github.com/lovell/sharp/blob/c9234b9b5c8a70b272a5468b008a2c86558039c0/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "37ec93a14fdcd0d6e525d97c0cfa6b314eaa98d8",
+        "url": "https://github.com/lovell/sharp/blob/c9234b9b5c8a70b272a5468b008a2c86558039c0/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:m-bain/whisperx",
+      "public_source": "https://github.com/m-bain/whisperX",
+      "category": "Speech & Audio",
+      "revision": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "public_repository_id": 576103395,
+      "readme": {
+        "path": "README.md",
+        "blob": "931de933b73f675c3b2337a01b803ca55bba6460",
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "21ec9f0a1ef9cdf0f0b4cadf510287102c244559",
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE",
+        "identification": "BSD-2-Clause"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:manimcommunity/manim",
+      "public_source": "https://github.com/ManimCommunity/manim",
+      "category": "Learning & Education",
+      "revision": "637c86fd63af247eee6adde55fb9280a8e2ac422",
+      "public_repository_id": 265122478,
+      "readme": {
+        "path": "README.md",
+        "blob": "2d272267cd18839334c9768eee28c940512169e5",
+        "url": "https://github.com/ManimCommunity/manim/blob/637c86fd63af247eee6adde55fb9280a8e2ac422/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "774f5965700a59c2c7df2d4c234209d1da333c3e",
+        "url": "https://github.com/ManimCommunity/manim/blob/637c86fd63af247eee6adde55fb9280a8e2ac422/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:microsoft/playwright",
+      "public_source": "https://github.com/microsoft/playwright",
+      "category": "Developer Tooling",
+      "revision": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+      "public_repository_id": 221981891,
+      "readme": {
+        "path": "README.md",
+        "blob": "db5e7ac20e9566f378e469d9dfb71392ad5564b9",
+        "url": "https://github.com/microsoft/playwright/blob/d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "df112373eb2e23e459bf93ec412be1764dc5a38b",
+        "url": "https://github.com/microsoft/playwright/blob/d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:microsoft/qlib",
+      "public_source": "https://github.com/microsoft/qlib",
+      "category": "Trading Research & Backtesting",
+      "revision": "8a165037314818e6d6b93dc165841e5582063a74",
+      "public_repository_id": 287463830,
+      "readme": {
+        "path": "README.md",
+        "blob": "a6963f6e40bd9ebee7dd2b5c88df94fe73a67dd4",
+        "url": "https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+        "url": "https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:nvidia/cudf-spark",
+      "public_source": "https://github.com/NVIDIA/cudf-spark",
+      "category": "Data Engineering",
+      "revision": "89d37e6bb7291a2d498fb1825a4a53947a2d305d",
+      "public_repository_id": 264043501,
+      "readme": {
+        "path": "README.md",
+        "blob": "9251267fa3bf701bbaafb237252479ebb8b11ab5",
+        "url": "https://github.com/NVIDIA/cudf-spark/blob/89d37e6bb7291a2d498fb1825a4a53947a2d305d/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "884b334376fab9418b5500d56d46ce1ffb60f221",
+        "url": "https://github.com/NVIDIA/cudf-spark/blob/89d37e6bb7291a2d498fb1825a4a53947a2d305d/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pmorissette/bt",
+      "public_source": "https://github.com/pmorissette/bt",
+      "category": "Trading Research & Backtesting",
+      "revision": "fce0768f1f7c0f6537c9490a6b938f5eabcefb98",
+      "public_repository_id": 21006723,
+      "readme": {
+        "path": "README.md",
+        "blob": "4feaba73d88cf6442cc6a04914c4360de41e887a",
+        "url": "https://github.com/pmorissette/bt/blob/fce0768f1f7c0f6537c9490a6b938f5eabcefb98/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "73da17e081f72c9360ae1a9cb071776f44a2453b",
+        "url": "https://github.com/pmorissette/bt/blob/fce0768f1f7c0f6537c9490a6b938f5eabcefb98/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:raullenchai/rapid-mlx",
+      "public_source": "https://github.com/raullenchai/Rapid-MLX",
+      "category": "Local Inference",
+      "revision": "1e63a3c2b93bbe52f3807cbde01944cb5f4c36b9",
+      "public_repository_id": 1166182351,
+      "readme": {
+        "path": "README.md",
+        "blob": "ede4cec3656809c889f6627b2dbaf63c581a2319",
+        "url": "https://github.com/raullenchai/Rapid-MLX/blob/1e63a3c2b93bbe52f3807cbde01944cb5f4c36b9/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/raullenchai/Rapid-MLX/blob/1e63a3c2b93bbe52f3807cbde01944cb5f4c36b9/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ray-project/ray",
+      "public_source": "https://github.com/ray-project/ray",
+      "category": "AI Infrastructure",
+      "revision": "97599f3237c52d19a10ea03962a2186ff6adb066",
+      "public_repository_id": 71932349,
+      "readme": {
+        "path": "README.md",
+        "blob": "a51e52cf34c013e2a7be0663e24b0fd098caf36c",
+        "url": "https://github.com/ray-project/ray/blob/97599f3237c52d19a10ea03962a2186ff6adb066/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "c247a8575b35eea321f584a57a67cfa93db6d654",
+        "url": "https://github.com/ray-project/ray/blob/97599f3237c52d19a10ea03962a2186ff6adb066/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:skypilot-org/skypilot",
+      "public_source": "https://github.com/skypilot-org/skypilot",
+      "category": "AI Infrastructure",
+      "revision": "5b41c575b8ec8271b914b73b36a9ebeda9c81e32",
+      "public_repository_id": 395140743,
+      "readme": {
+        "path": "README.md",
+        "blob": "345057c923ffb8c40b99760edbd4ebf2c2692d71",
+        "url": "https://github.com/skypilot-org/skypilot/blob/5b41c575b8ec8271b914b73b36a9ebeda9c81e32/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "aad27dddb0055248d9ceb93ac287898fc1d25b29",
+        "url": "https://github.com/skypilot-org/skypilot/blob/5b41c575b8ec8271b914b73b36a9ebeda9c81e32/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:stefan-jansen/zipline-reloaded",
+      "public_source": "https://github.com/stefan-jansen/zipline-reloaded",
+      "category": "Trading Research & Backtesting",
+      "revision": "bdf356fa8af4673a87fa9544d5e2040d826b78d8",
+      "public_repository_id": 342145253,
+      "readme": {
+        "path": "README.md",
+        "blob": "07b5ee021976b17c8b7559ece10540a6821d29f1",
+        "url": "https://github.com/stefan-jansen/zipline-reloaded/blob/bdf356fa8af4673a87fa9544d5e2040d826b78d8/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "a49122d9e24358e10888c8ff540a1c3348dcc11d",
+        "url": "https://github.com/stefan-jansen/zipline-reloaded/blob/bdf356fa8af4673a87fa9544d5e2040d826b78d8/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:swivid/f5-tts",
+      "public_source": "https://github.com/SWivid/F5-TTS",
+      "category": "Speech & Audio",
+      "revision": "aed054c8d7f5f2ad1d9e87901b45bb8b1edbe3ba",
+      "public_repository_id": 869549554,
+      "readme": {
+        "path": "README.md",
+        "blob": "e0903aea55ae3e02c0cfa77407dcf7a49940633d",
+        "url": "https://github.com/SWivid/F5-TTS/blob/aed054c8d7f5f2ad1d9e87901b45bb8b1edbe3ba/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "98230507a05c8577744b5e6445895712fe285eff",
+        "url": "https://github.com/SWivid/F5-TTS/blob/aed054c8d7f5f2ad1d9e87901b45bb8b1edbe3ba/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tradingview/lightweight-charts",
+      "public_source": "https://github.com/tradingview/lightweight-charts",
+      "category": "Trading Research & Backtesting",
+      "revision": "02728f277b7a3c780acc246b9a4c591002613dd6",
+      "public_repository_id": 188438191,
+      "readme": {
+        "path": "README.md",
+        "blob": "f9d02d99f4b44bb339e8d646f84e02175eedfe95",
+        "url": "https://github.com/tradingview/lightweight-charts/blob/02728f277b7a3c780acc246b9a4c591002613dd6/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "174e92640b47a53b080f369188c83cced8cde52e",
+        "url": "https://github.com/tradingview/lightweight-charts/blob/02728f277b7a3c780acc246b9a4c591002613dd6/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:vectifyai/pageindex",
+      "public_source": "https://github.com/VectifyAI/PageIndex",
+      "category": "RAG & Search",
+      "revision": "d6edcddf39900033d955002a8afb56d9347b58a3",
+      "public_repository_id": 958531089,
+      "readme": {
+        "path": "README.md",
+        "blob": "a00e53c0a37b461d20ad8469d596067223c86bdc",
+        "url": "https://github.com/VectifyAI/PageIndex/blob/d6edcddf39900033d955002a8afb56d9347b58a3/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "c9081e44901e1584a323377a072f29efb997d718",
+        "url": "https://github.com/VectifyAI/PageIndex/blob/d6edcddf39900033d955002a8afb56d9347b58a3/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:vitali87/code-graph-rag",
+      "public_source": "https://github.com/vitali87/code-graph-rag",
+      "category": "RAG & Search",
+      "revision": "9ae9c4193743d7762c65c1d410f3328b7f531d71",
+      "public_repository_id": 1003043071,
+      "readme": {
+        "path": "README.md",
+        "blob": "7f10cfb0d613996833ca2591fced40c10c3d9611",
+        "url": "https://github.com/vitali87/code-graph-rag/blob/9ae9c4193743d7762c65c1d410f3328b7f531d71/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "4765780e733b826ead89a6882b6bb40d83aaf7b3",
+        "url": "https://github.com/vitali87/code-graph-rag/blob/9ae9c4193743d7762c65c1d410f3328b7f531d71/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:xinntao/real-esrgan",
+      "public_source": "https://github.com/xinntao/Real-ESRGAN",
+      "category": "Multimodal AI",
+      "revision": "a4abfb2979a7bbff3f69f58f58ae324608821e27",
+      "public_repository_id": 387326890,
+      "readme": {
+        "path": "README.md",
+        "blob": "f2fa0c1aeba686bded41c11e006bc5960d16e176",
+        "url": "https://github.com/xinntao/Real-ESRGAN/blob/a4abfb2979a7bbff3f69f58f58ae324608821e27/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "552a1eeaf01f4e7077013ed3496600c608f35202",
+        "url": "https://github.com/xinntao/Real-ESRGAN/blob/a4abfb2979a7bbff3f69f58f58ae324608821e27/LICENSE",
+        "identification": "BSD-3-Clause"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:zulko/moviepy",
+      "public_source": "https://github.com/Zulko/moviepy",
+      "category": "Video & Content",
+      "revision": "211e4b15f6ce4f34a6a9efbfff40590e43a68f77",
+      "public_repository_id": 12052630,
+      "readme": {
+        "path": "README.md",
+        "blob": "2698836557c653908df0f866da020b7f636fd1d1",
+        "url": "https://github.com/Zulko/moviepy/blob/211e4b15f6ce4f34a6a9efbfff40590e43a68f77/README.md"
+      },
+      "root_terms": {
+        "path": "LICENCE.txt",
+        "blob": "2440d1ce2bf0f80dfc914a5c42999a74a7e3b3a5",
+        "url": "https://github.com/Zulko/moviepy/blob/211e4b15f6ce4f34a6a9efbfff40590e43a68f77/LICENCE.txt",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:antvis/mcp-server-chart",
+      "public_source": "https://github.com/antvis/mcp-server-chart",
+      "category": "MCP, Skills & Plugins",
+      "revision": "e2a8fb7c185e17c75c067817ff1a2acfddf49aa1",
+      "public_repository_id": 972553373,
+      "readme": {
+        "path": "README.md",
+        "blob": "a9a9f50b8f3d06acd302b0b3179b90c25d4736a9",
+        "url": "https://github.com/antvis/mcp-server-chart/blob/e2a8fb7c185e17c75c067817ff1a2acfddf49aa1/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "4381ebdff28633004d595a4dcc415832f85c74ca",
+        "url": "https://github.com/antvis/mcp-server-chart/blob/e2a8fb7c185e17c75c067817ff1a2acfddf49aa1/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:timescale/pg-aiguide",
+      "public_source": "https://github.com/timescale/pg-aiguide",
+      "category": "MCP, Skills & Plugins",
+      "revision": "973ba41773a676669857252c3d84e650e66fcf4b",
+      "public_repository_id": 1025052801,
+      "readme": {
+        "path": "README.md",
+        "blob": "5834c2b99997796e35db4adcf4a1ce737ca02ccf",
+        "url": "https://github.com/timescale/pg-aiguide/blob/973ba41773a676669857252c3d84e650e66fcf4b/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "3e8ba72f69be5744b50a6347ec62253112c066b8",
+        "url": "https://github.com/timescale/pg-aiguide/blob/973ba41773a676669857252c3d84e650e66fcf4b/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:googleapis/google-api-python-client",
+      "public_source": "https://github.com/googleapis/google-api-python-client",
+      "category": "Developer Tooling",
+      "revision": "271f4ccb45a60100f6f07c9a16250c09761e4118",
+      "public_repository_id": 15749269,
+      "readme": {
+        "path": "README.md",
+        "blob": "c7e0c988f5bd29b574ee5a37c3fd8b672f1049e0",
+        "url": "https://github.com/googleapis/google-api-python-client/blob/271f4ccb45a60100f6f07c9a16250c09761e4118/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/googleapis/google-api-python-client/blob/271f4ccb45a60100f6f07c9a16250c09761e4118/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:blisspixel/deepr",
+      "public_source": "https://github.com/blisspixel/deepr",
+      "category": "Evaluation & Observability",
+      "revision": "f9e901a691c905063cfe9522c70d8fd1c2236861",
+      "public_repository_id": 1015002546,
+      "readme": {
+        "path": "README.md",
+        "blob": "037506e9bbd8b178d90c79de8c8555557c3fd7b2",
+        "url": "https://github.com/blisspixel/deepr/blob/f9e901a691c905063cfe9522c70d8fd1c2236861/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "5f87ae95840ca267ea8898192115048ce2e3fcce",
+        "url": "https://github.com/blisspixel/deepr/blob/f9e901a691c905063cfe9522c70d8fd1c2236861/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:muvon/octocode",
+      "public_source": "https://github.com/Muvon/octocode",
+      "category": "AI Coding",
+      "revision": "093a500efb873422498aad19fdfef7c7d607e803",
+      "public_repository_id": 994165011,
+      "readme": {
+        "path": "README.md",
+        "blob": "57fddfb234b2c273d25f89342adcbebbde47cf68",
+        "url": "https://github.com/Muvon/octocode/blob/093a500efb873422498aad19fdfef7c7d607e803/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "1c2fbb402e58a3442a1db879a2c544289bd2c532",
+        "url": "https://github.com/Muvon/octocode/blob/093a500efb873422498aad19fdfef7c7d607e803/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:restic/restic",
+      "public_source": "https://github.com/restic/restic",
+      "category": "Developer Tooling",
+      "revision": "57c046da833dc5e0f2215ade845ea54155c82b2c",
+      "public_repository_id": 19205896,
+      "readme": {
+        "path": "README.md",
+        "blob": "2ded67c804a9870a4f16450ae7e71a346da2f8fa",
+        "url": "https://github.com/restic/restic/blob/57c046da833dc5e0f2215ade845ea54155c82b2c/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "29b2ee55a92ff2c5516d7b916224c85fa7e9139a",
+        "url": "https://github.com/restic/restic/blob/57c046da833dc5e0f2215ade845ea54155c82b2c/LICENSE",
+        "identification": "BSD-2-Clause"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ibelick/motion-primitives",
+      "public_source": "https://github.com/ibelick/motion-primitives",
+      "category": "Interfaces",
+      "revision": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "public_repository_id": 823738767,
+      "readme": {
+        "path": "README.md",
+        "blob": "cbbeeee210f70418daf10ae495452b33ae08c044",
+        "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/README.md"
+      },
+      "root_terms": {
+        "path": "LICENCE.md",
+        "blob": "1a911b3bb726a0ceb00a6270853fdab52dff598d",
+        "url": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:zhangxjohn/llm-agent-benchmark-list",
+      "public_source": "https://github.com/zhangxjohn/LLM-Agent-Benchmark-List",
+      "category": "Evaluation & Observability",
+      "revision": "ab4f19dbdd111f89f082eb250e277d2cea093f47",
+      "public_repository_id": 749746481,
+      "readme": {
+        "path": "README.md",
+        "blob": "ae998b84960e530dcf0715e9ecde25ef160ae0af",
+        "url": "https://github.com/zhangxjohn/LLM-Agent-Benchmark-List/blob/ab4f19dbdd111f89f082eb250e277d2cea093f47/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/zhangxjohn/LLM-Agent-Benchmark-List/blob/ab4f19dbdd111f89f082eb250e277d2cea093f47/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:stefan-jansen/machine-learning-for-trading",
+      "public_source": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "Trading Research & Backtesting",
+      "revision": "626115d92de2ae25eaa1d31ea3d7483f4b731190",
+      "public_repository_id": 132754148,
+      "readme": {
+        "path": "README.md",
+        "blob": "377f10d413fea1731c8a529b51042d3ca226236f",
+        "url": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/626115d92de2ae25eaa1d31ea3d7483f4b731190/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "495ca2cc30f8becc71d1dbd315851fcbce36d1b1",
+        "url": "https://github.com/stefan-jansen/machine-learning-for-trading/blob/626115d92de2ae25eaa1d31ea3d7483f4b731190/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:semianalysisai/inferencex",
+      "public_source": "https://github.com/SemiAnalysisAI/InferenceX",
+      "category": "Evaluation & Observability",
+      "revision": "eadb712e8f38120aaa9659ae9f2b0566140a9862",
+      "public_repository_id": 1018687398,
+      "readme": {
+        "path": "README.md",
+        "blob": "4da17777aeb251e48e04c60333098d16c3cf305a",
+        "url": "https://github.com/SemiAnalysisAI/InferenceX/blob/eadb712e8f38120aaa9659ae9f2b0566140a9862/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "34b03e8cf3d38011cc0b0f28d88d70b06b2b7a67",
+        "url": "https://github.com/SemiAnalysisAI/InferenceX/blob/eadb712e8f38120aaa9659ae9f2b0566140a9862/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:efficientmoe/moe-infinity",
+      "public_source": "https://github.com/EfficientMoE/MoE-Infinity",
+      "category": "Model Optimization",
+      "revision": "a306c25df26f0669d3d3636cf1e417e48bf057c1",
+      "public_repository_id": 746708555,
+      "readme": {
+        "path": "README.md",
+        "blob": "c27c855e0676b6349bcdd99a26078527e2a85032",
+        "url": "https://github.com/EfficientMoE/MoE-Infinity/blob/a306c25df26f0669d3d3636cf1e417e48bf057c1/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "6947cbd2cfc34166aa3122ea1979271468c6fc47",
+        "url": "https://github.com/EfficientMoE/MoE-Infinity/blob/a306c25df26f0669d3d3636cf1e417e48bf057c1/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:spiceai/spiceai",
+      "public_source": "https://github.com/spiceai/spiceai",
+      "category": "Data Engineering",
+      "revision": "7dc2a1db73e3db33dd4099aed29bd7b7277bc7ac",
+      "public_repository_id": 394089041,
+      "readme": {
+        "path": "README.md",
+        "blob": "685f60e7925fccf181901f1ce3fa4da1303d7331",
+        "url": "https://github.com/spiceai/spiceai/blob/7dc2a1db73e3db33dd4099aed29bd7b7277bc7ac/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "706b9d40349ababe710d43566f0f461554a5ac76",
+        "url": "https://github.com/spiceai/spiceai/blob/7dc2a1db73e3db33dd4099aed29bd7b7277bc7ac/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:gsaini/system-one-models-getting-started",
+      "public_source": "https://github.com/gsaini/system-one-models-getting-started",
+      "category": "Learning & Education",
+      "revision": "5cb69eaf75120411c9d4a4e2cdd7dc8bc1c64f78",
+      "public_repository_id": 1419721507,
+      "readme": {
+        "path": "README.md",
+        "blob": "46c0c0d2be0f16f682efbe0627505d10ae3e0e7b",
+        "url": "https://github.com/gsaini/system-one-models-getting-started/blob/5cb69eaf75120411c9d4a4e2cdd7dc8bc1c64f78/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "bba3a958b5e7f2f9ea57f69b240b7a651982fe95",
+        "url": "https://github.com/gsaini/system-one-models-getting-started/blob/5cb69eaf75120411c9d4a4e2cdd7dc8bc1c64f78/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:kevin-liu-01/turboslide",
+      "public_source": "https://github.com/kevin-liu-01/turboslide",
+      "category": "Interfaces",
+      "revision": "838ec743afdeca2b84ba31c364c85e1f8c295f93",
+      "public_repository_id": 1364755819,
+      "readme": {
+        "path": "README.md",
+        "blob": "d145fde02fb2c82ea46e79703774456372c5f4d5",
+        "url": "https://github.com/Kevin-Liu-01/Turboslide/blob/838ec743afdeca2b84ba31c364c85e1f8c295f93/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "3095cd8187ebd4a31f3bb869460188ce1c7d28a4",
+        "url": "https://github.com/Kevin-Liu-01/Turboslide/blob/838ec743afdeca2b84ba31c364c85e1f8c295f93/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:k-sandhu/experiment-notebooks",
+      "public_source": "https://github.com/k-sandhu/experiment-notebooks",
+      "category": "Evaluation & Observability",
+      "revision": "3ac4f147bb20e020cd863f84be098568dcc95c3a",
+      "public_repository_id": 1423025707,
+      "readme": {
+        "path": "README.md",
+        "blob": "28695278781b6202b7f47530187562a35d72451e",
+        "url": "https://github.com/k-sandhu/experiment-notebooks/blob/3ac4f147bb20e020cd863f84be098568dcc95c3a/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "09c66fc29ee711a44cc3ed9eccfc51594d4164df",
+        "url": "https://github.com/k-sandhu/experiment-notebooks/blob/3ac4f147bb20e020cd863f84be098568dcc95c3a/LICENSE",
+        "identification": "MIT"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:aoreshkov/kotlin-lib-mcp",
+      "public_source": "https://github.com/aoreshkov/kotlin-lib-mcp",
+      "category": "MCP, Skills & Plugins",
+      "revision": "1b2ad0956d557245f53c874f375a157de26adc05",
+      "public_repository_id": 1296102323,
+      "readme": {
+        "path": "README.md",
+        "blob": "2b32491720abbe87872c198f55ea95df2f3f48dc",
+        "url": "https://github.com/aoreshkov/kotlin-lib-mcp/blob/1b2ad0956d557245f53c874f375a157de26adc05/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "url": "https://github.com/aoreshkov/kotlin-lib-mcp/blob/1b2ad0956d557245f53c874f375a157de26adc05/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:spitimage/chart-mcp",
+      "public_source": "https://github.com/spitimage/chart-mcp",
+      "category": "MCP, Skills & Plugins",
+      "revision": "c6bea9e976e33940c46a4c82d5bf2ee1fa4a9ed0",
+      "public_repository_id": 1180131839,
+      "readme": {
+        "path": "README.md",
+        "blob": "d44108e54950310adfb6a9fea175feb1dc7466a8",
+        "url": "https://github.com/spitimage/chart-mcp/blob/c6bea9e976e33940c46a4c82d5bf2ee1fa4a9ed0/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "33897385d5bf5d5ee2fc4e79d6787978f4481877",
+        "url": "https://github.com/spitimage/chart-mcp/blob/c6bea9e976e33940c46a4c82d5bf2ee1fa4a9ed0/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "scope": "SOURCE_REFERENCE_ONLY",
+      "runtime": "NOT_RUN"
+    }
+  ]
+}
