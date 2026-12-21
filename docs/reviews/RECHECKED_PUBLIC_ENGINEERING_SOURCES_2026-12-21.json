@@ -1,0 +1,126 @@
+{
+  "review_date": "2026-12-21",
+  "scope": "Pinned public source links and root licensing notices; no dependency, runtime or model artifact acceptance.",
+  "records": [
+    {
+      "id": "github:durable-workflow/sdk-php",
+      "revision": "82ec91fdd3d996bdfb9e711f951a1aa4ea6e5a7d",
+      "repository_id": 1299580531,
+      "url": "https://github.com/durable-workflow/sdk-php",
+      "category": "Developer Tooling",
+      "source_scope": "SOURCE_REFERENCE_ONLY",
+      "readme": {
+        "path": "README.md",
+        "blob": "f92ac555adf6d0e112d602660ec967a2ce33ad77",
+        "url": "https://github.com/durable-workflow/sdk-php/blob/82ec91fdd3d996bdfb9e711f951a1aa4ea6e5a7d/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "bc09c3ffd7907c20a10eaf0cabaaacea27905eed",
+        "url": "https://github.com/durable-workflow/sdk-php/blob/82ec91fdd3d996bdfb9e711f951a1aa4ea6e5a7d/LICENSE",
+        "identification": "MIT"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:rocm/flydsl",
+      "revision": "83df934f10f422db3c6f6052d2684675094f0438",
+      "repository_id": 1102472199,
+      "url": "https://github.com/ROCm/FlyDSL",
+      "category": "Model Optimization",
+      "source_scope": "SOURCE_REFERENCE_ONLY",
+      "readme": {
+        "path": "README.md",
+        "blob": "5531cef26d28be70e88fece09230d86c6a627d0a",
+        "url": "https://github.com/ROCm/FlyDSL/blob/83df934f10f422db3c6f6052d2684675094f0438/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "c73e2f2c4c81e2f214fe74cba4cb28df7524ade0",
+        "url": "https://github.com/ROCm/FlyDSL/blob/83df934f10f422db3c6f6052d2684675094f0438/LICENSE",
+        "identification": "Apache-2.0 (root LICENSE text)"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:sindresorhus/awesome",
+      "revision": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
+      "repository_id": 21737465,
+      "url": "https://github.com/sindresorhus/awesome",
+      "category": "Learning & Education",
+      "source_scope": "SOURCE_REFERENCE_ONLY",
+      "readme": {
+        "path": "readme.md",
+        "blob": "0acaa99d5f45582ecf70f987213f59ae1855226f",
+        "url": "https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/readme.md"
+      },
+      "root_terms": {
+        "path": "license",
+        "blob": "3ad65fdca6c56fc42eadbd442f08f418cdd6ed5e",
+        "url": "https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/license",
+        "identification": "CC0-1.0 (index only; linked sources have independent terms)"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:kosinkadink/comfyui-videohelpersuite",
+      "revision": "079c7abc852394afeec2f516696b13372e23fb35",
+      "repository_id": 695699314,
+      "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+      "category": "Video & Content",
+      "source_scope": "SOURCE_REFERENCE_ONLY",
+      "readme": {
+        "path": "README.md",
+        "blob": "753fcecf9979b40b2427869c6ad5bed1b61df482",
+        "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/blob/079c7abc852394afeec2f516696b13372e23fb35/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/blob/079c7abc852394afeec2f516696b13372e23fb35/LICENSE",
+        "identification": "GPL-3.0 (root notice)"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tensortrade-org/tensortrade",
+      "revision": "d58afba23deb1fded39793203b7997c3990bb032",
+      "repository_id": 199730019,
+      "url": "https://github.com/tensortrade-org/tensortrade",
+      "category": "Trading Research & Backtesting",
+      "source_scope": "SOURCE_REFERENCE_ONLY",
+      "readme": {
+        "path": "README.md",
+        "blob": "4a09a19d37f28795fb123d162de2bde5d1aa13ba",
+        "url": "https://github.com/tensortrade-org/tensortrade/blob/d58afba23deb1fded39793203b7997c3990bb032/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "06651392fa7d71f7a49f1fd90b2eea84acaf2c6a",
+        "url": "https://github.com/tensortrade-org/tensortrade/blob/d58afba23deb1fded39793203b7997c3990bb032/LICENSE",
+        "identification": "Apache-2.0"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:volcengine/openviking",
+      "revision": "41a2347c37e92e70fe246529804f9985a298ccb2",
+      "repository_id": 1128123594,
+      "url": "https://github.com/volcengine/OpenViking",
+      "category": "Agent Memory",
+      "source_scope": "SOURCE_REFERENCE_ONLY",
+      "readme": {
+        "path": "README.md",
+        "blob": "74df9a9ca47c4bd81222b32ae39b249b91b91d9b",
+        "url": "https://github.com/volcengine/OpenViking/blob/41a2347c37e92e70fe246529804f9985a298ccb2/README.md"
+      },
+      "root_terms": {
+        "path": "LICENSE",
+        "blob": "27268c8e4ad8c300f7665fe6b20875c580d05f4b",
+        "url": "https://github.com/volcengine/OpenViking/blob/41a2347c37e92e70fe246529804f9985a298ccb2/LICENSE",
+        "identification": "AGPL-3.0 (root notice)"
+      },
+      "runtime": "NOT_RUN"
+    }
+  ]
+}

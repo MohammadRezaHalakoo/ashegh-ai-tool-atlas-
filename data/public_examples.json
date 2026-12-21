@@ -648,6 +648,13 @@
       "description": "An independent design skill inspired by monochrome industrial interface styling; not an official Nothing product."
     },
     {
+      "id": "github:durable-workflow/sdk-php",
+      "name": "Durable Workflow SDK for PHP",
+      "category": "Developer Tooling",
+      "url": "https://github.com/durable-workflow/sdk-php",
+      "description": "PHP SDK for defining durable workflows and activities."
+    },
+    {
       "id": "github:dzhng/deep-research",
       "name": "Open Deep Research",
       "category": "RAG & Search",
@@ -1248,6 +1255,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/KoljaB/RealtimeVoiceChat",
       "description": "Real-time spoken conversation research example. Audio handling, models and providers were not exercised."
+    },
+    {
+      "id": "github:kosinkadink/comfyui-videohelpersuite",
+      "name": "ComfyUI Video Helper Suite",
+      "category": "Video & Content",
+      "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+      "description": "ComfyUI nodes for loading video, working with image sequences, and assembling output video."
     },
     {
       "id": "github:kterfan/farsi-sub",
@@ -2055,6 +2069,13 @@
       "description": "Self-hosted charting, bar replay and paper-trading reference. No broker connection, gold coverage or performance validation."
     },
     {
+      "id": "github:rocm/flydsl",
+      "name": "FlyDSL",
+      "category": "Model Optimization",
+      "url": "https://github.com/ROCm/FlyDSL",
+      "description": "Domain-specific language for developing GPU kernels in the ROCm ecosystem."
+    },
+    {
       "id": "github:run-llama/llama_index",
       "name": "llama_index",
       "category": "RAG & Search",
@@ -2116,6 +2137,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "Examples for building language-model applications and retrieval workflows."
+    },
+    {
+      "id": "github:sindresorhus/awesome",
+      "name": "Awesome",
+      "category": "Learning & Education",
+      "url": "https://github.com/sindresorhus/awesome",
+      "description": "Curated index of topic-specific learning and software resource lists."
     },
     {
       "id": "github:sirmalloc/ccstatusline",
@@ -2242,6 +2270,13 @@
       "name": "ZRuby",
       "category": "Developer Tooling",
       "description": "Ruby language implementation in Zig; listed for language-tool research."
+    },
+    {
+      "id": "github:tensortrade-org/tensortrade",
+      "name": "TensorTrade",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/tensortrade-org/tensortrade",
+      "description": "Research framework for reinforcement-learning experiments in simulated trading environments."
     },
     {
       "id": "github:the-pr-agent/pr-agent",
@@ -2403,6 +2438,13 @@
       "category": "Serving & MLOps",
       "description": "Multimodal vLLM extension; models and environments require separate evaluation.",
       "url": "https://github.com/vllm-project/vllm-omni"
+    },
+    {
+      "id": "github:volcengine/openviking",
+      "name": "OpenViking",
+      "category": "Agent Memory",
+      "url": "https://github.com/volcengine/OpenViking",
+      "description": "Context database for organizing agent memory, resources, and skills."
     },
     {
       "id": "github:voltagent/awesome-claude-code-subagents",
