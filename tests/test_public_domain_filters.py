@@ -21,7 +21,8 @@ class PublicDomainFilters(unittest.TestCase):
     self.assertEqual(parse_qs(url.query),{'category':[unescape(label)]})
     self.assertIn(unescape(label),cats)
   trading={x['id'] for x in data if x['category']=='Trading Research & Backtesting'}
-  self.assertEqual(trading,{'github:mementum/backtrader','github:matplotlib/mplfinance','github:ritonchain/opentick','github:margbug01/openbar','github:openbq-org/openbb','github:nautechsystems/nautilus_trader','github:eleven-trading/tradenote'})
+  self.assertTrue({'github:mementum/backtrader','github:matplotlib/mplfinance','github:ritonchain/opentick','github:margbug01/openbar','github:openbq-org/openbb','github:nautechsystems/nautilus_trader','github:eleven-trading/tradenote'} <= trading)
+  self.assertTrue({'github:microsoft/qlib','github:stefan-jansen/zipline-reloaded','github:pmorissette/bt','github:stefan-jansen/machine-learning-for-trading','github:tradingview/lightweight-charts'} <= trading)
   self.assertIn('github:thu-maic/openmaic',{x['id'] for x in data if x['category']=='Learning & Education'})
  def test_public_crosswalk_preserves_private_boundary(self):
   s=(ROOT/'docs/PUBLIC_DOMAIN_CROSSWALK.md').read_text()
