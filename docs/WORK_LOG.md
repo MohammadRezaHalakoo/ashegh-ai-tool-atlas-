@@ -135,3 +135,8 @@ See `docs/reviews/RESEARCH_WORKFLOW_SOURCES_2026-12-21.json`. Add four independe
 ## 2026-12-21 — Full Atlas inventory checkpoint
 
 See `docs/reviews/RECHECKED_PUBLIC_SOURCES_2026-12-21.json`. Add 49 active public repository references with independently pinned evidence. Existing categories are sufficient; preserve current pages and rebuild site. No private data or raw crawler export.
+
+
+## 2026-12-21 — Full inventory continuation
+
+See `docs/reviews/RECHECKED_PUBLIC_SOURCES_CONTINUATION_2026-12-21.json`: 29 additional separately verified public reference profiles. Existing categories kept; private registry, holds and Discovery cursor unchanged. No runtime or operational approval.

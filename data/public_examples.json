@@ -32,6 +32,13 @@
       "description": "Local music generation research; model and output rights are separate."
     },
     {
+      "id": "github:ace-music/ace-step-1.5",
+      "name": "ACE-Step 1.5",
+      "category": "Speech & Audio",
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "description": "Music generation project; model and output rights must be checked separately."
+    },
+    {
       "id": "github:adbar/trafilatura",
       "name": "Trafilatura",
       "category": "Document Processing",
@@ -65,6 +72,13 @@
       "category": "Agent Frameworks",
       "description": "Agent development framework with reusable components for composing agent workflows.",
       "url": "https://github.com/agentscope-ai/agentscope"
+    },
+    {
+      "id": "github:agentuniverse-ai/agentuniverse",
+      "name": "AgentUniverse",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/agentuniverse-ai/agentUniverse",
+      "description": "Multi-agent application framework with reusable components."
     },
     {
       "id": "github:agenui/agenui",
@@ -128,6 +142,13 @@
       "category": "AI Coding",
       "description": "Coding-agent review workflow for changed lines and structured findings.",
       "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "id": "github:amd-agi/hyperloom",
+      "name": "HyperLoom",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/AMD-AGI/Hyperloom",
+      "description": "ROCm research harness for profiling and tuning model inference; no speed or compatibility claims verified."
     },
     {
       "id": "github:amitshekhariitbhu/ai-engineering-interview-questions",
@@ -261,6 +282,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/assafelovic/gpt-researcher",
       "description": "Research-agent framework for assembling source-linked research reports; findings and tool execution not reproduced."
+    },
+    {
+      "id": "github:awslabs/unified-kg-rag-on-aws",
+      "name": "Unified KG RAG on AWS",
+      "category": "RAG & Search",
+      "url": "https://github.com/awslabs/unified-kg-rag-on-aws",
+      "description": "Reference implementation for combining knowledge graphs and retrieval; no cloud deployment performed."
     },
     {
       "id": "github:ayghri/i-have-adhd",
@@ -480,6 +508,13 @@
       "description": "Framework for orchestrating role-based AI agents."
     },
     {
+      "id": "github:crispstrobe/crispasr",
+      "name": "CrispASR",
+      "category": "Speech & Audio",
+      "url": "https://github.com/CrispStrobe/CrispASR",
+      "description": "Speech recognition project reference; accuracy and model terms not tested."
+    },
+    {
       "id": "github:czlonkowski/n8n-mcp",
       "name": "n8n MCP",
       "category": "MCP, Skills & Plugins",
@@ -592,6 +627,13 @@
       "description": "SEO and search visibility analytics. DataForSEO and hosted plans may incur charges; no account or API use verified."
     },
     {
+      "id": "github:everyinc/compound-engineering-plugin",
+      "name": "Compound Engineering Plugin",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "description": "Source reference for code planning, review and workflow skills; no hooks enabled."
+    },
+    {
       "id": "github:expectedparrot/edsl",
       "name": "Expected Parrot EDSL",
       "category": "Evaluation & Observability",
@@ -604,6 +646,13 @@
       "name": "Task Master",
       "category": "Automation & Integration",
       "description": "Organizes coding requirements into tasks and dependencies; provider keys not configured."
+    },
+    {
+      "id": "github:facebookresearch/audiocraft",
+      "name": "AudioCraft",
+      "category": "Speech & Audio",
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "description": "PyTorch research code for audio and music generation; weights and training-data rights are separate."
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -639,6 +688,13 @@
       "category": "Automation & Integration",
       "url": "https://github.com/FlowiseAI/Flowise",
       "description": "Visual builder for LLM and agent workflows."
+    },
+    {
+      "id": "github:g-eskayo/marvin",
+      "name": "Marvin",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/G-Eskayo/marvin",
+      "description": "Software agent project reference; no code or credentials run."
     },
     {
       "id": "github:garrytan/gstack",
@@ -809,6 +865,13 @@
       "url": "https://github.com/HelloblueAI/bleujs-reasoning-lab"
     },
     {
+      "id": "github:herdrdev/herdr",
+      "name": "Herdr",
+      "category": "Developer Tooling",
+      "url": "https://github.com/herdrdev/herdr",
+      "description": "Terminal workspace tooling for organizing development sessions."
+    },
+    {
       "id": "github:hesreallyhim/awesome-claude-code",
       "url": "https://github.com/hesreallyhim/awesome-claude-code",
       "name": "Awesome Claude Code",
@@ -879,6 +942,20 @@
       "url": "https://github.com/hugohe3/ppt-master"
     },
     {
+      "id": "github:humanlayer/humanlayer",
+      "name": "HumanLayer",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/humanlayer/humanlayer",
+      "description": "Workspace for organizing coding-agent tasks and reviews across hosts; no daemon or accounts were connected."
+    },
+    {
+      "id": "github:hzwer/eccv2022-rife",
+      "name": "RIFE",
+      "category": "Video & Content",
+      "url": "https://github.com/hzwer/ECCV2022-RIFE",
+      "description": "Research implementation for interpolating intermediate frames in video."
+    },
+    {
       "id": "github:iart-ai/motion-skills",
       "url": "https://github.com/iart-ai/motion-skills",
       "name": "Motion Skills",
@@ -914,6 +991,13 @@
       "url": "https://github.com/invoke-ai/InvokeAI"
     },
     {
+      "id": "github:iofficeai/officecli",
+      "name": "OfficeCLI",
+      "category": "Document Processing",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "description": "Command-line tooling for working with office documents; no private files processed."
+    },
+    {
       "id": "github:jakeschincariol/instagram-agent-skill",
       "name": "Instagram Agent",
       "category": "Video & Content",
@@ -933,6 +1017,20 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/jarrodwatts/claude-hud",
       "description": "نمایش وضعیت نشست و مصرف فضای متن در ترمینال"
+    },
+    {
+      "id": "github:jonathanselby/governed-mcp",
+      "name": "Governed MCP",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/jonathanselby/governed-mcp",
+      "description": "Reference project for defining governance around MCP tools; no tools invoked."
+    },
+    {
+      "id": "github:jonathanselby/governed-retrieval",
+      "name": "Governed Retrieval",
+      "category": "RAG & Search",
+      "url": "https://github.com/jonathanselby/governed-retrieval",
+      "description": "Reference project for applying governance to retrieval workflows."
     },
     {
       "id": "github:juliagpu/metal.jl",
@@ -1152,6 +1250,13 @@
       "description": "Directory and recommendation interface; no server or hosted connection reviewed."
     },
     {
+      "id": "github:lnkiai/m3e-canvas",
+      "name": "M3E Canvas",
+      "category": "Interfaces",
+      "url": "https://github.com/lnkiai/m3e-canvas",
+      "description": "Visual canvas project reference; no user data or external service accessed."
+    },
+    {
       "id": "github:lovell/sharp",
       "name": "sharp",
       "category": "Developer Tooling",
@@ -1171,6 +1276,20 @@
       "category": "Foundation Models",
       "description": "Transformer architecture experiments in Python; no model weights implied.",
       "url": "https://github.com/lucidrains/x-transformers"
+    },
+    {
+      "id": "github:luiscarbonel1991/nlp2sql",
+      "name": "NLP2SQL",
+      "category": "Data Engineering",
+      "url": "https://github.com/luiscarbonel1991/nlp2sql",
+      "description": "Natural-language-to-SQL project reference; no database access approved."
+    },
+    {
+      "id": "github:luncosim/lunco-sim",
+      "name": "LunCo Sim",
+      "category": "Learning & Education",
+      "url": "https://github.com/LunCoSim/lunco-sim",
+      "description": "Simulation project for lunar exploration education; not tested here."
     },
     {
       "id": "github:m-bain/whisperx",
@@ -1206,6 +1325,13 @@
       "category": "Trading Research & Backtesting",
       "url": "https://github.com/matplotlib/mplfinance",
       "description": "Historical OHLC and volume charting in Python."
+    },
+    {
+      "id": "github:matrixorigin/astra",
+      "name": "Astra",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/matrixorigin/Astra",
+      "description": "Agent runtime research reference with tools for inspecting context and state."
     },
     {
       "id": "github:mattpocock/skills",
@@ -1290,6 +1416,13 @@
       "category": "Trading Research & Backtesting",
       "description": "Quantitative ML research and historical evaluation platform; no trading performance or data rights verified.",
       "url": "https://github.com/microsoft/qlib"
+    },
+    {
+      "id": "github:microsoft/rd-agent",
+      "name": "R&D-Agent",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/microsoft/RD-Agent",
+      "description": "Microsoft research project for agent-assisted R&D workflows; no benchmarks or real-data workflows were run."
     },
     {
       "id": "github:microsoft/tokeneconomizer",
@@ -1425,6 +1558,13 @@
       "description": "Prompt drafting guidance; advertised retention or saving claims not evaluated."
     },
     {
+      "id": "github:nihui/rife-ncnn-vulkan",
+      "name": "RIFE ncnn Vulkan",
+      "category": "Video & Content",
+      "url": "https://github.com/nihui/rife-ncnn-vulkan",
+      "description": "Vulkan implementation of frame interpolation based on RIFE."
+    },
+    {
       "id": "github:niko1221/strata",
       "name": "Strata",
       "category": "Local Inference",
@@ -1465,6 +1605,13 @@
       "category": "Evaluation & Observability",
       "description": "Defensive scanner for reviewing agent skills before installation. No scanning, model calls, or accuracy validation performed.",
       "url": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "id": "github:nyosegawa/speech.cpp",
+      "name": "speech.cpp",
+      "category": "Speech & Audio",
+      "url": "https://github.com/nyosegawa/speech.cpp",
+      "description": "Research repository for native speech-model inference."
     },
     {
       "id": "github:obra/superpowers",
@@ -1586,11 +1733,25 @@
       "url": "https://github.com/paperclipai/paperclip"
     },
     {
+      "id": "github:paperswithbacktest/pwb-toolbox",
+      "name": "Papers With Backtest Toolbox",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/paperswithbacktest/pwb-toolbox",
+      "description": "Research implementations and examples for historical strategy testing."
+    },
+    {
       "id": "github:pbakaus/impeccable",
       "name": "Impeccable",
       "category": "Interfaces",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "Design critique and audit vocabulary; no installer or skill execution tested."
+    },
+    {
+      "id": "github:petercorke/robotics-toolbox-python",
+      "name": "Robotics Toolbox for Python",
+      "category": "Learning & Education",
+      "url": "https://github.com/petercorke/robotics-toolbox-python",
+      "description": "Python tools for modelling and simulating robots; educational reference only."
     },
     {
       "id": "github:pierrecinema/ai-music-studio",
@@ -1640,6 +1801,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/qdrant/qdrant",
       "description": "Vector search engine and database."
+    },
+    {
+      "id": "github:quantconnect/lean",
+      "name": "LEAN",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/QuantConnect/Lean",
+      "description": "Algorithmic trading engine listed for historical research only; no broker connection or execution."
     },
     {
       "id": "github:qwenlm/qwen-code",
@@ -1733,6 +1901,13 @@
       "description": "Documentation on coding workflows; no downloaded hooks executed."
     },
     {
+      "id": "github:shubhamsaboo/awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "category": "Learning & Education",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "Examples for building language-model applications and retrieval workflows."
+    },
+    {
       "id": "github:sirmalloc/ccstatusline",
       "name": "ccstatusline",
       "category": "Evaluation & Observability",
@@ -1782,6 +1957,13 @@
       "description": "Resume and cover-letter authoring with configurable model providers. Review personal-data handling before use."
     },
     {
+      "id": "github:stability-ai/stable-audio-tools",
+      "name": "Stable Audio Tools",
+      "category": "Speech & Audio",
+      "url": "https://github.com/Stability-AI/stable-audio-tools",
+      "description": "Research code for building generative audio models; not an evaluation of models or weights."
+    },
+    {
       "id": "github:stanford-oval/storm",
       "name": "Stanford STORM",
       "category": "RAG & Search",
@@ -1801,6 +1983,13 @@
       "category": "Trading Research & Backtesting",
       "description": "Python library for event-driven historical strategy testing; real-market execution was not tested.",
       "url": "https://github.com/stefan-jansen/zipline-reloaded"
+    },
+    {
+      "id": "github:steven2358/awesome-generative-ai",
+      "name": "Awesome Generative AI",
+      "category": "Learning & Education",
+      "url": "https://github.com/steven2358/awesome-generative-ai",
+      "description": "Reading and tool directory for generative AI; linked projects have separate terms."
     },
     {
       "id": "github:sunil-m02/curiosity-engine",
@@ -2018,6 +2207,20 @@
       "category": "Document Processing",
       "description": "Columnar data format and processing toolkit.",
       "url": "https://github.com/vortex-data/vortex"
+    },
+    {
+      "id": "github:wan-video/wan2.1",
+      "name": "Wan2.1",
+      "category": "Video & Content",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "description": "Earlier Wan video-generation release, distinct from Wan2.2; no model was run."
+    },
+    {
+      "id": "github:wan-video/wan2.2",
+      "name": "Wan2.2",
+      "category": "Video & Content",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Video generation project and technical reference; weights and output rights are separate."
     },
     {
       "id": "github:wheresryan22/anatomy",
