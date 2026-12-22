@@ -1,0 +1,1777 @@
+{
+  "schema_version": "1.0",
+  "scope": "PUBLIC_SOURCE_CLAIMS_ONLY",
+  "note": "Paraphrases of pinned upstream public documentation. Not independent runtime, security, compliance, accuracy or capability approval; no third-party data or assets copied.",
+  "items": [
+    {
+      "id": "github:abdulwaheedsyed/rowsmith",
+      "source_pin": "517192a5599a7a63c66799eb52f8182918e04f8b",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Self-hosted multi-database workspace reference. Database access, credentials and migrations require separate authorization.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/abdulwaheedsyed/Rowsmith/blob/517192a5599a7a63c66799eb52f8182918e04f8b/README.md",
+          "blob_sha": "6e870a75f8ceb92ca31dbb301e2b80916e1434c0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Self-hosted workspace documented; actual deployment not tested.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/abdulwaheedsyed/Rowsmith/blob/517192a5599a7a63c66799eb52f8182918e04f8b/README.md",
+          "blob_sha": "6e870a75f8ceb92ca31dbb301e2b80916e1434c0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/abdulwaheedsyed/Rowsmith/blob/517192a5599a7a63c66799eb52f8182918e04f8b/LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      }
+    },
+    {
+      "id": "github:activepieces/activepieces",
+      "source_pin": "a1bd36cc43c8d0daa6a057d223f5e1488a2efd5f",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Workflow automation and connector framework reference; root terms distinguish enterprise components. No accounts or workflows connected.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/activepieces/activepieces/blob/a1bd36cc43c8d0daa6a057d223f5e1488a2efd5f/README.md",
+          "blob_sha": "2ce4d92b36fbdb13a7ce1033d9228ceca66210a3",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root terms distinguish enterprise paths from other components.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/activepieces/activepieces/blob/a1bd36cc43c8d0daa6a057d223f5e1488a2efd5f/LICENSE",
+          "blob_sha": "73e0a2f7acf13c780655de40183b06a0a93e091b",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/activepieces/activepieces/blob/a1bd36cc43c8d0daa6a057d223f5e1488a2efd5f/LICENSE",
+        "blob_sha": "73e0a2f7acf13c780655de40183b06a0a93e091b"
+      }
+    },
+    {
+      "id": "github:acupof-ai/cachedmoe",
+      "source_pin": "84ba1ab723b1397e04e5532bdd50e8e0668594b2",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Research inference implementation that explores expert caching on AMD hardware; reported performance not reproduced.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/acupof-ai/cachedMoE/blob/84ba1ab723b1397e04e5532bdd50e8e0668594b2/README.md",
+          "blob_sha": "fd152f3366f154a296d5e25779bc02bab34ba5c4",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local inference research on AMD Strix Halo and NVMe caching documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/acupof-ai/cachedMoE/blob/84ba1ab723b1397e04e5532bdd50e8e0668594b2/README.md",
+          "blob_sha": "fd152f3366f154a296d5e25779bc02bab34ba5c4",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/acupof-ai/cachedMoE/blob/84ba1ab723b1397e04e5532bdd50e8e0668594b2/LICENSE",
+        "blob_sha": "d9f9fe15d68afec3c92b38f364ac6ecc8abb86db"
+      }
+    },
+    {
+      "id": "github:agbossjs/agboss",
+      "source_pin": "cb94727e2bdfe1e85d9bc146ab5d28a919d1b810",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Typed agent-harness language and compilation framework reference; installation and verification claims not tested.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/agbossjs/agboss/blob/cb94727e2bdfe1e85d9bc146ab5d28a919d1b810/README.md",
+          "blob_sha": "41b47c9c4e398cfedecd4ecd43d5cd61ca45f891",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/agbossjs/agboss/blob/cb94727e2bdfe1e85d9bc146ab5d28a919d1b810/LICENSE",
+        "blob_sha": "6f6a697759e348875fa0c40cb9e4b04dd6fd6274"
+      }
+    },
+    {
+      "id": "github:aipoch/open-science",
+      "source_pin": "6b9206d69b0e74d2e3bb077e78ab1e4d68cbc844",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Local-first research workbench for reproducible documentation and evidence artifacts. No research execution or connector access.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/aipoch/open-science/blob/6b9206d69b0e74d2e3bb077e78ab1e4d68cbc844/README.md",
+          "blob_sha": "3018637f7ed349692665e15bd617cb1b8e47854e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local-first desktop research workbench documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/aipoch/open-science/blob/6b9206d69b0e74d2e3bb077e78ab1e4d68cbc844/README.md",
+          "blob_sha": "3018637f7ed349692665e15bd617cb1b8e47854e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/aipoch/open-science/blob/6b9206d69b0e74d2e3bb077e78ab1e4d68cbc844/LICENSE",
+        "blob_sha": "4d4a00e54a4a255d906f371d9990e367b7e32add"
+      }
+    },
+    {
+      "id": "github:alleyxd/citemark",
+      "source_pin": "54cdd7cb447ac26d08fccf4443207ff2db53ac1f",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Document question-answering reference using hybrid retrieval, reranking and citations; accuracy not evaluated.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/alleyxd/Citemark/blob/54cdd7cb447ac26d08fccf4443207ff2db53ac1f/README.md",
+          "blob_sha": "9c5ebfe227a77dd2b4b82fa94124a0792ed087c1",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local document retrieval pipeline documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/alleyxd/Citemark/blob/54cdd7cb447ac26d08fccf4443207ff2db53ac1f/README.md",
+          "blob_sha": "9c5ebfe227a77dd2b4b82fa94124a0792ed087c1",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/alleyxd/Citemark/blob/54cdd7cb447ac26d08fccf4443207ff2db53ac1f/LICENSE",
+        "blob_sha": "707874c804f1a4e5ef0f8ea15b0dfef3b937bc5f"
+      }
+    },
+    {
+      "id": "github:ameyaki/retrieval-observatory",
+      "source_pin": "6819bcda75d1dcbf9c9890b1d5b86679d9b4f5c8",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Retrieval quality evaluation and lineage investigation reference; hosted demo and benchmarks not operated.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/AmeyaKI/retrieval-observatory/blob/6819bcda75d1dcbf9c9890b1d5b86679d9b4f5c8/README.md",
+          "blob_sha": "41994d1a3689e7a2fbe4e6f7cfb9dfde008a3d69",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local-first evaluation and a publisher-hosted read-only demo documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/AmeyaKI/retrieval-observatory/blob/6819bcda75d1dcbf9c9890b1d5b86679d9b4f5c8/README.md",
+          "blob_sha": "41994d1a3689e7a2fbe4e6f7cfb9dfde008a3d69",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/AmeyaKI/retrieval-observatory/blob/6819bcda75d1dcbf9c9890b1d5b86679d9b4f5c8/LICENSE",
+        "blob_sha": "1378d5cd020da0d215e12567a12b58428f7d73bd"
+      }
+    },
+    {
+      "id": "github:anandude/chordex",
+      "source_pin": "79040a13a64997ad1f4c9d10194c8a002c756080",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Chord and lyric alignment research interface for authorized music; media rights and model output not reviewed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/anandude/chordex/blob/79040a13a64997ad1f4c9d10194c8a002c756080/README.md",
+          "blob_sha": "49ff863bda767e32f904c6d336bf7b6822743de0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Self-hosted interface documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/anandude/chordex/blob/79040a13a64997ad1f4c9d10194c8a002c756080/README.md",
+          "blob_sha": "49ff863bda767e32f904c6d336bf7b6822743de0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/anandude/chordex/blob/79040a13a64997ad1f4c9d10194c8a002c756080/LICENSE",
+        "blob_sha": "bf456b7626dda47a61c145c580c04a8ef0785e80"
+      }
+    },
+    {
+      "id": "github:anjok07/ultimatevocalremovergui",
+      "source_pin": "d086c9dc388dc563a7555ce1f46a1dbefa44c3d7",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Audio source-separation interface; root license is code-only. Model, library and media rights are separate.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Anjok07/ultimatevocalremovergui/blob/d086c9dc388dc563a7555ce1f46a1dbefa44c3d7/README.md",
+          "blob_sha": "eee7d3df742e17976ea2abc85638c69576c7b608",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root terms expressly cover UVR authors' code only, not its libraries, models or bundled programs.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Anjok07/ultimatevocalremovergui/blob/d086c9dc388dc563a7555ce1f46a1dbefa44c3d7/LICENSE",
+          "blob_sha": "5e35a2ea3454116a0dae961c02092a5dde478974",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/Anjok07/ultimatevocalremovergui/blob/d086c9dc388dc563a7555ce1f46a1dbefa44c3d7/LICENSE",
+        "blob_sha": "5e35a2ea3454116a0dae961c02092a5dde478974"
+      }
+    },
+    {
+      "id": "github:automatic1111/stable-diffusion-webui",
+      "source_pin": "82a973c04367123ae98bd9abdf80d9eda9b910e2",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "AGPL-3.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Gradio-based image generation interface reference. Model licenses, output rights and execution are separate.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/README.md",
+          "blob_sha": "bc62945c0c566f85c30434fd482fde9ee6116c26",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local web UI and model backend documented; hosting requirements not independently assessed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/README.md",
+          "blob_sha": "bc62945c0c566f85c30434fd482fde9ee6116c26",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/82a973c04367123ae98bd9abdf80d9eda9b910e2/LICENSE.txt",
+        "blob_sha": "1457754386456039688ccf0f6268dfcc2a94587c"
+      }
+    },
+    {
+      "id": "github:awesome-alternatives/awesome-alternatives",
+      "source_pin": "c654133cd57e853d36e7183b5416a8382d18b0b0",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "AGPL-3.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Directory project for finding alternative tools; source link only, not a copy of its catalogue.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/awesome-alternatives/awesome-alternatives/blob/c654133cd57e853d36e7183b5416a8382d18b0b0/README.md",
+          "blob_sha": "b89491f56953f76f73cb4d02b5595196b6c5d1ab",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/awesome-alternatives/awesome-alternatives/blob/c654133cd57e853d36e7183b5416a8382d18b0b0/LICENSE",
+        "blob_sha": "0c97efd25b5974b974ed9a8a18207bc4f55bb338"
+      }
+    },
+    {
+      "id": "github:awesomeopen/awesome-open",
+      "source_pin": "31cad3356e7e2abaca6a7812aad3da20211b3d70",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Open-source software directory; root CC0 dedication excludes separately MIT-licensed vendor component. No contents imported.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/awesomeopen/awesome-open/blob/31cad3356e7e2abaca6a7812aad3da20211b3d70/README.md",
+          "blob_sha": "33a49ddbcde549d3a1d7e337b9be96b83d1dac66",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root dedication is CC0 with a separate MIT-licensed vendor component.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/awesomeopen/awesome-open/blob/31cad3356e7e2abaca6a7812aad3da20211b3d70/LICENSE.md",
+          "blob_sha": "4f835b030648a76609e2372dc572334b1e0b6106",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/awesomeopen/awesome-open/blob/31cad3356e7e2abaca6a7812aad3da20211b3d70/LICENSE.md",
+        "blob_sha": "4f835b030648a76609e2372dc572334b1e0b6106"
+      }
+    },
+    {
+      "id": "github:bitworks-io/fast-mlx",
+      "source_pin": "8043f2e3bd9a7f36770230785b5fe530d945709a",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Research platform for MLX inference quality and serving settings on Apple Silicon; benchmarks not reproduced.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/bitworks-io/fast-mlx/blob/8043f2e3bd9a7f36770230785b5fe530d945709a/README.md",
+          "blob_sha": "8b7e5a2b4581a5cf962d2339b110d178384bfd89",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Research serving on MLX / Apple Silicon documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/bitworks-io/fast-mlx/blob/8043f2e3bd9a7f36770230785b5fe530d945709a/README.md",
+          "blob_sha": "8b7e5a2b4581a5cf962d2339b110d178384bfd89",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/bitworks-io/fast-mlx/blob/8043f2e3bd9a7f36770230785b5fe530d945709a/LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      }
+    },
+    {
+      "id": "github:black-forest-labs/flux",
+      "source_pin": "802fb4713906133fcbd0d8dc5351620ca4773036",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Official image generation and editing inference source; code and model weights have distinct terms.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/black-forest-labs/flux/blob/802fb4713906133fcbd0d8dc5351620ca4773036/README.md",
+          "blob_sha": "732ee76cbe37db39d6400dd64e376240c41e537d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/black-forest-labs/flux/blob/802fb4713906133fcbd0d8dc5351620ca4773036/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    },
+    {
+      "id": "github:canner/wrenai",
+      "source_pin": "3aa34050e3429cd041b61d37d896c0e49cdf79f4",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Governed Text-to-SQL and semantic-layer reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Canner/WrenAI/blob/3aa34050e3429cd041b61d37d896c0e49cdf79f4/README.md",
+          "blob_sha": "02cdfe141421858d458a2ba4132daf36f8ec735e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Self-hostable engine; separate commercial hosted and enterprise options.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Canner/WrenAI/blob/3aa34050e3429cd041b61d37d896c0e49cdf79f4/README.md",
+          "blob_sha": "02cdfe141421858d458a2ba4132daf36f8ec735e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "CLI and optional connectors documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Canner/WrenAI/blob/3aa34050e3429cd041b61d37d896c0e49cdf79f4/README.md",
+          "blob_sha": "02cdfe141421858d458a2ba4132daf36f8ec735e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root license overview is path-specific/multi-license; README distinguishes Apache-2.0 engine from commercial components.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Canner/WrenAI/blob/3aa34050e3429cd041b61d37d896c0e49cdf79f4/LICENSE",
+          "blob_sha": "675a2e6a547d88dc257c3a58dccf732162e11644",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "SQL correctness, ERP schema fit, credentials and deployment untested.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/Canner/WrenAI/blob/3aa34050e3429cd041b61d37d896c0e49cdf79f4/README.md",
+          "blob_sha": "02cdfe141421858d458a2ba4132daf36f8ec735e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/Canner/WrenAI/blob/3aa34050e3429cd041b61d37d896c0e49cdf79f4/LICENSE",
+        "blob_sha": "675a2e6a547d88dc257c3a58dccf732162e11644"
+      }
+    },
+    {
+      "id": "github:capsoftware/cap",
+      "source_pin": "fce92ea480bd4975548b504de373e94167b73841",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Screen recording software reference. Root license describes multiple component terms; recordings and services not accessed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/CapSoftware/Cap/blob/fce92ea480bd4975548b504de373e94167b73841/README.md",
+          "blob_sha": "e9830fe2bdc21a8148ec42529c01faadd2f64b1e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root terms distinguish designated MIT code and third-party components; other scopes must be checked.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/CapSoftware/Cap/blob/fce92ea480bd4975548b504de373e94167b73841/LICENSE",
+          "blob_sha": "0c747229fc2afaa86c40a9f843321fe772bc6719",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/CapSoftware/Cap/blob/fce92ea480bd4975548b504de373e94167b73841/LICENSE",
+        "blob_sha": "0c747229fc2afaa86c40a9f843321fe772bc6719"
+      }
+    },
+    {
+      "id": "github:ccplugins/awesome-claude-code-plugins",
+      "source_pin": "5bd4f168edf7c18a8303cbfde20708ff62aabc4d",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Source-linked index of Claude Code plugin components; no component commands or hooks activated.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ccplugins/awesome-claude-code-plugins/blob/5bd4f168edf7c18a8303cbfde20708ff62aabc4d/README.md",
+          "blob_sha": "067036515ece1156a8d35c504338e2ae7f07540d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/ccplugins/awesome-claude-code-plugins/blob/5bd4f168edf7c18a8303cbfde20708ff62aabc4d/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    },
+    {
+      "id": "github:coqui-ai/tts",
+      "source_pin": "dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MPL-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Text-to-speech research toolkit reference; voice consent, model terms and performance require separate checks.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/README.md",
+          "blob_sha": "e3205c1bd3a7b5f83162838b3274074123b4de55",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/coqui-ai/TTS/blob/dbf1a08a0d4e47fdad6172e433eeb34bc6b13b4e/LICENSE.txt",
+        "blob_sha": "14e2f777f6c395e7e04ab4aa306bbcc4b0c1120e"
+      }
+    },
+    {
+      "id": "github:every-app/open-seo",
+      "source_pin": "0c8af8d291f42416aa86535eaf107b08538eaae0",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "SEO data interface with MCP and workflow skills",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/every-app/open-seo/blob/0c8af8d291f42416aa86535eaf107b08538eaae0/README.md",
+          "blob_sha": "49563056ac78192baa96e3a3fb35ba74320c3a36",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Docker self-host documentation and local development guidance.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/every-app/open-seo/blob/0c8af8d291f42416aa86535eaf107b08538eaae0/README.md",
+          "blob_sha": "49563056ac78192baa96e3a3fb35ba74320c3a36",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Data provider usage, cost, credential requirements and search ranking improvements not independently tested.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/every-app/open-seo/blob/0c8af8d291f42416aa86535eaf107b08538eaae0/README.md",
+          "blob_sha": "49563056ac78192baa96e3a3fb35ba74320c3a36",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/every-app/open-seo/blob/0c8af8d291f42416aa86535eaf107b08538eaae0/LICENSE",
+        "blob_sha": "d7d884f16474e989ff443e080f6e0d1ddb42c444"
+      }
+    },
+    {
+      "id": "github:ggml-org/llama.cpp",
+      "source_pin": "de66854b32405bd7a174e32a4b7f6782cc960ed9",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Local or cloud inference with ggml and API-server option",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+          "blob_sha": "36e23c84b4774576465386decfe5d9f1f0911b9e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local and cloud runtime reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+          "blob_sha": "36e23c84b4774576465386decfe5d9f1f0911b9e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Built on ggml; Docker and source build options documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+          "blob_sha": "36e23c84b4774576465386decfe5d9f1f0911b9e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Model licenses, memory requirements, security and performance depend on configuration.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+          "blob_sha": "36e23c84b4774576465386decfe5d9f1f0911b9e",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/LICENSE",
+        "blob_sha": "e7dca554bcb802f98408383a864404e3aa4eacca"
+      }
+    },
+    {
+      "id": "github:ggml-org/whisper.cpp",
+      "source_pin": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Native C/C++ Whisper inference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "model_family",
+          "value": "Whisper",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local CPU/GPU inference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "platform",
+          "value": "Linux, FreeBSD, Windows, Apple Silicon and Docker mentioned.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "hardware",
+          "value": "CPU, Apple Metal and supported NVIDIA/AMD/Vulkan backends documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Specific hardware/version performance unverified.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/LICENSE",
+        "blob_sha": "e7dca554bcb802f98408383a864404e3aa4eacca"
+      }
+    },
+    {
+      "id": "github:huggingface/transformers",
+      "source_pin": "d21dedb0b9e270a24da1f0df4cc169510b54dd8d",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Pretrained-model inference and training library",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/huggingface/transformers/blob/d21dedb0b9e270a24da1f0df4cc169510b54dd8d/README.md",
+          "blob_sha": "e00f070c625cf2effd2d48b6535e42107ec1c52d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "model_family",
+          "value": "Multiple architectures; model-specific conditions separate",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/huggingface/transformers/blob/d21dedb0b9e270a24da1f0df4cc169510b54dd8d/README.md",
+          "blob_sha": "e00f070c625cf2effd2d48b6535e42107ec1c52d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Each model/weight and dataset has independent terms; no training or inference performed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/huggingface/transformers/blob/d21dedb0b9e270a24da1f0df4cc169510b54dd8d/README.md",
+          "blob_sha": "e00f070c625cf2effd2d48b6535e42107ec1c52d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/huggingface/transformers/blob/d21dedb0b9e270a24da1f0df4cc169510b54dd8d/LICENSE",
+        "blob_sha": "68b7d66c97d66c58de883ed0c451af2b3183e6f3"
+      }
+    },
+    {
+      "id": "github:infiniflow/ragflow",
+      "source_pin": "0d2d07afed4324cd896c9abf3d896ba2bd3fc141",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Document-oriented retrieval and configurable LLM/embedding pipelines",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/infiniflow/ragflow/blob/0d2d07afed4324cd896c9abf3d896ba2bd3fc141/README.md",
+          "blob_sha": "07c4452c0960e007ccad010fb177a90e5c30d221",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local Docker or source build",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/infiniflow/ragflow/blob/0d2d07afed4324cd896c9abf3d896ba2bd3fc141/README.md",
+          "blob_sha": "07c4452c0960e007ccad010fb177a90e5c30d221",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Source build requires Go; frontend development also uses Node.js/npm.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/infiniflow/ragflow/blob/0d2d07afed4324cd896c9abf3d896ba2bd3fc141/README.md",
+          "blob_sha": "07c4452c0960e007ccad010fb177a90e5c30d221",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "hardware",
+          "value": "README recommended starting point: 4 CPU cores, 16 GB RAM, 50 GB storage; workload dependent.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/infiniflow/ragflow/blob/0d2d07afed4324cd896c9abf3d896ba2bd3fc141/README.md",
+          "blob_sha": "07c4452c0960e007ccad010fb177a90e5c30d221",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Recommended minimum is publisher-documented, not tested.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/infiniflow/ragflow/blob/0d2d07afed4324cd896c9abf3d896ba2bd3fc141/README.md",
+          "blob_sha": "07c4452c0960e007ccad010fb177a90e5c30d221",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/infiniflow/ragflow/blob/0d2d07afed4324cd896c9abf3d896ba2bd3fc141/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    },
+    {
+      "id": "github:iofficeai/aionui",
+      "source_pin": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Desktop interface for working with multiple coding agents; accounts, integrations and permissions not evaluated.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md",
+          "blob_sha": "1e31587438425666af2ef7b7d11ef12ebd8455bd",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/LICENSE",
+        "blob_sha": "1aa6d7d8cf5e0216d1a1bef32c9719d20fce6d91"
+      }
+    },
+    {
+      "id": "github:isaac-sim/isaaclab",
+      "source_pin": "76458a614e5d15b392ddb3d49fa373bba4fda862",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "General robot-learning simulation research framework; additional licensing and models require separate review.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/isaac-sim/IsaacLab/blob/76458a614e5d15b392ddb3d49fa373bba4fda862/README.md",
+          "blob_sha": "c44f6a2cbb165e8554a8473d05fb34a87df171b6",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root license file has BSD-3-Clause text and refers to README for additional licensing details.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/isaac-sim/IsaacLab/blob/76458a614e5d15b392ddb3d49fa373bba4fda862/LICENSE",
+          "blob_sha": "bc7fc124526bc60793bc387571dd6bc97294708a",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/isaac-sim/IsaacLab/blob/76458a614e5d15b392ddb3d49fa373bba4fda862/LICENSE",
+        "blob_sha": "bc7fc124526bc60793bc387571dd6bc97294708a"
+      }
+    },
+    {
+      "id": "github:jnmetacode/ai-coding-guide",
+      "source_pin": "9eab79e97a1c0f5cf9fc27af2a3f784c508e10c9",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Bilingual learning resource on AI coding workflows and prompts; source reference only.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/jnMetaCode/ai-coding-guide/blob/9eab79e97a1c0f5cf9fc27af2a3f784c508e10c9/README.md",
+          "blob_sha": "e237aebc4c1ddd290993f5d3672eebeb4c126834",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/jnMetaCode/ai-coding-guide/blob/9eab79e97a1c0f5cf9fc27af2a3f784c508e10c9/LICENSE",
+        "blob_sha": "93a39d3044246c123774f477519b4b2be9146545"
+      }
+    },
+    {
+      "id": "github:kaiwu5/awesome-ai4ai",
+      "source_pin": "fa3e659b9e447eea4f5d23145f7d2f8d5e6d29c5",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Research reading index on agents, harness design and model evaluation; external papers not imported.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/KaiWU5/Awesome-AI4AI/blob/fa3e659b9e447eea4f5d23145f7d2f8d5e6d29c5/README.md",
+          "blob_sha": "bf4d606ff2acdec01382084543d5c03b85e6cdab",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/KaiWU5/Awesome-AI4AI/blob/fa3e659b9e447eea4f5d23145f7d2f8d5e6d29c5/LICENSE",
+        "blob_sha": "30f7c32f5072f9aa8d18aae8e0849726c8f2dd74"
+      }
+    },
+    {
+      "id": "github:lackeyjb/playwright-skill",
+      "source_pin": "dd47a6a023e249eb1b36e9e943eab89d0900865d",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Browser-testing skill reference for authorized web QA. No skill installed or browser automation executed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/lackeyjb/playwright-skill/blob/dd47a6a023e249eb1b36e9e943eab89d0900865d/README.md",
+          "blob_sha": "fb30f5116a055de7a4555aac0247faf1eec773fa",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/lackeyjb/playwright-skill/blob/dd47a6a023e249eb1b36e9e943eab89d0900865d/LICENSE",
+        "blob_sha": "5d40ba0e4e8be1cf170fb43e41ab5991ad7012b2"
+      }
+    },
+    {
+      "id": "github:langchain-ai/langchain",
+      "source_pin": "4445f18c351a983007d009d9ea80c883eedf2732",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Python framework for agent and LLM application composition",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/langchain-ai/langchain/blob/4445f18c351a983007d009d9ea80c883eedf2732/README.md",
+          "blob_sha": "aeea8c38765f4a33c777e8755ac2f439132ffbb0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Integrations vary by model/provider; standalone and other framework use documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/langchain-ai/langchain/blob/4445f18c351a983007d009d9ea80c883eedf2732/README.md",
+          "blob_sha": "aeea8c38765f4a33c777e8755ac2f439132ffbb0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Provider terms and deployment compatibility separate.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/langchain-ai/langchain/blob/4445f18c351a983007d009d9ea80c883eedf2732/README.md",
+          "blob_sha": "aeea8c38765f4a33c777e8755ac2f439132ffbb0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/langchain-ai/langchain/blob/4445f18c351a983007d009d9ea80c883eedf2732/LICENSE",
+        "blob_sha": "3957738673765912ca83a0048f833e095d61e087"
+      }
+    },
+    {
+      "id": "github:m-bain/whisperx",
+      "source_pin": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "BSD-2-Clause",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Whisper transcription with alignment and diarization workflows",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+          "blob_sha": "931de933b73f675c3b2337a01b803ca55bba6460",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local CPU or accelerated execution",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+          "blob_sha": "931de933b73f675c3b2337a01b803ca55bba6460",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "README documents optional CUDA toolkit for GPU; CPU does not require CUDA.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+          "blob_sha": "931de933b73f675c3b2337a01b803ca55bba6460",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "model_family",
+          "value": "Whisper and alignment models",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+          "blob_sha": "931de933b73f675c3b2337a01b803ca55bba6460",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Alignment, diarization, voice consent, Persian quality and model terms not independently evaluated.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+          "blob_sha": "931de933b73f675c3b2337a01b803ca55bba6460",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE",
+        "blob_sha": "21ec9f0a1ef9cdf0f0b4cadf510287102c244559"
+      }
+    },
+    {
+      "id": "github:managerzhang10/video-gen-edit-papers",
+      "source_pin": "121e7b684dd24062b934374cfa9b9217712ab226",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "CC-BY-4.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Curated reading notes and references for video generation research; no paper text or assets copied.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ManagerZhang10/video-gen-edit-papers/blob/121e7b684dd24062b934374cfa9b9217712ab226/README.md",
+          "blob_sha": "9ce3e2549ab2f445c7285fd2cd9fbef3abdf33b3",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/ManagerZhang10/video-gen-edit-papers/blob/121e7b684dd24062b934374cfa9b9217712ab226/LICENSE",
+        "blob_sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+      }
+    },
+    {
+      "id": "github:mementum/backtrader",
+      "source_pin": "b853d7c90b6721476eb5a5ea3135224e33db1f14",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "GPL-3.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Python historical backtesting research reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+          "blob_sha": "56c664e45365dbd7e87b664d38a3c90e4831735d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Source describes Python support, optional plotting and indicator dependencies.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+          "blob_sha": "56c664e45365dbd7e87b664d38a3c90e4831735d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Only historical research use considered by Atlas; no trade routing, strategy validation or recent Python compatibility claim.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+          "blob_sha": "56c664e45365dbd7e87b664d38a3c90e4831735d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/LICENSE",
+        "blob_sha": "ef7e7efc09c9d471c391f05b9567966928085840"
+      }
+    },
+    {
+      "id": "github:microsoft/graphrag",
+      "source_pin": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Graph-based retrieval research for question answering",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/microsoft/graphrag/blob/9f837908c0cac04e3673f52db5f64800ac1cadb9/README.md",
+          "blob_sha": "eb7d564ece1b898600feec8261a96e7d9e1d1d88",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "maintenance_note",
+          "value": "Pinned README states project is largely in maintenance mode, emphasizing bug fixes/dependency updates; no new feature work claimed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/microsoft/graphrag/blob/9f837908c0cac04e3673f52db5f64800ac1cadb9/README.md",
+          "blob_sha": "eb7d564ece1b898600feec8261a96e7d9e1d1d88",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Graph quality and runtime not independently benchmarked.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/microsoft/graphrag/blob/9f837908c0cac04e3673f52db5f64800ac1cadb9/README.md",
+          "blob_sha": "eb7d564ece1b898600feec8261a96e7d9e1d1d88",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/microsoft/graphrag/blob/9f837908c0cac04e3673f52db5f64800ac1cadb9/LICENSE",
+        "blob_sha": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
+      }
+    },
+    {
+      "id": "github:microsoft/playwright",
+      "source_pin": "3e38e4b306c5b944b6efe854ab6c9c9a2f94b52a",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Web testing and browser automation",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/microsoft/playwright/blob/3e38e4b306c5b944b6efe854ab6c9c9a2f94b52a/README.md",
+          "blob_sha": "004d25f3376619a0338aa6eaa977b1eb09c8c9b8",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Test framework supports Chromium, Firefox and WebKit; browser installation/configuration required.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/microsoft/playwright/blob/3e38e4b306c5b944b6efe854ab6c9c9a2f94b52a/README.md",
+          "blob_sha": "004d25f3376619a0338aa6eaa977b1eb09c8c9b8",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Authorized target only; host browser availability and test results independent.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/microsoft/playwright/blob/3e38e4b306c5b944b6efe854ab6c9c9a2f94b52a/README.md",
+          "blob_sha": "004d25f3376619a0338aa6eaa977b1eb09c8c9b8",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/microsoft/playwright/blob/3e38e4b306c5b944b6efe854ab6c9c9a2f94b52a/LICENSE",
+        "blob_sha": "df112373eb2e23e459bf93ec412be1764dc5a38b"
+      }
+    },
+    {
+      "id": "github:mindfold-ai/trellis",
+      "source_pin": "f089cb3286071199e84118dee86b6d76aab032f1",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "AGPL-3.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Engineering workflow framework for AI coding context and project conventions; integration not tested.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/mindfold-ai/Trellis/blob/f089cb3286071199e84118dee86b6d76aab032f1/README.md",
+          "blob_sha": "caa0d13ddfdd99c69893c750cacb259844f7a7fe",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/mindfold-ai/Trellis/blob/f089cb3286071199e84118dee86b6d76aab032f1/LICENSE",
+        "blob_sha": "0c97efd25b5974b974ed9a8a18207bc4f55bb338"
+      }
+    },
+    {
+      "id": "github:modelcontextprotocol/servers",
+      "source_pin": "27190e142ff46b7795382ebdb54bff916d751726",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Educational reference implementations of MCP servers",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/modelcontextprotocol/servers/blob/27190e142ff46b7795382ebdb54bff916d751726/README.md",
+          "blob_sha": "93219eea1b689f9214fd79876946042635ee7ab8",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "license_scope",
+          "value": "Root states transition from MIT to Apache-2.0; review per component.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/modelcontextprotocol/servers/blob/27190e142ff46b7795382ebdb54bff916d751726/LICENSE",
+          "blob_sha": "4a93985763241755401a10678395303de4e720ba",
+          "scope": "ROOT_REPOSITORY_TERMS_EXCERPT",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Upstream says reference examples are not production-ready; permissions, auth and security must be assessed individually.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/modelcontextprotocol/servers/blob/27190e142ff46b7795382ebdb54bff916d751726/README.md",
+          "blob_sha": "93219eea1b689f9214fd79876946042635ee7ab8",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/modelcontextprotocol/servers/blob/27190e142ff46b7795382ebdb54bff916d751726/LICENSE",
+        "blob_sha": "4a93985763241755401a10678395303de4e720ba"
+      }
+    },
+    {
+      "id": "github:nadeemcite/llm-research-papers",
+      "source_pin": "af1f4db1923a17212edaec5bfeaf741bca593e4a",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Educational PyTorch paper-implementation reference; published training results not reproduced.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/nadeemcite/llm-research-papers/blob/af1f4db1923a17212edaec5bfeaf741bca593e4a/README.md",
+          "blob_sha": "1b7ac0d7c4c20747cb4e2dd78e646c4aa678806d",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/nadeemcite/llm-research-papers/blob/af1f4db1923a17212edaec5bfeaf741bca593e4a/LICENSE",
+        "blob_sha": "176cbf529cf50e8e2e55949926fc3b665db20373"
+      }
+    },
+    {
+      "id": "github:obra/superpowers",
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Agent workflow and skills reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+          "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Installation varies by supported harness; separately configured per host.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+          "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "No native discovery, invocation or tool installation verified.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+          "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE",
+        "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+      }
+    },
+    {
+      "id": "github:ollama/ollama",
+      "source_pin": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Run language models and expose model-management REST API",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+          "blob_sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local execution and optional cloud services; separate data policies.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+          "blob_sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "platform",
+          "value": "Linux, Windows and Docker documented; macOS instructions linked.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+          "blob_sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Model-specific RAM, license, cloud retention and cost not verified.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+          "blob_sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/LICENSE",
+        "blob_sha": "8e3dc978a7ca8c53f56bbedc5b558116140fc02e"
+      }
+    },
+    {
+      "id": "github:openai/whisper",
+      "source_pin": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Multilingual speech recognition, speech translation and language identification",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+          "blob_sha": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "model_family",
+          "value": "Whisper",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+          "blob_sha": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local inference reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+          "blob_sha": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "README lists Python 3.8–3.11 expected compatibility, PyTorch and FFmpeg.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+          "blob_sha": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Persian-specific accuracy and production resource needs not independently measured.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+          "blob_sha": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/LICENSE",
+        "blob_sha": "d25552598bb9c5400612159ed4bab92ce12a5ce5"
+      }
+    },
+    {
+      "id": "github:qdrant/qdrant",
+      "source_pin": "59dc45d1027ff33546093a6448b28a53d719544b",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Vector search and retrieval database",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/qdrant/qdrant/blob/59dc45d1027ff33546093a6448b28a53d719544b/README.md",
+          "blob_sha": "cf4c1c5213148ed9d6388654f9d3e75b06504bc9",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local client/server container; separate Edge library described.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/qdrant/qdrant/blob/59dc45d1027ff33546093a6448b28a53d719544b/README.md",
+          "blob_sha": "cf4c1c5213148ed9d6388654f9d3e75b06504bc9",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Container and client APIs documented; production security configuration separate.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/qdrant/qdrant/blob/59dc45d1027ff33546093a6448b28a53d719544b/README.md",
+          "blob_sha": "cf4c1c5213148ed9d6388654f9d3e75b06504bc9",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "No data connection, benchmarking or deployment acceptance.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/qdrant/qdrant/blob/59dc45d1027ff33546093a6448b28a53d719544b/README.md",
+          "blob_sha": "cf4c1c5213148ed9d6388654f9d3e75b06504bc9",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/qdrant/qdrant/blob/59dc45d1027ff33546093a6448b28a53d719544b/LICENSE",
+        "blob_sha": "456fb05e0e936f439cf42c517b19797dafd53ff9"
+      }
+    },
+    {
+      "id": "github:run-llama/llama_index",
+      "source_pin": "84453fa82764fb8053e4ab9e32d68be486f1230d",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Open framework for agentic retrieval applications",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/README.md",
+          "blob_sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "OSS Python packages; separate hosted document-parsing business service.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/README.md",
+          "blob_sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "README distinguishes core and starter package plus integration packages.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/README.md",
+          "blob_sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Hosted access, parsing quality and provider terms unverified.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/README.md",
+          "blob_sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/LICENSE",
+        "blob_sha": "e6074042d0391061b7d7d45d21e6693ae108daec"
+      }
+    },
+    {
+      "id": "github:shreshthsaini/awesome-looped-transformers",
+      "source_pin": "f91a768c49b9b604bda570923b133046a4267786",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "NOASSERTION",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Research index for recurrent-depth and weight-tied transformers; list references only.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/shreshthsaini/awesome-looped-transformers/blob/f91a768c49b9b604bda570923b133046a4267786/README.md",
+          "blob_sha": "2eb36b36d79e6cd71dbdb99be6e51fdea38dfddc",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/shreshthsaini/awesome-looped-transformers/blob/f91a768c49b9b604bda570923b133046a4267786/LICENSE",
+        "blob_sha": "3992c105f0dea060eb5f0c82a751746dcae15a87"
+      }
+    },
+    {
+      "id": "github:suno-ai/bark",
+      "source_pin": "f4f32d4cd480dfec1c245d258174bc9bde3c2148",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Generative speech and audio model reference; output rights, consent and runtime performance not evaluated.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/suno-ai/bark/blob/f4f32d4cd480dfec1c245d258174bc9bde3c2148/README.md",
+          "blob_sha": "4ea12b7744699f91c4a2650ccd4ef3ee8ea643e3",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/suno-ai/bark/blob/f4f32d4cd480dfec1c245d258174bc9bde3c2148/LICENSE",
+        "blob_sha": "11aac3a9d4e5b3e8f6c8251b275895142190a40e"
+      }
+    },
+    {
+      "id": "github:systran/faster-whisper",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Whisper inference using CTranslate2",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "model_family",
+          "value": "Whisper family",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Local CPU or GPU inference reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "README: Python ≥3.9; PyAV handles audio decoding; GPU execution uses NVIDIA CUDA/cuDNN versions matched to CTranslate2.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "hardware",
+          "value": "CPU and NVIDIA GPU options documented.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Published speed/accuracy figures not reproduced.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/LICENSE",
+        "blob_sha": "2d92330dc294fea86caf785fa626d22917850141"
+      }
+    },
+    {
+      "id": "github:thu-maic/openmaic",
+      "source_pin": "66af81bcc9877fdf03874d7d6572218886a2e6c8",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Interactive AI classroom content generation and orchestration",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/README.md",
+          "blob_sha": "bed898365dc9729c86e9fc79b5a4bd4e27dcb088",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Server-backed classroom reference",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/README.md",
+          "blob_sha": "bed898365dc9729c86e9fc79b5a4bd4e27dcb088",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "README documents PostgreSQL 16 and configurable model providers.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/README.md",
+          "blob_sha": "bed898365dc9729c86e9fc79b5a4bd4e27dcb088",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "version_note",
+          "value": "README records release v1.6.1 dated 2026-12-04; not a current version verification.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/README.md",
+          "blob_sha": "bed898365dc9729c86e9fc79b5a4bd4e27dcb088",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "External model costs, rights, classroom quality and account permissions unverified.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/README.md",
+          "blob_sha": "bed898365dc9729c86e9fc79b5a4bd4e27dcb088",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/LICENSE",
+        "blob_sha": "76abc5f13261e94fc0382b33ac8c101555288083"
+      }
+    },
+    {
+      "id": "github:verymath/co-mathematician",
+      "source_pin": "fae0442732b3707989696cb00492db0ead9a1ee1",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Collaborative mathematical research and notes interface for coding agents; no agent work executed.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/VeryMath/co-mathematician/blob/fae0442732b3707989696cb00492db0ead9a1ee1/README.md",
+          "blob_sha": "ea45a4e1f20787d30fa2524d738c9a9a93164df5",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/VeryMath/co-mathematician/blob/fae0442732b3707989696cb00492db0ead9a1ee1/LICENSE",
+        "blob_sha": "ed37df762491ca33aed02fcf9aae7a180b8cd528"
+      }
+    },
+    {
+      "id": "github:vllm-project/vllm",
+      "source_pin": "7ac6bdd52a8df98ebb461b154887216195c33882",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "Apache-2.0",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "LLM inference and serving with multiple quantization formats",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+          "blob_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "deployment",
+          "value": "Serving library and API-server interface",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+          "blob_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "hardware",
+          "value": "README documents multiple GPU and CPU backends; requirements vary with model and backend.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+          "blob_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "No latency, throughput or hardware compatibility measured.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+          "blob_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      }
+    }
+  ]
+}

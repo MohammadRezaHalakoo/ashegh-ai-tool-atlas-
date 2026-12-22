@@ -43,3 +43,8 @@
 @media(max-width:540px){.bootstrap-main textarea{min-height:14rem}.bootstrap-language{margin-inline-start:auto}.bootstrap-hero h1{font-size:clamp(2rem,8vw,2.8rem)}}
 /* Evidence and comparison: shared, responsive, no implied verification. */
 .evidence-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:.55rem .9rem;margin-block:1rem;overflow-wrap:anywhere}.evidence-grid dt{font-weight:700;color:var(--ink)}.evidence-grid dd{margin:0}.evidence-grid dd+dt{border-top:1px solid var(--line);padding-top:.4rem}.evidence-badge{display:inline-flex;align-items:center;padding:.2rem .5rem;border:1px solid var(--line);border-radius:.35rem;font-size:.78rem;color:var(--ink);background:#edf4e9}.comparison-scroll{overflow-x:auto;max-width:100%;overscroll-behavior-x:contain}.comparison-scroll table{width:100%;border-collapse:collapse}.comparison-scroll th,.comparison-scroll td{padding:.65rem;border:1px solid var(--line);text-align:start;vertical-align:top;overflow-wrap:anywhere}.comparison-scroll th{background:#e6f0e2}.notice a{overflow-wrap:anywhere}.field select{max-width:100%}.field input{max-width:100%}[dir=rtl] .hero h1,[dir=rtl] .headrow h2{font-family:system-ui,sans-serif;letter-spacing:normal}@media(max-width:540px){.evidence-grid{grid-template-columns:1fr}.evidence-grid dd{padding-inline-start:.45rem}.comparison-scroll table{min-width:38rem}}
+
+/* Public provenance contains immutable 40-character revision IDs and long
+   source paths. Wrap them rather than clipping or hiding document overflow. */
+.notice p,.notice li,.notice dd,.notice code{overflow-wrap:anywhere;word-break:normal}
+.notice code{white-space:normal;max-width:100%}
