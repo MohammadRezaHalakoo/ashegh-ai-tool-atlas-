@@ -1,15 +1,15 @@
 /* Research preview worker only. Model and vectors are local HTTP files;
    no remote models, telemetry, APIs or user query egress. */
-import {AutoTokenizer,AutoModel,env} from './runtime/transformers.web.js';
 import {AtlasSearch} from './atlas-core.js';
-env.allowRemoteModels=false;env.allowLocalModels=true;
-env.localModelPath='/models/';env.useBrowserCache=false;
-if(env.backends?.onnx?.wasm){
- env.backends.onnx.wasm.wasmPaths=new URL('./runtime/',import.meta.url).href;
- env.backends.onnx.wasm.numThreads=1;
-}
 let model,tokenizer,meta,vec,rows;
 async function init(){
+ const {AutoTokenizer,AutoModel,env}=await import('./runtime/transformers.web.js');
+ env.allowRemoteModels=false;env.allowLocalModels=true;
+ env.localModelPath='/models/';env.useBrowserCache=false;
+ if(env.backends?.onnx?.wasm){
+  env.backends.onnx.wasm.wasmPaths=new URL('./runtime/',import.meta.url).href;
+  env.backends.onnx.wasm.numThreads=1;
+ }
  const [m,b,r]=await Promise.all([fetch('./atlas-semantic-index.json'),fetch('./atlas-semantic-vectors.bin'),fetch('./public_examples.json')]);
  if(!m.ok||!b.ok||!r.ok)throw Error('Missing local public index');
  meta=await m.json();const bytes=await b.arrayBuffer();rows=(await r.json()).items;

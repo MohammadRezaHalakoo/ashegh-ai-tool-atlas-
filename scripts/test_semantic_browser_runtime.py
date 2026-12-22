@@ -43,16 +43,27 @@ def main():
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(args=['--no-sandbox'])
-   page=browser.new_page(viewport={'width':390,'height':920})
+   context=browser.new_context(viewport={'width':390,'height':920},service_workers='block');page=context.new_page();diagnostics=[]
+   page.on('console',lambda msg:diagnostics.append('console '+msg.type+': '+msg.text[:400]))
+   page.on('pageerror',lambda err:diagnostics.append('pageerror: '+str(err)))
+   context.on('requestfailed',lambda req:diagnostics.append('requestfailed '+req.url+' '+str(req.failure)))
+   context.on('response',lambda res:diagnostics.append('HTTP '+str(res.status)+' '+res.url) if res.status>=400 else None)
    def network(route):
     req=route.request
-    if not req.url.startswith(base+'/') or req.method!='GET':egress.append({'url':req.url,'method':req.method});route.abort()
+    if not req.url.startswith(base+'/') or req.method not in ('GET','HEAD'):egress.append({'url':req.url,'method':req.method});route.abort()
     else:route.continue_()
-   page.route('**/*',network)
+   context.route('**/*',network)
    page.goto(base+'/preview.html')
    expect(page.locator('#status')).to_have_text('Not loaded')
    assert page.locator('#submit').is_disabled()
-   t=time.monotonic();page.locator('#init').click();expect(page.locator('#status')).to_have_text('Ready',timeout=120000);load_sec=time.monotonic()-t
+   t=time.monotonic();page.locator('#init').click()
+   try:
+    page.wait_for_function("()=>/Ready|failed/i.test(document.getElementById('status').textContent)",timeout=120000)
+    expect(page.locator('#status')).to_have_text('Ready',timeout=1000)
+   except Exception:
+    print('::error::Init diagnostics: '+json.dumps({'status':page.locator('#status').text_content(),'diagnostics':diagnostics[-15:],'egress':egress[-6:]}),flush=True)
+    raise
+   load_sec=time.monotonic()-t
    for c in cases:
     page.locator('#q').fill(c['q']);t=time.monotonic();page.locator('#submit').click()
     expect(page.locator('#status')).to_contain_text('Complete:',timeout=60000)
