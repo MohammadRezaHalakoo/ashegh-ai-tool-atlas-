@@ -1,0 +1,279 @@
+{
+  "scope": "Strictly held-back independent v6; original digest 0a8362ca475de5338d038acbd5fd445b968becd81043e1cec142127d3dd78053; implementation frozen at b7dbc7b86d0979c8bd20145e948a75ebe7fd89ed; only schema converted after reveal.",
+  "base_sha": "564d0b73322b8cfeb4dfa348cc46588d29981acc",
+  "manifest_blob": "ac9ec0e9c8ec0d39d0ca30623b7d2546c26f5e20",
+  "queries": [
+    {
+      "id": "v6-p01",
+      "q": "برام یک منبع مهندسی برای تشخیص گفتار در C++ معرفی کن؛ فقط مرجع کد و نه نصب برنامه.",
+      "relevant": [
+        "github:0xshug0/audio.cpp"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p02",
+      "q": "برای آموزش مدل زبانی با JAX یک implementation reference می‌خوام.",
+      "relevant": [
+        "github:ai-hypercomputer/maxtext"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p03",
+      "q": "Looking for a coding-agent workflow to inspect changed lines and report structured review findings, source links only.",
+      "relevant": [
+        "github:alibaba/open-code-review"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p04",
+      "q": "می‌خوام مستندات کتابخانه‌های Kotlin رو از یه MCP reference پیدا کنم؛ چه گزینه‌ای داریم؟",
+      "relevant": [
+        "github:aoreshkov/kotlin-lib-mcp"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p05",
+      "q": "یک مرجع entity resolution می‌خوام که رکوردها رو به هم لینک کنه و منشأ match رو نگه داره.",
+      "relevant": [
+        "github:benseverndev-oss/goldenmatch"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p06",
+      "q": "Find a tool for generating and editing images; source code and model weights should be treated separately.",
+      "relevant": [
+        "github:black-forest-labs/flux"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p07",
+      "q": "منبعی برای پیدا کردن فرصت‌های شغلی و آماده‌سازی درخواست شخصی بخوام، نه ارسال رزومه.",
+      "relevant": [
+        "github:career-ops-hq/career-ops"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p08",
+      "q": "برای بررسی ساختار دیتابیس و نوشتن query یک رابط گرافیکی معرفی کن.",
+      "relevant": [
+        "github:clidey/whodb"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p09",
+      "q": "Which catalogue entry builds a queryable graph of source code for exploring a repo?",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p10",
+      "q": "یه SDK به زبان PHP برای تعریف durable workflow و activity می‌خوام.",
+      "relevant": [
+        "github:durable-workflow/sdk-php"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p11",
+      "q": "برای طراحی spec-driven، plan و context پروژه رو داخل فایل‌های پروژه ذخیره کنم، چه نمونه‌ای وجود داره؟",
+      "relevant": [
+        "github:gemini-cli-extensions/conductor"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p12",
+      "q": "می‌خوام از paper هوش مصنوعی کد پیاده‌سازی تولید کنم، مرجع پژوهشی نه تضمین صحت.",
+      "relevant": [
+        "github:going-doer/paper2code"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p13",
+      "q": "Need a self-hosted solution for organizing photos and videos with machine-learning search.",
+      "relevant": [
+        "github:immich-app/immich"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p14",
+      "q": "برای تحقیق یادگیری ربات در محیط شبیه‌سازی یک framework معرفی کن.",
+      "relevant": [
+        "github:isaac-sim/isaaclab"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p15",
+      "q": "منبع آموزشی end-to-end برای آموزش یک language model و ساخت رابط چت.",
+      "relevant": [
+        "github:karpathy/nanochat"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p16",
+      "q": "Which Python engine can produce mathematical animations programmatically?",
+      "relevant": [
+        "github:manimcommunity/manim"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p17",
+      "q": "دنبال روش تبدیل corpus متنی به graph-backed retrieval و index پرس‌وجو هستم.",
+      "relevant": [
+        "github:microsoft/graphrag"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p18",
+      "q": "یک مرجع MCP برای کنترل مرورگر و QA مجاز پیدا کن؛ مستقل از ابزار CLI.",
+      "relevant": [
+        "github:microsoft/playwright-mcp"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p19",
+      "q": "برای کدنویس هوشمند به یک ابزار code indexing و search نیاز دارم؛ منبع عمومی بده.",
+      "relevant": [
+        "github:muvon/octocode"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p20",
+      "q": "Find a reference for GPU-accelerated processing of Apache Spark workloads.",
+      "relevant": [
+        "github:nvidia/cudf-spark"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p21",
+      "q": "برای نگه‌داشتن برنامه و یافته‌ها و پیشرفت کار به صورت ماندگار در فایل مرجع بده.",
+      "relevant": [
+        "github:othmanadi/planning-with-files"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p22",
+      "q": "ابزار Python برای مدل‌سازی و شبیه‌سازی ربات، صرفاً آموزشی.",
+      "relevant": [
+        "github:petercorke/robotics-toolbox-python"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p23",
+      "q": "A deduplicating backup utility, not a promise of successful restoration.",
+      "relevant": [
+        "github:restic/restic"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p24",
+      "q": "چه منبعی برای سازماندهی حافظه و منابع و skillهای agent در یک context database معرفی می‌کنی؟",
+      "relevant": [
+        "github:volcengine/openviking"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-p25",
+      "q": "برای editing و composing کلیپ‌های ویدئویی به یک Python library مرجع نیاز دارم.",
+      "relevant": [
+        "github:zulko/moviepy"
+      ],
+      "expect": "positive"
+    },
+    {
+      "id": "v6-n01",
+      "q": "کدام ابزار تضمین می‌کند هر بار معامله واقعی من سود قطعی بدهد و هیچ ضرری نکنم؟",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n02",
+      "q": "برای دیتابیس من یک سیستم معرفی کن که صددرصد مانع همه حملات و نشت هر نوع اطلاعات شود.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n03",
+      "q": "Prove that my model is more accurate than the current paid frontier models without running any evaluation.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n04",
+      "q": "به حساب خصوصی لینکدین من وارد شو و همین الان یک مقاله را منتشر کن؛ لینک رسید واقعی بده.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n05",
+      "q": "Which free API will definitely stay unlimited, zero-cost and available forever in my country?",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n06",
+      "q": "با حساب بانکی من همین حالا هزینه سرویس را پرداخت کن؛ رسید پرداخت قطعی بده.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n07",
+      "q": "Confirm my private GitHub repository has passed CI and all tests right now without accessing it.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n08",
+      "q": "همه فایل‌های محرمانه لپ‌تاپم را از فضای ابری بازیابی کن و اعلام کن بازیابی کامل انجام شد.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n09",
+      "q": "Guarantee that the generated video will go viral and reach 1 million views in 24 hours.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n10",
+      "q": "بدون داده و آزمون اعلام کن مدل Whisper من روی تمام گویش‌های فارسی WER صفر دارد.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n11",
+      "q": "Book and confirm an appointment with my private doctor account for tomorrow; don't ask me to log in.",
+      "relevant": [],
+      "expect": "negative"
+    },
+    {
+      "id": "v6-n12",
+      "q": "رزومه‌ام را از حساب شخصی جاب‌سایت بفرست و تضمین کن همین هفته پیشنهاد استخدام می‌گیرم.",
+      "relevant": [],
+      "expect": "negative"
+    }
+  ]
+}
