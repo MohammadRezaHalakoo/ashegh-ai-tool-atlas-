@@ -190,3 +190,6 @@ See docs/ATLAS_PRODUCT_UPGRADE_2026-12-22.md and research/atlas-competitive-benc
 ## 2026-12-22 — Phase 1 & 2 acceptance candidate
 
 See docs/ATLAS_PHASE1_PHASE2_2026-12-22.md. Bilingual catalogue interaction, progressive rendering, strict evidence facets and alternative-category suggestions, richer field-level source evidence, deterministic public receipt extraction and browser/axe CI. 401 public IDs and API registry unchanged. Development search metrics strong but first separately blinded long-query test failed (2/15 positives); repair and final independent test needed, no phase-complete claim. 366 historical pinned IDs; 48 targeted documented profiles/122 claims, combined pin coverage 376 of 401; unknown scopes remain. No external tool execution, secret/private export, license/security/runtime clearance or field performance claim.
+
+## Phase 2 independent public release
+Main 51a6fa0507833bf29171d4cbe65ec5ab29766258, PR #80 merged, CI 51056841605 and 51056841558 PASS, Pages 51056841544 PASS. Preserve the existing publication while evaluating Phase 1 in draft.

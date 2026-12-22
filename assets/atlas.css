@@ -63,3 +63,7 @@ html[data-atlas-ui][dir=rtl] .hero h1,html[data-atlas-ui][dir=rtl] .headrow h2{f
 .api-directory .wrap,.api-directory .notice,.api-directory .field{min-width:0;overflow-wrap:anywhere}
 .api-directory .field>*{max-width:100%;min-width:0}
 .api-directory .navlinks{min-width:0;max-width:100%}
+
+/* Phase 2 main release: wrap provenance hashes and paths, never hide overflow. */
+.notice p,.notice li,.notice dd,.notice code{overflow-wrap:anywhere;word-break:normal}
+.notice code{white-space:normal;max-width:100%}

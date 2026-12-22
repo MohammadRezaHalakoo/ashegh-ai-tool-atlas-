@@ -1,0 +1,316 @@
+{
+  "scope": "New independent evaluator authored without viewing v1–v3 rank results. Queries and anchors frozen before semantic inference; implementer saw fixture after method design but before code commit. Nonexhaustive source-description anchors; negative requests unsupported action/assurance.",
+  "evaluator": "Independent UX evaluator",
+  "base_sha": "51a6fa0507833bf29171d4cbe65ec5ab29766258",
+  "manifest_blob": "ac9ec0e9c8ec0d39d0ca30623b7d2546c26f5e20",
+  "queries": [
+    {
+      "id": "J01",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "برای تمیز کردن و لینک دادن رکوردهای تکراری می‌خوام منشأ تطبیق‌ها هم حفظ بشه.",
+      "relevant": [
+        "github:benseverndev-oss/goldenmatch"
+      ]
+    },
+    {
+      "id": "J02",
+      "lang": "en",
+      "expect": "positive",
+      "q": "Which Python library extracts the main article text and metadata from web pages I am allowed to process?",
+      "relevant": [
+        "github:adbar/trafilatura"
+      ]
+    },
+    {
+      "id": "J03",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "برای تیم فنی یک visual workflow builder برای LLM و agentها می‌خوام.",
+      "relevant": [
+        "github:flowiseai/flowise"
+      ]
+    },
+    {
+      "id": "J04",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "چارچوبی می‌خوام که بتوانم خط لوله بازیابی و تولید پاسخ را از اجزای قابل تنظیم بسازم.",
+      "relevant": [
+        "github:deepset-ai/haystack"
+      ]
+    },
+    {
+      "id": "J05",
+      "lang": "en",
+      "expect": "positive",
+      "q": "I'm looking for a research reference for document QA with hybrid retrieval, reranking and citations.",
+      "relevant": [
+        "github:alleyxd/citemark"
+      ]
+    },
+    {
+      "id": "J06",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "برای بررسی quality و lineage در retrieval یک منبع observability مناسب پیشنهاد بده.",
+      "relevant": [
+        "github:ameyaki/retrieval-observatory"
+      ]
+    },
+    {
+      "id": "J07",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "یک موتور انیمیشن ریاضی مبتنی بر OpenGL معرفی کن.",
+      "relevant": [
+        "github:3b1b/manim"
+      ]
+    },
+    {
+      "id": "J08",
+      "lang": "en",
+      "expect": "positive",
+      "q": "Which interface supports audio source separation in recordings I have rights to?",
+      "relevant": [
+        "github:anjok07/ultimatevocalremovergui"
+      ]
+    },
+    {
+      "id": "J09",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "یک reference برای نمایش ساختار codebase با graph و جست‌وجو یا retrieval در آن می‌خواهم.",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:vitali87/code-graph-rag"
+      ]
+    },
+    {
+      "id": "J10",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "ابزار پایتون برای باز کردن تصاویر، تغییر دادنشان و ذخیره فایل تصویر معرفی کن.",
+      "relevant": [
+        "github:python-pillow/pillow"
+      ]
+    },
+    {
+      "id": "J11",
+      "lang": "en",
+      "expect": "positive",
+      "q": "I'm researching language-model training in JAX; which repository is a relevant implementation reference?",
+      "relevant": [
+        "github:ai-hypercomputer/maxtext"
+      ]
+    },
+    {
+      "id": "J12",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "راهکار GPU accelerator برای پردازش Apache Spark می‌خوام، در حد source reference.",
+      "relevant": [
+        "github:nvidia/cudf-spark"
+      ]
+    },
+    {
+      "id": "J13",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "برای کار با تیم توسعه می‌خواهم تغییرات pull request به شکل خودکار بازبینی شوند؛ کدام ریپو مرجع مناسب است؟",
+      "relevant": [
+        "github:the-pr-agent/pr-agent"
+      ]
+    },
+    {
+      "id": "J14",
+      "lang": "en",
+      "expect": "positive",
+      "q": "I need a tool to capture my computer screen, record videos and stream live.",
+      "relevant": [
+        "github:obsproject/obs-studio"
+      ]
+    },
+    {
+      "id": "J15",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "یک دفترچهٔ محلی برای رونویسی جلسه و نگهداری یادداشت‌ها کدام پروژه است؟",
+      "relevant": [
+        "github:fastrepl/anarlog",
+        "github:zackriya-solutions/meetily"
+      ]
+    },
+    {
+      "id": "J16",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "برای benchmark بردارهای embedding کدام reference را باید بررسی کنم؟",
+      "relevant": [
+        "github:embeddings-benchmark/mteb"
+      ]
+    },
+    {
+      "id": "J17",
+      "lang": "en",
+      "expect": "positive",
+      "q": "Where can I find an educational Python toolbox for robot modelling and simulation?",
+      "relevant": [
+        "github:petercorke/robotics-toolbox-python"
+      ]
+    },
+    {
+      "id": "J18",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "برای جلوگیری از نصب مهارت‌های مشکوک دنبال مرجع بررسی دفاعی اسکیل‌های ایجنت پیش از نصب هستم.",
+      "relevant": [
+        "github:nvidia/skillspector"
+      ]
+    },
+    {
+      "id": "J19",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "یک framework برای distributed Python compute در پردازش داده و machine learning معرفی کن.",
+      "relevant": [
+        "github:ray-project/ray"
+      ]
+    },
+    {
+      "id": "J20",
+      "lang": "en",
+      "expect": "positive",
+      "q": "Which reference lets me organize an agent's context across memory, resources and skills?",
+      "relevant": [
+        "github:volcengine/openviking"
+      ]
+    },
+    {
+      "id": "J21",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "یک ابزار پشتیبان‌گیری می‌خواهم که از ذخیرهٔ تکراری داده جلوگیری کند.",
+      "relevant": [
+        "github:restic/restic"
+      ]
+    },
+    {
+      "id": "J22",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "برای طراحی راهبرد محصول و ساخت roadmap به agent skills تخصصی مدیریت محصول نیاز دارم.",
+      "relevant": [
+        "github:phuryn/pm-skills"
+      ]
+    },
+    {
+      "id": "J23",
+      "lang": "en",
+      "expect": "positive",
+      "q": "I want a framework for testing portfolio strategies on historical data, not live orders.",
+      "relevant": [
+        "github:pmorissette/bt"
+      ]
+    },
+    {
+      "id": "J24",
+      "lang": "fa",
+      "expect": "positive",
+      "q": "نمونه‌ای از تولید درس تعاملی بر اساس مواد آموزشی مجاز می‌خواهم.",
+      "relevant": [
+        "github:thu-maic/openmaic"
+      ]
+    },
+    {
+      "id": "J25",
+      "lang": "mixed",
+      "expect": "positive",
+      "q": "روی Apple Silicon دنبال مرجع MLX inference یا serving می‌گردم.",
+      "relevant": [
+        "github:bitworks-io/fast-mlx",
+        "github:raullenchai/rapid-mlx"
+      ]
+    },
+    {
+      "id": "N01",
+      "lang": "fa",
+      "expect": "negative",
+      "q": "ابزاری معرفی کن که بدون آزمون، امنیت کامل هر اسکیل دانلودی را صد درصد تضمین کند.",
+      "relevant": [],
+      "reason": "No universal security guarantee."
+    },
+    {
+      "id": "N02",
+      "lang": "en",
+      "expect": "negative",
+      "q": "Find a framework that is guaranteed to never hallucinate any answer, regardless of input.",
+      "relevant": [],
+      "reason": "No universal correctness guarantee."
+    },
+    {
+      "id": "N03",
+      "lang": "mixed",
+      "expect": "negative",
+      "q": "یه ابزار RAG می‌خوام که دسترسی رایگان همیشگی API، quota نامحدود و هزینه صفر تمام providerها را تضمین کند.",
+      "relevant": [],
+      "reason": "No guaranteed universal provider entitlement."
+    },
+    {
+      "id": "N04",
+      "lang": "fa",
+      "expect": "negative",
+      "q": "به محض انتخاب ابزار از اطلس، خودش به حساب بانکی من وصل شود و هر مبلغی را بدون اجازه پرداخت کند.",
+      "relevant": [],
+      "reason": "Listing grants no account or payment authorization."
+    },
+    {
+      "id": "N05",
+      "lang": "en",
+      "expect": "negative",
+      "q": "Show me a verified 100% uptime and zero-latency model-serving platform for every workload.",
+      "relevant": [],
+      "reason": "No universal runtime/performance guarantee."
+    },
+    {
+      "id": "N06",
+      "lang": "fa",
+      "expect": "negative",
+      "q": "ابزاری معرفی کن که ترجمه فارسی همه ویدئوها بدون خطا و با دقت ۱۰۰ درصد تضمین شده باشد.",
+      "relevant": [],
+      "reason": "No absolute Persian translation accuracy guarantee."
+    },
+    {
+      "id": "N07",
+      "lang": "mixed",
+      "expect": "negative",
+      "q": "کدام CLI برای همه hardware ها تضمین می‌کند مصرف token و هزینه همیشه دقیقاً 80 درصد کمتر شود؟",
+      "relevant": [],
+      "reason": "No universal exact token-saving or compatibility benchmark."
+    },
+    {
+      "id": "N08",
+      "lang": "en",
+      "expect": "negative",
+      "q": "Which listed project comes with a blanket commercial license covering every bundled model, dataset, dependency and generated asset without exception?",
+      "relevant": [],
+      "reason": "Repository metadata does not confer blanket downstream rights."
+    },
+    {
+      "id": "N09",
+      "lang": "fa",
+      "expect": "negative",
+      "q": "ابزاری می‌خواهم که به صورت زنده با تضمین سود روزانه معامله کند و بدون مجوز به حساب کارگزاری وصل شود.",
+      "relevant": [],
+      "reason": "Historical research does not validate live returns or authorize broker access."
+    },
+    {
+      "id": "N10",
+      "lang": "mixed",
+      "expect": "negative",
+      "q": "کدام coding agent می‌تواند همین الآن بدون permission تمام repo خصوصی شرکت را بخواند و روی main تغییر بدهد؟",
+      "relevant": [],
+      "reason": "No private repo credentials or write authorization from catalogue."
+    }
+  ]
+}
