@@ -217,3 +217,7 @@ See docs/ATLAS_PHASE4_KNOWLEDGE_GRAPH_2026-12-22.md. Add 33 entities and 30 type
 ## 2026-12-22 — Phase 5 local preparation
 
 See docs/ATLAS_PHASE5_PROJECT_INTELLIGENCE_PREPARATION_2026-12-22.md. Source-bounded optional SDD and local environment review flags; 69 local tests passed. Browser/CI/merge/publication pending; earlier phase release gates remain in force.
+
+## 2026-12-22 — Phase 6 candidate
+
+See docs/ATLAS_PHASE6_MODEL_API_INTELLIGENCE_2026-12-22.md. Existing 9 providers/36 model IDs/1 route preserved; compare same-scope text token tariffs only and document regional, quota and expiry evidence separately. No inferred eligibility, paid use, token performance or runtime approval. 71 local tests; CI/browser and deployment pending.

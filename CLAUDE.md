@@ -246,3 +246,5 @@ Phase 1 search and Phase 2 evidence production base b709f271b90fb88853abb7e4ccca
 See docs/ATLAS_PHASE4_KNOWLEDGE_GRAPH_2026-12-22.md. Add 33 entities and 30 typed pinned public documentation relations to existing ecosystem, with interactive network, filters, list fallback and JSON. No private export, no inference of compatibility or runtime acceptance. Previous Phase 3 Pages artifact failure is a publication gate; record and resolve it independently before Phase 4 merge. Exact-head CI/Browser/Pages required.
 
 Phase 5 preparation: see docs/ATLAS_PHASE5_PROJECT_INTELLIGENCE_PREPARATION_2026-12-22.md. Local-only; do not treat as published or installed.
+
+Phase 6 candidate: docs/ATLAS_PHASE6_MODEL_API_INTELLIGENCE_2026-12-22.md. Source-bounded comparison and review fields; no paid or live calls.
