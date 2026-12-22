@@ -1,0 +1,760 @@
+{
+  "version": "1.0",
+  "date_utc": "2026-12-22",
+  "scope": "C4 follow-up; actual sampled public cloud-browser interactions after C1–C3 source benchmark. No external tool runtime, no login, no costs, no installs. Browser viewport resizing and performance/accessibility measurements unavailable. Known site counts are publisher snapshots only.",
+  "counts": {
+    "total": 26,
+    "successful_sampled_path": 23,
+    "loaded_task_unverified": 1,
+    "browser_access_blocked": 2,
+    "full_all_dimensions_complete": 0
+  },
+  "rows": [
+    {
+      "id": "benchmark-01",
+      "name": "Open Tool Atlas",
+      "url": "https://opentoolatlas.com/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "home Whisper shortcut",
+          "outcome": "PASS",
+          "url": "https://opentoolatlas.com/search/?q=whisper",
+          "result": "2 results, WhisperLive visible."
+        },
+        {
+          "task": "Speech & Audio category",
+          "outcome": "PASS",
+          "url": "https://opentoolatlas.com/search/?q=whisper&c=speech-audio",
+          "result": "2 results retained, URL synced."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Profile not tested."
+      ]
+    },
+    {
+      "id": "benchmark-02",
+      "name": "DeepYard",
+      "url": "https://deepyard.dev/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "shortcut Local RAG",
+          "outcome": "NO_RESULTS",
+          "url": "https://deepyard.dev/browse?q=local%20rag",
+          "result": "0; clear restored 552 publisher items; RAG typed 76, Open source 72, Free combined 69."
+        },
+        {
+          "task": "profile",
+          "outcome": "PASS_OBSERVED",
+          "url": "https://deepyard.dev/agents/anything-llm",
+          "result": "Self-hosted, free, site, tags, Jun4 update; GH link not observed."
+        },
+        {
+          "task": "shareable filter state",
+          "outcome": "FAIL",
+          "result": "URL remained ?q=local%20rag after clearing and changing search/filters."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Desktop viewport 1363×936; document width 1355. Counts visible, not independent total."
+      ]
+    },
+    {
+      "id": "benchmark-03",
+      "name": "LF AI & Data Landscape",
+      "url": "https://landscapeapp.cncf.io/lfai/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_OFFICIAL_ALTERNATE",
+      "tests": [
+        {
+          "task": "Milvus search and detail",
+          "outcome": "PASS",
+          "url": "https://landscape.lfai.foundation/?item=data--store-format--milvus",
+          "result": "Search showed Milvus and Zilliz; Milvus detail displays graduation, source, Apache-2.0, repo statistics and language."
+        },
+        {
+          "task": "combined filter",
+          "outcome": "BLOCKED_TIMEOUT"
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Registered URL previously inaccessible; official alternate tested. Desktop 1363×936; document width 1363."
+      ]
+    },
+    {
+      "id": "benchmark-04",
+      "name": "AI Agents Landscape",
+      "url": "https://aiagentsdirectory.com/landscape",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "search MCP in landscape",
+          "outcome": "PASS",
+          "url": "https://aiagentsdirectory.com/landscape",
+          "result": "Matching cards and category visible; reported 4117/395 new compared to prior 4104/393 publisher snapshot."
+        },
+        {
+          "task": "Open source button",
+          "outcome": "UNVERIFIED",
+          "result": "Clicked but no clear selected state/count change; URL remains landscape."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Cross-category repeated Artlist MCP card not proof duplicate canonical IDs."
+      ]
+    },
+    {
+      "id": "benchmark-05",
+      "name": "ForgeIndex",
+      "url": "https://forgeindex.ai/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "search Whisper",
+          "outcome": "PASS",
+          "url": "https://forgeindex.ai/",
+          "result": "Whisper.CPP, Faster Whisper, WhisperX visible; URL unchanged."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No filter or profile task."
+      ]
+    },
+    {
+      "id": "benchmark-06",
+      "name": "OpenAlternative",
+      "url": "https://openalternative.co/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "RAG search term",
+          "outcome": "PASS",
+          "url": "https://openalternative.co/?q=RAG",
+          "result": "RAG related descriptions visible, query URL synced; sort Relevance selected."
+        },
+        {
+          "task": "facet controls load",
+          "outcome": "PASS_OBSERVED",
+          "result": "Three groups hydrated to options with counts and checkboxes."
+        },
+        {
+          "task": "license filter+profile",
+          "outcome": "BLOCKED_TIMEOUT"
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No actual mobile/keyboard/latency tests."
+      ]
+    },
+    {
+      "id": "benchmark-07",
+      "name": "EveryAI",
+      "url": "https://every-ai.com/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "type transcribe meetings",
+          "outcome": "PASS",
+          "url": "https://every-ai.com/?q=transcribe+meetings",
+          "result": "Three results Cavoo, Whisper AI Transcribe, Bluedot; current home publisher shows 3509 approved / 18 active categories."
+        },
+        {
+          "task": "select Free",
+          "outcome": "INCONSISTENT_SNAPSHOT",
+          "url": "https://every-ai.com/?q=transcribe+meetings&price=free",
+          "result": "Empty state with status still 3 results; final hydration unverified."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Whisper AI Transcribe price badge Paid while description Freemium; flags inconsistency, not entitlement judgment."
+      ]
+    },
+    {
+      "id": "benchmark-08",
+      "name": "AI Agents Directory",
+      "url": "https://aiagents.directory/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "Voice Agents category",
+          "outcome": "PASS",
+          "url": "https://aiagents.directory/categories/voice-agents/",
+          "result": "83 shown, dedicated search and cards Mitra, Dialora.ai, Valory AI, Sindarin."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Profile/search interaction not tested."
+      ]
+    },
+    {
+      "id": "benchmark-09",
+      "name": "Skills.sh",
+      "url": "https://skills.sh/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "typed frontend-design",
+          "outcome": "PASS",
+          "url": "https://www.skills.sh/?q=frontend-design",
+          "result": "Multiple distinct publishers; Anthropic, Vercel, Impeccable."
+        },
+        {
+          "task": "Anthropic exact detail",
+          "outcome": "PASS",
+          "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+          "result": "SKILL.md, origin, first seen and provider audit links."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Filter/back/compare not tested."
+      ]
+    },
+    {
+      "id": "benchmark-10",
+      "name": "SkillsMP",
+      "url": "https://skillsmp.com/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "BLOCKED_SITE_ACCESS",
+      "tests": [
+        {
+          "task": "open homepage",
+          "url": "https://skillsmp.com/",
+          "outcome": "HTTP_403_EXPLICIT_CLOUDFLARE_DENIAL",
+          "result": "Cloudflare Sorry, you have been blocked; browser access denial reported."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No CAPTCHA or bypass. Previous public-source evidence retained."
+      ]
+    },
+    {
+      "id": "benchmark-11",
+      "name": "AI Templates",
+      "url": "https://www.aitmpl.com/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "search frontend design + creative-design",
+          "outcome": "PASS",
+          "url": "https://www.aitmpl.com/skills/",
+          "result": "1036 listed before filter; one result after filter. URL unchanged, share state not observed."
+        },
+        {
+          "task": "Add and remove test stack selection",
+          "outcome": "PASS",
+          "result": "Stack 1 visible, then Add to stack restored; no installation."
+        },
+        {
+          "task": "profile",
+          "outcome": "PASS",
+          "url": "https://www.aitmpl.com/component/skills/creative-design/frontend-design",
+          "result": "Files/size/source/license, scan provider/date, claimed compatibility."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "URL shareability not supported in observed path. Compatibility claims not validated."
+      ]
+    },
+    {
+      "id": "benchmark-12",
+      "name": "Claude Marketplace",
+      "url": "https://claude.com/marketplace/plugins",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "Playwright search",
+          "outcome": "PASS",
+          "url": "https://claude.com/marketplace/plugins?q=Playwright",
+          "result": "2 results Playwright and Endform."
+        },
+        {
+          "task": "Engineering department filter",
+          "outcome": "PASS",
+          "url": "https://claude.com/marketplace/plugins?q=Playwright&department=department-engineering",
+          "result": "Both relevant results remain, checkbox selected."
+        },
+        {
+          "task": "profile and return/reset",
+          "outcome": "PASS",
+          "url": "https://claude.com/marketplace/plugins/playwright",
+          "result": "Identity tier, local connector, pinned GitHub commit, publisher install count; Back preserved query/checkbox, Reset cleared."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Five task actions plus optional cookie dismissal; viewport 1363×936, document width 1348. No install."
+      ]
+    },
+    {
+      "id": "benchmark-13",
+      "name": "Official MCP Registry",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "typed github name",
+          "outcome": "PASS",
+          "url": "https://registry.modelcontextprotocol.io/?q=github",
+          "result": "Canonical names and versions rendered."
+        },
+        {
+          "task": "Sidetrip GitHub expand",
+          "outcome": "PASS",
+          "result": "Active state, website, remote transport, server.json and version API link /v0.1/servers/ai.sidetrip.connect%2Fgithub/versions/1.0.0."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Latest only checked by default; toggle untested; no endpoint invoked."
+      ]
+    },
+    {
+      "id": "benchmark-14",
+      "name": "Glama",
+      "url": "https://glama.ai/mcp/servers",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "typed RAG search",
+          "outcome": "PASS",
+          "url": "https://glama.ai/mcp/servers?query=RAG",
+          "result": "Dynamic facets: RAG Systems 1266, Local 826."
+        },
+        {
+          "task": "Local combined filter",
+          "outcome": "PASS",
+          "url": "https://glama.ai/mcp/servers?query=RAG&attributes=hosting%3Alocal-only",
+          "result": "RAG Systems 686, Python 607."
+        },
+        {
+          "task": "profile + Back",
+          "outcome": "PASS",
+          "url": "https://glama.ai/mcp/servers/lyonzin/knowledge-rag",
+          "result": "Python/Local, source/schema and upstream links; Back restored query+Local facet."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Desktop 1363×936 document width 1348; four actions; no timing. Sponsored boosted labels visible."
+      ]
+    },
+    {
+      "id": "benchmark-15",
+      "name": "MCP.so",
+      "url": "https://mcp.so/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "home → Developer Tools category",
+          "outcome": "PASS",
+          "url": "https://mcp.so/categories/developer-tools",
+          "result": "2605 displayed by publisher."
+        },
+        {
+          "task": "Servers category filter",
+          "outcome": "PASS_URL_ONLY",
+          "url": "https://mcp.so/categories/developer-tools?type=servers",
+          "result": "URL changed; contents not separately compared."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Sponsors visibly separate; live search/profile untested."
+      ]
+    },
+    {
+      "id": "benchmark-16",
+      "name": "MCP Market",
+      "url": "https://mcpmarket.com/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "home→official Firecrawl card",
+          "outcome": "PASS",
+          "url": "https://mcpmarket.com/server/firecrawl",
+          "result": "Official category, exact GitHub/NPM links, sponsored panel."
+        },
+        {
+          "task": "Tools tab",
+          "outcome": "PASS",
+          "result": "Selected state and tool descriptions rendered."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Search/filter/back untested. No execution."
+      ]
+    },
+    {
+      "id": "benchmark-17",
+      "name": "Smithery",
+      "url": "https://smithery.ai/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "home→Context7 card",
+          "outcome": "PASS",
+          "url": "https://www.smithery.ai/servers/upstash/context7-mcp",
+          "result": "Migration notice, source, 2 tool entries and last checked Oct15 2026."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No tool execution. Search/filter/back not run."
+      ]
+    },
+    {
+      "id": "benchmark-18",
+      "name": "PulseMCP",
+      "url": "https://www.pulsemcp.com/servers",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "LIVE_OPEN_TASK_UNVERIFIED",
+      "tests": [
+        {
+          "task": "open homepage",
+          "outcome": "PAGE_READ",
+          "url": "https://www.pulsemcp.com/servers",
+          "result": "21,387 publisher displayed."
+        },
+        {
+          "task": "click RAG trending link",
+          "outcome": "UNVERIFIED",
+          "result": "Current tab URL and heading unchanged in two post-click observations. New tab not verified within cap."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Prior source-navigation ?q=rag and details read. Live task effect unverified; not a confirmed product failure."
+      ]
+    },
+    {
+      "id": "benchmark-19",
+      "name": "Hugging Face Models",
+      "url": "https://huggingface.co/models",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "typed whisper persian, then ASR facet",
+          "outcome": "PASS",
+          "url": "https://huggingface.co/models?pipeline_tag=automatic-speech-recognition&sort=trending&search=whisper+persian",
+          "result": "100 results then 50 after ASR filter."
+        },
+        {
+          "task": "profile",
+          "outcome": "PASS",
+          "url": "https://huggingface.co/givia/whisper-large-v3-turbo-persian",
+          "result": "Persian, claimed CC-BY-4.0, lineage/dataset links, versions/files, self-reported evaluation/limitations."
+        },
+        {
+          "task": "Back and Reset Tasks",
+          "outcome": "PASS",
+          "result": "Back restored query/task/50; Reset Tasks restored 100 and kept search."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Desktop 1363×936, scrollWidth 1348; no model was tested."
+      ]
+    },
+    {
+      "id": "benchmark-20",
+      "name": "OpenRouter Models",
+      "url": "https://openrouter.ai/models",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "keyboard slider: max prompt pricing Home, 0",
+          "outcome": "PASS",
+          "url": "https://openrouter.ai/models?max_price=0",
+          "result": "Free cards with zero prompt/completion prices; pricing filter URL changed."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Sidebar showed ZDR, in-region, tool use, age, throughput, parameters. No inference or eligibility, no keyboard WCAG claim."
+      ]
+    },
+    {
+      "id": "benchmark-21",
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "switch comparison metric from cost to intelligence vs time per task",
+          "outcome": "PASS",
+          "url": "https://artificialanalysis.ai/models",
+          "result": "Selected state and chart heading changed to requested metric."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No measured chart performance, no metric reproduced."
+      ]
+    },
+    {
+      "id": "benchmark-22",
+      "name": "Arena",
+      "url": "https://arena.ai/leaderboard",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "BLOCKED_SECURITY_VERIFICATION",
+      "tests": [
+        {
+          "task": "open leaderboard",
+          "url": "https://arena.ai/leaderboard",
+          "outcome": "NOT_RUN_SECURITY_VERIFICATION",
+          "result": "Cloudflare performing security verification; no interactive access achieved; no CAPTCHA attempt, no denial asserted."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Earlier public source evidence still available."
+      ]
+    },
+    {
+      "id": "benchmark-23",
+      "name": "Free LLM API Resources",
+      "url": "https://github.com/raullenchai/free-llm-api-resources",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "GitHub README TOC Providers with trial credits",
+          "url": "https://github.com/raullenchai/free-llm-api-resources#providers-with-trial-credits",
+          "outcome": "PASS",
+          "result": "Clicked TOC; heading visible in actual 1363×936 viewport."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No API calls, entitlement verification or license audit."
+      ]
+    },
+    {
+      "id": "benchmark-24",
+      "name": "Futurepedia",
+      "url": "https://www.futurepedia.io/discover",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "n8n with Verified filter",
+          "outcome": "PASS",
+          "url": "https://www.futurepedia.io/discover?q=n8n&verified=1",
+          "result": "One n8n result, checkbox selected."
+        },
+        {
+          "task": "profile",
+          "outcome": "PASS",
+          "url": "https://www.futurepedia.io/tool/n8n",
+          "result": "Free self-hosted plan shown, licensing not verified."
+        },
+        {
+          "task": "Back restore",
+          "outcome": "FAIL",
+          "result": "Initial URL with query, then hydration reset query and Verified; 2480 all tools."
+        },
+        {
+          "task": "three-way compare",
+          "outcome": "PASS",
+          "url": "https://www.futurepedia.io/compare?tools=chatgpt,claude,google-gemini",
+          "result": "Compare Now renders 3-way overview, publisher ratings, feature matrix, price and pros/cons."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "No exact viewport/performance tests."
+      ]
+    },
+    {
+      "id": "benchmark-25",
+      "name": "Toolify",
+      "url": "https://www.toolify.ai/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "type n8n in home search and profile",
+          "outcome": "PASS",
+          "url": "https://www.toolify.ai/tool/n8n",
+          "result": "One search result; click opens profile with pricing, source GitHub, alternatives and analytics as self-reported."
+        },
+        {
+          "task": "Free Tools navigation",
+          "outcome": "PASS_NAV_ONLY",
+          "url": "https://www.toolify.ai/free-ai-tools",
+          "result": "Category list, 'genuine free' claim; free entitlement not verified."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "Initial goto timed out then page loaded; no site block. No exact viewport/measurement."
+      ]
+    },
+    {
+      "id": "benchmark-26",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net/",
+      "previous_scope": "PARTIAL_PUBLIC_EVIDENCE",
+      "interaction_disposition": "PARTIAL_LIVE_TEST",
+      "tests": [
+        {
+          "task": "type ChatGPT, select exact suggestion",
+          "outcome": "PASS",
+          "url": "https://alternativeto.net/software/chatgpt/",
+          "result": "7 suggestions with live-region keyboard guidance; 746 alternatives displayed."
+        },
+        {
+          "task": "Open Source filter",
+          "outcome": "PASS",
+          "url": "https://alternativeto.net/software/chatgpt/?license=opensource",
+          "result": "One active filter, 164/746 displayed; Jan.ai visible."
+        },
+        {
+          "task": "compare and profile",
+          "outcome": "PASS",
+          "url": "https://alternativeto.net/software/chatgpt/vs/lumo-ai/",
+          "result": "Side-by-side price, license, platforms, languages, ratings and conflicting openness claims; profile linked and opened."
+        },
+        {
+          "task": "one physical Tab",
+          "outcome": "PASS_SMOKE_ONLY",
+          "url": "https://alternativeto.net/software/lumo-ai/about/",
+          "result": "Focus moved from document to breadcrumb Home."
+        }
+      ],
+      "mobile_320_390_768_1440": "NOT_RUN",
+      "axe_wcag": "NOT_RUN",
+      "web_vitals": "NOT_RUN",
+      "notes": [
+        "License claims remain publisher/community data, not validated. No full keyboard or WCAG/viewport/perf test."
+      ]
+    }
+  ],
+  "owned_site": {
+    "head": "785e2a165b3cdab823fe5aff656d7b8c49a93c13",
+    "environment": "isolated checkout Python 3.12.16, Playwright installed",
+    "existing_unit_tests": {
+      "passed": 42,
+      "failed": 0,
+      "duration_seconds": 4.533
+    },
+    "bootstrap_js": "PASS",
+    "static_build": {
+      "profiles": 373,
+      "unique_ids": 373,
+      "sitemap_urls": 384,
+      "unique_sitemap_urls": 384,
+      "missing_local_paths": 0
+    },
+    "real_browser_script": {
+      "path": "scripts/test_home_browser.py",
+      "status": "BLOCKED_BEFORE_FIRST_ASSERTION",
+      "error": "TargetClosedError; /usr/bin/chromium exit 127 /usr/lib/chromium/chromium not found",
+      "official_install_attempt": "PLAYWRIGHT_BROWSERS_PATH isolated scratch python -m playwright install chromium --only-shell",
+      "install_result": "HTTP 403 Site Unavailable from cdn.playwright.dev. Stopped; no bypass.",
+      "four_viewports": "NOT_RUN",
+      "stale_test_contract": {
+        "expected": "2 tools shown",
+        "current_trading_manifest_count": 15,
+        "status": "STATIC_DEFECT_FOUND_NOT_REACHED_IN_BROWSER"
+      }
+    },
+    "desktop_live_prior": "Prior browser result verified 373 profiles, English combined Whisper filter/back/reset and Persian RTL Bootstrap; preserved as separate C1–C3 receipt."
+  },
+  "search_baseline": {
+    "fixtures": 20,
+    "no_results": 7,
+    "all_seed_recall_mean": 0.4583333333333333,
+    "top5_seed_recall_mean": 0.375,
+    "interpretation": "Non-exhaustive editorial relevance anchors only; not independently judged gold set or complete IR evaluation. Exact literal search normalization, AND and alphabetical sort reproduced from current pinned index; no browser action for the 20-query batch; no claims about actual capabilities or Persian accuracy."
+  },
+  "seo_probe": {
+    "attempted": 25,
+    "read": 3,
+    "not_accessible_via_tool": 22,
+    "not_applicable": 1
+  },
+  "scorecard_update": "Historical rubric scores retained: selective UI evidence cannot be used as comprehensive comparable score. No full certification."
+}

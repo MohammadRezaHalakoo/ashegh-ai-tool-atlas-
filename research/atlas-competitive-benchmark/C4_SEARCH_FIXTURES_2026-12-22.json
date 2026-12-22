@@ -1,0 +1,456 @@
+{
+  "base_sha": "785e2a165b3cdab823fe5aff656d7b8c49a93c13",
+  "manifest_count": 373,
+  "summary": {
+    "fixtures": 20,
+    "no_results": 7,
+    "all_seed_recall_mean": 0.4583333333333333,
+    "top5_seed_recall_mean": 0.375,
+    "interpretation": "Non-exhaustive editorial relevance anchors only; not independently judged gold set or complete IR evaluation. Exact literal search normalization, AND and alphabetical sort reproduced from current pinned index; no browser action for the 20-query batch; no claims about actual capabilities or Persian accuracy."
+  },
+  "fixtures": [
+    {
+      "id": "Q01",
+      "query": "Persian ASR",
+      "category": null,
+      "seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:m-bain/whisperx"
+      ],
+      "note": "ASR candidates only; Persian accuracy/support unverified",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q02",
+      "query": "تشخیص گفتار",
+      "category": null,
+      "seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:m-bain/whisperx"
+      ],
+      "note": "Persian synonym query; candidate, not language guarantee",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q03",
+      "query": "speech recognition",
+      "category": "Speech & Audio",
+      "seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:m-bain/whisperx"
+      ],
+      "note": "Speech ASR family",
+      "match_count": 4,
+      "matched_seed_names": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "top5_seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "top5": [
+        "github:0xshug0/audio.cpp",
+        "github:crispstrobe/crispasr",
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "seed_recall_all": 0.5,
+      "seed_recall_at5": 0.5,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q04",
+      "query": "recognition whisper",
+      "category": null,
+      "seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "note": "Existing exact multiword observed",
+      "match_count": 2,
+      "matched_seed_names": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "top5_seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "top5": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q05",
+      "query": "whisper",
+      "category": "Speech & Audio",
+      "seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:m-bain/whisperx"
+      ],
+      "note": "Name + category",
+      "match_count": 4,
+      "matched_seed_names": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:m-bain/whisperx"
+      ],
+      "top5_seed_ids": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:m-bain/whisperx"
+      ],
+      "top5": [
+        "github:systran/faster-whisper",
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:m-bain/whisperx"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q06",
+      "query": "RAG",
+      "category": null,
+      "seed_ids": [
+        "github:infiniflow/ragflow",
+        "github:langchain-ai/langchain",
+        "github:qdrant/qdrant"
+      ],
+      "note": "Retrieval, framework, vector DB candidate",
+      "match_count": 35,
+      "matched_seed_names": [
+        "github:infiniflow/ragflow",
+        "github:qdrant/qdrant"
+      ],
+      "top5_seed_ids": [],
+      "top5": [
+        "github:orchestra-research/ai-research-skills",
+        "github:mintplex-labs/anything-llm",
+        "github:gogoymh/auto-ontology-mcp",
+        "github:chroma-core/chroma",
+        "github:vitali87/code-graph-rag"
+      ],
+      "seed_recall_all": 0.6666666666666666,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q07",
+      "query": "semantic search",
+      "category": null,
+      "seed_ids": [
+        "github:qdrant/qdrant",
+        "github:infiniflow/ragflow",
+        "github:langchain-ai/langchain"
+      ],
+      "note": "Retrieval candidate; seed relevance not exhaustive",
+      "match_count": 1,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [
+        "github:scarletkc/vexor"
+      ],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q08",
+      "query": "بازیابی اطلاعات",
+      "category": null,
+      "seed_ids": [
+        "github:infiniflow/ragflow",
+        "github:qdrant/qdrant"
+      ],
+      "note": "Persian retrieval synonym",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q09",
+      "query": "local LLM",
+      "category": null,
+      "seed_ids": [
+        "github:ollama/ollama",
+        "github:ggml-org/llama.cpp",
+        "github:vllm-project/vllm"
+      ],
+      "note": "Local model/inference candidate; hardware unknown",
+      "match_count": 2,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [
+        "github:mintplex-labs/anything-llm",
+        "github:opensetlabs/openset-llm"
+      ],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q10",
+      "query": "مدل زبانی محلی",
+      "category": null,
+      "seed_ids": [
+        "github:ollama/ollama",
+        "github:ggml-org/llama.cpp"
+      ],
+      "note": "Persian local model synonym",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q11",
+      "query": "Text-to-SQL",
+      "category": null,
+      "seed_ids": [
+        "github:canner/wrenai"
+      ],
+      "note": "Explicit profile",
+      "match_count": 1,
+      "matched_seed_names": [
+        "github:canner/wrenai"
+      ],
+      "top5_seed_ids": [
+        "github:canner/wrenai"
+      ],
+      "top5": [
+        "github:canner/wrenai"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q12",
+      "query": "تبدیل متن به SQL",
+      "category": null,
+      "seed_ids": [
+        "github:canner/wrenai"
+      ],
+      "note": "Persian intent",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q13",
+      "query": "MCP browser",
+      "category": "MCP, Skills & Plugins",
+      "seed_ids": [
+        "github:chromedevtools/chrome-devtools-mcp",
+        "github:microsoft/playwright-mcp"
+      ],
+      "note": "Authorized browser test tooling; no real host connection",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q14",
+      "query": "code indexing",
+      "category": null,
+      "seed_ids": [
+        "github:deusdata/codebase-memory-mcp"
+      ],
+      "note": "Source metadata",
+      "match_count": 2,
+      "matched_seed_names": [
+        "github:deusdata/codebase-memory-mcp"
+      ],
+      "top5_seed_ids": [
+        "github:deusdata/codebase-memory-mcp"
+      ],
+      "top5": [
+        "github:deusdata/codebase-memory-mcp",
+        "github:muvon/octocode"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q15",
+      "query": "coding agent",
+      "category": null,
+      "seed_ids": [
+        "github:anomalyco/opencode"
+      ],
+      "note": "Source metadata",
+      "match_count": 14,
+      "matched_seed_names": [
+        "github:anomalyco/opencode"
+      ],
+      "top5_seed_ids": [],
+      "top5": [
+        "github:vercel-labs/agent-browser",
+        "github:leonxlnx/cinetic",
+        "github:smtg-ai/claude-squad",
+        "github:cline/cline",
+        "github:leonxlnx/earshot"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q16",
+      "query": "agent skill test",
+      "category": null,
+      "seed_ids": [
+        "github:obra/superpowers"
+      ],
+      "note": "Workflow planning/testing candidate, not installation",
+      "match_count": 1,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [
+        "github:addyosmani/agent-skills"
+      ],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q17",
+      "query": "backtesting",
+      "category": "Trading Research & Backtesting",
+      "seed_ids": [
+        "github:mementum/backtrader"
+      ],
+      "note": "Historical research only",
+      "match_count": 15,
+      "matched_seed_names": [
+        "github:mementum/backtrader"
+      ],
+      "top5_seed_ids": [
+        "github:mementum/backtrader"
+      ],
+      "top5": [
+        "github:mementum/backtrader",
+        "github:pmorissette/bt",
+        "github:quantconnect/lean",
+        "github:tradingview/lightweight-charts",
+        "github:stefan-jansen/machine-learning-for-trading"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q18",
+      "query": "بک تست",
+      "category": null,
+      "seed_ids": [
+        "github:mementum/backtrader"
+      ],
+      "note": "Persian historical research",
+      "match_count": 0,
+      "matched_seed_names": [],
+      "top5_seed_ids": [],
+      "top5": [],
+      "seed_recall_all": 0,
+      "seed_recall_at5": 0,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q19",
+      "query": "interactive learning",
+      "category": null,
+      "seed_ids": [
+        "github:thu-maic/openmaic"
+      ],
+      "note": "Teaching candidate",
+      "match_count": 1,
+      "matched_seed_names": [
+        "github:thu-maic/openmaic"
+      ],
+      "top5_seed_ids": [
+        "github:thu-maic/openmaic"
+      ],
+      "top5": [
+        "github:thu-maic/openmaic"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    },
+    {
+      "id": "Q20",
+      "query": "SEO",
+      "category": "SEO & AI Visibility",
+      "seed_ids": [
+        "github:every-app/open-seo",
+        "github:agricidaniel/claude-seo"
+      ],
+      "note": "Search visibility candidate",
+      "match_count": 5,
+      "matched_seed_names": [
+        "github:every-app/open-seo",
+        "github:agricidaniel/claude-seo"
+      ],
+      "top5_seed_ids": [
+        "github:every-app/open-seo",
+        "github:agricidaniel/claude-seo"
+      ],
+      "top5": [
+        "github:agricidaniel/claude-seo",
+        "github:sunil-m02/curiosity-engine",
+        "github:cosmoblk/email-marketing-bible",
+        "github:zubair-trabzada/geo-seo-claude",
+        "github:every-app/open-seo"
+      ],
+      "seed_recall_all": 1,
+      "seed_recall_at5": 1,
+      "execution": "STATIC_JS_REPRODUCTION_OF_PINNED_INDEX_FILTER_NOT_BROWSER"
+    }
+  ]
+}
