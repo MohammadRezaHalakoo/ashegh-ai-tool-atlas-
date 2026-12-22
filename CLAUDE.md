@@ -236,3 +236,7 @@ See docs/ATLAS_PRODUCT_UPGRADE_2026-12-22.md and research/atlas-competitive-benc
 
 ## 2026-12-22 — Phase 2 public evidence-only candidate
 Isolate validated public provenance and profile documentation from draft Phase 1 search (#79). See docs/ATLAS_PHASE2_PUBLIC_EVIDENCE_2026-12-22.md. Preserve 401 public IDs, no private source transfer or runtime claim; require real CI and Pages verification. Phase 1 independent search threshold is still not met.
+
+## 2026-12-22 — Phase 3 Compare Studio
+
+Phase 1 search and Phase 2 evidence production base b709f271b90fb88853abb7e4cccad583f65d853e. Upgrade existing comparison page to documented per-field evidence, six source-grounded alternatives, two separately scoped upstream benchmark cohorts, decision-focus controls and shareable query state. See docs/ATLAS_PHASE3_COMPARE_STUDIO_2026-12-22.md. No universal winner, price entitlement, privacy/security approval, independent runtime or benchmark claim; no private exports or catalogue changes. Exact-head CI, real browser and Pages verification required before release; Phase 4 remains separate.

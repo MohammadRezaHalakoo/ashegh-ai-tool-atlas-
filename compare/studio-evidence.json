@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "Public source-linked alternatives and upstream-reported benchmark cohorts only; no runtime/security/cost approval.",
+  "groups": [
+    {
+      "id": "asr",
+      "label": "Whisper transcription",
+      "fa": "تبدیل گفتار به متن",
+      "scope": "Documented task alternatives; not equivalent APIs, tested interoperability, or recommendations.",
+      "items": [
+        {
+          "id": "github:openai/whisper",
+          "reason": "Reference Whisper implementation with PyTorch and FFmpeg.",
+          "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+          "source_pin": "86098128c0b4f24f0e2aa2994de830614b474227",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "id": "github:ggml-org/whisper.cpp",
+          "reason": "Native C/C++ local Whisper inference; multiple hardware backends documented.",
+          "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+          "source_pin": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "id": "github:systran/faster-whisper",
+          "reason": "Whisper implementation using CTranslate2; CPU and GPU execution documented.",
+          "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+          "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+          "checked_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "label": "Local LLM and serving",
+      "fa": "اجرای مدل زبانی و سرویس‌دهی",
+      "scope": "Documented task alternatives; not equivalent APIs, tested interoperability, or recommendations.",
+      "items": [
+        {
+          "id": "github:ollama/ollama",
+          "reason": "Local model management and REST API; optional cloud services have separate policies.",
+          "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+          "source_pin": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "id": "github:ggml-org/llama.cpp",
+          "reason": "Native ggml inference and API-server option.",
+          "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+          "source_pin": "de66854b32405bd7a174e32a4b7f6782cc960ed9",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "id": "github:vllm-project/vllm",
+          "reason": "LLM inference/serving engine, multiple hardware options; deployment workload differs.",
+          "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+          "source_pin": "7ac6bdd52a8df98ebb461b154887216195c33882",
+          "checked_at": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "cohorts": [
+    {
+      "id": "gpu-large-v2",
+      "title": "Large-v2 GPU, FP16",
+      "model": "large-v2",
+      "hardware": "NVIDIA RTX 3070 Ti 8 GB; CUDA 12.4",
+      "precision": "fp16",
+      "workload": "13 minutes audio; single upstream example, not a Persian evaluation; accuracy not reported for these timing rows",
+      "conditions": "Beam 5; rows without explicit batched mode; whisper.cpp uses Flash Attention",
+      "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md#benchmark",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_blob": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+      "checked_at": "2026-12-22",
+      "evidence_type": "UPSTREAM_REPORTED_NOT_REPRODUCED",
+      "metrics": [
+        {
+          "key": "seconds",
+          "label": "Transcription time",
+          "unit": "seconds"
+        },
+        {
+          "key": "memory",
+          "label": "Memory usage as reported",
+          "unit": "VRAM MB"
+        }
+      ],
+      "rows": [
+        {
+          "id": "github:openai/whisper",
+          "version": "v20240930",
+          "seconds": 143,
+          "memory": 4708
+        },
+        {
+          "id": "github:ggml-org/whisper.cpp",
+          "version": "v1.7.2",
+          "seconds": 65,
+          "memory": 4127
+        },
+        {
+          "id": "github:systran/faster-whisper",
+          "version": "v1.1.0",
+          "seconds": 63,
+          "memory": 4525
+        }
+      ]
+    },
+    {
+      "id": "cpu-small",
+      "title": "Small CPU, FP32",
+      "model": "small",
+      "hardware": "Intel Core i7-12700K; 8 threads",
+      "precision": "fp32",
+      "workload": "13 minutes audio; single upstream example, not a Persian evaluation; accuracy not reported for these timing rows",
+      "conditions": "Beam 5; rows without explicit batch size or OpenVINO",
+      "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md#benchmark",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_blob": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+      "checked_at": "2026-12-22",
+      "evidence_type": "UPSTREAM_REPORTED_NOT_REPRODUCED",
+      "metrics": [
+        {
+          "key": "seconds",
+          "label": "Transcription time",
+          "unit": "seconds"
+        },
+        {
+          "key": "memory",
+          "label": "Memory usage as reported",
+          "unit": "RAM MB"
+        }
+      ],
+      "rows": [
+        {
+          "id": "github:openai/whisper",
+          "version": "v20240930",
+          "seconds": 418,
+          "memory": 2335
+        },
+        {
+          "id": "github:ggml-org/whisper.cpp",
+          "version": "v1.7.2",
+          "seconds": 125,
+          "memory": 1049
+        },
+        {
+          "id": "github:systran/faster-whisper",
+          "version": "v1.1.0",
+          "seconds": 157,
+          "memory": 2257
+        }
+      ]
+    }
+  ]
+}
