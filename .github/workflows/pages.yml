@@ -33,6 +33,11 @@ jobs:
         run: python scripts/refresh_source_metadata.py
       - name: Generate tool profiles and sitemap
         run: python scripts/build_tool_pages.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build optional semantic browser runtime from lockfile
+        run: bash scripts/build_semantic_runtime.sh
       - name: Prepare public static site
         run: |
           mkdir -p _site
@@ -60,6 +65,10 @@ jobs:
           test -s _site/ecosystem/index.html
           cp -r compare _site/compare
           cp -r tools _site/tools
+          mkdir -p _site/semantic
+          cp semantic/index.html semantic/ui.js semantic/semantic-worker.js semantic/atlas-core.js semantic/source_manifest.json semantic/atlas-semantic-index.json semantic/atlas-semantic-vectors.bin _site/semantic/
+          cp -r semantic/runtime _site/semantic/runtime
+          test -s _site/semantic/index.html
           test -s _site/tools/index.html
           cp sitemap.xml robots.txt _site/
           test -s _site/compare/index.html

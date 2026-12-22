@@ -22,6 +22,7 @@ def directory(home):
         .replace('href="./"', 'href="../index.html"')
         .replace('href="compare/index.html"', 'href="../compare/index.html"')
         .replace('href="free-ai-api/index.html"', 'href="../free-ai-api/index.html"')
+        .replace('href="semantic/index.html"', 'href="../semantic/index.html"')
         .replace('<a href="tools/index.html">Profiles</a>', '<a href="index.html" aria-current="page">Profiles</a>')
         .replace('href="project-bootstrap/index.html"', 'href="../project-bootstrap/index.html"')
         .replace('href="ecosystem/index.html"', 'href="../ecosystem/index.html"')
@@ -173,6 +174,7 @@ def build():
     for x in entries:
         (OUT / (slug(x) + ".html")).write_text(profile(nav, x, evidence[x["id"]], pin_snapshot.get(x["id"]), claims.get(x["id"])) + "\n", encoding="utf-8")
     routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/", "project-bootstrap/", "ecosystem/", "ecosystem/ai-build-guide/", "ecosystem/freshness/"]
+    if (ROOT/"semantic/index.html").is_file():routes.append("semantic/")
     routes += ["tools/" + slug(x) + ".html" for x in entries]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{route}</loc></url>" for route in routes) + "\n</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")

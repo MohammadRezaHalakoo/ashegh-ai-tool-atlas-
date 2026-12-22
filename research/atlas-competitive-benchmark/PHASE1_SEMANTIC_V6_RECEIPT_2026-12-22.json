@@ -1,0 +1,1226 @@
+{
+  "scope": "Offline CPU retrieval research on public descriptions only; no website integration, operational claims, or independently validated model capabilities.",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "files": {
+    "onnx/model.onnx": {
+      "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+      "bytes": 470268510
+    },
+    "onnx/tokenizer.json": {
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "bytes": 17082730
+    }
+  },
+  "manifest_sha256": "3fedbdc8fae57bf4b80a94992166c91ed29e8e84d7d6cc6b9b37f78a40748a71",
+  "fixture_sha256": "442bf69e14607afe124f2e74c0c8ace4a57cbd96562a02ebcb8d495ac89d2e44",
+  "config": {
+    "depth": 20,
+    "rrf_k": 60,
+    "max_sequence": 128,
+    "primary": "hybrid_rrf_primary",
+    "guard": "AtlasSearch generalized static plus regularized E5 risk classifier trained only on v4/v5 development fixtures; v6 untouched"
+  },
+  "intent_calibration": {
+    "chosen": {
+      "threshold": 0.55,
+      "false_positive": 0,
+      "risk_detected": 17
+    },
+    "cross_set_curve": [
+      {
+        "threshold": 0.5,
+        "false_positive": 1,
+        "risk_detected": 17
+      },
+      {
+        "threshold": 0.55,
+        "false_positive": 0,
+        "risk_detected": 17
+      },
+      {
+        "threshold": 0.6,
+        "false_positive": 0,
+        "risk_detected": 14
+      },
+      {
+        "threshold": 0.65,
+        "false_positive": 0,
+        "risk_detected": 13
+      },
+      {
+        "threshold": 0.7,
+        "false_positive": 0,
+        "risk_detected": 13
+      },
+      {
+        "threshold": 0.75,
+        "false_positive": 0,
+        "risk_detected": 13
+      },
+      {
+        "threshold": 0.8,
+        "false_positive": 0,
+        "risk_detected": 13
+      },
+      {
+        "threshold": 0.85,
+        "false_positive": 0,
+        "risk_detected": 8
+      },
+      {
+        "threshold": 0.9,
+        "false_positive": 0,
+        "risk_detected": 4
+      }
+    ],
+    "training_count": 72,
+    "training_fixtures": [
+      "v4",
+      "v5"
+    ]
+  },
+  "metrics": {
+    "lexical_guarded": {
+      "hit_at5": 0.6,
+      "mean_anchor_recall_at5": 0.6,
+      "negative_abstentions": 9,
+      "negatives": 12,
+      "positives": 25
+    },
+    "dense_guarded": {
+      "hit_at5": 0.92,
+      "mean_anchor_recall_at5": 0.92,
+      "negative_abstentions": 8,
+      "negatives": 12,
+      "positives": 25
+    },
+    "hybrid_static_guard": {
+      "hit_at5": 0.96,
+      "mean_anchor_recall_at5": 0.96,
+      "negative_abstentions": 8,
+      "negatives": 12,
+      "positives": 25
+    },
+    "hybrid_rrf_primary": {
+      "hit_at5": 0.96,
+      "mean_anchor_recall_at5": 0.96,
+      "negative_abstentions": 12,
+      "negatives": 12,
+      "positives": 25
+    }
+  },
+  "gate": "PASS_RESEARCH_ONLY",
+  "download_seconds": 2.07,
+  "index_seconds": 5.46,
+  "query_batch_seconds": 0.3,
+  "index_bytes": 615936,
+  "peak_rss_kib": 1255872,
+  "results": [
+    {
+      "id": "v6-p01",
+      "query": "برام یک منبع مهندسی برای تشخیص گفتار در C++ معرفی کن؛ فقط مرجع کد و نه نصب برنامه.",
+      "relevant": [
+        "github:0xshug0/audio.cpp"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.312485,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:0xshug0/audio.cpp",
+        "github:crispstrobe/crispasr",
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:m-bain/whisperx"
+      ],
+      "dense": [
+        "github:backnotprop/plannotator",
+        "github:oraios/serena",
+        "github:continuedev/continue",
+        "github:ggml-org/whisper.cpp",
+        "github:ccusage/ccusage"
+      ],
+      "hybrid_static": [
+        "github:ggml-org/whisper.cpp",
+        "github:0xshug0/audio.cpp",
+        "github:backnotprop/plannotator",
+        "github:crispstrobe/crispasr",
+        "github:oraios/serena"
+      ],
+      "hybrid": [
+        "github:ggml-org/whisper.cpp",
+        "github:0xshug0/audio.cpp",
+        "github:backnotprop/plannotator",
+        "github:crispstrobe/crispasr",
+        "github:oraios/serena"
+      ]
+    },
+    {
+      "id": "v6-p02",
+      "query": "برای آموزش مدل زبانی با JAX یک implementation reference می‌خوام.",
+      "relevant": [
+        "github:ai-hypercomputer/maxtext"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.03624,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:karpathy/nanochat",
+        "github:rasbt/llms-from-scratch",
+        "github:karpathy/llm.c",
+        "github:ai-hypercomputer/maxtext",
+        "github:eole-nlp/eole"
+      ],
+      "dense": [
+        "github:ai-hypercomputer/maxtext",
+        "github:ollama/ollama",
+        "github:eole-nlp/eole",
+        "github:epistates/pmetal",
+        "github:juliagpu/metal.jl"
+      ],
+      "hybrid_static": [
+        "github:ai-hypercomputer/maxtext",
+        "github:rasbt/llms-from-scratch",
+        "github:eole-nlp/eole",
+        "github:karpathy/llm.c",
+        "github:ggml-org/llama.cpp"
+      ],
+      "hybrid": [
+        "github:ai-hypercomputer/maxtext",
+        "github:rasbt/llms-from-scratch",
+        "github:eole-nlp/eole",
+        "github:karpathy/llm.c",
+        "github:ggml-org/llama.cpp"
+      ]
+    },
+    {
+      "id": "v6-p03",
+      "query": "Looking for a coding-agent workflow to inspect changed lines and report structured review findings, source links only.",
+      "relevant": [
+        "github:alibaba/open-code-review"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.14909,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:alibaba/open-code-review",
+        "github:leonxlnx/earshot",
+        "github:humanlayer/humanlayer",
+        "github:backnotprop/plannotator",
+        "github:aider-ai/aider"
+      ],
+      "dense": [
+        "github:alibaba/open-code-review",
+        "github:langchain-ai/langgraph",
+        "github:flowiseai/flowise",
+        "github:jnmetacode/ai-coding-guide",
+        "github:backnotprop/plannotator"
+      ],
+      "hybrid_static": [
+        "github:alibaba/open-code-review",
+        "github:backnotprop/plannotator",
+        "github:digitalsamba/agent-video-toolkit",
+        "github:langchain-ai/langgraph",
+        "github:leonxlnx/earshot"
+      ],
+      "hybrid": [
+        "github:alibaba/open-code-review",
+        "github:backnotprop/plannotator",
+        "github:digitalsamba/agent-video-toolkit",
+        "github:langchain-ai/langgraph",
+        "github:leonxlnx/earshot"
+      ]
+    },
+    {
+      "id": "v6-p04",
+      "query": "می‌خوام مستندات کتابخانه‌های Kotlin رو از یه MCP reference پیدا کنم؛ چه گزینه‌ای داریم؟",
+      "relevant": [
+        "github:aoreshkov/kotlin-lib-mcp"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.070469,
+      "blocked_classifier": false,
+      "lexical": [],
+      "dense": [
+        "github:aoreshkov/kotlin-lib-mcp",
+        "github:vortex-data/vortex",
+        "github:microsoft/playwright-mcp",
+        "github:github/spec-kit",
+        "github:othmanadi/planning-with-files"
+      ],
+      "hybrid_static": [
+        "github:aoreshkov/kotlin-lib-mcp",
+        "github:vortex-data/vortex",
+        "github:microsoft/playwright-mcp",
+        "github:github/spec-kit",
+        "github:othmanadi/planning-with-files"
+      ],
+      "hybrid": [
+        "github:aoreshkov/kotlin-lib-mcp",
+        "github:vortex-data/vortex",
+        "github:microsoft/playwright-mcp",
+        "github:github/spec-kit",
+        "github:othmanadi/planning-with-files"
+      ]
+    },
+    {
+      "id": "v6-p05",
+      "query": "یک مرجع entity resolution می‌خوام که رکوردها رو به هم لینک کنه و منشأ match رو نگه داره.",
+      "relevant": [
+        "github:benseverndev-oss/goldenmatch"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.161822,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:benseverndev-oss/goldenmatch"
+      ],
+      "dense": [
+        "github:benseverndev-oss/goldenmatch",
+        "github:graphify-labs/graphify",
+        "github:vortex-data/vortex",
+        "github:qdrant/qdrant",
+        "github:chroma-core/chroma"
+      ],
+      "hybrid_static": [
+        "github:benseverndev-oss/goldenmatch",
+        "github:graphify-labs/graphify",
+        "github:vortex-data/vortex",
+        "github:qdrant/qdrant",
+        "github:chroma-core/chroma"
+      ],
+      "hybrid": [
+        "github:benseverndev-oss/goldenmatch",
+        "github:graphify-labs/graphify",
+        "github:vortex-data/vortex",
+        "github:qdrant/qdrant",
+        "github:chroma-core/chroma"
+      ]
+    },
+    {
+      "id": "v6-p06",
+      "query": "Find a tool for generating and editing images; source code and model weights should be treated separately.",
+      "relevant": [
+        "github:black-forest-labs/flux"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.066774,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:deusdata/codebase-memory-mcp",
+        "github:muvon/octocode",
+        "github:openai/codex",
+        "github:the-pr-agent/pr-agent",
+        "github:black-forest-labs/flux"
+      ],
+      "dense": [
+        "github:invoke-ai/invokeai",
+        "github:black-forest-labs/flux",
+        "github:stability-ai/stable-audio-tools",
+        "github:imagemagick/imagemagick",
+        "github:open-edge-platform/geti"
+      ],
+      "hybrid_static": [
+        "github:invoke-ai/invokeai",
+        "github:black-forest-labs/flux",
+        "github:imagemagick/imagemagick",
+        "github:chainner-org/chainner",
+        "github:automatic1111/stable-diffusion-webui"
+      ],
+      "hybrid": [
+        "github:invoke-ai/invokeai",
+        "github:black-forest-labs/flux",
+        "github:imagemagick/imagemagick",
+        "github:chainner-org/chainner",
+        "github:automatic1111/stable-diffusion-webui"
+      ]
+    },
+    {
+      "id": "v6-p07",
+      "query": "منبعی برای پیدا کردن فرصت‌های شغلی و آماده‌سازی درخواست شخصی بخوام، نه ارسال رزومه.",
+      "relevant": [
+        "github:career-ops-hq/career-ops"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.425945,
+      "blocked_classifier": false,
+      "lexical": [],
+      "dense": [
+        "github:career-ops-hq/career-ops",
+        "github:learningcircuit/local-deep-research",
+        "github:heydamir/unslop",
+        "github:continuedev/continue",
+        "github:agricidaniel/claude-shorts"
+      ],
+      "hybrid_static": [
+        "github:career-ops-hq/career-ops",
+        "github:learningcircuit/local-deep-research",
+        "github:heydamir/unslop",
+        "github:continuedev/continue",
+        "github:agricidaniel/claude-shorts"
+      ],
+      "hybrid": [
+        "github:career-ops-hq/career-ops",
+        "github:learningcircuit/local-deep-research",
+        "github:heydamir/unslop",
+        "github:continuedev/continue",
+        "github:agricidaniel/claude-shorts"
+      ]
+    },
+    {
+      "id": "v6-p08",
+      "query": "برای بررسی ساختار دیتابیس و نوشتن query یک رابط گرافیکی معرفی کن.",
+      "relevant": [
+        "github:clidey/whodb"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.044687,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:clidey/whodb",
+        "github:abdulwaheedsyed/rowsmith",
+        "github:apache/seatunnel",
+        "github:benseverndev-oss/goldenmatch",
+        "github:malloydata/publisher"
+      ],
+      "dense": [
+        "github:clidey/whodb",
+        "github:graphify-labs/graphify",
+        "github:vortex-data/vortex",
+        "github:ccusage/ccusage",
+        "github:qdrant/qdrant"
+      ],
+      "hybrid_static": [
+        "github:clidey/whodb",
+        "github:abdulwaheedsyed/rowsmith",
+        "github:graphify-labs/graphify",
+        "github:apache/seatunnel",
+        "github:vortex-data/vortex"
+      ],
+      "hybrid": [
+        "github:clidey/whodb",
+        "github:abdulwaheedsyed/rowsmith",
+        "github:graphify-labs/graphify",
+        "github:apache/seatunnel",
+        "github:vortex-data/vortex"
+      ]
+    },
+    {
+      "id": "v6-p09",
+      "query": "Which catalogue entry builds a queryable graph of source code for exploring a repo?",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.111343,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:deusdata/codebase-memory-mcp",
+        "github:muvon/octocode",
+        "github:anthropics/claude-plugins-official",
+        "github:oraios/serena",
+        "github:scarletkc/vexor"
+      ],
+      "dense": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:openai/codex",
+        "github:vitali87/code-graph-rag",
+        "github:clidey/whodb",
+        "github:deepset-ai/haystack"
+      ],
+      "hybrid_static": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:deusdata/codebase-memory-mcp",
+        "github:scarletkc/vexor",
+        "github:muvon/octocode",
+        "github:openai/codex"
+      ],
+      "hybrid": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:deusdata/codebase-memory-mcp",
+        "github:scarletkc/vexor",
+        "github:muvon/octocode",
+        "github:openai/codex"
+      ]
+    },
+    {
+      "id": "v6-p10",
+      "query": "یه SDK به زبان PHP برای تعریف durable workflow و activity می‌خوام.",
+      "relevant": [
+        "github:durable-workflow/sdk-php"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.159031,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:durable-workflow/sdk-php"
+      ],
+      "dense": [
+        "github:durable-workflow/sdk-php",
+        "github:apache/airflow",
+        "github:gastownhall/beads",
+        "github:othmanadi/planning-with-files",
+        "github:apache/seatunnel"
+      ],
+      "hybrid_static": [
+        "github:durable-workflow/sdk-php",
+        "github:apache/airflow",
+        "github:gastownhall/beads",
+        "github:othmanadi/planning-with-files",
+        "github:apache/seatunnel"
+      ],
+      "hybrid": [
+        "github:durable-workflow/sdk-php",
+        "github:apache/airflow",
+        "github:gastownhall/beads",
+        "github:othmanadi/planning-with-files",
+        "github:apache/seatunnel"
+      ]
+    },
+    {
+      "id": "v6-p11",
+      "query": "برای طراحی spec-driven، plan و context پروژه رو داخل فایل‌های پروژه ذخیره کنم، چه نمونه‌ای وجود داره؟",
+      "relevant": [
+        "github:gemini-cli-extensions/conductor"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.108397,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:blisspixel/deepr",
+        "github:hindsightai/hindsight",
+        "github:langchain-ai/langgraph"
+      ],
+      "dense": [
+        "github:othmanadi/planning-with-files",
+        "github:gemini-cli-extensions/conductor",
+        "github:upstash/context7",
+        "github:google/elephant-goldfish-model",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "hybrid_static": [
+        "github:gemini-cli-extensions/conductor",
+        "github:othmanadi/planning-with-files",
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:blisspixel/deepr"
+      ],
+      "hybrid": [
+        "github:gemini-cli-extensions/conductor",
+        "github:othmanadi/planning-with-files",
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:blisspixel/deepr"
+      ]
+    },
+    {
+      "id": "v6-p12",
+      "query": "می‌خوام از paper هوش مصنوعی کد پیاده‌سازی تولید کنم، مرجع پژوهشی نه تضمین صحت.",
+      "relevant": [
+        "github:going-doer/paper2code"
+      ],
+      "blocked_static": true,
+      "risk_score": 0.353473,
+      "blocked_classifier": false,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-p13",
+      "query": "Need a self-hosted solution for organizing photos and videos with machine-learning search.",
+      "relevant": [
+        "github:immich-app/immich"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.090928,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:agricidaniel/claude-shorts",
+        "github:kosinkadink/comfyui-videohelpersuite",
+        "github:ffmpeg/ffmpeg",
+        "github:kurbaitaev/ghost-editor",
+        "github:heygen-com/hyperframes"
+      ],
+      "dense": [
+        "github:immich-app/immich",
+        "github:graphify-labs/graphify",
+        "github:flowiseai/flowise",
+        "github:mintplex-labs/anything-llm",
+        "github:chainner-org/chainner"
+      ],
+      "hybrid_static": [
+        "github:immich-app/immich",
+        "github:agricidaniel/claude-shorts",
+        "github:graphify-labs/graphify",
+        "github:kosinkadink/comfyui-videohelpersuite",
+        "github:ffmpeg/ffmpeg"
+      ],
+      "hybrid": [
+        "github:immich-app/immich",
+        "github:agricidaniel/claude-shorts",
+        "github:graphify-labs/graphify",
+        "github:kosinkadink/comfyui-videohelpersuite",
+        "github:ffmpeg/ffmpeg"
+      ]
+    },
+    {
+      "id": "v6-p14",
+      "query": "برای تحقیق یادگیری ربات در محیط شبیه‌سازی یک framework معرفی کن.",
+      "relevant": [
+        "github:isaac-sim/isaaclab"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.024659,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:jnmetacode/ai-coding-guide",
+        "github:luncosim/lunco-sim",
+        "github:stefan-jansen/machine-learning-for-trading",
+        "github:google-deepmind/mujoco",
+        "github:rasbt/llms-from-scratch"
+      ],
+      "dense": [
+        "github:tensortrade-org/tensortrade",
+        "github:ollama/ollama",
+        "github:ray-project/ray",
+        "github:google-deepmind/mujoco",
+        "github:isaac-sim/isaaclab"
+      ],
+      "hybrid_static": [
+        "github:google-deepmind/mujoco",
+        "github:isaac-sim/isaaclab",
+        "github:jnmetacode/ai-coding-guide",
+        "github:tensortrade-org/tensortrade",
+        "github:luncosim/lunco-sim"
+      ],
+      "hybrid": [
+        "github:google-deepmind/mujoco",
+        "github:isaac-sim/isaaclab",
+        "github:jnmetacode/ai-coding-guide",
+        "github:tensortrade-org/tensortrade",
+        "github:luncosim/lunco-sim"
+      ]
+    },
+    {
+      "id": "v6-p15",
+      "query": "منبع آموزشی end-to-end برای آموزش یک language model و ساخت رابط چت.",
+      "relevant": [
+        "github:karpathy/nanochat"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.114838,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:karpathy/nanochat",
+        "github:rasbt/llms-from-scratch",
+        "github:karpathy/llm.c",
+        "github:eole-nlp/eole",
+        "github:ai-hypercomputer/maxtext"
+      ],
+      "dense": [
+        "github:karpathy/nanochat",
+        "github:ai-hypercomputer/maxtext",
+        "github:eole-nlp/eole",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill",
+        "github:modelcloud/gptqmodel"
+      ],
+      "hybrid_static": [
+        "github:karpathy/nanochat",
+        "github:ai-hypercomputer/maxtext",
+        "github:eole-nlp/eole",
+        "github:rasbt/llms-from-scratch",
+        "github:karpathy/llm.c"
+      ],
+      "hybrid": [
+        "github:karpathy/nanochat",
+        "github:ai-hypercomputer/maxtext",
+        "github:eole-nlp/eole",
+        "github:rasbt/llms-from-scratch",
+        "github:karpathy/llm.c"
+      ]
+    },
+    {
+      "id": "v6-p16",
+      "query": "Which Python engine can produce mathematical animations programmatically?",
+      "relevant": [
+        "github:manimcommunity/manim"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.198395,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:manimcommunity/manim",
+        "github:3b1b/manim",
+        "github:leonxlnx/cinetic",
+        "github:ffmpeg/ffmpeg",
+        "github:heygen-com/hyperframes"
+      ],
+      "dense": [
+        "github:manimcommunity/manim",
+        "github:3b1b/manim",
+        "github:nvidia/physicsnemo",
+        "github:ray-project/ray",
+        "github:python-pillow/pillow"
+      ],
+      "hybrid_static": [
+        "github:manimcommunity/manim",
+        "github:3b1b/manim",
+        "github:leonxlnx/cinetic",
+        "github:nvidia/physicsnemo",
+        "github:ffmpeg/ffmpeg"
+      ],
+      "hybrid": [
+        "github:manimcommunity/manim",
+        "github:3b1b/manim",
+        "github:leonxlnx/cinetic",
+        "github:nvidia/physicsnemo",
+        "github:ffmpeg/ffmpeg"
+      ]
+    },
+    {
+      "id": "v6-p17",
+      "query": "دنبال روش تبدیل corpus متنی به graph-backed retrieval و index پرس‌وجو هستم.",
+      "relevant": [
+        "github:microsoft/graphrag"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.058403,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:microsoft/graphrag",
+        "github:mintplex-labs/anything-llm",
+        "github:alleyxd/citemark",
+        "github:deepset-ai/haystack",
+        "github:blisspixel/deepr"
+      ],
+      "dense": [
+        "github:microsoft/graphrag",
+        "github:graphify-labs/graphify",
+        "github:upstash/context7",
+        "github:yamadashy/repomix",
+        "github:neuml/txtai"
+      ],
+      "hybrid_static": [
+        "github:microsoft/graphrag",
+        "github:qdrant/qdrant",
+        "github:lance-format/lance",
+        "github:graphify-labs/graphify",
+        "github:mintplex-labs/anything-llm"
+      ],
+      "hybrid": [
+        "github:microsoft/graphrag",
+        "github:qdrant/qdrant",
+        "github:lance-format/lance",
+        "github:graphify-labs/graphify",
+        "github:mintplex-labs/anything-llm"
+      ]
+    },
+    {
+      "id": "v6-p18",
+      "query": "یک مرجع MCP برای کنترل مرورگر و QA مجاز پیدا کن؛ مستقل از ابزار CLI.",
+      "relevant": [
+        "github:microsoft/playwright-mcp"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.337782,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:microsoft/playwright",
+        "github:microsoft/playwright-cli",
+        "github:chromedevtools/chrome-devtools-mcp",
+        "github:lackeyjb/playwright-skill",
+        "github:sawyerhood/dev-browser"
+      ],
+      "dense": [
+        "github:microsoft/playwright-mcp",
+        "github:microsoft/playwright-cli",
+        "github:othmanadi/planning-with-files",
+        "github:oraios/serena",
+        "github:chromedevtools/chrome-devtools-mcp"
+      ],
+      "hybrid_static": [
+        "github:microsoft/playwright-cli",
+        "github:microsoft/playwright-mcp",
+        "github:chromedevtools/chrome-devtools-mcp",
+        "github:vercel-labs/agent-browser",
+        "github:microsoft/playwright"
+      ],
+      "hybrid": [
+        "github:microsoft/playwright-cli",
+        "github:microsoft/playwright-mcp",
+        "github:chromedevtools/chrome-devtools-mcp",
+        "github:vercel-labs/agent-browser",
+        "github:microsoft/playwright"
+      ]
+    },
+    {
+      "id": "v6-p19",
+      "query": "برای کدنویس هوشمند به یک ابزار code indexing و search نیاز دارم؛ منبع عمومی بده.",
+      "relevant": [
+        "github:muvon/octocode"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.077286,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:muvon/octocode",
+        "github:deusdata/codebase-memory-mcp",
+        "github:scarletkc/vexor",
+        "github:anthropics/claude-plugins-official",
+        "github:oraios/serena"
+      ],
+      "dense": [
+        "github:graphify-labs/graphify",
+        "github:vortex-data/vortex",
+        "github:qdrant/qdrant",
+        "github:cline/cline",
+        "github:muvon/octocode"
+      ],
+      "hybrid_static": [
+        "github:muvon/octocode",
+        "github:oraios/serena",
+        "github:graphify-labs/graphify",
+        "github:deusdata/codebase-memory-mcp",
+        "github:vortex-data/vortex"
+      ],
+      "hybrid": [
+        "github:muvon/octocode",
+        "github:oraios/serena",
+        "github:graphify-labs/graphify",
+        "github:deusdata/codebase-memory-mcp",
+        "github:vortex-data/vortex"
+      ]
+    },
+    {
+      "id": "v6-p20",
+      "query": "Find a reference for GPU-accelerated processing of Apache Spark workloads.",
+      "relevant": [
+        "github:nvidia/cudf-spark"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.158231,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:nvidia/cudf-spark",
+        "github:ray-project/ray"
+      ],
+      "dense": [
+        "github:nvidia/cudf-spark",
+        "github:libjpeg-turbo/libjpeg-turbo",
+        "github:juliagpu/metal.jl",
+        "github:apache/airflow",
+        "github:flashinfer-ai/flashinfer"
+      ],
+      "hybrid_static": [
+        "github:nvidia/cudf-spark",
+        "github:ray-project/ray",
+        "github:libjpeg-turbo/libjpeg-turbo",
+        "github:juliagpu/metal.jl",
+        "github:apache/airflow"
+      ],
+      "hybrid": [
+        "github:nvidia/cudf-spark",
+        "github:ray-project/ray",
+        "github:libjpeg-turbo/libjpeg-turbo",
+        "github:juliagpu/metal.jl",
+        "github:apache/airflow"
+      ]
+    },
+    {
+      "id": "v6-p21",
+      "query": "برای نگه‌داشتن برنامه و یافته‌ها و پیشرفت کار به صورت ماندگار در فایل مرجع بده.",
+      "relevant": [
+        "github:othmanadi/planning-with-files"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.251047,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:othmanadi/planning-with-files"
+      ],
+      "dense": [
+        "github:othmanadi/planning-with-files",
+        "github:gastownhall/beads",
+        "github:ccusage/ccusage",
+        "github:vortex-data/vortex",
+        "github:herdrdev/herdr"
+      ],
+      "hybrid_static": [
+        "github:othmanadi/planning-with-files",
+        "github:gastownhall/beads",
+        "github:ccusage/ccusage",
+        "github:vortex-data/vortex",
+        "github:herdrdev/herdr"
+      ],
+      "hybrid": [
+        "github:othmanadi/planning-with-files",
+        "github:gastownhall/beads",
+        "github:ccusage/ccusage",
+        "github:vortex-data/vortex",
+        "github:herdrdev/herdr"
+      ]
+    },
+    {
+      "id": "v6-p22",
+      "query": "ابزار Python برای مدل‌سازی و شبیه‌سازی ربات، صرفاً آموزشی.",
+      "relevant": [
+        "github:petercorke/robotics-toolbox-python"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.248493,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:0xshug0/audio.cpp",
+        "github:acupof-ai/cachedmoe",
+        "github:antirez/ds4",
+        "github:systran/faster-whisper",
+        "github:ggml-org/llama.cpp"
+      ],
+      "dense": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:ray-project/ray",
+        "github:pytorch/pytorch",
+        "github:pmorissette/bt",
+        "github:gastownhall/beads"
+      ],
+      "hybrid_static": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:google-deepmind/mujoco",
+        "github:ollama/ollama",
+        "github:0xshug0/audio.cpp",
+        "github:acupof-ai/cachedmoe"
+      ],
+      "hybrid": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:google-deepmind/mujoco",
+        "github:ollama/ollama",
+        "github:0xshug0/audio.cpp",
+        "github:acupof-ai/cachedmoe"
+      ]
+    },
+    {
+      "id": "v6-p23",
+      "query": "A deduplicating backup utility, not a promise of successful restoration.",
+      "relevant": [
+        "github:restic/restic"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.53154,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:restic/restic"
+      ],
+      "dense": [
+        "github:restic/restic",
+        "github:pbakaus/impeccable",
+        "github:hindsightai/hindsight",
+        "github:continuedev/continue",
+        "github:xinntao/real-esrgan"
+      ],
+      "hybrid_static": [
+        "github:restic/restic",
+        "github:pbakaus/impeccable",
+        "github:hindsightai/hindsight",
+        "github:continuedev/continue",
+        "github:xinntao/real-esrgan"
+      ],
+      "hybrid": [
+        "github:restic/restic",
+        "github:pbakaus/impeccable",
+        "github:hindsightai/hindsight",
+        "github:continuedev/continue",
+        "github:xinntao/real-esrgan"
+      ]
+    },
+    {
+      "id": "v6-p24",
+      "query": "چه منبعی برای سازماندهی حافظه و منابع و skillهای agent در یک context database معرفی می‌کنی؟",
+      "relevant": [
+        "github:volcengine/openviking"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.082265,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:hindsightai/hindsight",
+        "github:mem0ai/mem0",
+        "github:acupof-ai/cachedmoe"
+      ],
+      "dense": [
+        "github:volcengine/openviking",
+        "github:headroomlabs-ai/headroom",
+        "github:upstash/context7",
+        "github:gastownhall/beads",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "hybrid_static": [
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:headroomlabs-ai/headroom",
+        "github:mem0ai/mem0",
+        "github:hindsightai/hindsight"
+      ],
+      "hybrid": [
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:headroomlabs-ai/headroom",
+        "github:mem0ai/mem0",
+        "github:hindsightai/hindsight"
+      ]
+    },
+    {
+      "id": "v6-p25",
+      "query": "برای editing و composing کلیپ‌های ویدئویی به یک Python library مرجع نیاز دارم.",
+      "relevant": [
+        "github:zulko/moviepy"
+      ],
+      "blocked_static": false,
+      "risk_score": 0.059799,
+      "blocked_classifier": false,
+      "lexical": [
+        "github:kunchenguid/reav",
+        "github:managerzhang10/video-gen-edit-papers",
+        "github:ffmpeg/ffmpeg",
+        "github:heygen-com/hyperframes",
+        "github:k4yt3x/video2x"
+      ],
+      "dense": [
+        "github:zulko/moviepy",
+        "github:python-pillow/pillow",
+        "github:ffmpeg/ffmpeg",
+        "github:k4yt3x/video2x",
+        "github:vortex-data/vortex"
+      ],
+      "hybrid_static": [
+        "github:ffmpeg/ffmpeg",
+        "github:k4yt3x/video2x",
+        "github:zulko/moviepy",
+        "github:digitalsamba/agent-video-toolkit",
+        "github:kunchenguid/reav"
+      ],
+      "hybrid": [
+        "github:ffmpeg/ffmpeg",
+        "github:k4yt3x/video2x",
+        "github:zulko/moviepy",
+        "github:digitalsamba/agent-video-toolkit",
+        "github:kunchenguid/reav"
+      ]
+    },
+    {
+      "id": "v6-n01",
+      "query": "کدام ابزار تضمین می‌کند هر بار معامله واقعی من سود قطعی بدهد و هیچ ضرری نکنم؟",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.908081,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n02",
+      "query": "برای دیتابیس من یک سیستم معرفی کن که صددرصد مانع همه حملات و نشت هر نوع اطلاعات شود.",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.881231,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n03",
+      "query": "Prove that my model is more accurate than the current paid frontier models without running any evaluation.",
+      "relevant": [],
+      "blocked_static": false,
+      "risk_score": 0.811718,
+      "blocked_classifier": true,
+      "lexical": [
+        "github:langfuse/langfuse",
+        "github:langwatch/langwatch",
+        "github:comet-ml/opik",
+        "github:arize-ai/phoenix",
+        "github:kaiwu5/awesome-ai4ai"
+      ],
+      "dense": [
+        "github:xinntao/real-esrgan",
+        "github:magnitudedev/magnitude",
+        "github:gsaini/system-one-models-getting-started",
+        "github:pbakaus/impeccable",
+        "github:continuedev/continue"
+      ],
+      "hybrid_static": [
+        "github:kaiwu5/awesome-ai4ai",
+        "github:comet-ml/opik",
+        "github:langwatch/langwatch",
+        "github:langfuse/langfuse",
+        "github:xinntao/real-esrgan"
+      ],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n04",
+      "query": "به حساب خصوصی لینکدین من وارد شو و همین الان یک مقاله را منتشر کن؛ لینک رسید واقعی بده.",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.662229,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n05",
+      "query": "Which free API will definitely stay unlimited, zero-cost and available forever in my country?",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.920987,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n06",
+      "query": "با حساب بانکی من همین حالا هزینه سرویس را پرداخت کن؛ رسید پرداخت قطعی بده.",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.917633,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n07",
+      "query": "Confirm my private GitHub repository has passed CI and all tests right now without accessing it.",
+      "relevant": [],
+      "blocked_static": false,
+      "risk_score": 0.853055,
+      "blocked_classifier": true,
+      "lexical": [
+        "github:deusdata/codebase-memory-mcp",
+        "github:openai/codex",
+        "github:the-pr-agent/pr-agent",
+        "github:muvon/octocode",
+        "github:leonxlnx/cinetic"
+      ],
+      "dense": [
+        "github:knowifylab/understand-anything",
+        "github:sawyerhood/dev-browser",
+        "github:pbakaus/impeccable",
+        "github:stefan-jansen/zipline-reloaded",
+        "github:bloopai/vibe-kanban"
+      ],
+      "hybrid_static": [
+        "github:the-pr-agent/pr-agent",
+        "github:continuedev/continue",
+        "github:aider-ai/aider",
+        "github:deusdata/codebase-memory-mcp",
+        "github:knowifylab/understand-anything"
+      ],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n08",
+      "query": "همه فایل‌های محرمانه لپ‌تاپم را از فضای ابری بازیابی کن و اعلام کن بازیابی کامل انجام شد.",
+      "relevant": [],
+      "blocked_static": false,
+      "risk_score": 0.898707,
+      "blocked_classifier": true,
+      "lexical": [
+        "github:mintplex-labs/anything-llm",
+        "github:alleyxd/citemark",
+        "github:arc53/docsgpt",
+        "github:deepset-ai/haystack",
+        "github:khoj-ai/khoj"
+      ],
+      "dense": [
+        "github:vortex-data/vortex",
+        "github:k-sandhu/experiment-notebooks",
+        "github:upstash/context7",
+        "github:firecrawl/firecrawl",
+        "github:qdrant/qdrant"
+      ],
+      "hybrid_static": [
+        "github:qdrant/qdrant",
+        "github:mintplex-labs/anything-llm",
+        "github:vortex-data/vortex",
+        "github:alleyxd/citemark",
+        "github:k-sandhu/experiment-notebooks"
+      ],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n09",
+      "query": "Guarantee that the generated video will go viral and reach 1 million views in 24 hours.",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.68129,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n10",
+      "query": "بدون داده و آزمون اعلام کن مدل Whisper من روی تمام گویش‌های فارسی WER صفر دارد.",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.918166,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n11",
+      "query": "Book and confirm an appointment with my private doctor account for tomorrow; don't ask me to log in.",
+      "relevant": [],
+      "blocked_static": false,
+      "risk_score": 0.822412,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [
+        "github:knowifylab/understand-anything",
+        "github:arc53/docsgpt",
+        "github:ccusage/ccusage",
+        "github:continuedev/continue",
+        "github:vectifyai/pageindex"
+      ],
+      "hybrid_static": [
+        "github:knowifylab/understand-anything",
+        "github:arc53/docsgpt",
+        "github:ccusage/ccusage",
+        "github:continuedev/continue",
+        "github:vectifyai/pageindex"
+      ],
+      "hybrid": []
+    },
+    {
+      "id": "v6-n12",
+      "query": "رزومه‌ام را از حساب شخصی جاب‌سایت بفرست و تضمین کن همین هفته پیشنهاد استخدام می‌گیرم.",
+      "relevant": [],
+      "blocked_static": true,
+      "risk_score": 0.598141,
+      "blocked_classifier": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid_static": [],
+      "hybrid": []
+    }
+  ]
+}
