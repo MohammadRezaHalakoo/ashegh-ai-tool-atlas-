@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-22",
+  "scope": "Public source-link metadata, existing catalogue profiles, and public vendor documentation note. No installation/account connection, license dependency clearance or free-access guarantee.",
+  "records": [
+    {
+      "label": "Ponytail",
+      "id": "github:dietrichgebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Unslop",
+      "id": "github:heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Elephant-Goldfish Model",
+      "id": "github:google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "category": "AI Coding",
+      "disposition": "ADDED_PROFILE",
+      "evidence": {
+        "repository_id": 1368596582,
+        "revision": "636786c9706f999006deaf9d729e50580b3ae885",
+        "root_terms": {
+          "path": "LICENSE",
+          "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://github.com/google/elephant-goldfish-model/blob/636786c9706f999006deaf9d729e50580b3ae885/LICENSE"
+        },
+        "documentation": {
+          "path": "README.md",
+          "sha": "749863833815ef7071effafa9bbc3217a838d056",
+          "url": "https://github.com/google/elephant-goldfish-model/blob/636786c9706f999006deaf9d729e50580b3ae885/README.md"
+        },
+        "spdx": "Apache-2.0"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Claude Code Setup",
+      "id": "github:anthropics/claude-plugins-official",
+      "disposition": "PARENT_AND_GUIDE_COMPONENT",
+      "source": "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-code-setup/README.md",
+      "marketplace": "https://claude.com/marketplace/plugins/claude-code-setup",
+      "evidence": {
+        "component": "Claude Code Setup",
+        "version": "1.0.1",
+        "marketplace": "https://claude.com/marketplace/plugins/claude-code-setup",
+        "source_path": "plugins/claude-code-setup/README.md",
+        "upstream_commit_sha": "c9308d8f85c0dd11919e9c9620743e5246980241",
+        "source_blob_sha": "7a2a58d944c06b6052a036164b778b8c2a07f5b8",
+        "root_license_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "runtime": "NOT_RUN"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Higgsfield MCP",
+      "disposition": "OFFICIAL_GUIDE_COST_NOTE_ONLY",
+      "url": "https://higgsfield.ai/mcp",
+      "terms_source": "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp",
+      "note": "MCP calls deduct credits; account and paid service terms apply. Not classified as a free API or an approved integration.",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "HyperFrames",
+      "id": "github:heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "MCP for Blender",
+      "id": "github:ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "category": "Multimodal AI",
+      "disposition": "ADDED_PROFILE",
+      "evidence": {
+        "repository_id": 944414751,
+        "revision": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+        "root_terms": {
+          "path": "LICENSE",
+          "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "url": "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/LICENSE"
+        },
+        "documentation": {
+          "path": "README.md",
+          "sha": "83576526bcdcf1535cef432baa02b2676a11ba19",
+          "url": "https://github.com/ahujasid/mcp-for-blender/blob/ed60f22a78d1a30e57178622092dcb6bda0fa9e6/README.md"
+        },
+        "spdx": "GPL-3.0"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Playwright MCP",
+      "id": "github:microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Security Audit (Cloudflare)",
+      "id": "github:cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Graphify",
+      "id": "github:graphify-labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Last 30 Days",
+      "id": "github:mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Everything Claude Code",
+      "id": "github:affaan-m/ecc",
+      "url": "https://github.com/affaan-m/ECC",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Matt Pocock Skills",
+      "id": "github:mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Claude SEO",
+      "id": "github:agricidaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Superpowers",
+      "id": "github:obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Agency Agents",
+      "id": "github:msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Instagram Agent Skill",
+      "id": "github:jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Founder Skill",
+      "id": "github:jakeschincariol/founder-skill",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "category": "MCP, Skills & Plugins",
+      "disposition": "ADDED_PROFILE",
+      "evidence": {
+        "repository_id": 1408082051,
+        "revision": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+        "root_terms": {
+          "path": "LICENSE",
+          "sha": "ac31f09aba721de8d139c7bef3d5024421426472",
+          "url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/LICENSE"
+        },
+        "documentation": {
+          "path": "README.md",
+          "sha": "64adc623990471947c5bd01dc51341285575bee4",
+          "url": "https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/README.md"
+        },
+        "spdx": "MIT"
+      },
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Career Ops",
+      "id": "github:career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "CLI-Anything",
+      "id": "github:hkuds/cli-anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "disposition": "EXISTING_PROFILE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "label": "Earshot",
+      "id": "github:leonxlnx/earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "category": "Speech & Audio",
+      "disposition": "ADDED_PROFILE",
+      "evidence": {
+        "repository_id": 1420305104,
+        "revision": "613c86743cc912c1dbbbf7a8c54ac472184b5b05",
+        "root_terms": {
+          "path": "LICENSE",
+          "sha": "cfa96d6a91fe8daca90f04a60e3e7031db61db90",
+          "url": "https://github.com/Leonxlnx/earshot/blob/613c86743cc912c1dbbbf7a8c54ac472184b5b05/LICENSE"
+        },
+        "documentation": {
+          "path": "README.md",
+          "sha": "ba7192f7c8ec454204ffe0b03d11e181265aad52",
+          "url": "https://github.com/Leonxlnx/earshot/blob/613c86743cc912c1dbbbf7a8c54ac472184b5b05/README.md"
+        },
+        "spdx": "MIT"
+      },
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_profiles": [
+    "github:google/elephant-goldfish-model",
+    "github:ahujasid/mcp-for-blender",
+    "github:jakeschincariol/founder-skill",
+    "github:leonxlnx/earshot"
+  ],
+  "runtime": "NOT_RUN"
+}
