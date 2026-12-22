@@ -1,0 +1,155 @@
+{
+  "checked_at_utc": "2026-12-22T10:48:00Z",
+  "site": "https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/",
+  "public_base_commit": "582fe5c66cf4fb48df93d250f396dcf504593426",
+  "public_profiles": 373,
+  "public_categories": 24,
+  "api_providers": 9,
+  "api_model_refs": 36,
+  "api_router_refs": 1,
+  "repo_source_metadata_rows": 363,
+  "metadata_missing_repo_snapshot": 10,
+  "live_metadata_note": "Browser profile displayed 2026-12-22T10:38:15Z; checked-in coverage is not live coverage.",
+  "source_urls": [
+    "https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/blob/main/index.html",
+    "https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/blob/main/scripts/build_tool_pages.py",
+    "https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/blob/main/scripts/build_ecosystem.py",
+    "https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/blob/main/bootstrap/ui.js",
+    "https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/blob/main/docs/SOURCE_PROVENANCE.md"
+  ],
+  "browser": {
+    "viewport": [
+      1363,
+      936
+    ],
+    "document_scroll_width": 1348,
+    "live_catalogue_count": 373,
+    "tests": [
+      {
+        "query": "Persian ASR",
+        "results": 0,
+        "outcome": "FAIL_INTENT_RETRIEVAL",
+        "evidence": "https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/?q=Persian+ASR",
+        "note": "No matching tools; not proof no Persian-capable tool exists."
+      },
+      {
+        "query": "تشخیص گفتار",
+        "results": 0,
+        "outcome": "FAIL_INTENT_RETRIEVAL"
+      },
+      {
+        "query": "recognition whisper",
+        "results": 2,
+        "outcome": "PASS_MATCH",
+        "matches": [
+          "whisper",
+          "whisper.cpp"
+        ]
+      },
+      {
+        "query": "Text-to-SQL",
+        "results": 1,
+        "outcome": "PASS_MATCH",
+        "matches": [
+          "Wren AI"
+        ]
+      },
+      {
+        "query": "RAG",
+        "results": 35,
+        "outcome": "PASS_MATCH"
+      },
+      {
+        "query": "local LLM",
+        "results": 2,
+        "outcome": "PASS_MATCH",
+        "matches": [
+          "AnythingLLM",
+          "OpenSet LLM"
+        ]
+      },
+      {
+        "query": "whisper",
+        "category": "Speech & Audio",
+        "results": 4,
+        "outcome": "PASS_COMBINED_FILTER",
+        "matches": [
+          "faster-whisper",
+          "whisper",
+          "whisper.cpp",
+          "WhisperX"
+        ],
+        "evidence": "https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/?q=whisper&category=Speech+%26+Audio"
+      },
+      {
+        "task": "open profile and browser back",
+        "results": 4,
+        "outcome": "PASS_URL_STATE_RESTORED"
+      },
+      {
+        "task": "nonsense query",
+        "results": 0,
+        "outcome": "PASS_EMPTY_STATE"
+      },
+      {
+        "task": "clear filters",
+        "results": 373,
+        "outcome": "PASS_RESET"
+      },
+      {
+        "task": "ecosystem→trading category",
+        "results": 15,
+        "outcome": "PASS_CATEGORY_LINK"
+      },
+      {
+        "task": "Bootstrap Persian toggle",
+        "outcome": "PASS_LOCALIZED_BOOTSTRAP",
+        "note": "lang=fa and dir=rtl; ecosystem stays English."
+      },
+      {
+        "task": "select three comparable tools",
+        "outcome": "GAP_NOT_IMPLEMENTED",
+        "note": "4 curated guides; RAG guide contains 3 linked tools, no selectable side-by-side."
+      },
+      {
+        "task": "model/API reference",
+        "outcome": "PASS_RENDERED_REFERENCE",
+        "note": "9+36 and one separately linked route; no inference or entitlement."
+      }
+    ],
+    "not_run": [
+      "320/390/768/1440 viewport validation",
+      "axe WCAG",
+      "latency/INP/LCP/CLS",
+      "human timing/click metrics",
+      "actual model/tools execution"
+    ]
+  },
+  "gaps": [
+    "NFKC casefold literal AND search; no Persian synonyms/intent ranking",
+    "one category + sort, no typed multi-facets, all results rendered",
+    "profile is generic and sparse on per-tool requirements, cost, permissions and benchmark evidence",
+    "ecosystem count tiles, not graph",
+    "four static guides, no selectable side by side",
+    "Bootstrap command generator v1.1; no evidence-aware solver",
+    "mixed public language, no rich schema found on checked home/profile; ecosystem lacks description",
+    "repo metadata snapshot missing 10 current catalog IDs; live coverage not independently enumerated"
+  ],
+  "provisional_score": {
+    "score_by_dimension": [
+      4,
+      3,
+      2,
+      3,
+      null,
+      3,
+      4,
+      3,
+      3
+    ],
+    "normalized_score": 62.2,
+    "observed_weight": 90,
+    "confidence": "MEDIUM",
+    "scope": "Analyst score, not measured quality ranking."
+  }
+}

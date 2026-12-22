@@ -1,0 +1,1136 @@
+{
+  "schema_version": "1.1",
+  "date_utc": "2026-12-22",
+  "method": "Four independent research cohorts via public page extraction and explicit link/URL navigation (not JS clicks unless explicitly described); one independent Atlas baseline and coordinator live user-task review. Evidence is public, counts publisher-reported; score measures observed facets, not product quality across differing groups. UNKNOWN null excludes weight. Partial coverage is not percentage of all subcriteria. No external tool execution or reproduction.",
+  "scope": {
+    "total": 26,
+    "public_source_reviewed": 26,
+    "registered_url_read": 25,
+    "registered_url_blocked": 1,
+    "official_alternate_read": 1,
+    "full_benchmark_complete": 0,
+    "partial": 26
+  },
+  "dimensions": [
+    {
+      "dimension": "coverage",
+      "weight": 15
+    },
+    {
+      "dimension": "ux",
+      "weight": 15
+    },
+    {
+      "dimension": "discovery",
+      "weight": 15
+    },
+    {
+      "dimension": "provenance",
+      "weight": 15
+    },
+    {
+      "dimension": "performance",
+      "weight": 10
+    },
+    {
+      "dimension": "practical",
+      "weight": 10
+    },
+    {
+      "dimension": "engineering_ops",
+      "weight": 10
+    },
+    {
+      "dimension": "seo",
+      "weight": 5
+    },
+    {
+      "dimension": "business_trust",
+      "weight": 5
+    }
+  ],
+  "entries": [
+    {
+      "id": "benchmark-01",
+      "name": "Open Tool Atlas",
+      "url": "https://opentoolatlas.com/",
+      "group": "technical_directory",
+      "investigate": "Broad tool discovery and taxonomy",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://opentoolatlas.com/",
+        "https://opentoolatlas.com/c/rag-search/",
+        "https://opentoolatlas.com/l/open-webui/",
+        "https://opentoolatlas.com/featured/"
+      ],
+      "observations": "525 tools/8 categories, RAG 59 reported; source cards include repo owner, stars/forks/date, tags and related tools. Actual text navigation home→RAG→Open WebUI; dates stale from Oct18. Featured prices explicitly demo, not payment.",
+      "proposal": "Adopt concise source cards and related tags; separate featured placement and verification.",
+      "score_by_dimension": {
+        "coverage": 3,
+        "ux": 3,
+        "discovery": 3,
+        "provenance": 3,
+        "performance": null,
+        "practical": 2,
+        "engineering_ops": 3,
+        "seo": 4,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 58.9,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-02",
+      "name": "DeepYard",
+      "url": "https://deepyard.dev/",
+      "group": "technical_directory",
+      "investigate": "Developer-oriented discovery and selection",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://deepyard.dev/",
+        "https://deepyard.dev/browse?q=local+rag",
+        "https://deepyard.dev/best/open-source-ai-agents",
+        "https://deepyard.dev/frameworks/langchain",
+        "https://deepyard.dev/research/agent-ecosystem",
+        "https://deepyard.dev/methodology",
+        "https://deepyard.dev/editorial-policy"
+      ],
+      "observations": "Query URL visited; result loading, not a pass. Comparative list, profile, research snapshot, JSON export, explicit inclusion and editorial methods observed; 552 counted by publisher, only 28% GitHub URLs and 25% commit signals in snapshot.",
+      "proposal": "Adopt intent paths, methodology, published coverage and recipes; avoid popularity-only rank.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 4,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 4,
+        "seo": 4,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 76.7,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-03",
+      "name": "LF AI & Data Landscape",
+      "url": "https://landscapeapp.cncf.io/lfai/",
+      "group": "technical_directory",
+      "investigate": "Visual ecosystem map and taxonomy",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "BLOCKED_WEB_RETRIEVAL_OFFICIAL_ALTERNATE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://landscapeapp.cncf.io/lfai/",
+        "https://landscape.lfai.foundation/",
+        "https://landscape.lfai.foundation/stats",
+        "https://github.com/lfai/lfai-landscape/blob/main/README.md",
+        "https://github.com/lfai/lfai-landscape/blob/main/landscape.yml"
+      ],
+      "observations": "Registered URL inaccessible to web retrieval; official alternate and source repo establish grid/grouping, PDF/PNG/CSV export, YAML hierarchy, PR workflow, nightly member metadata. Direct registered UI not verified. Logos and third-party data have separate rights.",
+      "proposal": "Build public graph and accessible list/export from Atlas own data; preserve governance and license boundaries.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": null,
+        "discovery": 3,
+        "provenance": 4,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 5,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 75,
+      "provisional_normalized_score": 76,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-04",
+      "name": "AI Agents Landscape",
+      "url": "https://aiagentsdirectory.com/landscape",
+      "group": "technical_directory",
+      "investigate": "Agent ecosystem visualization",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://aiagentsdirectory.com/landscape",
+        "https://aiagentsdirectory.com/compare"
+      ],
+      "observations": "Publisher reports 4104 agents/86 categories, 393 new in 30d, 21% free/27% open; layers and badges, compare route opened. Filters visible but dynamic interaction untested; methodology/denominator not independently validated.",
+      "proposal": "Visualize dated changes, maturity, categories and fit/access/cost; disclose denominators.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 2,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 3,
+        "seo": 4,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 66.7,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-05",
+      "name": "ForgeIndex",
+      "url": "https://forgeindex.ai/",
+      "group": "technical_directory",
+      "investigate": "Developer tool discovery and comparison",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://forgeindex.ai/"
+      ],
+      "observations": "107 projects displayed; local RAG, Apple Silicon, GPU serving, voice/evals; RAGFlow hardware fields and Whisper family source links. User-submitted claims not verified; no independent hardware bench.",
+      "proposal": "Hardware and offline compatibility with exact version, source, requirements and unknown labels.",
+      "score_by_dimension": {
+        "coverage": 3,
+        "ux": 3,
+        "discovery": 3,
+        "provenance": 2,
+        "performance": null,
+        "practical": 3,
+        "engineering_ops": 2,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 54.4,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-06",
+      "name": "OpenAlternative",
+      "url": "https://openalternative.co/",
+      "group": "technical_directory",
+      "investigate": "Open-source alternatives and structured profiles",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://openalternative.co/",
+        "https://openalternative.co/firecrawl"
+      ],
+      "observations": "Filters by category/license/order, self-hosted tag and advertising; Firecrawl profile opened with alternatives, version, license, commit recency and growth. Filter loading, no license verification.",
+      "proposal": "Typed alternatives graph, hosting and version/date signals; distinguish component license and provider terms.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 4,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 3,
+        "seo": 4,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 74.4,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-07",
+      "name": "EveryAI",
+      "url": "https://every-ai.com/",
+      "group": "technical_directory",
+      "investigate": "Cross-category AI catalogue",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://every-ai.com/",
+        "https://every-ai.com/skills",
+        "https://every-ai.com/mcp"
+      ],
+      "observations": "2600+ publisher claim, goal/use-case links, price/sort controls; index loading. Free launch vs paid featured, MCP docs describe public query and source/featured flag, not invoked.",
+      "proposal": "Intent discovery and public read-only interface; separate launch dates and sponsorship.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 2,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 3,
+        "seo": 4,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 67.8,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-08",
+      "name": "AI Agents Directory",
+      "url": "https://aiagents.directory/",
+      "group": "technical_directory",
+      "investigate": "Agent-focused discovery",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://aiagents.directory/",
+        "https://aiagents.directory/categories/voice-agents/",
+        "https://aiagents.directory/skill-validator/"
+      ],
+      "observations": "6025 publisher claim; voice category and skill-validator profile opened, shows user, mode, cost, reported stars/license/date and related alternatives. Methodology not established.",
+      "proposal": "Card with target user, operating mode, compatibility, price and explicit relationship rationale.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 3,
+        "provenance": 3,
+        "performance": null,
+        "practical": 3,
+        "engineering_ops": 2,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 61.1,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-09",
+      "name": "Skills.sh",
+      "url": "https://skills.sh/",
+      "group": "skills_mcp",
+      "investigate": "Skills discovery and adoption signals",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://skills.sh/",
+        "https://www.skills.sh/anthropics/skills/frontend-design",
+        "https://www.skills.sh/docs/api"
+      ],
+      "observations": "All-time/trending/hot and topic/agent filters, official/audit labels, skill source preview, install command and provider badges. Home→detail navigation; badges not independent audit.",
+      "proposal": "Preview source, pin versions, show scope of verification separately from adoption.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 4,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 3,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 72.2,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-10",
+      "name": "SkillsMP",
+      "url": "https://skillsmp.com/",
+      "group": "skills_mcp",
+      "investigate": "Skills search and taxonomy",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://skillsmp.com/",
+        "https://skillsmp.com/use-cases/powerpoint-slides",
+        "https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-finance-pptx-author",
+        "https://skillsmp.com/docs/api"
+      ],
+      "observations": "Publisher claims 4,743,288 SKILL.md and 70+ categories; task, role, platform, creator paths. Slide guide six alternatives, caveats, compare and prompts; detail path/license and review-first. An audit bypass option is explicitly rejected.",
+      "proposal": "Task cards: output, prerequisites, security and cost concerns; no bypass audit.",
+      "score_by_dimension": {
+        "coverage": 5,
+        "ux": 3,
+        "discovery": 5,
+        "provenance": 4,
+        "performance": null,
+        "practical": 5,
+        "engineering_ops": 4,
+        "seo": 4,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 84.4,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-11",
+      "name": "AI Templates",
+      "url": "https://www.aitmpl.com/",
+      "group": "skills_mcp",
+      "investigate": "Developer templates and component navigation",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://www.aitmpl.com/",
+        "https://www.aitmpl.com/skills/",
+        "https://www.aitmpl.com/companies/anthropic/"
+      ],
+      "observations": "Multi-artifact navigation skills/commands/hooks/settings/MCP; company profile lists 30 components; stack-builder empty state observed, interactive component loading not proven.",
+      "proposal": "Extend existing Bootstrap to compose compatible artifacts, lock dependencies and highlight permissions.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 3,
+        "performance": null,
+        "practical": 5,
+        "engineering_ops": 3,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 71.1,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-12",
+      "name": "Claude Marketplace",
+      "url": "https://claude.com/marketplace/plugins",
+      "group": "skills_mcp",
+      "investigate": "Official plugin directory",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://claude.com/marketplace/plugins",
+        "https://claude.com/marketplace/plugins/superpowers",
+        "https://claude.com/docs/plugins/submit"
+      ],
+      "observations": "Department/industry/topic/type facets and detail version, developer identity, source, skills/hooks and access capability metadata. Submission docs version/commit/provenance/data and duplicate validation.",
+      "proposal": "Permissions and version-bound publication gate; no provider badge implies independent safety.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 5,
+        "provenance": 5,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 5,
+        "seo": 3,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 84.4,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-13",
+      "name": "Official MCP Registry",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "group": "skills_mcp",
+      "investigate": "Registry identity, metadata and versions",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://registry.modelcontextprotocol.io/",
+        "https://github.com/modelcontextprotocol/registry"
+      ],
+      "observations": "Name search and version checkbox visible but results loading, API endpoint inaccessible in web path. Official repo documents namespace proof, schema, API, tests/CI/database and scheduled OSV; not endpoint/runtime endorsement.",
+      "proposal": "Canonical namespace+version identity, explicit owner claim vs endpoint verification.",
+      "score_by_dimension": {
+        "coverage": 3,
+        "ux": 2,
+        "discovery": 2,
+        "provenance": 4,
+        "performance": null,
+        "practical": 3,
+        "engineering_ops": 5,
+        "seo": 2,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 61.1,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-14",
+      "name": "Glama",
+      "url": "https://glama.ai/mcp/servers",
+      "group": "skills_mcp",
+      "investigate": "MCP discovery and profile details",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://glama.ai/mcp/servers",
+        "https://glama.ai/mcp/servers?attributes=category:rag-systems",
+        "https://glama.ai/mcp/servers/aligndottech/align-cli"
+      ],
+      "observations": "RAG filtered category navigation and detail actually opened. Local/remote/language/category/official/claimed facets; grade separates license/quality/maintenance, timestamp and related links. Reported counts changed 150263→150304.",
+      "proposal": "Facets, typed relations, separate license/maintenance/evidence statuses; do not import opaque grades.",
+      "score_by_dimension": {
+        "coverage": 5,
+        "ux": 3,
+        "discovery": 5,
+        "provenance": 5,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 4,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 84.4,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-15",
+      "name": "MCP.so",
+      "url": "https://mcp.so/",
+      "group": "skills_mcp",
+      "investigate": "MCP server catalogue",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://mcp.so/",
+        "https://mcp.so/categories/developer-tools",
+        "https://mcp.so/servers/moxie-docs"
+      ],
+      "observations": "Category/detail navigation; server and clients/tools/skills/collections, language/theme, source/docs, author, update, license and tool inventory. Configuration not executed.",
+      "proposal": "Host/tool-level compatibility and permissions metadata; no blind install commands.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 3,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 2,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 66.7,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-16",
+      "name": "MCP Market",
+      "url": "https://mcpmarket.com/",
+      "group": "skills_mcp",
+      "investigate": "MCP browsing and categories",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://mcpmarket.com/",
+        "https://mcpmarket.com/server/firecrawl"
+      ],
+      "observations": "Publisher 63,222; search and official categories, detail about/README/FAQ/tools tabs visible (not switched), affiliate and sponsor disclosures.",
+      "proposal": "Official/community and use-case explanations; paid placement explicitly outside evidence rank.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 3,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 2,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 66.7,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-17",
+      "name": "Smithery",
+      "url": "https://smithery.ai/",
+      "group": "skills_mcp",
+      "investigate": "MCP discovery and integration workflows; recheck current services",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://smithery.ai/",
+        "https://www.smithery.ai/servers/upstash/context7-mcp",
+        "https://www.smithery.ai/future"
+      ],
+      "observations": "Profiles show source/endpoint/tool schema, migration notice says proxy/managed identity/API/CLI retired 2026-10-31; now registry, old setup unsafe to assume.",
+      "proposal": "Deprecation, migration notices and stale endpoint gate; retain historical identities.",
+      "score_by_dimension": {
+        "coverage": 3,
+        "ux": 2,
+        "discovery": 3,
+        "provenance": 3,
+        "performance": null,
+        "practical": 2,
+        "engineering_ops": 4,
+        "seo": 2,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 55.6,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-18",
+      "name": "PulseMCP",
+      "url": "https://www.pulsemcp.com/servers",
+      "group": "skills_mcp",
+      "investigate": "MCP curation and discovery; recheck submission availability",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://www.pulsemcp.com/servers",
+        "https://www.pulsemcp.com/servers?q=rag",
+        "https://www.pulsemcp.com/servers/ragieai-ragie"
+      ],
+      "observations": "Query URL 733 publisher results and detail opened; remote/official/community, visits estimates and ranking release; mirror distinct from canonical publication; submissions paused.",
+      "proposal": "Source owner vs mirror, ingestion health/freshness and estimated usage clearly labeled.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 4,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 3,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 72.2,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-19",
+      "name": "Hugging Face Models",
+      "url": "https://huggingface.co/models",
+      "group": "models_api_eval",
+      "investigate": "Model filtering, versioning, cards and metadata",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://huggingface.co/models",
+        "https://huggingface.co/models?search=whisper",
+        "https://huggingface.co/models?pipeline_tag=automatic-speech-recognition",
+        "https://huggingface.co/openai/whisper-large-v3",
+        "https://huggingface.co/docs/hub/model-cards",
+        "https://huggingface.co/docs/hub/api"
+      ],
+      "observations": "Whisper search returns variants; ASR route shows publisher snapshot 42,896. Combined Persian language/task route inaccessible; model card metadata/license/source/evaluation; docs explain structured base/derivation/version/dataset.",
+      "proposal": "Typed model/adapter/quantized variant, revision, language and evaluation evidence; no model run implied.",
+      "score_by_dimension": {
+        "coverage": 5,
+        "ux": 3,
+        "discovery": 5,
+        "provenance": 4,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 4,
+        "seo": 3,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 82.2,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-20",
+      "name": "OpenRouter Models",
+      "url": "https://openrouter.ai/models",
+      "group": "models_api_eval",
+      "investigate": "Model comparison, availability and pricing",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://openrouter.ai/models",
+        "https://openrouter.ai/models?max_price=0&order=pricing-low-to-high",
+        "https://openrouter.ai/api/v1/models",
+        "https://openrouter.ai/docs/api_reference/limits",
+        "https://openrouter.ai/docs/guides/routing/provider-selection",
+        "https://openrouter.ai/terms"
+      ],
+      "observations": "Free filter returned 30 displayed matches; public JSON lists ID, pricing, architecture, context, expiry. Provider limits and retention docs differ by provider and plan; no API inference/billing.",
+      "proposal": "Model/provider/endpoint separate, date, units, region, quota, expiry, privacy evidence and unknown entitlement.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 5,
+        "provenance": 4,
+        "performance": null,
+        "practical": 5,
+        "engineering_ops": 4,
+        "seo": 4,
+        "business_trust": 4
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 82.2,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-21",
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "group": "models_api_eval",
+      "investigate": "Model benchmark and comparison methodology",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://artificialanalysis.ai/",
+        "https://artificialanalysis.ai/models",
+        "https://artificialanalysis.ai/leaderboards/models",
+        "https://artificialanalysis.ai/methodology"
+      ],
+      "observations": "Model quality/time/latency/cost/context/token-use/params and modalities, methodology describes actual serverless measurements. Chart interaction not exercised; not independently reproduced.",
+      "proposal": "Benchmark record with harness, dataset version, sample, effort, latency/cost/token measures and limitations.",
+      "score_by_dimension": {
+        "coverage": 5,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 5,
+        "performance": null,
+        "practical": 5,
+        "engineering_ops": 4,
+        "seo": 4,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 84.4,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-22",
+      "name": "Arena",
+      "url": "https://arena.ai/leaderboard",
+      "group": "models_api_eval",
+      "investigate": "Evaluation leaderboard and methodology",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://arena.ai/leaderboard",
+        "https://arena.ai/leaderboard/chat/text",
+        "https://arena.ai/leaderboard/methodology",
+        "https://arena.ai/how-it-works"
+      ],
+      "observations": "Dated Dec21 text leaderboard snapshot 433 models, 9,544,044 votes publisher claimed; confidence intervals, sample sizes, occupational/language filters, Pareto and Bradley-Terry methodology. No vote/prompt sent.",
+      "proposal": "Uncertainty, evidence type, sample size and multiobjective comparison; preferences unlike verified task outcomes.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 5,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": 4,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 77.8,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-23",
+      "name": "Free LLM API Resources",
+      "url": "https://github.com/raullenchai/free-llm-api-resources",
+      "group": "models_api_eval",
+      "investigate": "Free-access discovery; verify provider conditions",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://github.com/raullenchai/free-llm-api-resources",
+        "https://openrouter.ai/docs/api_reference/limits"
+      ],
+      "observations": "README fork, free/trial/limits and vendor links; only OpenRouter quota crosschecked; other entitlement, source license, pipeline not checked, duplicate model names observed.",
+      "proposal": "Free-tier lifecycle, independent source corroboration, dedup and eligibility/expiry; no bulk republishing.",
+      "score_by_dimension": {
+        "coverage": 3,
+        "ux": 2,
+        "discovery": 2,
+        "provenance": 2,
+        "performance": null,
+        "practical": 2,
+        "engineering_ops": 3,
+        "seo": 2,
+        "business_trust": 3
+      },
+      "observed_weight": 90,
+      "provisional_normalized_score": 46.7,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-24",
+      "name": "Futurepedia",
+      "url": "https://www.futurepedia.io/discover",
+      "group": "general_directory",
+      "investigate": "User-oriented discovery and presentation",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://www.futurepedia.io/discover",
+        "https://www.futurepedia.io/tool/n8n",
+        "https://www.futurepedia.io/compare",
+        "https://www.futurepedia.io/ai-tools/image",
+        "https://www.futurepedia.io/stacks",
+        "https://www.futurepedia.io/workflows"
+      ],
+      "observations": "Headline 5000+ vs 2480 displayed, basis unresolved; n8n profile opened with use cases, strengths/limits, audience, pricing and update. Compare selectors visible not executed, workflow extraction sparse.",
+      "proposal": "Use-case profile and compare with clear count semantics and evidence date.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 3,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": null,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 80,
+      "provisional_normalized_score": 70,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-25",
+      "name": "Toolify",
+      "url": "https://www.toolify.ai/",
+      "group": "general_directory",
+      "investigate": "Broad AI-directory navigation and growth signals",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://www.toolify.ai/",
+        "https://www.toolify.ai/category/ai-developer-tools",
+        "https://www.toolify.ai/tool/a-usable-macos-sandbox-for-claude-code",
+        "https://www.toolify.ai/Best-trending-AI-Tools",
+        "https://www.toolify.ai/advertise"
+      ],
+      "observations": "New/used/saved/model directory, actual category and profile opened; visits unavailable on profile, claimed licensing unverified. Growth ranking from publisher, paid featured depends on balance.",
+      "proposal": "Dated reviewed/updated change feed; separate paid from organic and never use paid ranking as evidence.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 4,
+        "provenance": 2,
+        "performance": null,
+        "practical": 3,
+        "engineering_ops": null,
+        "seo": 3,
+        "business_trust": 3
+      },
+      "observed_weight": 80,
+      "provisional_normalized_score": 63.8,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    },
+    {
+      "id": "benchmark-26",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net/",
+      "group": "general_directory",
+      "investigate": "Alternative discovery and community contributions",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "PARTIAL_NOT_COMPLETE",
+      "status": "PARTIAL_PUBLIC_EVIDENCE",
+      "registered_url_access": "PUBLIC_SOURCE_READ",
+      "checked_date_utc": "2026-12-22",
+      "evidence": [
+        "https://alternativeto.net/",
+        "https://alternativeto.net/browse/",
+        "https://alternativeto.net/software/chatgpt/about/",
+        "https://alternativeto.net/software/chatgpt/?license=opensource",
+        "https://alternativeto.net/about/"
+      ],
+      "observations": "Granular license/platform/privacy/features; actual open-source filter navigation returned Jan.ai, AnythingLLM, LibreChat. Cached dates differed; community license dispute illustrates scope. Whole software counts, not AI-only.",
+      "proposal": "Shareable URL facets, typed alternatives, moderated contribution and distinct app/model/data licenses.",
+      "score_by_dimension": {
+        "coverage": 4,
+        "ux": 3,
+        "discovery": 5,
+        "provenance": 3,
+        "performance": null,
+        "practical": 4,
+        "engineering_ops": null,
+        "seo": 4,
+        "business_trust": 4
+      },
+      "observed_weight": 80,
+      "provisional_normalized_score": 76.3,
+      "confidence": "MEDIUM_LOW",
+      "not_run": [
+        "rendered multi-viewport mobile",
+        "keyboard/axe",
+        "Core Web Vitals",
+        "timings",
+        "runtime and license compliance",
+        "full authenticated/product flows"
+      ]
+    }
+  ]
+}

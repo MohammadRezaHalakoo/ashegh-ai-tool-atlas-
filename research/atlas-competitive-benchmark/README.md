@@ -1,6 +1,6 @@
 # Atlas competitive benchmark — source index (2026-12-22)
 
-These 26 external public references were selected for competitive product research. They are **not** software entries, endorsements, or runtime/security approvals. The initial link discovery was checked on 2026-12-22; detailed comparative evaluation is NOT_RUN. Feature labels below are investigation targets, not verified feature claims. Use the current source and date each finding.
+These 26 external public references were selected for competitive product research. They are **not** software entries, endorsements, or runtime/security approvals. The initial link discovery was checked on 2026-12-22; detailed comparative evaluation is PARTIAL_PUBLIC_EVIDENCE (see results below). Feature labels below are investigation targets, not verified feature claims. Use the current source and date each finding.
 
 1. [Open Tool Atlas](https://opentoolatlas.com/) — Broad tool discovery and taxonomy
 2. [DeepYard](https://deepyard.dev/) — Developer-oriented discovery and selection
@@ -33,3 +33,11 @@ These 26 external public references were selected for competitive product resear
 - [Machine-readable source index](sources.json) — 26 unique URLs in four groups.
 - [Master benchmark prompt (Persian)](MASTER_BENCHMARK_PROMPT_FA.md) — evidence protocol, user tasks, scorecard, architecture and roadmap.
 - Keep evidence references separate from curated tool registries and preserve all existing discovery/review dispositions. No private data, scraped content, account access, installation, or execution is included.
+
+## Research results — 2026-12-22
+- [Council report and roadmap (Persian)](COUNCIL_REPORT_FA_2026-12-22.md)
+- [Per-source evidence ledger (26 sites)](benchmark-2026-12-22.json)
+- [Nine-dimension scorecard CSV](scorecard-2026-12-22.csv)
+- [Atlas public baseline and actual task results](atlas-public-baseline-2026-12-22.json)
+
+Full interactive benchmark is not complete; results are provisional and the public UI was not changed.
