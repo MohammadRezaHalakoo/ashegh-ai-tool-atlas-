@@ -182,7 +182,17 @@
         "en": "Inspect exact skill path, supported client and ancillary files.",
         "fa": "مسیر دقیق مهارت، میزبان سازگار و فایل‌های همراه را بررسی کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "receipt_date": "2026-12-21",
+        "documentation": [
+          "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md"
+        ],
+        "root_terms_label": null,
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
     },
     {
       "id": "github:microsoft/playwright",
@@ -199,7 +209,17 @@
         "en": "Confirm browser dependencies, supported runtime and permitted test target.",
         "fa": "وابستگی مرورگر، محیط اجرا و مقصد مجاز آزمون را احراز کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+        "receipt_date": "2026-12-21",
+        "documentation": [
+          "https://github.com/microsoft/playwright/blob/d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0/README.md"
+        ],
+        "root_terms_label": "Apache-2.0",
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
     },
     {
       "id": "github:upstash/context7",
@@ -216,7 +236,17 @@
         "en": "Inspect transport, external access, data flow and applicable limits.",
         "fa": "روش اتصال، دسترسی بیرونی، جریان داده و محدودیت‌ها را بررسی کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "c06841ef69327d3007203e249266ce7597d96f79",
+        "receipt_date": "2026-12-21",
+        "documentation": [
+          "https://github.com/upstash/context7/blob/c06841ef69327d3007203e249266ce7597d96f79/README.md"
+        ],
+        "root_terms_label": "MIT",
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
     },
     {
       "id": "github:qdrant/qdrant",
@@ -232,7 +262,15 @@
         "en": "Confirm storage, deployment, persistence and data protection requirements.",
         "fa": "ذخیره‌سازی، استقرار، پایداری و حفاظت داده را احراز کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "NO_PUBLIC_PIN_RECORDED",
+        "source_pin": null,
+        "receipt_date": null,
+        "documentation": [],
+        "root_terms_label": null,
+        "root_terms_scope": "UNKNOWN"
+      }
     },
     {
       "id": "github:langchain-ai/langgraph",
@@ -247,7 +285,15 @@
         "en": "Check language/runtime dependencies and state/retry semantics.",
         "fa": "وابستگی زبان و محیط اجرا و منطق وضعیت و تلاش مجدد را بررسی کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "NO_PUBLIC_PIN_RECORDED",
+        "source_pin": null,
+        "receipt_date": null,
+        "documentation": [],
+        "root_terms_label": null,
+        "root_terms_scope": "UNKNOWN"
+      }
     },
     {
       "id": "github:ollama/ollama",
@@ -261,7 +307,15 @@
         "en": "Check hardware, model license and host/network exposure.",
         "fa": "سخت‌افزار، مجوز مدل و دسترسی میزبان یا شبکه را احراز کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "NO_PUBLIC_PIN_RECORDED",
+        "source_pin": null,
+        "receipt_date": null,
+        "documentation": [],
+        "root_terms_label": null,
+        "root_terms_scope": "UNKNOWN"
+      }
     },
     {
       "id": "github:ggml-org/llama.cpp",
@@ -275,7 +329,15 @@
         "en": "Check hardware, model format/license and host dependencies.",
         "fa": "سخت‌افزار، قالب و مجوز مدل و وابستگی میزبان را احراز کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "NO_PUBLIC_PIN_RECORDED",
+        "source_pin": null,
+        "receipt_date": null,
+        "documentation": [],
+        "root_terms_label": null,
+        "root_terms_scope": "UNKNOWN"
+      }
     },
     {
       "id": "github:obra/superpowers",
@@ -292,7 +354,17 @@
         "en": "Review bundled skills, hooks and permissions before considering activation.",
         "fa": "مهارت‌های بسته، هوک‌ها و مجوزها را پیش از فعال‌سازی بررسی کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "receipt_date": "2026-12-21",
+        "documentation": [
+          "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md"
+        ],
+        "root_terms_label": "MIT",
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
     },
     {
       "id": "github:arize-ai/phoenix",
@@ -308,7 +380,15 @@
         "en": "Check model/provider integration, telemetry redaction and retention.",
         "fa": "ادغام مدل یا سرویس، حذف داده حساس از تله‌متری و نگه‌داری داده را بررسی کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "NO_PUBLIC_PIN_RECORDED",
+        "source_pin": null,
+        "receipt_date": null,
+        "documentation": [],
+        "root_terms_label": null,
+        "root_terms_scope": "UNKNOWN"
+      }
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -325,7 +405,17 @@
         "en": "Read the exact skill source, actions and permission scope; obtain independent review.",
         "fa": "منبع دقیق مهارت، عملیات و دامنه مجوز را بخوانید و ارزیابی مستقل بگیرید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+        "receipt_date": "2026-12-20",
+        "documentation": [
+          "https://github.com/cloudflare/security-audit-skill/blob/ff8913ca900023b4b50b7d0db54fb9c321d7d29f/README.md"
+        ],
+        "root_terms_label": "MIT",
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
     },
     {
       "id": "github:restic/restic",
@@ -340,7 +430,48 @@
         "en": "Confirm approved storage target, backup permissions and recovery drill.",
         "fa": "مقصد مجاز ذخیره، مجوز پشتیبان‌گیری و تمرین بازیابی را احراز کنید."
       },
-      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "57c046da833dc5e0f2215ade845ea54155c82b2c",
+        "receipt_date": "2026-12-21",
+        "documentation": [
+          "https://github.com/restic/restic/blob/57c046da833dc5e0f2215ade845ea54155c82b2c/README.md"
+        ],
+        "root_terms_label": "BSD-2-Clause",
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
+    },
+    {
+      "id": "github:github/spec-kit",
+      "name": "GitHub Spec Kit",
+      "source": "https://github.com/github/spec-kit",
+      "role": "specification",
+      "profiles": [
+        "fullstack",
+        "frontend",
+        "backend",
+        "ai",
+        "devops",
+        "core"
+      ],
+      "prerequisite": {
+        "en": "Review the pinned quickstart and agent integration; explicitly choose a compatible CLI and inspect project constitution, specification, plan and task gates.",
+        "fa": "راهنمای ثابت‌شده و اتصال ایجنت را بررسی کنید؛ میزبان سازگار و مراحل اصول پروژه، مشخصات، طرح و وظایف را تعیین کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY",
+      "evidence": {
+        "status": "PINNED_PUBLIC_REFERENCE",
+        "source_pin": "de21c84401dca640007d5b741e054ae6fd210b4f",
+        "receipt_date": "2026-12-22",
+        "documentation": [
+          "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/README.md",
+          "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/integrations/index.md",
+          "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/quickstart.md"
+        ],
+        "root_terms_label": "MIT",
+        "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      }
     }
   ]
 }

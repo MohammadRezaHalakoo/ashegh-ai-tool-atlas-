@@ -1,0 +1,64 @@
+"""Bilingual project-intelligence browser gate, not tool installation or runtime acceptance."""
+import functools,json,os,threading
+from pathlib import Path
+from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+from playwright.sync_api import sync_playwright,expect
+ROOT=Path(__file__).resolve().parents[1]
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self,*args):pass
+def main():
+    server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(ROOT.parent)))
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    base=f'http://127.0.0.1:{server.server_port}/{ROOT.name}/project-bootstrap/'
+    samples=[]
+    try:
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
+            for width in (320,390,768,1440):
+                page=browser.new_page(viewport={'width':width,'height':900})
+                errors=[];outside=[]
+                page.on('pageerror',lambda e: errors.append(str(e)))
+                page.on('request',lambda r:outside.append(r.url) if not r.url.startswith(base.split('/project-bootstrap/')[0]+'/') else None)
+                page.goto(base,wait_until='networkidle')
+                page.locator('#profiles').select_option(['ai'])
+                page.locator('#stack-host').select_option('codex')
+                page.locator('#stack-compute').select_option('cpu_only')
+                page.locator('#stack-data').select_option('private')
+                page.locator('#stack-network').select_option('offline')
+                page.locator('input[value="github:github/spec-kit"]').check()
+                page.locator('input[value="github:ollama/ollama"]').check()
+                expect(page.locator('#stack-sdd')).to_be_visible()
+                expect(page.locator('#stack-fit')).to_contain_text('private data')
+                d=json.loads(page.locator('#stack-draft').input_value())
+                assert d['environment']=={'host':'codex','compute':'cpu_only','data':'private','network':'offline'}
+                assert d['installation_authorized'] is False
+                assert len(d['candidates'])==2 and len(d['sdd'])==5
+                assert all(x['runtime_status']=='NOT_RUN' and x['version_pin']=='NOT_SELECTED' for x in d['candidates'])
+                documented=next(x for x in d['candidates'] if x['id']=='github:github/spec-kit')
+                assert documented['source_evidence']['source_pin']=='de21c84401dca640007d5b741e054ae6fd210b4f'
+                assert 'MISSING_PUBLIC_PIN_REVIEW' in d['review_flags']
+                page.locator('#language').click()
+                expect(page.locator('html')).to_have_attribute('dir','rtl')
+                expect(page.locator('#stack-host')).to_have_value('codex')
+                expect(page.locator('input[value="github:github/spec-kit"]')).to_be_checked()
+                expect(page.locator('#stack-fit')).to_contain_text('خصوصی')
+                assert json.loads(page.locator('#stack-draft').input_value())==d
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+                violations=None
+                if os.environ.get('ATLAS_AXE_PATH'):
+                    page.add_script_tag(path=os.environ['ATLAS_AXE_PATH'])
+                    axe=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})")
+                    violations=[{'id':v['id'],'targets':[n['target'] for n in v['nodes']]} for v in axe['violations']]
+                    assert not violations,violations
+                page.locator('#profiles').select_option(['security'])
+                expect(page.locator('#stack-sdd')).to_be_hidden()
+                assert not json.loads(page.locator('#stack-draft').input_value())['candidates']
+                assert not errors,errors
+                assert not outside,outside
+                samples.append({'width':width,'checks':'PASS','axe_violations':violations,'page_errors':errors,'off_origin_requests':outside})
+                page.close()
+            browser.close()
+    finally:server.shutdown()
+    Path('phase5-browser-receipt.json').write_text(json.dumps({'samples':samples,'scope':'local static form; not WCAG certification or actual tool compatibility'},indent=2)+'\n')
+    print('PASS four viewports; bilingual, scope, field state, evidence, data boundary, SDD')
+if __name__=='__main__':main()
