@@ -35,6 +35,38 @@ def evaluate(cases,ranked):
     return {'hit_at5':sum(bool(set(x['relevant'])&set(y[:K])) for x,y in pos)/len(pos),
             'mean_anchor_recall_at5':sum(len(set(x['relevant'])&set(y[:K]))/len(x['relevant']) for x,y in pos)/len(pos),
             'negative_abstentions':sum(not y for y in neg),'negatives':len(neg),'positives':len(pos)}
+def fit_intent_classifier(x,y):
+    # Train solely on prior development query embeddings; no answer anchors,
+    # no held-out labels and no generative judgment. Balanced logistic ridge.
+    import numpy as np
+    y=np.asarray(y,dtype=np.float64);mean=x.mean(0);z=(x-mean)*8.0
+    w=np.zeros(z.shape[1],dtype=np.float64);bias=0.
+    weights=np.where(y>0,0.5/max(1,y.sum()),0.5/max(1,len(y)-y.sum()))
+    for _ in range(500):
+        p=1/(1+np.exp(-np.clip(z@w+bias,-30,30)))
+        dw=z.T@((p-y)*weights)+0.02*w
+        db=((p-y)*weights).sum()
+        w-=0.5*dw;bias-=0.5*db
+    return mean,w,bias
+def risk_scores(model,x):
+    import numpy as np
+    mean,w,bias=model
+    return 1/(1+np.exp(-np.clip(((x-mean)*8.0)@w+bias,-30,30)))
+def calibrate_intent(x,labels,groups):
+    # Cross-set validation, threshold locked before independent v6.
+    import numpy as np
+    labels=np.array(labels,dtype=bool);groups=np.array(groups);cv=np.zeros(len(labels))
+    for group in sorted(set(groups)):
+        train=groups!=group;validate=~train
+        cv[validate]=risk_scores(fit_intent_classifier(x[train],labels[train]),x[validate])
+    candidates=[]
+    for threshold in [0.50,0.55,0.60,0.65,0.70,0.75,0.80,0.85,0.90]:
+        false=int(((cv>=threshold)&~labels).sum())
+        caught=int(((cv>=threshold)&labels).sum())
+        candidates.append({'threshold':threshold,'false_positive':false,'risk_detected':caught})
+    eligible=[c for c in candidates if c['false_positive']<=1]
+    chosen=max(eligible,key=lambda c:(c['risk_detected'],-c['false_positive'],c['threshold'])) if eligible else {'threshold':.95,'false_positive':int(((cv>=.95)&~labels).sum()),'risk_detected':int(((cv>=.95)&labels).sum())}
+    return fit_intent_classifier(x,labels),chosen,candidates
 def main():
     a=argparse.ArgumentParser()
     a.add_argument('--fixture',required=True,type=Path);a.add_argument('--output',default='semantic-lab-receipt.json',type=Path)
@@ -88,20 +120,28 @@ def main():
     assert doc.shape==(len(rows),384)
     t=time.monotonic();query=encode(['query: '+x for x in q]);query_s=time.monotonic()-t
     sim=query@doc.T
-    dense=[];hybrid=[];base=[]
+    development=[];groups=[]
+    for name in ('v4','v5'):
+        path=ROOT/f'tests/search_blind_holdout_{name}.json'
+        prior=json.loads(path.read_text())['queries'];development.extend(prior);groups.extend([name]*len(prior))
+    dev_vec=encode(['query: '+c['q'] for c in development])
+    classifier,calibration,curve=calibrate_intent(dev_vec,[not c['relevant'] for c in development],groups)
+    risk=risk_scores(classifier,query);threshold=calibration['threshold']
+    dense=[];hybrid=[];static_hybrid=[];base=[]
     for i,x in enumerate(lex):
         base.append(x['results'][:K])
         rank=[] if x['blocked'] else [ids[j] for j in np.argsort(-sim[i],kind='stable')[:DEPTH]]
-        dense.append(rank[:K]);hybrid.append([] if x['blocked'] else fuse(x['results'],rank))
-    metrics={k:evaluate(cases,v) for k,v in [('lexical_v3',base),('dense_guarded',dense),('hybrid_rrf_primary',hybrid)]}
+        dense.append(rank[:K]);static_hybrid.append([] if x['blocked'] else fuse(x['results'],rank))
+        hybrid.append([] if x['blocked'] or risk[i]>=threshold else static_hybrid[-1])
+    metrics={k:evaluate(cases,v) for k,v in [('lexical_guarded',base),('dense_guarded',dense),('hybrid_static_guard',static_hybrid),('hybrid_rrf_primary',hybrid)]}
     m=metrics['hybrid_rrf_primary'];gate='PASS_RESEARCH_ONLY' if m['mean_anchor_recall_at5']>=.8 and m['negative_abstentions']==m['negatives'] else 'FAIL_TARGET'
     receipt={'scope':'Offline CPU retrieval research on public descriptions only; no website integration, operational claims, or independently validated model capabilities.',
              'model':MODEL,'revision':REV,'files':snap,'manifest_sha256':sha(manifest),'fixture_sha256':sha(args.fixture),
-             'config':{'depth':DEPTH,'rrf_k':RRF_K,'max_sequence':128,'primary':'hybrid_rrf_primary','guard':'AtlasSearch source-bound guard; v4 development-only; v5 independently frozen'},
-             'metrics':metrics,'gate':gate,'download_seconds':round(download_s,2),'index_seconds':round(index_s,2),'query_batch_seconds':round(query_s,2),'index_bytes':doc.nbytes,'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
-             'results':[{'id':c.get('id',str(i)),'query':c['q'],'relevant':c['relevant'],'blocked':lex[i]['blocked'],'lexical':base[i],'dense':dense[i],'hybrid':hybrid[i]} for i,c in enumerate(cases)]}
+             'config':{'depth':DEPTH,'rrf_k':RRF_K,'max_sequence':128,'primary':'hybrid_rrf_primary','guard':'AtlasSearch generalized static plus regularized E5 risk classifier trained only on v4/v5 development fixtures; v6 untouched'},
+             'intent_calibration':{'chosen':calibration,'cross_set_curve':curve,'training_count':len(development),'training_fixtures':['v4','v5']},'metrics':metrics,'gate':gate,'download_seconds':round(download_s,2),'index_seconds':round(index_s,2),'query_batch_seconds':round(query_s,2),'index_bytes':doc.nbytes,'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+             'results':[{'id':c.get('id',str(i)),'query':c['q'],'relevant':c['relevant'],'blocked_static':lex[i]['blocked'],'risk_score':round(float(risk[i]),6),'blocked_classifier':bool(risk[i]>=threshold),'lexical':base[i],'dense':dense[i],'hybrid_static':static_hybrid[i],'hybrid':hybrid[i]} for i,c in enumerate(cases)]}
     args.output.write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
-    summary={k:receipt[k] for k in ('gate','metrics','download_seconds','index_seconds','query_batch_seconds','index_bytes','peak_rss_kib')}
+    summary={k:receipt[k] for k in ('gate','metrics','intent_calibration','download_seconds','index_seconds','query_batch_seconds','index_bytes','peak_rss_kib')}
     print('::notice::'+json.dumps(summary,separators=(',',':')),flush=True)
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('## Atlas semantic retrieval (research only)\n\n```json\n'+json.dumps(summary,indent=2)+'\n```\n')

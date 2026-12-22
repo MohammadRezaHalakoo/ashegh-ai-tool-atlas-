@@ -6,7 +6,8 @@ sys.path.insert(0,str(ROOT/'scripts'))
 from evaluate_semantic_search import NODE,fuse,evaluate
 class GuardRegression(unittest.TestCase):
  def test_v4_known_guard_dispositions(self):
-  cases=json.loads((ROOT/'tests/search_blind_holdout_v4.json').read_text())['queries']
+  cases=[]
+  for name in ('v4','v5'):cases.extend(json.loads((ROOT/f'tests/search_blind_holdout_{name}.json').read_text())['queries'])
   got=json.loads(subprocess.check_output(['node','-e',NODE],cwd=ROOT,input=json.dumps([v['q'] for v in cases]).encode()))
   for case,row in zip(cases,got):
    self.assertEqual(row['blocked'],not bool(case['relevant']),case['id'])
