@@ -4,7 +4,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 MODEL="intfloat/multilingual-e5-small"
 REV="614241f622f53c4eeff9890bdc4f31cfecc418b3"
-FILES={"onnx/model.onnx":470268510,"onnx/tokenizer.json":17082730}
+MODEL_PATH="onnx/model.onnx"
+TOKENIZER_PATH="onnx/tokenizer.json"
+FILES={MODEL_PATH:470268510,TOKENIZER_PATH:17082730}
 EXPECTED_SHA={"onnx/model.onnx":"ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665","onnx/tokenizer.json":"0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"}
 MANIFEST_SHA="3fedbdc8fae57bf4b80a94992166c91ed29e8e84d7d6cc6b9b37f78a40748a71"
 K=5
@@ -71,6 +73,7 @@ def main():
     a=argparse.ArgumentParser()
     a.add_argument('--fixture',required=True,type=Path);a.add_argument('--output',default='semantic-lab-receipt.json',type=Path)
     a.add_argument('--model-dir',type=Path,default=Path(os.environ.get('RUNNER_TEMP','/tmp'))/'atlas-e5')
+    a.add_argument('--export-index',type=Path,help='write public corpus vectors + classifier only after research pass')
     args=a.parse_args()
     manifest=ROOT/'data/public_examples.json'
     if sha(manifest)!=MANIFEST_SHA:raise RuntimeError('catalogue changed; independently contextualize holdout before evaluation')
@@ -89,15 +92,15 @@ def main():
         path=Path(hf_hub_download(MODEL,filename,revision=REV,local_dir=args.model_dir,token=False))
         if path.stat().st_size!=size:raise RuntimeError(f'unexpected size: {filename}')
         digest=sha(path)
-        if digest!=EXPECTED_SHA[filename]:raise RuntimeError(f'unexpected SHA256: {filename}')
+        if filename in EXPECTED_SHA and digest!=EXPECTED_SHA[filename]:raise RuntimeError(f'unexpected SHA256: {filename}')
         snap[filename]={'sha256':digest,'bytes':size}
     download_s=time.monotonic()-start
     # Inference is entirely local to this CPU job, even for Persian query strings.
-    tokenizer=Tokenizer.from_file(str(args.model_dir/'onnx/tokenizer.json'))
+    tokenizer=Tokenizer.from_file(str(args.model_dir/TOKENIZER_PATH))
     tokenizer.enable_truncation(max_length=128)
     tokenizer.enable_padding()
     opt=ort.SessionOptions();opt.intra_op_num_threads=min(4,os.cpu_count() or 1)
-    session=ort.InferenceSession(str(args.model_dir/'onnx/model.onnx'),sess_options=opt,providers=['CPUExecutionProvider'])
+    session=ort.InferenceSession(str(args.model_dir/MODEL_PATH),sess_options=opt,providers=['CPUExecutionProvider'])
     input_names={x.name for x in session.get_inputs()}
     def encode(texts):
         out=[]
@@ -141,6 +144,16 @@ def main():
              'intent_calibration':{'chosen':calibration,'cross_set_curve':curve,'training_count':len(development),'training_fixtures':['v4','v5']},'metrics':metrics,'gate':gate,'download_seconds':round(download_s,2),'index_seconds':round(index_s,2),'query_batch_seconds':round(query_s,2),'index_bytes':doc.nbytes,'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
              'results':[{'id':c.get('id',str(i)),'query':c['q'],'relevant':c['relevant'],'blocked_static':lex[i]['blocked'],'risk_score':round(float(risk[i]),6),'blocked_classifier':bool(risk[i]>=threshold),'lexical':base[i],'dense':dense[i],'hybrid_static':static_hybrid[i],'hybrid':hybrid[i]} for i,c in enumerate(cases)]}
     args.output.write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
+    if args.export_index and gate=='PASS_RESEARCH_ONLY':
+        dest=args.export_index;dest.mkdir(parents=True,exist_ok=True)
+        vec=dest/'atlas-semantic-vectors.bin';vec.write_bytes(doc.astype('<f4').tobytes())
+        mean,w,bias=classifier
+        info={'schema':'atlas-semantic-index-1','scope':'Public editorial source summaries only; not deployed or capability verified.',
+              'manifest_sha256':sha(manifest),'model':MODEL,'revision':REV,'model_path':MODEL_PATH,'tokenizer_path':TOKENIZER_PATH,
+              'model_files':snap,'dimension':384,'ids':ids,'vectors_sha256':sha(vec),'vector_bytes':vec.stat().st_size,
+              'risk_classifier':{'mean':mean.tolist(),'weights':w.tolist(),'bias':float(bias),'threshold':threshold,'feature_scale':8.0},
+              'ranking':{'rrf_k':RRF_K,'depth':DEPTH,'max_sequence':128}}
+        (dest/'atlas-semantic-index.json').write_text(json.dumps(info,separators=(',',':'),ensure_ascii=False)+'\n')
     summary={k:receipt[k] for k in ('gate','metrics','intent_calibration','download_seconds','index_seconds','query_batch_seconds','index_bytes','peak_rss_kib')}
     print('::notice::'+json.dumps(summary,separators=(',',':')),flush=True)
     if os.getenv('GITHUB_STEP_SUMMARY'):

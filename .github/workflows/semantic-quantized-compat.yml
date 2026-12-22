@@ -1,0 +1,38 @@
+name: Atlas quantized encoder compatibility (CPU)
+on:
+  pull_request:
+    paths:
+      - 'scripts/evaluate_browser_quantized.py'
+      - '.github/workflows/semantic-quantized-compat.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+      HF_HUB_DISABLE_XET: '1'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Pinned CPU inference dependencies
+        run: python -m pip install numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4 huggingface_hub==0.34.4
+      - name: Compatibility regression (known v6, not independent)
+        run: python scripts/evaluate_browser_quantized.py --fixture tests/search_blind_holdout_v6.json --output semantic-quantized-receipt.json --export-index semantic-index-candidate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: semantic-quantized-compat-receipt
+          path: |
+            semantic-quantized-receipt.json
+            semantic-index-candidate/
+          if-no-files-found: ignore
