@@ -203,3 +203,8 @@ See `docs/reviews/MCP_AND_SKILLS_REFERENCES_2026-12-21.json`. Reuse existing cat
 ## 2026-12-21 — Engineering and research source profiles
 
 See `docs/reviews/RECHECKED_PUBLIC_ENGINEERING_SOURCES_2026-12-21.json` for six reviewed public reference links. No software or dependency was installed or executed.
+
+
+## 2026-12-22 — Claude Code document source review
+
+See `docs/reviews/CLAUDE_CODE_DOCUMENT_PUBLIC_SOURCES_2026-12-22.json`. Canonical identities deduplicated; existing categories, historical records, Discovery cursor and holds preserved. Source links only, no upstream code, account operations, or runtime assessment.

@@ -109,6 +109,13 @@
       "description": "Short-video workflow references; no source media uploaded."
     },
     {
+      "id": "github:ahujasid/mcp-for-blender",
+      "name": "MCP for Blender",
+      "category": "Multimodal AI",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "Third-party Blender integration for AI-assisted 3D scene editing; not an official Blender project. Source reference only."
+    },
+    {
       "id": "github:ai-hypercomputer/maxtext",
       "name": "MaxText",
       "category": "Model Training",
@@ -210,7 +217,7 @@
       "id": "github:anthropics/claude-plugins-official",
       "name": "Official Plugins",
       "category": "MCP, Skills & Plugins",
-      "description": "Anthropic’s own Claude Code plugins, including frontend-design, a skill for UI/UX implementation. Repository and component documentation only.",
+      "description": "Anthropic-managed Claude Code plugins, including frontend-design and Claude Code Setup, which describes read-only codebase review for automation recommendations. Repository and component documentation only.",
       "url": "https://github.com/anthropics/claude-plugins-official"
     },
     {
@@ -921,6 +928,13 @@
       "url": "https://github.com/google-labs-code/stitch-skills"
     },
     {
+      "id": "github:google/elephant-goldfish-model",
+      "name": "Elephant-Goldfish Model",
+      "category": "AI Coding",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Design and review workflow separating context-aware drafting from fresh-context specification critique."
+    },
+    {
       "id": "github:google/gnm",
       "name": "GNM",
       "category": "Multimodal AI",
@@ -1122,6 +1136,13 @@
       "category": "Document Processing",
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "description": "Command-line tooling for working with office documents; no private files processed."
+    },
+    {
+      "id": "github:jakeschincariol/founder-skill",
+      "name": "Founder Skill",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "description": "Business planning and hypothetical customer-panel skills; simulated buyer feedback is not validated market research."
     },
     {
       "id": "github:jakeschincariol/instagram-agent-skill",
@@ -1360,6 +1381,13 @@
       "category": "Video & Content",
       "description": "Motion-design skill for scripting, animating, and rendering videos with coding agents. Render behavior and asset rights not assessed.",
       "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "id": "github:leonxlnx/earshot",
+      "name": "Earshot",
+      "category": "Speech & Audio",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "description": "Sound-effect creation and audio-description workflows for coding agents. Asset and output rights remain separate."
     },
     {
       "id": "github:leonxlnx/taste-skill",
