@@ -76,7 +76,7 @@ if(typeof document!=='undefined'){
   $('commands').value=p.commands;$('prompt').value=p.prompt;$('skill-list').replaceChildren(...p.names.map(v=>{const el=document.createElement('li');el.textContent=v;return el}));
  }
  function localize(){
-   const prev=selected();document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('language').textContent=lang==='fa'?'English':'فارسی';
+   const prev=selected();document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('language').textContent=lang==='fa'?'English':'فارسی';$('language').lang=lang==='fa'?'en':'fa';$('language').title=lang==='fa'?'تغییر زبان':'Switch language';
    const shell=lang==='fa'?{'skip':'رفتن به تنظیم پروژه','crumb-current':'آماده‌سازی پروژه','hero-kicker':'مهندسی پروژه','start':'تنظیم پروژه','browse-skills':'مشاهده مهارت‌ها','nav-catalogue':'کاتالوگ','nav-compare':'مقایسه','nav-profiles':'پروفایل‌ها','nav-bootstrap':'آماده‌سازی پروژه','nav-guide':'راهنما'}:{'skip':'Skip to configurator','crumb-current':'Project Bootstrap','hero-kicker':'Project engineering','start':'Configure project','browse-skills':'Browse skills','nav-catalogue':'Catalogue','nav-compare':'Compare','nav-profiles':'Profiles','nav-bootstrap':'Project Bootstrap','nav-guide':'Guide'};
    for(const [id,value] of Object.entries(shell)){if($(id))$(id).textContent=value}
    const dict=labels[lang];for(const k of Object.keys(dict)){const id=k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase());$(id).textContent=dict[k]}

@@ -13,7 +13,7 @@ def build():
     nav=re.sub(r'href="([^"]+)"',lambda m:'href="../'+m[1].removeprefix('./')+'"',nav)
     for label,ident in [('Catalogue','catalogue'),('Compare','compare'),('Profiles','profiles'),('Project Bootstrap','bootstrap')]:
         nav=nav.replace('>'+label+'</a>', ' id="nav-'+ident+'"'+(' aria-current="page"' if ident=='bootstrap' else '')+'>'+label+'</a>')
-    nav=nav.replace('</nav>','<button class="button ghost bootstrap-language" type="button" id="language" aria-label="Change language">فارسی</button></nav>')
+    nav=nav.replace('</nav>','<button class="button ghost bootstrap-language" type="button" id="language" lang="fa" title="Switch language">فارسی</button></nav>')
     version=hashlib.sha256((ROOT/'assets/atlas.css').read_bytes()).hexdigest()[:12]
     style=f'<link rel="stylesheet" href="../assets/atlas.css?v={version}">'
     payload=json.dumps(config,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
