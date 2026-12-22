@@ -82,9 +82,10 @@ def build():
 <section class="notice" aria-labelledby="public-surfaces"><h2 id="public-surfaces">Public sections <span lang="fa" dir="rtl">| بخش‌های عمومی</span></h2>
 <ul class="checklist"><li><a href="../tools/">Tool catalogue</a>: <strong id="public-count">{len(items)}</strong> source-linked tools in <strong id="category-count">{len(categories)}</strong> categories.</li>
 <li><a href="../project-bootstrap/">Project Bootstrap &amp; Native Skills</a>: bilingual educational guide, not an installed skill bundle.</li>
-<li><a href="../free-ai-api/">Free AI Model &amp; API Atlas</a>: <strong>{len(api['providers'])}</strong> providers, <strong>{len(api['models'])}</strong> documented model endpoints and <strong>{len(api['routes'])}</strong> dynamic router. Runtime and free access are not verified.</li>
+<li><a href="../free-ai-api/">Free AI Model &amp; API Atlas</a>: <strong>{len(api['providers'])}</strong> providers, <strong>{len(api['models'])}</strong> documented provider-specific model IDs and <strong>{len(api['routes'])}</strong> dynamic router. Runtime and free access are not verified.</li>
 <li><a href="freshness/">Source freshness and public evidence</a>: metadata dates, explicit missing snapshots and reviewed contribution entry.</li>
 <li><a href="ai-build-guide/">AI build and token guide</a>: starter projects, role-based rollout and reviewed token claims.</li>
+<li><a href="topics/">AI engineering topic guides | راهنمای موضوعی</a>: source-linked starting points for six research tasks.</li>
 <li><a href="graph/">Knowledge Graph | گراف دانش</a>: documented tool, model, dependency, skill and MCP relationships.</li>
 <li><a href="../compare/">Comparison guides</a>: model serving, retrieval, agent frameworks and MCP.</li></ul></section>
 <section class="notice"><h2>How to read the listings</h2><p>Source review, local installation, native skill discovery and task acceptance are separate. Historical trading research lists charting and backtesting references only. The site does not publish private registry rows, unpublished research, or live trading instructions.</p>

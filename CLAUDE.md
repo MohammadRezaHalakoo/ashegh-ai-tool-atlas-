@@ -248,3 +248,6 @@ See docs/ATLAS_PHASE4_KNOWLEDGE_GRAPH_2026-12-22.md. Add 33 entities and 30 type
 Phase 5 preparation: see docs/ATLAS_PHASE5_PROJECT_INTELLIGENCE_PREPARATION_2026-12-22.md. Local-only; do not treat as published or installed.
 
 Phase 6 candidate: docs/ATLAS_PHASE6_MODEL_API_INTELLIGENCE_2026-12-22.md. Source-bounded comparison and review fields; no paid or live calls.
+
+## 2026-12-22 — Phase 7 scoped growth and health candidate
+From Phase 6 main `df0df1f1daa36920fdbd82418f042f458e7bcc73`: add public task topic hub, all-sitemap exact canonical/description coverage, actual observation-date summary, reviewed source contribution form and public route/metadata health checks. Preserve references, existing design, no private export and no auto-publication. Acceptance requires exact-head CI, Pages and live route; no SEO ranking/indexing, runtime or long-term uptime claim. See `docs/ATLAS_PHASE7_GROWTH_OPERATIONS_2026-12-22.md`.
