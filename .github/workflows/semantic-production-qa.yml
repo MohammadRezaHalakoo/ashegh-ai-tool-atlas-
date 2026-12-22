@@ -1,0 +1,49 @@
+name: Atlas optional semantic route browser QA
+on:
+  pull_request:
+    paths:
+      - 'semantic/**'
+      - 'scripts/build_semantic_runtime.sh'
+      - 'scripts/test_semantic_production.py'
+      - '.github/workflows/semantic-production-qa.yml'
+  push:
+    branches: [main, feat/atlas-semantic-optin-20261222]
+    paths:
+      - 'semantic/**'
+      - 'scripts/build_semantic_runtime.sh'
+      - 'scripts/test_semantic_production.py'
+      - '.github/workflows/semantic-production-qa.yml'
+permissions:
+  contents: read
+concurrency:
+  group: atlas-semantic-production-${{ github.sha }}
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build exact local runtime
+        run: bash scripts/build_semantic_runtime.sh
+      - name: Install pinned browser QA tooling
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/atlas-qa" --ignore-scripts --no-package-lock --no-save axe-core@4.14.1
+      - name: Cold and warm verified model, actual local search and privacy
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_semantic_production.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: semantic-production-receipt
+          path: semantic-production-receipt.json
+          if-no-files-found: ignore
