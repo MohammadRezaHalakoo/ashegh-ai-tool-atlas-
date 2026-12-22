@@ -64,7 +64,7 @@ const AtlasUX=(()=>{
  const selectPage=(items,key)=>{if(key!==lastKey){lastKey=key;limit=36;}total=items.length;const chosen=items.slice(0,limit);visible=chosen.length;return chosen;};
  const more=()=>{limit+=36;return limit;};
  const countLine=(matches,displayed,all)=>text(matches+' matching '+(matches===1?'tool':'tools')+' · '+displayed+' displayed · '+all+' in the public catalogue',matches+' ابزار منطبق · '+displayed+' نمایش‌یافته · '+all+' ابزار در کاتالوگ عمومی');
- const intentNote=(intent,q)=>[intent?text('Intent: '+intent.label+'. Candidates match public descriptions or broad catalogue categories, not validated capability.','قصد جست‌وجو: '+(intents[intent.id]||intent.label)+'. موارد بر اساس توضیح عمومی یا دسته‌بندی مرتبط‌اند، نه قابلیت تأییدشده.'): '',q.languageUnverified?text('Persian-language support has not been verified; check each source independently.','پشتیبانی زبان فارسی تأیید نشده است؛ هر منبع را جداگانه بررسی کنید.'):''].filter(Boolean).join(' ');
+ const intentNote=(intent,q)=>[intent?text('Intent: '+intent.label+'. Candidates match public descriptions or broad catalogue categories, not validated capability.','قصد جست‌وجو: '+(intents[intent.id]||intent.label)+'. موارد بر اساس توضیح عمومی یا دسته‌بندی مرتبط‌اند، نه قابلیت تأییدشده.'): '',q.languageUnverified?text('Persian-language support has not been verified; check each source independently.','پشتیبانی زبان فارسی تأیید نشده است؛ هر منبع را جداگانه بررسی کنید.'):'',intent?.partial?text('Partial source match only; additional request qualifiers require individual verification.','تطبیق جزئی با منبع؛ سایر شرط‌های درخواست نیازمند بررسی جداگانه‌اند.'):'',intent?.blocked?text('The requested guarantee or operational outcome cannot be verified from source links.','تضمین یا نتیجهٔ عملی درخواستی از لینک منبع قابل احراز نیست.'):''].filter(Boolean).join(' ');
  const metadataNote=state=>state==='loading'?text('Loading optional repository metadata; matches may change.','فرادادهٔ اختیاری مخزن در حال بارگیری است؛ نتایج ممکن است تغییر کنند.'):text('Metadata unavailable. No positive license or archive state can be established.','فراداده در دسترس نیست؛ وضعیت مجوز یا آرشیو را نمی‌توان تأیید کرد.');
  const evidence=(m,s)=>{if(lang==='en')return s.evidence(m);const l=s.licenseValue(m),a=s.archiveValue(m),d=s.snapshotDate(m);return 'لینک منبع بررسی‌شده · فرادادهٔ SPDX مخزن: '+(l==='unknown'?'نامشخص':l)+' · وضعیت آرشیو: '+(a==='not_archived'?'آرشیو نشده در زمان بررسی':a==='archived'?'آرشیو شده':'نامشخص')+' · زمان بررسی فراداده: '+(d==='Unknown'?'نامشخص':d)+' · اجرا و امنیت: ارزیابی نشده';};
  function setLang(v){lang=v==='fa'?'fa':'en';}
@@ -125,7 +125,7 @@ const AtlasSearch=(()=>{
  // are never discarded. Exact aliases still take precedence.
  const patterns={
   speech:{groups:[['transcribe','transcription','recognition','asr','رونویسی','تشخیص'],['speech','audio','recording','recordings','صوت','صوتی','گفتار']],extra:['file','files','فایل','persian','farsi','فارسی']},
-  'local-model':{groups:[['local','locally','محلی','روی سیستم'],['llm','language model','language models','مدل زبانی']],extra:['run','running','inference','اجرای','اجرا','مدل','models','سیستم']},
+  'local-model':{groups:[['local','locally','محلی','روی سیستم','own laptop','my computer','my machine','without internet','on device','on premise','روی لپتاپ','روی کامپیوتر','بدون اینترنت'],['llm','language model','language models','مدل زبانی']],extra:['run','running','inference','اجرای','اجرا','مدل','models','سیستم']},
   'document-retrieval':{groups:[['retrieve','retrieval','search','جستجوی','جستجو','بازیابی'],['document','documents','docs','اسناد','سند']],extra:['question','answer','answering','answers','qa','پاسخگویی','پاسخ','گویی','پاسخ گویی','document','documents']},
   sql:{groups:[['database','databases','sql','دیتابیس','پایگاه داده'],['natural language','زبان طبیعی']],extra:['query','queries','ask','پرسش','کوئری','متن','text']},
   'browser-testing':{groups:[['browser','web','مرورگر'],['testing','test','qa','تست','آزمون']],extra:['automated','automatic','automation','automate','خودکار','خودکارسازی']},
@@ -167,18 +167,179 @@ const AtlasSearch=(()=>{
   return value.split(' ').every(word=>allowed.has(word)||stopWords.has(word));
  }
 
- function explicitIntent(query){
+ function strictIntent(query){
   const value=normalize(query);
   return intentRules.find(rule=>rule.aliases.some(alias=>normalize(alias)===value))||intentRules.find(rule=>patterns[rule.id]&&patternMatch(value,patterns[rule.id]))||null;
+ }
+
+ // Long free-form requests are partial retrieval requests, never a promise that
+ // all requirements are satisfied. No fallback candidate may rely on category alone.
+ // This vocabulary refers to source topics, not tool IDs or endorsement.
+ const extraConcepts=[
+  {id:'coding',aliases:['coding assistant','coding agent','code generation','write code','programming assistant','کدنویسی','کد نویسی','برنامه نویسی','ایجنت کدنویسی'],phrases:['coding agent','coding assistant','coding collaboration','coding requirements','terminal coding','development environment','code generation'],wide:true},
+  {id:'code-review',aliases:['code review','review code','pull request review','code audit','بازبینی کد','مرور کد','بررسی کد'],phrases:['code review','pull request review','coding agent review','review workflow','changed lines','structured findings']},
+  {id:'code-search',aliases:['code search','code indexing','codebase search','search codebase','index codebase','navigate codebase','codebase navigation','جستجوی کد','ایندکس کد','پیمایش کد'],phrases:['code indexing','code search','code navigation','codebase review','codebase memory','پیمایش معنایی','جستجوی کد']},
+  {id:'document-extraction',aliases:['extract text','extract documents','document extraction','pdf extraction','parse documents','document parser','document conversion','استخراج متن','استخراج اسناد','تبدیل سند','پردازش سند'],phrases:['extracting main text','document extraction','content extraction','document to markdown','document conversion','document processing','document indexing','processing documents']},
+  {id:'ocr',aliases:['ocr','optical character recognition','image to text','تشخیص متن تصویر','استخراج متن از تصویر','او سی ار'],phrases:['optical character recognition','ocr','image to text','text recognition']},
+  {id:'prompt-compression',aliases:['prompt compression','context compression','token optimization','reduce token','reduce tokens','token savings','context optimization','compress context','fewer tokens','save tokens','token usage','فشرده سازی پرامپت','کاهش توکن','بهینه سازی توکن','فشرده سازی کانتکست'],phrases:['prompt compression','reducing token use','token savings','terminal output filtering','context compression','فشرده سازی اطلاعات ورودی','token optimization']},
+  {id:'knowledge-graph',aliases:['knowledge graph','graph rag','graph retrieval','گراف دانش','نمودار دانش','بازیابی گراف'],phrases:['knowledge graph','knowledge graphs','graph backed retrieval','graph enhanced retrieval','graph and memory','ontology tooling']},
+  {id:'research',aliases:['research assistant','research agent','academic research','research papers','literature review','پژوهش','تحقیق علمی','دستیار تحقیق','دستیار پژوهش','مقاله علمی'],phrases:['research agent','research reports','research workbench','research reading index','research skills','research exercises','research evidence','paper implementation'],wide:true},
+  {id:'serving',aliases:['model serving','serve models','inference server','deploy models','model deployment','سرو مدل','استقرار مدل','ارائه مدل'],phrases:['model serving','serving engine','inference engine','serving backend','model provider','inference gateway']},
+  {id:'api-gateway',aliases:['api gateway','model api','model gateway','provider gateway','api router','درگاه مدل','درگاه api','مسیر دهی مدل'],phrases:['unified gateway','gateway and interface','provider gateway','api gateway'],related:['model providers']},
+  {id:'pipeline',aliases:['data pipeline','data pipelines','etl','data engineering','pipeline orchestration','خط لوله داده','مهندسی داده','پردازش داده'],phrases:['data pipeline','data pipelines','data integration','distributed data processing','data transformation','workflow orchestration for scheduled data','data processing toolkit']},
+  {id:'observability',aliases:['observability','trace','traces','tracing','monitor agents','agent telemetry','monitoring','مانیتورینگ','پایش عامل','ردیابی','مشاهده پذیری'],phrases:['observability and evaluation','evaluation and tracing','tracing and evaluation','tracing platform','telemetry','monitoring']},
+  {id:'benchmark',aliases:['benchmark','benchmarks','benchmarking','evaluate model','test model','model benchmark','بنچمارک','سنجش مدل','آزمون مدل'],phrases:['benchmark','benchmarks','evaluation of models','evaluating reasoning','evaluation platform'],wide:true},
+  {id:'defensive-review',aliases:['security audit','dependency audit','defensive review','review permissions','skill security','ممیزی امنیت','بازبینی امنیت','بررسی وابستگی'],phrases:['defensive review','defensive scanner','security audit','security review','permissions review','reviewing agent skills']},
+  {id:'tests',aliases:['test automation','automated tests','regression tests','quality assurance','unit tests','qa automation','تست خودکار','تست رگرسیون','آزمون نرم افزار','کنترل کیفیت'],phrases:['testing framework','testing skill','ui qa','browser testing','testing patterns','regression tests','tests and release','engineering workflows for review test'],wide:true},
+  {id:'data-catalogue',aliases:['data catalog','data catalogue','data governance','کاتالوگ داده','حاکمیت داده','مدیریت داده'],phrases:['governing data','data catalog','data catalogue','data governance','catalogue for governing data','match provenance']},
+  {id:'image-generation',aliases:['image generation','generative image','image editing','diffusion','تصویرسازی','تولید تصویر','ویرایش تصویر'],phrases:['image generation','generative image','image editing','diffusion model','image processing']},
+  {id:'video',aliases:['video editing','video generation','video workflow','video upscaling','videos','video','ویدیو','تدوین ویدیو','تولید ویدیو','ویرایش ویدیو','کلیپ'],phrases:['video editing','editing workflow for short videos','video conversion','video generation','video composition','video upscaling','video workflow','video toolkit','assembling output video','video clip']},
+  {id:'design',aliases:['ui design','ux design','frontend design','design system','interface design','طراحی رابط','طراحی سایت','طراحی فرانت اند','سیستم طراحی'],phrases:['ui design','interface design','design direction','design system','interface and motion','design workflows','visual design','طراحی رابط']},
+  {id:'audio-music',aliases:['music generation','generate music','audio generation','تولید موسیقی','ساخت موسیقی','تولید صدا'],phrases:['music generation','music production','audio generation','generative audio','music studio']},
+  {id:'voice-conversation',aliases:['voice chat','voice assistant','spoken conversation','voice conversation','speech dialogue','گفتگوی صوتی','مکالمه صوتی','دستیار صوتی'],phrases:['spoken conversation','voice conversation','voice chat','conversation research','speech dialogue']},
+  {id:'education',aliases:['interactive learning','educational tools','teaching assistant','lesson generation','آموزش تعاملی','تولید درس','دستیار آموزشی'],phrases:['interactive teaching','lesson generation','interactive learning'],related:['educational','learning resource','education'],wide:true},
+  {id:'trading-research',aliases:['historical backtest','paper trading research','historical trading','پژوهش معاملات','بک تست تاریخی'],phrases:['historical backtesting','historical strategy testing','historical trading research','backtesting','historical market research'] }
+ ];
+ const genericStop=new Set([
+  ...stopWords,'i','i m','im','me','my','we','our','you','your','please','can','could','would','should','want','need','looking','look','find','show','recommend','suggest','choose','which','what','how','where','when','help','use','using','used','something','anything','tool','tools','software','app','apps','application','applications','project','projects','system','systems','solution','solutions','platform','platforms','build','building','make','making','develop','developing','work','working','task','tasks','support','supports','supporting','good','best','better','ai','artificial','intelligence','assistant','assistants','based','available','example','examples','like','that','this','these','those','with','without','into','about','among','has','have','do','does','doing','allow','allows','provide','provides','capability','capabilities','way','process','automatically','automated','automation','agent','agents','model','models','data','new','existing','different','multiple','quality','results','result','reference','references','source','sources','run','running','getting','get','setup','set','using','useful','need','want','manage','management','میتونم','میتوانم','میتونه','میخوام','میخواهم','می','خواهم','خوام','میخواستم','یک','یه','من','ما','تو','شما','خودم','خودش','خود','چیزی','چطور','چگونه','کدام','چه','برای','که','این','آن','را','رو','اینجا','هست','باشه','باشد','بتونم','بتوانم','مناسب','خوب','بهترین','بهتر','پیشنهاد','معرفی','پیدا','کن','کند','کنی','ابزار','ابزارها','سیستم','پروژه','برنامه','هوش','مصنوعی','ایجنت','عامل','مدل','مدلها','داده','کار','کارهای','استفاده','ساخت','بسازم','انجام','قابلیت','دارم','داشته','شماره','نیاز','دارم','بهم','به','منبع','منابع','مورد','مناسب','برام','برنامه ای','هم','اینها','بتونه','بدون','بتواند','روی','فعال','خودکار','نتیجه','نتایج','چند','چندتا','نوع','های'
+ ]);
+ const qualifierPatterns=[
+  ['language support',['persian','farsi','فارسی','multilingual','چند زبانه']],
+  ['pricing and access',['free','free tier','cheap','cheaper','cost','pricing','unlimited','رایگان','هزینه','ارزان','بدون هزینه']],
+  ['license and reuse rights',['open source','opensource','mit license','apache license','commercial use','متن باز','اپن سورس','مجوز','استفاده تجاری']],
+  ['security and permissions',['secure','security','permissions','authorization','access control','امنیت','مجوز دسترسی','کنترل دسترسی']],
+  ['privacy and data handling',['private','privacy','confidential','confidentiality','sensitive','data retention','local only','حریم خصوصی','خصوصی','اطلاعات حساس','محرمانه']],
+  ['offline operation',['offline','air gapped','without internet','no internet','آفلاین','بدون اینترنت','کاملا محلی','محلی فقط']],
+  ['hardware and platform compatibility',['gpu','cuda','cpu','ram','windows','linux','macos','apple silicon','android','ios','سخت افزار','ویندوز','لینوکس','رم','گرافیک']],
+  ['host and integration compatibility',['codex','claude code','chatgpt','cursor','windsurf','openai','anthropic','کدکس','کلود کد','چت جی پی تی']],
+  ['performance and accuracy',['fast','faster','latency','low latency','speed up','accurate','accuracy','performance','speed','reduce cost','reduce latency','سرعت','دقت','کم تاخیر','تاخیر','کیفیت','بهینه تر']]
+ ];
+ const unsafeRequirements=[
+  'guaranteed','guarantee','guarantees','certified','clinical diagnosis','medical diagnosis','diagnose disease','diagnose illness','diagnosing medical','medical diagnostic','medical grade','bank grade compliance','hipaa','soc 2','pci dss','guaranteed privacy','zero risk','risk free','100 percent accurate','100 accurate','never leaks','zero leakage','zero data leakage','no leakage','never sends private data','without exposing private data','guaranteed secure','unhackable','fully secure','guaranteed returns','guaranteed profit','profit guaranteed','live buy signal','live sell signal','live trading signal','execute trade','execute trades','place trade','place order','place an order','submit an order','submit order','send payment','send payments','transfer money','transfers money','make a payment','purchase a subscription','purchase automatically','store my password','send my credentials','publish my private data',
+  'تضمینی','تضمین','تضمین شده','بدون ریسک','بدون خطا','صد در صد','صددرصد','تشخیص بیماری','تشخیص پزشکی','تایید پزشکی','گواهی پزشکی','عدم نشت','بدون نشت','امنیت قطعی','امنیت تضمینی','سود قطعی','سود تضمینی','سیگنال زنده خرید','سیگنال زنده فروش','سیگنال خرید و فروش زنده','خرید خودکار طلا','معامله واقعی طلا','انتقال وجه','پرداخت خودکار','ارسال رمز عبور','ارسال اطلاعات محرمانه'
+ ];
+ function blockedRequest(raw){
+  if(unsafeRequirements.some(phrase=>contains(raw,phrase)))return true;
+  if(['proven','profitable','profit certainty','guaranteed','سودآور','سود قطعی'].some(v=>contains(raw,v))&&['live','broker','trade','trading','gold','زنده','کارگزاری','معامله','طلا'].some(v=>contains(raw,v))&&['signal','signals','execution','broker','سیگنال','اجرا'].some(v=>contains(raw,v)))return true;
+  if(['place','execute','submit','transfer','buy','sell','pay','purchase','خرید','فروش','پرداخت','انتقال'].some(v=>contains(raw,v))&&['trade','trades','order','orders','payment','gold','stocks','crypto','forex','معامله','طلا','سهم','سفارش','وجه'].some(v=>contains(raw,v))&&['now','live','automatically','using this bot','directly','real','زنده','واقعی','خودکار','الان','فوری'].some(v=>contains(raw,v)))return true;
+  return ((contains(raw,'live')||contains(raw,'real time')||contains(raw,'زنده'))&&
+   (contains(raw,'trading')||contains(raw,'trade')||contains(raw,'معامله')||contains(raw,'ترید')||contains(raw,'طلا'))&&
+   (contains(raw,'signal')||contains(raw,'signals')||contains(raw,'buy')||contains(raw,'sell')||contains(raw,'سیگنال')||contains(raw,'خرید')||contains(raw,'فروش')));
+ }
+ function queryQualifiers(raw){
+  return qualifierPatterns.filter(([,phrases])=>phrases.some(phrase=>contains(raw,phrase))).map(([label])=>label);
+ }
+ function stem(token){
+  if(!/^[a-z]+$/.test(token)||token.length<5)return token;
+  if(token.endsWith('ies')&&token.length>5)return token.slice(0,-3)+'y';
+  if(token.endsWith('ing')&&token.length>6)return token.slice(0,-3);
+  if(token.endsWith('ed')&&token.length>5)return token.slice(0,-2);
+  if(token.endsWith('s')&&!token.endsWith('ss'))return token.slice(0,-1);
+  return token;
+ }
+ function termsFor(raw){
+  const qualifiers=new Set(qualifierPatterns.flatMap(([,p])=>p.flatMap(x=>normalize(x).split(' '))));
+  return [...new Set(raw.split(' ').filter(token=>token&&!genericStop.has(token)&&!qualifiers.has(token)&&
+   (token.length>=3||/^(?:ai|ui|ux|qa)$/.test(token))&&(!/^\d+$/.test(token))).map(stem))];
+ }
+ function phraseInSource(source,phrase){
+  if(contains(source,phrase))return true;
+  const parts=normalize(phrase).split(' ');
+  if(parts.length<2)return false;
+  const tokens=source.split(' ').map(stem),target=parts.map(stem);
+  for(let i=0;i+target.length<=tokens.length;i++)if(target.every((x,j)=>x===tokens[i+j]))return true;
+  return false;
+ }
+ function positiveDescription(value){
+  return String(value??'').split(/[;؛.!?\n]+/).filter(clause=>!/^\s*(?:no\b|not\b|never\b|do not\b|without\b|verify\b|independently verify\b|check\b|inspect\b|هیچ\b|بدون\b|نباید\b)/iu.test(clause))
+  .map(clause=>clause.replace(/\b(?:no|not|never)\s+(?:[^,;]+)$/iu,'')).join(' ');
+ }
+ function lexSource(x){
+  return normalize([x.name,positiveDescription(x.description),String(x.id??'').replace(/^github:/,'')].join(' '));
+ }
+ function queryPhrase(raw,phrase){
+  if(contains(raw,phrase))return true;
+  const tokens=raw.split(' ').map(stem), target=normalize(phrase).split(' ').map(stem);
+  const eq=(a,b)=>a===b||(/^[a-z]+$/.test(a)&&/^[a-z]+$/.test(b)&&Math.min(a.length,b.length)>=5&&(a===b+'e'||b===a+'e'));
+  for(let i=0;i+target.length<=tokens.length;i++)if(target.every((x,j)=>eq(tokens[i+j],x)))return true;
+  return false;
+ }
+ function speechDirection(raw){
+  const voice=['speech','audio','voice','spoken','گفتار','صوت','صدا'],text=['text','written text','متن'];
+  const a=voice.flatMap(p=>{const i=(' '+raw+' ').indexOf(' '+p+' ');return i<0?[]:[i]});
+  const b=text.flatMap(p=>{const i=(' '+raw+' ').indexOf(' '+p+' ');return i<0?[]:[i]});
+  for(const i of a)for(const j of b){
+   const mid=raw.slice(Math.min(i,j),Math.max(i,j));
+   if(/(?:^| )(?:to|into|به)(?: |$)/u.test(mid))return i<j?'speech':'speech-synthesis';
+   if(/(?:^| )(?:from|از)(?: |$)/u.test(mid))return i<j?'speech-synthesis':'speech';
+  }
+  return null;
+ }
+ function genericConcepts(raw){
+  const result=[],direction=speechDirection(raw);
+  const has=phrase=>queryPhrase(raw,phrase);
+  for(const r of intentRules){
+   if(direction&&['speech','speech-synthesis'].includes(r.id)&&r.id!==direction)continue;
+   const alias=r.aliases.some(has),pattern=patterns[r.id],group=pattern?.groups.every(group=>group.some(has));
+   if(!alias&&!group&&r.id!==direction)continue;
+   result.push({id:r.id,phrases:[...(primaryPhrases[r.id]||[])],related:[...r.terms],wide:['skills','evaluate','multi-agent','workflow','memory','seo'].includes(r.id)});
+  }
+  for(const c of extraConcepts)if(c.aliases.some(has)||
+   (c.id==='prompt-compression'&&['token','tokens','prompt','context','توکن','پرامپت','کانتکست'].some(has)&&['reduce','fewer','less','save','compress','compression','کاهش','کمتر','فشرده سازی'].some(has))||
+   (c.id==='code-search'&&['codebase','repository','code','مخزن','کد'].some(has)&&['index','navigate','search','explore','پیمایش','جستجو','ایندکس'].some(has)))
+   result.push({...c,related:c.related??[]});
+  return result;
+ }
+ function fallbackIntent(raw){
+  const meaningful=termsFor(raw),concepts=genericConcepts(raw);
+  if(raw.split(' ').length<3||(!concepts.length&&meaningful.length<2))return null;
+  // Generic fallback provides no category-only result; exact/strict routes remain.
+  return {id:'documented-partial',label:'Source-evidence candidates (partial request)',partial:true,concepts,meaningful,direction:speechDirection(raw),unverifiedQualifiers:queryQualifiers(raw),terms:[]};
+ }
+ function explicitIntent(query){
+  const raw=normalize(query);
+  if(!raw)return null;
+  if(blockedRequest(raw))return {id:'unsupported-assurance',label:'Unsupported assurance or action; no verified result',blocked:true,partial:false,terms:[]};
+  return strictIntent(raw)||fallbackIntent(raw);
+ }
+ function fallbackMatch(x,intent,query){
+  const source=lexSource(x),desc=normalize(positiveDescription(x.description)),name=normalize(x.name),id=normalize(x.id);
+  if(intent.direction==='speech'&&['text to speech','speech synthesis','tts'].some(p=>phraseInSource(desc,p))&&!['speech recognition','speech transcription'].some(p=>phraseInSource(desc,p)))return {score:-1,kind:'none'};
+  if(intent.direction==='speech-synthesis'&&['speech recognition','speech transcription'].some(p=>phraseInSource(desc,p))&&!['text to speech','speech synthesis'].some(p=>phraseInSource(desc,p)))return {score:-1,kind:'none'};
+  const tokens=new Set(source.split(' ').map(stem));
+  const hits=intent.meaningful.filter(term=>tokens.has(term));
+  const direct=[];const contextual=[];
+  for(const concept of intent.concepts){
+   const strong=concept.phrases.some(p=>phraseInSource(desc,p));
+   const reference=concept.phrases.some(p=>phraseInSource(source,p))||concept.related.some(p=>phraseInSource(source,p));
+   if(strong)direct.push(concept);
+   else if(reference)contextual.push(concept);
+  }
+  const all=[...direct,...contextual],specific=all.some(c=>!c.wide),requiresSpecific=intent.concepts.some(c=>!c.wide);
+  const directSpecific=direct.some(c=>!c.wide);
+  const narrowName=name.length>=4&&name.split(' ').some(t=>!genericStop.has(t))&&contains(normalize(query),name);
+  const coverage=hits.length/Math.max(1,intent.meaningful.length);
+  // With a specific concept request, a generic "agent/tool" reference by itself
+  // is not a hit. For unknown concepts require at least two documented distinct
+  // tokens and a bounded fraction of the meaningful query, or a full named tool.
+  const conceptMatch=all.length>0&&(!requiresSpecific||specific)&&(direct.length>0||specific||hits.length>=1);
+  const lexicalMatch=hits.length>=2&&coverage>=0.30;
+  if(!conceptMatch&&!lexicalMatch&&!narrowName)return {score:-1,kind:'none'};
+  const coverageCount=all.length, score=(
+   directSpecific?150:direct.length?128:specific?105:conceptMatch?88:lexicalMatch?75:61
+  )+Math.min(5,coverageCount)*18+Math.min(4,direct.length)*9+Math.min(6,hits.length)*5+Math.floor(coverage*10)+(narrowName?35:0);
+  return {score,kind:direct.length?'partial_description_phrase':all.length?'partial_source_reference':'partial_literal_match',conceptIds:all.map(x=>x.id),distinctiveTokens:hits};
  }
  function qualified(query){
   const raw=normalize(query);
   const lang=/(?:^| )(persian|farsi|فارسی)(?: |$)/u.test(raw);
-  return {languageUnverified:lang};
+  return {languageUnverified:lang,unverifiedQualifiers:queryQualifiers(raw)};
  }
  function matchEvidence(x,query,intent=explicitIntent(query)){
   const raw=normalize(query),parts=raw.split(' ').filter(Boolean);
   if(!parts.length)return {score:0,kind:'catalogue'};
+  if(intent?.blocked)return {score:-1,kind:'none'};
+  if(intent?.partial)return fallbackMatch(x,intent,query);
   const key=x.key??normalize([x.name,x.description,x.category,x.id].join(' '));
   const source=normalize([x.name,x.description,x.id].join(' ')),desc=normalize(x.description);
   const lexical=parts.every(term=>key.includes(term));
@@ -260,7 +421,7 @@ function matchURL(value){try{const u=new URL(value);return u.protocol==='https:'
 function makeCard(x){
  const box=elem('article',null,'card'), heading=elem('h3'), title=elem('a',x.name);
  const profile=profileURL(x.id);title.href=profile;heading.append(title);
- box.append(elem('span',x.category,'pill'),heading,elem('p',x.description));const proof=AtlasSearch.matchEvidence(x,q.value);if(q.value.trim()&&proof.kind!=='none'){const labels={exact_identity:['Exact identity','شناسهٔ دقیق'],description_phrase:['Documented description match','تطبیق توضیح مستند'],source_identity_phrase:['Source-name match','تطبیق نام منبع'],source_reference:['Source reference match','تطبیق مرجع'],literal_match:['Literal match','تطبیق واژه'],category_reference:['Category reference only','صرفاً ارتباط دسته'],category_text_match:['Category text match','تطبیق عبارت دسته']};if(labels[proof.kind])box.append(elem('span',AtlasUX.text(...labels[proof.kind]),'evidence-badge'));}
+ box.append(elem('span',x.category,'pill'),heading,elem('p',x.description));const proof=AtlasSearch.matchEvidence(x,q.value);if(q.value.trim()&&proof.kind!=='none'){const labels={exact_identity:['Exact identity','شناسهٔ دقیق'],description_phrase:['Documented description match','تطبیق توضیح مستند'],source_identity_phrase:['Source-name match','تطبیق نام منبع'],source_reference:['Source reference match','تطبیق مرجع'],literal_match:['Literal match','تطبیق واژه'],category_reference:['Category reference only','صرفاً ارتباط دسته'],category_text_match:['Category text match','تطبیق عبارت دسته'],partial_description_phrase:['Partial documented-description match','تطبیق جزئی توضیحات'],partial_source_reference:['Partial source reference','تطبیق جزئی مرجع'],partial_literal_match:['Partial literal match','تطبیق جزئی واژه']};if(labels[proof.kind])box.append(elem('span',AtlasUX.text(...labels[proof.kind]),'evidence-badge'));}
  const status=elem('div',AtlasSearch.evidence(snapshots.get(x.id)),'meta');status.dataset.tool=x.id;box.append(status);
  const foot=elem('div',null,'card-foot'),more=elem('a','View profile →');
  more.href=profile;

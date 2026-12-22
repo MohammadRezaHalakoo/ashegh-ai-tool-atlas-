@@ -1,0 +1,277 @@
+{
+  "scope": "Independent blinded v2 holdout frozen before evaluator saw ranking code; non-exhaustive relevance anchors, not runtime or complete precision evidence.",
+  "count": 20,
+  "positive_hit_at5": 0.6666666666666666,
+  "mean_anchor_recall_at5": 0.5277777777777778,
+  "negative_abstentions": 5,
+  "negative_count": 5,
+  "rows": [
+    {
+      "q": "می‌خوام یک فایل پاورپوینت قابل ویرایش از سند ورودی درست کنم",
+      "relevant": [
+        "github:hugohe3/ppt-master"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "tool to inspect database tables and SQL queries in a GUI across my database projects",
+      "relevant": [
+        "github:clidey/whodb",
+        "github:abdulwaheedsyed/rowsmith"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "ساخت گراف دانش از متن اسناد برای بازیابی اطلاعات در RAG",
+      "relevant": [
+        "github:microsoft/graphrag",
+        "github:hkuds/lightrag",
+        "github:awslabs/unified-kg-rag-on-aws"
+      ],
+      "result_count": 21,
+      "top5": [
+        "github:microsoft/graphrag",
+        "github:deepset-ai/haystack",
+        "github:run-llama/llama_index",
+        "github:awslabs/unified-kg-rag-on-aws",
+        "github:hkuds/lightrag"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "persistent memory layer for AI agents to keep useful context",
+      "relevant": [
+        "github:mem0ai/mem0",
+        "github:hindsightai/hindsight",
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee"
+      ],
+      "result_count": 2,
+      "top5": [
+        "github:mem0ai/mem0",
+        "github:volcengine/openviking"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "ضبط صفحه نمایش دسکتاپ و ذخیره ویدئو آموزشی",
+      "relevant": [
+        "github:obsproject/obs-studio",
+        "github:capsoftware/cap"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "Python robotics education physical simulation for robot motion",
+      "relevant": [
+        "github:google-deepmind/mujoco",
+        "github:petercorke/robotics-toolbox-python",
+        "github:isaac-sim/isaaclab"
+      ],
+      "result_count": 2,
+      "top5": [
+        "github:google-deepmind/mujoco",
+        "github:petercorke/robotics-toolbox-python"
+      ],
+      "anchor_recall_at5": 0.6666666666666666,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "MCP برای خواندن Design Context فیگما هنگام پیاده سازی رابط کاربری",
+      "relevant": [
+        "github:glips/figma-context-mcp"
+      ],
+      "result_count": 1,
+      "top5": [
+        "github:glips/figma-context-mcp"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "document conversion into Markdown for downstream processing",
+      "relevant": [
+        "github:microsoft/markitdown"
+      ],
+      "result_count": 7,
+      "top5": [
+        "github:microsoft/markitdown",
+        "github:infiniflow/ragflow",
+        "github:firecrawl/firecrawl",
+        "github:firecrawl/firecrawl-mcp-server",
+        "github:vectifyai/pageindex"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "نرم افزار شخصی برای مدیریت تصاویر و ویدئو با قابلیت جستجوی AI",
+      "relevant": [
+        "github:immich-app/immich"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "generate image with diffusion model pipelines and edit canvases",
+      "relevant": [
+        "github:huggingface/diffusers",
+        "github:invoke-ai/invokeai",
+        "github:black-forest-labs/flux",
+        "github:comfy-org/comfyui"
+      ],
+      "result_count": 7,
+      "top5": [
+        "github:chainner-org/chainner",
+        "github:black-forest-labs/flux",
+        "github:huggingface/diffusers",
+        "github:invoke-ai/invokeai",
+        "github:automatic1111/stable-diffusion-webui"
+      ],
+      "anchor_recall_at5": 0.75,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "ارزیابی LLM و ردیابی کیفیت بازیابی و lineage منابع",
+      "relevant": [
+        "github:langwatch/langwatch",
+        "github:ameyaki/retrieval-observatory"
+      ],
+      "result_count": 5,
+      "top5": [
+        "github:langwatch/langwatch",
+        "github:langfuse/langfuse",
+        "github:comet-ml/opik",
+        "github:arize-ai/phoenix",
+        "github:trailhq/trail-code"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "prepare job applications and CV or cover letter content without sending it",
+      "relevant": [
+        "github:career-ops-hq/career-ops",
+        "github:srbhr/resume-matcher"
+      ],
+      "result_count": 1,
+      "top5": [
+        "github:srbhr/resume-matcher"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "ساعت بندی و ارکستراسیون اجرای pipeline دیتا و ML",
+      "relevant": [
+        "github:apache/airflow",
+        "github:kubeflow/pipelines",
+        "github:kestra-io/kestra"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "speaker diarization with aligned speech transcripts",
+      "relevant": [
+        "github:m-bain/whisperx"
+      ],
+      "result_count": 1,
+      "top5": [
+        "github:m-bain/whisperx"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "quantize and compress language models on supported accelerators",
+      "relevant": [
+        "github:modelcloud/gptqmodel"
+      ],
+      "result_count": 3,
+      "top5": [
+        "github:modelcloud/gptqmodel",
+        "github:ollama/ollama",
+        "github:51bodila/all-uncensored-ai"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "سامانه ثبت رسمی ازدواج با امضای دیجیتال دولتی",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "official nationwide hospital appointment and live prescription booking",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "مدرک تضمین سود ماهانه حساب بانکی آمریکا",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "real-time orbital flight ticket checkout service",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "guaranteed certified end-to-end zero leakage production deployment without evaluation",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    }
+  ],
+  "gate": "FAIL_TARGET"
+}

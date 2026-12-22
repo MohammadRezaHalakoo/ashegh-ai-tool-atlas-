@@ -67,4 +67,9 @@ def main():
         for f in failures:print("::error::"+json.dumps(f,ensure_ascii=False))
         raise SystemExit(f"Accessibility/layout smoke failed: {len(failures)} findings")
     print("PASS 32 route/viewport automated axe and overflow checks, keyboard skip smoke. Manual WCAG and field Web Vitals not established.")
-if __name__=="__main__":main()
+if __name__=="__main__":
+    try: main()
+    except Exception:
+        import traceback
+        print("::error::Accessibility lab error: "+" | ".join(traceback.format_exc().splitlines()[-12:]).replace("%","%25"),flush=True)
+        raise

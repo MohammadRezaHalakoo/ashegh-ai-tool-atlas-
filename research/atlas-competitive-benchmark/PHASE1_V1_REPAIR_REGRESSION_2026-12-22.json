@@ -1,0 +1,295 @@
+{
+  "scope": "V1 previously failed set reevaluated as repair regression, not independent new validation.",
+  "count": 20,
+  "positive_hit_at5": 0.6,
+  "mean_anchor_recall_at5": 0.5111111111111111,
+  "negative_abstentions": 4,
+  "negative_count": 5,
+  "rows": [
+    {
+      "q": "تشخیص گفتار آفلاین با Whisper روی پردازنده",
+      "relevant": [
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:openai/whisper"
+      ],
+      "result_count": 6,
+      "top5": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:0xshug0/audio.cpp",
+        "github:crispstrobe/crispasr",
+        "github:m-bain/whisperx"
+      ],
+      "anchor_recall_at5": 0.6666666666666666,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "role based multi agent orchestration",
+      "relevant": [
+        "github:crewaiinc/crewai",
+        "github:agentuniverse-ai/agentuniverse",
+        "github:agentscope-ai/agentscope"
+      ],
+      "result_count": 9,
+      "top5": [
+        "github:agentuniverse-ai/agentuniverse",
+        "github:microsoft/autogen",
+        "github:crewaiinc/crewai",
+        "github:agentscope-ai/agentscope",
+        "github:langchain-ai/langgraph"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "پایش مصرف توکن و هزینه جلسات کلود کد",
+      "relevant": [
+        "github:ccusage/ccusage",
+        "github:sirmalloc/ccstatusline"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "vector embeddings similarity search database",
+      "relevant": [
+        "github:qdrant/qdrant",
+        "github:chroma-core/chroma",
+        "github:neuml/txtai"
+      ],
+      "result_count": 5,
+      "top5": [
+        "github:chroma-core/chroma",
+        "github:qdrant/qdrant",
+        "github:neuml/txtai",
+        "github:lance-format/lance",
+        "github:infiniflow/ragflow"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "تبدیل سوال زبان طبیعی به SQL برای تحلیل داده",
+      "relevant": [
+        "github:canner/wrenai"
+      ],
+      "result_count": 2,
+      "top5": [
+        "github:luiscarbonel1991/nlp2sql",
+        "github:canner/wrenai"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "AI app tracing and evaluation experiment artifacts",
+      "relevant": [
+        "github:arize-ai/phoenix",
+        "github:comet-ml/opik",
+        "github:mlflow/mlflow"
+      ],
+      "result_count": 6,
+      "top5": [
+        "github:langwatch/langwatch",
+        "github:comet-ml/opik",
+        "github:arize-ai/phoenix",
+        "github:langfuse/langfuse",
+        "github:trailhq/trail-code"
+      ],
+      "anchor_recall_at5": 0.6666666666666666,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "حذف بخش خواننده از موسیقی و جداسازی صدا",
+      "relevant": [
+        "github:anjok07/ultimatevocalremovergui"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "frame interpolation for video using Vulkan",
+      "relevant": [
+        "github:nihui/rife-ncnn-vulkan"
+      ],
+      "result_count": 13,
+      "top5": [
+        "github:k4yt3x/video2x",
+        "github:agricidaniel/claude-shorts",
+        "github:kosinkadink/comfyui-videohelpersuite",
+        "github:ffmpeg/ffmpeg",
+        "github:kurbaitaev/ghost-editor"
+      ],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": false
+    },
+    {
+      "q": "ایجنت پژوهشی که گزارش با ارجاع به منابع تولید کند",
+      "relevant": [
+        "github:assafelovic/gpt-researcher",
+        "github:stanford-oval/storm",
+        "github:dzhng/deep-research"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "MCP integration for web search and document extraction",
+      "relevant": [
+        "github:firecrawl/firecrawl-mcp-server"
+      ],
+      "result_count": 28,
+      "top5": [
+        "github:firecrawl/firecrawl-mcp-server",
+        "github:infiniflow/ragflow",
+        "github:vectifyai/pageindex",
+        "github:khoj-ai/khoj",
+        "github:firecrawl/firecrawl"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "طراحی بصری و حاشیه‌نویسی برنامه کاری ایجنت کدنویسی پیش از اجرا",
+      "relevant": [
+        "github:backnotprop/plannotator"
+      ],
+      "result_count": 19,
+      "top5": [
+        "github:aider-ai/aider",
+        "github:iofficeai/aionui",
+        "github:leonxlnx/cinetic",
+        "github:smtg-ai/claude-squad",
+        "github:cline/cline"
+      ],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": false
+    },
+    {
+      "q": "language model inference optimization on Apple Silicon MLX",
+      "relevant": [
+        "github:bitworks-io/fast-mlx",
+        "github:raullenchai/rapid-mlx",
+        "github:epistates/pmetal"
+      ],
+      "result_count": 7,
+      "top5": [
+        "github:v3sr/chonk.cpp",
+        "github:bitworks-io/fast-mlx",
+        "github:flashinfer-ai/flashinfer",
+        "github:ggml-org/llama.cpp",
+        "github:geeeekexplorer/nano-vllm"
+      ],
+      "anchor_recall_at5": 0.3333333333333333,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "پشتیبان گیری فایل با حذف داده تکراری",
+      "relevant": [
+        "github:restic/restic"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "Python mathematical animation rendering",
+      "relevant": [
+        "github:3b1b/manim"
+      ],
+      "result_count": 2,
+      "top5": [
+        "github:manimcommunity/manim",
+        "github:3b1b/manim"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "مرور خودکار تغییرات Pull Request و بازبینی کد",
+      "relevant": [
+        "github:the-pr-agent/pr-agent",
+        "github:alibaba/open-code-review"
+      ],
+      "result_count": 3,
+      "top5": [
+        "github:the-pr-agent/pr-agent",
+        "github:google/elephant-goldfish-model",
+        "github:alibaba/open-code-review"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "رزرو واقعی هتل با پرداخت تضمین شده",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "certified private runtime security audit completed",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "guaranteed 99 percent Persian OCR accuracy verified",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "سامانه صدور رسمی گذرنامه و تمدید ویزا",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "proven profitable live gold market signals broker execution",
+      "relevant": [],
+      "result_count": 1,
+      "top5": [
+        "github:nautechsystems/nautilus_trader"
+      ],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": false
+    }
+  ],
+  "gate": "FAIL_TARGET"
+}

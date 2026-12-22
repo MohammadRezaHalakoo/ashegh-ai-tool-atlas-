@@ -27,6 +27,7 @@ jobs:
       - name: Four-viewport browser regression
         run: python scripts/test_home_browser.py
       - name: Keyboard and WCAG automated checks
+        if: always()
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_accessibility_browser.py

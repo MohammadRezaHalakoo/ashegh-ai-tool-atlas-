@@ -115,4 +115,10 @@ def main():
     finally:
         server.shutdown()
 if __name__=='__main__':
-    main()
+    try:
+        main()
+    except Exception as exc:
+        import traceback
+        detail=' | '.join(traceback.format_exc().splitlines()[-15:]).replace('%','%25').replace('\n','%0A').replace('\r','%0D')
+        print('::error::Browser smoke failure: '+detail,flush=True)
+        raise

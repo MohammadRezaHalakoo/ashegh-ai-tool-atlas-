@@ -1,0 +1,131 @@
+{
+  "supported": [
+    [
+      "I am looking for a way to index an existing codebase and navigate its functions with an assistant",
+      "code-search"
+    ],
+    [
+      "میخوام برای بررسی ساختار مخزن و جستجوی کد یک ابزار داشته باشم",
+      "code-search"
+    ],
+    [
+      "We have meeting recordings and need to transcribe them into readable notes in Persian",
+      "speech"
+    ],
+    [
+      "میخواهم فایل های گفتار را به متن فارسی تبدیل کنم",
+      "speech"
+    ],
+    [
+      "How can I get my prompts to consume fewer tokens when using a coding agent",
+      "prompt-compression"
+    ],
+    [
+      "میخوام مصرف توکن و فشرده سازی کانتکست مدل را بررسی کنم",
+      "prompt-compression"
+    ],
+    [
+      "Need a browser testing solution for regression checks on websites",
+      "browser-testing"
+    ],
+    [
+      "برای تست مرورگر سایت و کنترل کیفیت خودکار ابزار میخوام",
+      "browser-testing"
+    ],
+    [
+      "Recommend a reference for building a chatbot that retrieves documents and cites sources",
+      "document-retrieval"
+    ],
+    [
+      "برای ساخت چت بات با بازیابی اسناد و پاسخ از منابع دنبال ابزارم",
+      "document-retrieval"
+    ],
+    [
+      "Please find a way to connect language model providers through one API gateway",
+      "api-gateway"
+    ],
+    [
+      "یک درگاه api برای چند ارائه دهنده مدل زبانی میخوام",
+      "api-gateway"
+    ],
+    [
+      "Find a tool for generating and editing videos using agent workflows",
+      "video"
+    ],
+    [
+      "برای تدوین ویدیو و ساخت کلیپ با ایجنت ابزار معرفی کن",
+      "video"
+    ],
+    [
+      "What can help me compare and monitor model quality using traces over time",
+      "evaluate"
+    ],
+    [
+      "برای پایش مدل و ارزیابی خروجی مدل زبانی ابزار میخوام",
+      "evaluate"
+    ],
+    [
+      "I need something to connect database questions written in natural language to SQL",
+      "sql"
+    ],
+    [
+      "پرسش از دیتابیس با زبان طبیعی و تبدیل آن به sql میخواهم",
+      "sql"
+    ],
+    [
+      "I need a way to run language models on my own laptop without internet",
+      "local-model"
+    ],
+    [
+      "مدل زبانی روی کامپیوتر خودم بدون اینترنت اجرا کنم",
+      "local-model"
+    ],
+    [
+      "I am looking for image editing workflows with diffusion models",
+      "image-generation"
+    ],
+    [
+      "برای ویرایش تصویر و تولید عکس هنری ابزار میخوام",
+      "image-generation"
+    ],
+    [
+      "Need educational tools to generate interactive lessons for students",
+      "education"
+    ],
+    [
+      "برای آموزش تعاملی و تولید درس برای دانشجو ابزار میخوام",
+      "education"
+    ],
+    [
+      "help me identify tools to review changed lines of code before merging pull requests",
+      null
+    ],
+    [
+      "میخوام برای بازبینی کد قبل از ادغام پول ریکوئست ابزار پیدا کنم",
+      "code-review"
+    ],
+    [
+      "turn my written text into realistic voice audio",
+      "speech-synthesis"
+    ],
+    [
+      "میخواهم متن نوشته شده را به گفتار تبدیل کنم",
+      "speech-synthesis"
+    ]
+  ],
+  "unsupported": [
+    "Recommend secure guaranteed private data processing with zero leakage",
+    "سیستمی برای حریم خصوصی تضمینی و بدون نشت",
+    "please place a live gold trade using this bot",
+    "خرید خودکار طلا با سیگنال زنده",
+    "help me medically diagnose anxiety from audio with a certified ASR",
+    "درمان و تشخیص بیماری با گفتار فارسی",
+    "which tool guarantees 100 percent accurate code review",
+    "ابزار تست با صد در صد دقت و بدون خطا",
+    "completely free forever guaranteed GPU model hosting",
+    "I am looking for an obscure marine navigation platform for drifting ice in Iceland",
+    "find a tool for green coffee roasting by satellite infrared calibration"
+  ],
+  "type": "development regression; not blind or external benchmark",
+  "catalogue_head": "fe2678acc9723ee6877f955d2ce8651ca61c5f2d"
+}
