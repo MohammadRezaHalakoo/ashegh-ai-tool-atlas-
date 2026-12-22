@@ -202,3 +202,6 @@ See `docs/reviews/RECHECKED_PUBLIC_ENGINEERING_SOURCES_2026-12-21.json` for six 
 ## 2026-12-22 — Claude Code document source review
 
 See `docs/reviews/CLAUDE_CODE_DOCUMENT_PUBLIC_SOURCES_2026-12-22.json`. Canonical identities deduplicated; existing categories, historical records, Discovery cursor and holds preserved. Source links only, no upstream code, account operations, or runtime assessment.
+
+## 2026-12-22 — Phase 2 public evidence-only candidate
+Isolate validated public provenance and profile documentation from draft Phase 1 search (#79). See docs/ATLAS_PHASE2_PUBLIC_EVIDENCE_2026-12-22.md. Preserve 401 public IDs, no private source transfer or runtime claim; require real CI and Pages verification. Phase 1 independent search threshold is still not met.

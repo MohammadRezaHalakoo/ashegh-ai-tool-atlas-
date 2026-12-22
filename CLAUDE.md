@@ -233,3 +233,6 @@ See docs/ATLAS_PRODUCT_UPGRADE_2026-12-22.md and research/atlas-competitive-benc
 ## 2026-12-22 — Fixed legacy Atlas public source review
 
 28 independently verified public sources added through pinned upstream README and root terms, see docs/reviews/FIXED_LEGACY_PUBLIC_SOURCES_2026-12-22.json. Retains 24 categories and current site builders. 401 public profiles; source/reference only, no model, account, data, installation or runtime approval. No private registry or private records copied. Regenerate site and public evidence; CI and live publication gate.
+
+## 2026-12-22 — Phase 2 public evidence-only candidate
+Isolate validated public provenance and profile documentation from draft Phase 1 search (#79). See docs/ATLAS_PHASE2_PUBLIC_EVIDENCE_2026-12-22.md. Preserve 401 public IDs, no private source transfer or runtime claim; require real CI and Pages verification. Phase 1 independent search threshold is still not met.
