@@ -40,3 +40,20 @@ assert.equal(d.unchecked_review_steps.length,5);
 assert(!JSON.stringify(d).includes('git clone'));assert(!JSON.stringify(d).includes('/home/user'));
 assert.equal(makeStackDraft(config,['frontend'],runtimes.map(c=>c.id)).candidates.length,0);
 console.log('Bootstrap draft tests passed: source identity, profile scope, deduplication, unknown compatibility, overlap warning, non-executable export');
+const pins=new Map(require('../data/public_pinned_evidence.json').items.map(x=>[x.id,x]));
+for(const c of config.stackCandidates){
+ const p=pins.get(c.id);
+ assert.equal(c.evidence.source_pin,p?.source_pin??null);
+ assert.deepEqual(c.evidence.documentation,p?.documentation.map(x=>x.url)??[]);
+ assert.equal(c.evidence.status,p?'PINNED_PUBLIC_REFERENCE':'NO_PUBLIC_PIN_RECORDED');
+}
+const sdd=makeStackDraft(config,['ai'],['github:github/spec-kit','github:ollama/ollama'],{host:'codex',compute:'cpu_only',data:'private',network:'offline'});
+assert.equal(sdd.schema_version,'1.1');
+assert.equal(sdd.candidates[0].version_pin,'NOT_SELECTED');
+assert(sdd.sdd.includes('CONSTITUTION')&&sdd.sdd.includes('REVIEW_AND_TEST'));
+for(const flag of ['CPU_MODEL_MEMORY_AND_LATENCY_REVIEW','PRIVATE_DATA_FLOW_AND_DISCLOSURE_REVIEW','OFFLINE_DEPENDENCIES_AND_REMOTE_SERVICE_REVIEW','HOST_SKILL_DISCOVERY_AND_INTEGRATION_REVIEW','MISSING_PUBLIC_PIN_REVIEW'])assert(sdd.review_flags.includes(flag));
+assert(!sdd.review_flags.includes('ENVIRONMENT_INPUT_INCOMPLETE'));
+assert.equal(sdd.installation_authorized,false);
+assert.equal(makeStackDraft(config,['ai'],[],{host:'<script>'}).environment.host,'unknown');
+assert.equal(makeStackDraft(config,['security'],['github:github/spec-kit']).sdd,null);
+console.log('Phase 5 environment + source pin + optional SDD boundaries passed');

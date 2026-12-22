@@ -22,13 +22,25 @@ function eligibleStackCandidates(config, profiles) {
  const valid=new Set(profiles.filter(p=>Object.hasOwn(config.profiles,p)));
  return (config.stackCandidates||[]).filter(c=>c.profiles.some(p=>valid.has(p)));
 }
-function makeStackDraft(config, profiles, chosen) {
+const environmentOptions={host:['unknown','codex','claude_code','other'],compute:['unknown','cpu_only','gpu_available'],data:['unknown','public','private'],network:['unknown','offline','approved_remote']};
+function normalizeEnvironment(input={}) {
+ return Object.fromEntries(Object.entries(environmentOptions).map(([k,opts])=>[k,opts.includes(input[k])?input[k]:'unknown']));
+}
+function makeStackDraft(config, profiles, chosen, input={}) {
  const valid=[...new Set(profiles.filter(p=>Object.hasOwn(config.profiles,p)))].sort();
  const ids=new Set(chosen);
- const candidates=eligibleStackCandidates(config,valid).filter(c=>ids.has(c.id)).map(c=>({id:c.id,name:c.name,source:c.source,role:c.role,source_status:c.sourceStatus,compatibility:'UNKNOWN',version_pin:'NOT_SELECTED',prerequisite:c.prerequisite,review_status:'NOT_RUN',runtime_status:'NOT_RUN'}));
+ const candidates=eligibleStackCandidates(config,valid).filter(c=>ids.has(c.id)).map(c=>({id:c.id,name:c.name,source:c.source,role:c.role,source_status:c.sourceStatus,compatibility:'UNKNOWN',version_pin:'NOT_SELECTED',source_evidence:c.evidence||{status:'NO_PUBLIC_PIN_RECORDED'},prerequisite:c.prerequisite,review_status:'NOT_RUN',runtime_status:'NOT_RUN'}));
  const roles=new Map();for(const c of candidates){if(!roles.has(c.role))roles.set(c.role,[]);roles.get(c.role).push(c.id)}
  const potential_overlap=[...roles.entries()].filter(([,ids])=>ids.length>1).map(([role,ids])=>({role,ids,status:'REVIEW_NEEDED_NOT_CONFIRMED_CONFLICT'}));
- return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_RESEARCH_REFERENCE_DRAFT',profiles:valid,candidates,compatibility:'UNKNOWN',review_status:'NOT_RUN',runtime_status:'NOT_RUN',potential_overlap,unchecked_review_steps:stackReviewChecks.slice(),installation_authorized:false};
+ const environment=normalizeEnvironment(input), review_flags=[];
+ if(Object.values(environment).includes('unknown'))review_flags.push('ENVIRONMENT_INPUT_INCOMPLETE');
+ if(environment.compute==='cpu_only'&&candidates.some(c=>c.role==='model_runtime'))review_flags.push('CPU_MODEL_MEMORY_AND_LATENCY_REVIEW');
+ if(environment.data==='private')review_flags.push('PRIVATE_DATA_FLOW_AND_DISCLOSURE_REVIEW');
+ if(environment.network==='offline')review_flags.push('OFFLINE_DEPENDENCIES_AND_REMOTE_SERVICE_REVIEW');
+ if(candidates.some(c=>['workflow_skill','specification','design'].includes(c.role)))review_flags.push('HOST_SKILL_DISCOVERY_AND_INTEGRATION_REVIEW');
+ if(candidates.some(c=>c.source_evidence.status!=='PINNED_PUBLIC_REFERENCE'))review_flags.push('MISSING_PUBLIC_PIN_REVIEW');
+ const sdd=candidates.some(c=>c.id==='github:github/spec-kit')?['CONSTITUTION','SPECIFICATION','PLAN','TASKS','REVIEW_AND_TEST']:null;
+ return {schema_version:'1.1',environment,review_flags,sdd,draft_type:'NON_EXECUTABLE_RESEARCH_REFERENCE_DRAFT',profiles:valid,candidates,compatibility:'UNKNOWN',review_status:'NOT_RUN',runtime_status:'NOT_RUN',potential_overlap,unchecked_review_steps:stackReviewChecks.slice(),installation_authorized:false};
 }
 if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft};
 if(typeof document!=='undefined'){
@@ -41,14 +53,22 @@ if(typeof document!=='undefined'){
  let lang='en';$('source').value='/home/user/reviewed-skills/my-skill';
 
  const stackSelection=new Set();
- const stackRolesFa={design:'طراحی',browser_testing:'آزمون مرورگر',docs_retrieval:'بازیابی مستندات',vector_store:'ذخیره‌ساز برداری',orchestrator:'هماهنگ‌کننده',model_runtime:'محیط اجرای مدل',workflow_skill:'مهارت گردش‌کار',evaluation:'ارزیابی',security_review:'بازبینی امنیت',backup:'پشتیبان‌گیری'};
+ const stackRolesFa={design:'طراحی',browser_testing:'آزمون مرورگر',docs_retrieval:'بازیابی مستندات',vector_store:'ذخیره‌ساز برداری',orchestrator:'هماهنگ‌کننده',model_runtime:'محیط اجرای مدل',workflow_skill:'مهارت گردش‌کار',specification:'طراحی مبتنی بر مشخصات',evaluation:'ارزیابی',security_review:'بازبینی امنیت',backup:'پشتیبان‌گیری'};
  const stackRole=role=>lang==='fa'?(stackRolesFa[role]||role):role.replace(/_/g,' ');
  const stackStrings={
  en:{title:'Candidate stack · review draft',intro:'Choose public source-only references for the selected project profiles. Nothing is installed, invoked, or approved. Compatibility, costs and runtime are unverified.',legend:'Optional candidate references',empty:'No candidates for these profiles.',unknown:'Compatibility unknown · review required',profile:'Atlas profile',source:'Source',selected:'Selected',overlap:'Potential role overlap to review (not a proven conflict): ',checks:'Review and evidence checklist (not completed)',export:'Copyable JSON review draft (not executable)',items:['Pin and independently inspect exact source, license and revision.','Verify dependencies, host/client support, permissions and prerequisites.','Inspect data flow, local/remote access, costs and secrets; obtain separate authorization.','Check role overlap, resource/port/version conflicts and rollback plan.','Run an isolated test and preserve actual discovery, invocation, and evidence receipts.']},
  fa:{title:'پشته پیشنهادی · پیش‌نویس بررسی',intro:'برای پروفایل‌های انتخابی، منابع عمومی پیشنهادی را انتخاب کنید. هیچ چیز نصب، اجرا یا تأیید نمی‌شود. سازگاری، هزینه و اجرای واقعی احراز نشده‌ است.',legend:'منابع پیشنهادی اختیاری',empty:'برای پروفایل‌های انتخاب‌شده منبع پیشنهادی وجود ندارد.',unknown:'سازگاری نامعلوم · نیازمند بررسی',profile:'پروفایل اطلس',source:'منبع',selected:'انتخاب‌شده',overlap:'هم‌پوشانی احتمالی نقش‌ها برای بررسی (تعارض قطعی نیست): ',checks:'چک‌لیست بررسی و شواهد (هنوز انجام نشده)',export:'پیش‌نویس JSON قابل کپی (غیرقابل اجرا)',items:['منبع دقیق، مجوز و نسخه را مستقل بررسی و ثابت کنید.','وابستگی، پشتیبانی میزبان و کلاینت، مجوزها و پیش‌نیازها را احراز کنید.','جریان داده، دسترسی محلی یا راه دور، هزینه و اسرار را بررسی کنید؛ تأیید جداگانه بگیرید.','هم‌پوشانی نقش‌ها، تعارض منابع یا پورت و نسخه و مسیر بازگشت را بررسی کنید.','آزمون ایزوله اجرا کنید و رسید واقعی شناسایی، فراخوانی و شواهد را نگه دارید.']}
  };
+ const envLabels={
+ en:{host:'Target host',compute:'Compute',data:'Data sensitivity',network:'Network permission',unknown:'Unknown',codex:'Codex',claude_code:'Claude Code',other:'Other',cpu_only:'CPU only',gpu_available:'GPU available (capacity not verified)',public:'Public',private:'Private',offline:'Offline only',approved_remote:'Remote allowed by project owner',pin:'Recorded source pin (not selected for install)',missing:'No public source pin recorded',sdd:'Spec-driven workflow · manual review',steps:['Set project constitution','Review specification','Review implementation plan','Review bounded tasks','Validate with tests and receipts'],guide:'Spec Kit pinned source review',flags:{ENVIRONMENT_INPUT_INCOMPLETE:'Environment details incomplete',CPU_MODEL_MEMORY_AND_LATENCY_REVIEW:'Check model memory and inference latency on CPU',PRIVATE_DATA_FLOW_AND_DISCLOSURE_REVIEW:'Review private data flow and disclosure before remote use',OFFLINE_DEPENDENCIES_AND_REMOTE_SERVICE_REVIEW:'Check offline dependency availability and remote service requirements',HOST_SKILL_DISCOVERY_AND_INTEGRATION_REVIEW:'Verify host skill discovery and agent integration',MISSING_PUBLIC_PIN_REVIEW:'Obtain immutable source pins for unpinned references'}},
+ fa:{host:'میزبان هدف',compute:'سخت‌افزار',data:'حساسیت داده',network:'مجوز شبکه',unknown:'نامشخص',codex:'Codex',claude_code:'Claude Code',other:'سایر',cpu_only:'فقط CPU',gpu_available:'GPU در دسترس (ظرفیت احراز نشده)',public:'عمومی',private:'خصوصی',offline:'فقط آفلاین',approved_remote:'راه دور با اجازه مالک پروژه',pin:'نسخه مستند منبع (نه نسخه انتخاب‌شده برای نصب)',missing:'نسخه ثابت منبع عمومی ثبت نشده',sdd:'گردش‌کار مبتنی بر مشخصات · بررسی دستی',steps:['تعیین اصول پروژه','بازبینی مشخصات','بازبینی طرح پیاده‌سازی','بازبینی وظایف محدود','اعتبارسنجی با تست و رسید'],guide:'بررسی منبع ثابت Spec Kit',flags:{ENVIRONMENT_INPUT_INCOMPLETE:'جزئیات محیط ناقص است',CPU_MODEL_MEMORY_AND_LATENCY_REVIEW:'حافظه و تأخیر اجرای مدل روی CPU را بررسی کنید',PRIVATE_DATA_FLOW_AND_DISCLOSURE_REVIEW:'قبل از استفاده راه دور، جریان و افشای داده خصوصی را بررسی کنید',OFFLINE_DEPENDENCIES_AND_REMOTE_SERVICE_REVIEW:'وابستگی آفلاین و نیاز به سرویس راه دور را بررسی کنید',HOST_SKILL_DISCOVERY_AND_INTEGRATION_REVIEW:'شناسایی مهارت و اتصال ایجنت به میزبان را احراز کنید',MISSING_PUBLIC_PIN_REVIEW:'نسخه ثابت منابع فاقد نسخه را احراز کنید'}}};
+ function renderEnvironment(){
+   const t=envLabels[lang];
+   for(const [k,opts] of Object.entries(environmentOptions)){const el=$('stack-'+k),prev=el.value;$('stack-'+k+'-label').textContent=t[k];el.replaceChildren(...opts.map(v=>{const o=document.createElement('option');o.value=v;o.textContent=t[v];return o}));el.value=opts.includes(prev)?prev:'unknown'}
+ }
  function updateStackDraft(){
-   const t=stackStrings[lang],d=makeStackDraft(config,selected(),[...stackSelection]);
+   const t=stackStrings[lang],d=makeStackDraft(config,selected(),[...stackSelection],Object.fromEntries(Object.keys(environmentOptions).map(k=>[k,$('stack-'+k).value])));
+   const e=envLabels[lang];$('stack-fit').replaceChildren(...d.review_flags.map(f=>{const li=document.createElement('li');li.textContent=e.flags[f];return li}));$('stack-sdd').hidden=!d.sdd;$('stack-sdd-title').textContent=e.sdd;$('stack-sdd-guide').textContent=e.guide;$('stack-sdd-steps').replaceChildren(...e.steps.map(v=>{const li=document.createElement('li');li.textContent=v;return li}));
    $('stack-draft').value=JSON.stringify(d,null,2);
    $('stack-status').textContent=t.selected+': '+d.candidates.length+(d.potential_overlap.length?' — '+t.overlap+d.potential_overlap.map(x=>stackRole(x.role)).join(', '):'');
  }
@@ -62,7 +82,7 @@ if(typeof document!=='undefined'){
      name.textContent=c.name+' · '+stackRole(c.role);label.append(box,name);
      detail.append(document.createTextNode(t.unknown+' — '+c.prerequisite[lang]+' · '));
      profile.textContent=t.profile;profile.href='../tools/'+c.id.replace(/^github:/,'').replace('/','--').toLowerCase()+'.html';
-     source.textContent=t.source;source.href=c.source;detail.append(profile,document.createTextNode(' · '),source);row.append(label,detail);return row;
+     source.textContent=t.source;source.href=c.source;detail.append(profile,document.createTextNode(' · '),source);const ev=document.createElement('p'),e=envLabels[lang];ev.textContent=c.evidence?.source_pin?e.pin+': '+c.evidence.source_pin.slice(0,12):e.missing;if(c.evidence?.documentation?.length){const a=document.createElement('a');a.textContent=' · '+t.source;a.href=c.evidence.documentation[0];ev.append(a)}row.append(label,detail,ev);return row;
    });
    if(!nodes.length){const p=document.createElement('p');p.textContent=t.empty;nodes.push(p)}
    $('stack-candidates').replaceChildren(...nodes);
@@ -76,7 +96,7 @@ if(typeof document!=='undefined'){
   $('commands').value=p.commands;$('prompt').value=p.prompt;$('skill-list').replaceChildren(...p.names.map(v=>{const el=document.createElement('li');el.textContent=v;return el}));
  }
  function localize(){
-   const prev=selected();document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('language').textContent=lang==='fa'?'English':'فارسی';
+   const prev=selected();document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('language').textContent=lang==='fa'?'English':'فارسی';$('language').setAttribute('aria-label',lang==='fa'?'English — تغییر زبان':'فارسی — Change language');
    const shell=lang==='fa'?{'skip':'رفتن به تنظیم پروژه','crumb-current':'آماده‌سازی پروژه','hero-kicker':'مهندسی پروژه','start':'تنظیم پروژه','browse-skills':'مشاهده مهارت‌ها','nav-catalogue':'کاتالوگ','nav-compare':'مقایسه','nav-profiles':'پروفایل‌ها','nav-bootstrap':'آماده‌سازی پروژه','nav-guide':'راهنما'}:{'skip':'Skip to configurator','crumb-current':'Project Bootstrap','hero-kicker':'Project engineering','start':'Configure project','browse-skills':'Browse skills','nav-catalogue':'Catalogue','nav-compare':'Compare','nav-profiles':'Profiles','nav-bootstrap':'Project Bootstrap','nav-guide':'Guide'};
    for(const [id,value] of Object.entries(shell)){if($(id))$(id).textContent=value}
    const dict=labels[lang];for(const k of Object.keys(dict)){const id=k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase());$(id).textContent=dict[k]}
@@ -85,11 +105,12 @@ if(typeof document!=='undefined'){
    $('profiles').replaceChildren(...Object.keys(config.profiles).map(p=>{const o=document.createElement('option');o.value=p;o.textContent=(config.profileLabels[p]?.[lang]||p)+' · '+p;o.selected=prev.length?prev.includes(p):p==='fullstack';return o}));
    $('registry').replaceChildren(...config.registry.map(v=>{const li=document.createElement('li');li.textContent=v;return li}));
    $('modules').replaceChildren(...config.modules.map(m=>{const sec=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');sec.className='card';h.textContent=m.title[lang];p.textContent=m.text[lang];sec.append(h,p);return sec}));
-   document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();renderStack();
+   document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();renderEnvironment();renderStack();
  }
  $('language').addEventListener('click',()=>{lang=lang==='en'?'fa':'en';localize()});
  for(const id of ['project','source','task','mode','profiles'])$(id).addEventListener('input',render);
  $('profiles').addEventListener('input',renderStack);
+ for(const k of Object.keys(environmentOptions))$('stack-'+k).addEventListener('change',updateStackDraft);
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.value);$('copy-status').textContent=lang==='fa'?'کپی شد':'Copied'}catch{el.focus();el.select();$('copy-status').textContent=lang==='fa'?'متن را دستی کپی کنید':'Copy the selected text manually'}}));
  localize();
 }
