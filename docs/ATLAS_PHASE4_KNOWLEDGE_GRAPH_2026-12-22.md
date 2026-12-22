@@ -1,0 +1,9 @@
+# Phase 4 — Knowledge Graph and Landscape
+
+Base public Phase 3 merge e261ddebd30f91e1cc12495abb29e0e3306d8dcd. Phase 3 compare CI succeeded before and after merge; its Pages deploy run 51080301842 failed after artifact upload (no github-pages artifact found by deployment action); publication must be independently recovered/verified before this phase is merged.
+
+This phase adds an evidence-bound graph to the existing ecosystem route, preserving all 401 public listings and the original category-membership map. There are 33 reviewed graph entities and 30 directional, pinned source-document relationships: model family, documented dependencies, conditional GPU prerequisites, backend, educational MCP protocol/SDK references, skill format and host documentation, interfaces and task support. No fabricated API compatibility, inferred dependency closure, runtime validation, model license clearance or installation. Each edge includes a reason, pinned source URL, revision, blob SHA, check date, review status and NOT_RUN. Concepts are explicitly distinct from catalogue IDs; all tool endpoints resolve to actual public IDs. The graph is a bounded subset, not full relationship coverage.
+
+Interactive view: network visualization plus keyboard-accessible edge controls and equivalent evidence cards, entity and relation filters, query, URL restoration, reset, no-match abstention, filtered public JSON download, full original catalogue map still available. Add link to existing ecosystem builder, canonical sitemap route, dedicated browser/axe QA. No new private records or export; all relation receipts resolve to already-published pinned documentation or claims. No tool installation or execution.
+
+Local contract suite: 69 tests passed (including source receipt checks). Exact-head CI, actual browser and Pages acceptance are required before release. Rollback: revert isolated Phase 4 commit. Subsequent Phase 5 Project Intelligence has independent gates.
