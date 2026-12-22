@@ -49,3 +49,7 @@ Full interactive benchmark is not complete; results are provisional and the publ
 - [Technical SEO receipts](C4_SEO_RECEIPTS_2026-12-22.json)
 
 23 sampled paths verified, one click effect unverified, two browser access blockers. Full mobile, accessibility, performance and runtime not established. No UI changes.
+
+## Implementation
+- [P0 search diagnostic receipt](P0_SEARCH_RECEIPT_2026-12-22.json)
+- [Product upgrade notes](../../docs/ATLAS_PRODUCT_UPGRADE_2026-12-22.md)

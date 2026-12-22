@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict"); const {normalize,contains,stateFromUrl,updateUrl}=require('../assets/ecosystem-map.js');
+assert.equal(normalize("هوش كاربري"),"هوش کاربری");
+assert.equal(contains("rag llama",["LlamaIndex","RAG & Search"]),true);
+assert.equal(contains("rag missing",["LlamaIndex","RAG & Search"]),false);
+const initial=new URL("https://example.test/?q=RAG&category=Agent+Frameworks&other=preserve#relationship-map");
+assert.deepEqual(stateFromUrl(initial,["Agent Frameworks"]),{q:"RAG",category:"Agent Frameworks"});
+assert.deepEqual(stateFromUrl(initial,["Other"]),{q:"RAG",category:""});
+const updated=updateUrl(initial,{q:"Whisper",category:"Speech & Audio"});
+assert.equal(updated.searchParams.get("q"),"Whisper");assert.equal(updated.searchParams.get("category"),"Speech & Audio"); assert.equal(updated.searchParams.get("other"),"preserve");assert.equal(updated.hash,"#relationship-map");
+const reset=updateUrl(updated,{q:"",category:""});assert.equal(reset.searchParams.has("category"),false);assert.equal(reset.searchParams.has("q"),false);
+console.log("ecosystem JS state tests PASS");

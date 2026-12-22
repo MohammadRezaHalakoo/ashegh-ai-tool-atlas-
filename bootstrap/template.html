@@ -7,6 +7,13 @@ __STYLE__</head>
 <section class="card"><h2 id="config-title"></h2><div class="detail-grid"><div class="field"><label for="mode" id="mode-label"></label><select id="mode"><option value="new">New project</option><option value="resume">Resume project</option></select><label for="profiles" id="profile-label"></label><select id="profiles" multiple size="7"></select><small id="multi"></small></div><div class="field"><label for="project" id="project-label"></label><input id="project" value="/home/user/projects/my-project" maxlength="240" autocomplete="off"><label for="source" id="source-label"></label><input id="source" maxlength="240" autocomplete="off"><label for="task" id="task-label"></label><input id="task" maxlength="300" autocomplete="off"><h3 id="skills-title"></h3><ul id="skill-list"></ul></div></div></section>
 <div class="detail-grid"><section class="card field"><h2 id="commands-title"></h2><p id="command-note"></p><label for="commands" id="commands-label"></label><textarea id="commands" readonly></textarea><button type="button" data-copy="commands" class="button reset copy"></button></section><section class="card field"><h2 id="prompt-title"></h2><p id="prompt-note"></p><label for="prompt" id="prompt-label"></label><textarea id="prompt" readonly></textarea><button type="button" data-copy="prompt" class="button reset copy"></button></section></div><p id="copy-status" role="status" aria-live="polite"></p>
 <section class="card"><h2 id="registry-title"></h2><p id="registry-note"></p><ul id="registry"></ul></section>
+<section class="card" aria-labelledby="stack-title">
+<h2 id="stack-title">Candidate stack · review draft</h2><p id="stack-intro"></p>
+<fieldset><legend id="stack-label"></legend><div id="stack-candidates"></div></fieldset>
+<p id="stack-status" role="status" aria-live="polite"></p>
+<h3 id="stack-check-title"></h3><ul id="stack-checks" class="checklist"></ul>
+<label for="stack-draft" id="stack-export-label"></label><textarea id="stack-draft" readonly dir="ltr"></textarea>
+<button type="button" data-copy="stack-draft" class="button reset copy"></button></section>
 <div class="grid" id="modules"></div>
 <section class="card"><h2 id="references-title"></h2><ul class="checklist"><li><a href="https://developers.openai.com/codex/skills">Codex skills</a></li><li><a href="https://developers.openai.com/codex/guides/agents-md">AGENTS.md</a></li><li><a href="https://agentskills.io/specification">Agent Skills specification</a></li><li><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Context engineering</a></li><li><a href="https://developer.nvidia.com/blog/tracing-agent-harness-behavior-with-nvidia-nemo-relay">Harness evaluation</a></li></ul></section>
 <noscript>JavaScript is required for the local configurator. / برای تولید دستورات جاوااسکریپت لازم است.</noscript></main><footer class="wrap foot" id="footer"></footer>
@@ -14,4 +21,3 @@ __STYLE__</head>
 <script>
 __SCRIPT__
 </script></body></html>
-

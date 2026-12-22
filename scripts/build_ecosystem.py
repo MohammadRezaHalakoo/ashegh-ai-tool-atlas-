@@ -9,6 +9,47 @@ ROOT=Path(__file__).resolve().parents[1]
 def read(name):
     return json.loads((ROOT/'data'/name).read_text(encoding='utf-8'))
 
+def relationship_map(items):
+    """Render public catalogue membership only; never infer tool compatibility."""
+    esc=html.escape
+    from build_tool_pages import slug
+    groups={}
+    for item in items:
+        groups.setdefault(item['category'], []).append(item)
+    sorted_groups=sorted(groups.items(),key=lambda pair: pair[0].casefold())
+    options=[]
+    nodes=[]
+    for index,(category,members) in enumerate(sorted_groups,1):
+        node_id=f'map-category-{index}'
+        options.append(f'<option value="{esc(category,quote=True)}">{esc(category)}</option>')
+        children=[]
+        for item in sorted(members,key=lambda x:(x['name'].casefold(),x['id'].casefold())):
+            public_id=esc(item['id'],quote=True)
+            name=esc(item['name'])
+            profile=esc('../tools/'+slug(item)+'.html',quote=True)
+            children.append(f'<li data-map-tool-id="{public_id}"><a href="{profile}">{name}</a></li>')
+        nodes.append(
+            f'<details class="notice" id="{node_id}" data-map-category="{esc(category,quote=True)}">'
+            f'<summary><strong>{esc(category)}</strong> · <span data-map-count>{len(members)}</span> tools</summary>'
+            f'<p><a href="?{esc(urlencode({"category":category}),quote=True)}#relationship-map">Open category map</a>'
+            ' · <a href="../tools/?'+esc(urlencode({'category':category}),quote=True)
+            +'#catalogue">Catalogue filters</a></p>'
+            f'<ul class="checklist" aria-label="{esc(category,quote=True)} tools">{"".join(children)}</ul></details>'
+        )
+    return f"""<section aria-labelledby="relationship-map" class="notice">
+<h2 id="relationship-map">Explore catalogue relationships <span lang="fa" dir="rtl">| نقشهٔ ارتباط دسته‌ها و ابزارها</span></h2>
+<p>This map connects each public category to its listed tools. Membership is a catalogue relationship, not integration, compatibility, endorsement, or runtime acceptance.</p>
+<p lang="fa" dir="rtl">این نقشه فقط عضویت ابزارها در دستهٔ عمومی را نشان می‌دهد؛ اتصال فنی، سازگاری یا اجرای آزموده‌شده را اثبات نمی‌کند.</p>
+<form id="map-controls" class="filters" role="search" aria-label="Filter map" hidden>
+<div class="field"><label for="map-query">Find a category or tool</label><input id="map-query" name="q" type="search" autocomplete="off" placeholder="RAG, Whisper, MCP"></div>
+<div class="field"><label for="map-category">Category</label><select id="map-category" name="category"><option value="">All categories</option>{"".join(options)}</select></div>
+<button class="button reset" type="reset">Reset map</button></form>
+<p id="map-status" class="help" role="status">{len(items)} tools in {len(groups)} categories.</p>
+<p class="help" id="map-empty" hidden>No tools match these filters. Try another query or reset.</p>
+<noscript><p>The map remains browsable via the category disclosure lists. Search and combined filtering require JavaScript.</p></noscript>
+<div id="map-groups" class="grid">{"".join(nodes)}</div></section>"""
+
+
 def build():
     items=read('public_examples.json')['items']
     api=read('free_ai_model_api.json')
@@ -31,7 +72,7 @@ def build():
     logo=home[start:end]
     out=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
+<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
 <body><a class="skip" href="#content">Skip to ecosystem</a><header class="dark top"><nav class="wrap nav" aria-label="Site navigation">
 <a href="../index.html" class="brand">{logo}Ashegh AI Tool Atlas</a><div class="navlinks"><a href="../tools/">Catalogue</a><a href="../compare/">Compare</a><a href="../project-bootstrap/">Project Bootstrap</a><a href="./" aria-current="page">Ecosystem</a></div>
 </nav></header>
@@ -42,12 +83,14 @@ def build():
 <ul class="checklist"><li><a href="../tools/">Tool catalogue</a>: <strong id="public-count">{len(items)}</strong> source-linked tools in <strong id="category-count">{len(categories)}</strong> categories.</li>
 <li><a href="../project-bootstrap/">Project Bootstrap &amp; Native Skills</a>: bilingual educational guide, not an installed skill bundle.</li>
 <li><a href="../free-ai-api/">Free AI Model &amp; API Atlas</a>: <strong>{len(api['providers'])}</strong> providers, <strong>{len(api['models'])}</strong> documented model endpoints and <strong>{len(api['routes'])}</strong> dynamic router. Runtime and free access are not verified.</li>
+<li><a href="freshness/">Source freshness and public evidence</a>: metadata dates, explicit missing snapshots and reviewed contribution entry.</li>
 <li><a href="ai-build-guide/">AI build and token guide</a>: starter projects, role-based rollout and reviewed token claims.</li>
 <li><a href="../compare/">Comparison guides</a>: model serving, retrieval, agent frameworks and MCP.</li></ul></section>
 <section class="notice"><h2>How to read the listings</h2><p>Source review, local installation, native skill discovery and task acceptance are separate. Historical trading research lists charting and backtesting references only. The site does not publish private registry rows, unpublished research, or live trading instructions.</p>
 <p lang="fa" dir="rtl">ثبت منبع به معنی نصب، اجرای اسکیل یا تأیید امنیت نیست. بخش ترید فقط برای چارت تاریخی و بک‌تست است.</p></section>
 <section aria-labelledby="all-categories"><div class="headrow"><h2 id="all-categories">All catalogue categories <span lang="fa" dir="rtl">| همهٔ دسته‌ها</span></h2></div><div class="grid">{''.join(cards)}</div></section>
-</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer></body></html>
+{relationship_map(items)}
+</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer><script src="../assets/ecosystem-map.js" defer></script></body></html>
 """
     dest=ROOT/'ecosystem'/'index.html'
     dest.parent.mkdir(exist_ok=True)

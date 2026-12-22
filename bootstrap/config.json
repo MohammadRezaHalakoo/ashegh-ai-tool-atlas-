@@ -167,5 +167,180 @@
         "fa": "انتخاب پروفایل، نصب با قفل، شناسایی Native، فراخوانی واقعی و پذیرش را جدا بررسی کن. آزمون‌های ایزوله شامل خواندن در برنامهٔ فول‌استک، بازیابی محدود و بازیابی مخزن هستند؛ این آزمون‌ها اجرای مدل روی سیستم تو را ثابت نمی‌کنند. مقایسهٔ توکن و هزینه نیازمند وظیفهٔ ثابت، مدل مجاز و دادهٔ واقعی است؛ کاهش مصرف ادعا نشده است."
       }
     }
+  ],
+  "stackCandidates": [
+    {
+      "id": "github:anthropics/skills",
+      "name": "frontend-design",
+      "source": "https://github.com/anthropics/skills",
+      "role": "design",
+      "profiles": [
+        "fullstack",
+        "frontend"
+      ],
+      "prerequisite": {
+        "en": "Inspect exact skill path, supported client and ancillary files.",
+        "fa": "مسیر دقیق مهارت، میزبان سازگار و فایل‌های همراه را بررسی کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:microsoft/playwright",
+      "name": "Playwright",
+      "source": "https://github.com/microsoft/playwright",
+      "role": "browser_testing",
+      "profiles": [
+        "fullstack",
+        "frontend",
+        "backend",
+        "core"
+      ],
+      "prerequisite": {
+        "en": "Confirm browser dependencies, supported runtime and permitted test target.",
+        "fa": "وابستگی مرورگر، محیط اجرا و مقصد مجاز آزمون را احراز کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:upstash/context7",
+      "name": "context7",
+      "source": "https://github.com/upstash/context7",
+      "role": "docs_retrieval",
+      "profiles": [
+        "fullstack",
+        "frontend",
+        "backend",
+        "ai"
+      ],
+      "prerequisite": {
+        "en": "Inspect transport, external access, data flow and applicable limits.",
+        "fa": "روش اتصال، دسترسی بیرونی، جریان داده و محدودیت‌ها را بررسی کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:qdrant/qdrant",
+      "name": "qdrant",
+      "source": "https://github.com/qdrant/qdrant",
+      "role": "vector_store",
+      "profiles": [
+        "database",
+        "backend",
+        "ai"
+      ],
+      "prerequisite": {
+        "en": "Confirm storage, deployment, persistence and data protection requirements.",
+        "fa": "ذخیره‌سازی، استقرار، پایداری و حفاظت داده را احراز کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:langchain-ai/langgraph",
+      "name": "langgraph",
+      "source": "https://github.com/langchain-ai/langgraph",
+      "role": "orchestrator",
+      "profiles": [
+        "ai",
+        "core"
+      ],
+      "prerequisite": {
+        "en": "Check language/runtime dependencies and state/retry semantics.",
+        "fa": "وابستگی زبان و محیط اجرا و منطق وضعیت و تلاش مجدد را بررسی کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:ollama/ollama",
+      "name": "ollama",
+      "source": "https://github.com/ollama/ollama",
+      "role": "model_runtime",
+      "profiles": [
+        "ai"
+      ],
+      "prerequisite": {
+        "en": "Check hardware, model license and host/network exposure.",
+        "fa": "سخت‌افزار، مجوز مدل و دسترسی میزبان یا شبکه را احراز کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:ggml-org/llama.cpp",
+      "name": "llama.cpp",
+      "source": "https://github.com/ggml-org/llama.cpp",
+      "role": "model_runtime",
+      "profiles": [
+        "ai"
+      ],
+      "prerequisite": {
+        "en": "Check hardware, model format/license and host dependencies.",
+        "fa": "سخت‌افزار، قالب و مجوز مدل و وابستگی میزبان را احراز کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "name": "superpowers",
+      "source": "https://github.com/obra/superpowers",
+      "role": "workflow_skill",
+      "profiles": [
+        "core",
+        "fullstack",
+        "frontend",
+        "backend"
+      ],
+      "prerequisite": {
+        "en": "Review bundled skills, hooks and permissions before considering activation.",
+        "fa": "مهارت‌های بسته، هوک‌ها و مجوزها را پیش از فعال‌سازی بررسی کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:arize-ai/phoenix",
+      "name": "phoenix",
+      "source": "https://github.com/Arize-ai/phoenix",
+      "role": "evaluation",
+      "profiles": [
+        "ai",
+        "devops",
+        "core"
+      ],
+      "prerequisite": {
+        "en": "Check model/provider integration, telemetry redaction and retention.",
+        "fa": "ادغام مدل یا سرویس، حذف داده حساس از تله‌متری و نگه‌داری داده را بررسی کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:cloudflare/security-audit-skill",
+      "name": "Security Audit",
+      "source": "https://github.com/cloudflare/security-audit-skill",
+      "role": "security_review",
+      "profiles": [
+        "security",
+        "devops",
+        "fullstack",
+        "backend"
+      ],
+      "prerequisite": {
+        "en": "Read the exact skill source, actions and permission scope; obtain independent review.",
+        "fa": "منبع دقیق مهارت، عملیات و دامنه مجوز را بخوانید و ارزیابی مستقل بگیرید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    },
+    {
+      "id": "github:restic/restic",
+      "name": "restic",
+      "source": "https://github.com/restic/restic",
+      "role": "backup",
+      "profiles": [
+        "devops",
+        "database"
+      ],
+      "prerequisite": {
+        "en": "Confirm approved storage target, backup permissions and recovery drill.",
+        "fa": "مقصد مجاز ذخیره، مجوز پشتیبان‌گیری و تمرین بازیابی را احراز کنید."
+      },
+      "sourceStatus": "SOURCE_LINK_VERIFIED_ONLY"
+    }
   ]
 }
