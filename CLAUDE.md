@@ -228,3 +228,8 @@ All 26 external browser dispositions recorded: 23 sampled successful task paths,
 ## 2026-12-22 — Atlas product upgrade P0/P1/P2 bounded implementation
 
 See docs/ATLAS_PRODUCT_UPGRADE_2026-12-22.md and research/atlas-competitive-benchmark/P0_SEARCH_RECEIPT_2026-12-22.json. Bilingual intent aliases, public evidence sidecar/source coverage, multi-facet search, side-by-side comparison, accessible category relationship map, freshness and public JSON, typed provider/model/route evidence, and review-first Bootstrap stack drafts on the original public builders. Existing 373 public IDs, 24 categories and API references retained; no private export or automatic install. 51 integrated local unit tests, Bootstrap and ecosystem JS suites passed; 385 routes generated. Browser four-width/axe/Web Vitals and fully verified compatibility remain pending; no runtime acceptance or inflated metrics. Rollback by reverting isolated implementation PR.
+
+
+## 2026-12-22 — Fixed legacy Atlas public source review
+
+28 independently verified public sources added through pinned upstream README and root terms, see docs/reviews/FIXED_LEGACY_PUBLIC_SOURCES_2026-12-22.json. Retains 24 categories and current site builders. 401 public profiles; source/reference only, no model, account, data, installation or runtime approval. No private registry or private records copied. Regenerate site and public evidence; CI and live publication gate.
