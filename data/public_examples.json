@@ -25,6 +25,13 @@
       "url": "https://github.com/51bodila/all-uncensored-ai"
     },
     {
+      "id": "github:abdulwaheedsyed/rowsmith",
+      "name": "Rowsmith",
+      "category": "Data Engineering",
+      "description": "Self-hosted multi-database workspace reference. Database access, credentials and migrations require separate authorization.",
+      "url": "https://github.com/abdulwaheedsyed/Rowsmith"
+    },
+    {
       "id": "github:ace-music/ace-music-v1-flash",
       "name": "ACE Music V1 Flash",
       "category": "Speech & Audio",
@@ -37,6 +44,20 @@
       "category": "Speech & Audio",
       "url": "https://github.com/ACE-Music/ACE-Step-1.5",
       "description": "Music generation project; model and output rights must be checked separately."
+    },
+    {
+      "id": "github:activepieces/activepieces",
+      "name": "Activepieces",
+      "category": "Automation & Integration",
+      "description": "Workflow automation and connector framework reference; root terms distinguish enterprise components. No accounts or workflows connected.",
+      "url": "https://github.com/activepieces/activepieces"
+    },
+    {
+      "id": "github:acupof-ai/cachedmoe",
+      "name": "cachedMoE",
+      "category": "Model Optimization",
+      "description": "Research inference implementation that explores expert caching on AMD hardware; reported performance not reproduced.",
+      "url": "https://github.com/acupof-ai/cachedMoE"
     },
     {
       "id": "github:adbar/trafilatura",
@@ -65,6 +86,13 @@
       "category": "Interfaces",
       "description": "Agent-to-interface event protocol and examples.",
       "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+      "id": "github:agbossjs/agboss",
+      "name": "AGBoss",
+      "category": "Evaluation & Observability",
+      "description": "Typed agent-harness language and compilation framework reference; installation and verification claims not tested.",
+      "url": "https://github.com/agbossjs/agboss"
     },
     {
       "id": "github:agentscope-ai/agentscope",
@@ -130,6 +158,13 @@
       "description": "Terminal coding collaboration; no model, files or command execution tested."
     },
     {
+      "id": "github:aipoch/open-science",
+      "name": "AIPOCH Open-Science",
+      "category": "Learning & Education",
+      "description": "Local-first research workbench for reproducible documentation and evidence artifacts. No research execution or connector access.",
+      "url": "https://github.com/aipoch/open-science"
+    },
+    {
       "id": "github:alchaincyf/huashu-design",
       "name": "Huashu Design",
       "category": "Interfaces",
@@ -158,6 +193,13 @@
       "description": "Agent skills for software engineering and business workflows, including a marketing collection."
     },
     {
+      "id": "github:alleyxd/citemark",
+      "name": "Citemark",
+      "category": "RAG & Search",
+      "description": "Document question-answering reference using hybrid retrieval, reranking and citations; accuracy not evaluated.",
+      "url": "https://github.com/alleyxd/Citemark"
+    },
+    {
       "id": "github:amd-agi/hyperloom",
       "name": "HyperLoom",
       "category": "AI Infrastructure",
@@ -165,11 +207,32 @@
       "description": "ROCm research harness for profiling and tuning model inference; no speed or compatibility claims verified."
     },
     {
+      "id": "github:ameyaki/retrieval-observatory",
+      "name": "Retrieval Observatory",
+      "category": "Evaluation & Observability",
+      "description": "Retrieval quality evaluation and lineage investigation reference; hosted demo and benchmarks not operated.",
+      "url": "https://github.com/AmeyaKI/retrieval-observatory"
+    },
+    {
       "id": "github:amitshekhariitbhu/ai-engineering-interview-questions",
       "name": "AI Engineering Interview Questions",
       "category": "Language Learning",
       "description": "Interview preparation reference for AI engineering vocabulary and topics.",
       "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
+    },
+    {
+      "id": "github:anandude/chordex",
+      "name": "Chordex",
+      "category": "Speech & Audio",
+      "description": "Chord and lyric alignment research interface for authorized music; media rights and model output not reviewed.",
+      "url": "https://github.com/anandude/chordex"
+    },
+    {
+      "id": "github:anjok07/ultimatevocalremovergui",
+      "name": "Ultimate Vocal Remover",
+      "category": "Speech & Audio",
+      "description": "Audio source-separation interface; root license is code-only. Model, library and media rights are separate.",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui"
     },
     {
       "id": "github:ankitects/anki",
@@ -312,6 +375,27 @@
       "description": "Research-agent framework for assembling source-linked research reports; findings and tool execution not reproduced."
     },
     {
+      "id": "github:automatic1111/stable-diffusion-webui",
+      "name": "Stable Diffusion WebUI",
+      "category": "Multimodal AI",
+      "description": "Gradio-based image generation interface reference. Model licenses, output rights and execution are separate.",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+    },
+    {
+      "id": "github:awesome-alternatives/awesome-alternatives",
+      "name": "Awesome Alternatives",
+      "category": "Learning & Education",
+      "description": "Directory project for finding alternative tools; source link only, not a copy of its catalogue.",
+      "url": "https://github.com/awesome-alternatives/awesome-alternatives"
+    },
+    {
+      "id": "github:awesomeopen/awesome-open",
+      "name": "Awesome Open",
+      "category": "Learning & Education",
+      "description": "Open-source software directory; root CC0 dedication excludes separately MIT-licensed vendor component. No contents imported.",
+      "url": "https://github.com/awesomeopen/awesome-open"
+    },
+    {
       "id": "github:awslabs/mcp",
       "name": "AWS MCP Servers",
       "category": "MCP, Skills & Plugins",
@@ -366,6 +450,20 @@
       "category": "Video & Content",
       "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
       "description": "Agent skill collection for planning and organizing music-production workflows."
+    },
+    {
+      "id": "github:bitworks-io/fast-mlx",
+      "name": "fast-mlx",
+      "category": "Local Inference",
+      "description": "Research platform for MLX inference quality and serving settings on Apple Silicon; benchmarks not reproduced.",
+      "url": "https://github.com/bitworks-io/fast-mlx"
+    },
+    {
+      "id": "github:black-forest-labs/flux",
+      "name": "FLUX",
+      "category": "Multimodal AI",
+      "description": "Official image generation and editing inference source; code and model weights have distinct terms.",
+      "url": "https://github.com/black-forest-labs/flux"
     },
     {
       "id": "github:blader/humanizer",
@@ -424,6 +522,13 @@
       "description": "Text-to-SQL and analytics reference with path-specific licensing; no database connection or SQL correctness tested."
     },
     {
+      "id": "github:capsoftware/cap",
+      "name": "Cap",
+      "category": "Video & Content",
+      "description": "Screen recording software reference. Root license describes multiple component terms; recordings and services not accessed.",
+      "url": "https://github.com/CapSoftware/Cap"
+    },
+    {
       "id": "github:career-ops-hq/career-ops",
       "name": "Career Ops",
       "category": "Automation & Integration",
@@ -436,6 +541,13 @@
       "category": "Interfaces",
       "description": "Editorial guidance for clear diagrams using HTML and SVG.",
       "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "id": "github:ccplugins/awesome-claude-code-plugins",
+      "name": "Awesome Claude Code Plugins",
+      "category": "MCP, Skills & Plugins",
+      "description": "Source-linked index of Claude Code plugin components; no component commands or hooks activated.",
+      "url": "https://github.com/ccplugins/awesome-claude-code-plugins"
     },
     {
       "id": "github:ccusage/ccusage",
@@ -555,6 +667,13 @@
       "name": "Continue",
       "category": "Interfaces",
       "description": "Coding assistant framework; sample configurations are not operational recommendations."
+    },
+    {
+      "id": "github:coqui-ai/tts",
+      "name": "Coqui TTS",
+      "category": "Speech & Audio",
+      "description": "Text-to-speech research toolkit reference; voice consent, model terms and performance require separate checks.",
+      "url": "https://github.com/coqui-ai/TTS"
     },
     {
       "id": "github:coreyhaines31/marketingskills",
@@ -1131,11 +1250,25 @@
       "url": "https://github.com/invoke-ai/InvokeAI"
     },
     {
+      "id": "github:iofficeai/aionui",
+      "name": "AionUi",
+      "category": "Interfaces",
+      "description": "Desktop interface for working with multiple coding agents; accounts, integrations and permissions not evaluated.",
+      "url": "https://github.com/iOfficeAI/AionUi"
+    },
+    {
       "id": "github:iofficeai/officecli",
       "name": "OfficeCLI",
       "category": "Document Processing",
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "description": "Command-line tooling for working with office documents; no private files processed."
+    },
+    {
+      "id": "github:isaac-sim/isaaclab",
+      "name": "Isaac Lab",
+      "category": "Learning & Education",
+      "description": "General robot-learning simulation research framework; additional licensing and models require separate review.",
+      "url": "https://github.com/isaac-sim/IsaacLab"
     },
     {
       "id": "github:jakeschincariol/founder-skill",
@@ -1164,6 +1297,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/jarrodwatts/claude-hud",
       "description": "نمایش وضعیت نشست و مصرف فضای متن در ترمینال"
+    },
+    {
+      "id": "github:jnmetacode/ai-coding-guide",
+      "name": "AI Coding Guide",
+      "category": "Learning & Education",
+      "description": "Bilingual learning resource on AI coding workflows and prompts; source reference only.",
+      "url": "https://github.com/jnMetaCode/ai-coding-guide"
     },
     {
       "id": "github:joeseesun/qiaomu-anything-to-notebooklm",
@@ -1206,6 +1346,13 @@
       "category": "Video & Content",
       "url": "https://github.com/k4yt3x/video2x",
       "description": "Video upscaling and frame interpolation tool."
+    },
+    {
+      "id": "github:kaiwu5/awesome-ai4ai",
+      "name": "Awesome AI4AI",
+      "category": "Learning & Education",
+      "description": "Research reading index on agents, harness design and model evaluation; external papers not imported.",
+      "url": "https://github.com/KaiWU5/Awesome-AI4AI"
     },
     {
       "id": "github:kajisho5/ffmpeg-skill",
@@ -1325,6 +1472,13 @@
       "category": "Agent Frameworks",
       "description": "Java platform for managing AI agents with configurable permissions, review steps, and audit records.",
       "url": "https://github.com/labsai/EDDI"
+    },
+    {
+      "id": "github:lackeyjb/playwright-skill",
+      "name": "Playwright Skill",
+      "category": "Evaluation & Observability",
+      "description": "Browser-testing skill reference for authorized web QA. No skill installed or browser automation executed.",
+      "url": "https://github.com/lackeyjb/playwright-skill"
     },
     {
       "id": "github:lance-format/lance",
@@ -1488,6 +1642,13 @@
       "description": "Tools for publishing and browsing Malloy data projects."
     },
     {
+      "id": "github:managerzhang10/video-gen-edit-papers",
+      "name": "Video Generation and Editing Papers",
+      "category": "Video & Content",
+      "description": "Curated reading notes and references for video generation research; no paper text or assets copied.",
+      "url": "https://github.com/ManagerZhang10/video-gen-edit-papers"
+    },
+    {
       "id": "github:manimcommunity/manim",
       "name": "Manim Community",
       "category": "Learning & Education",
@@ -1628,6 +1789,13 @@
       "description": "Desktop video and audio trimming and remuxing tool based on FFmpeg."
     },
     {
+      "id": "github:mindfold-ai/trellis",
+      "name": "Trellis",
+      "category": "MCP, Skills & Plugins",
+      "description": "Engineering workflow framework for AI coding context and project conventions; integration not tested.",
+      "url": "https://github.com/mindfold-ai/Trellis"
+    },
+    {
       "id": "github:mintplex-labs/anything-llm",
       "name": "AnythingLLM",
       "category": "RAG & Search",
@@ -1710,6 +1878,13 @@
       "category": "Automation & Integration",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Workflow automation platform; inspect licensing before deployment."
+    },
+    {
+      "id": "github:nadeemcite/llm-research-papers",
+      "name": "LLM Research Papers",
+      "category": "Learning & Education",
+      "description": "Educational PyTorch paper-implementation reference; published training results not reproduced.",
+      "url": "https://github.com/nadeemcite/llm-research-papers"
     },
     {
       "id": "github:naufalrizqullah/opensource-clipping",
@@ -2160,6 +2335,13 @@
       "description": "Documentation on coding workflows; no downloaded hooks executed."
     },
     {
+      "id": "github:shreshthsaini/awesome-looped-transformers",
+      "name": "Awesome Looped Transformers",
+      "category": "Learning & Education",
+      "description": "Research index for recurrent-depth and weight-tied transformers; list references only.",
+      "url": "https://github.com/shreshthsaini/awesome-looped-transformers"
+    },
+    {
       "id": "github:shubhamsaboo/awesome-llm-apps",
       "name": "Awesome LLM Apps",
       "category": "Learning & Education",
@@ -2263,6 +2445,13 @@
       "category": "SEO & AI Visibility",
       "description": "Reusable prompt and research workflows for SEO and content planning. No account connection, publishing or token savings verified.",
       "url": "https://github.com/Sunil-M02/curiosity-engine"
+    },
+    {
+      "id": "github:suno-ai/bark",
+      "name": "Bark",
+      "category": "Speech & Audio",
+      "description": "Generative speech and audio model reference; output rights, consent and runtime performance not evaluated.",
+      "url": "https://github.com/suno-ai/bark"
     },
     {
       "id": "github:supabase/agent-skills",
@@ -2438,6 +2627,13 @@
       "name": "Vercel CLI",
       "category": "Serving & MLOps",
       "description": "Reference for project deployment tooling; no site deployed through it."
+    },
+    {
+      "id": "github:verymath/co-mathematician",
+      "name": "Co-Mathematician",
+      "category": "Learning & Education",
+      "description": "Collaborative mathematical research and notes interface for coding agents; no agent work executed.",
+      "url": "https://github.com/VeryMath/co-mathematician"
     },
     {
       "id": "github:vitali87/code-graph-rag",
