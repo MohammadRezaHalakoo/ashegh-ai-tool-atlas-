@@ -208,3 +208,8 @@ See `docs/reviews/RECHECKED_PUBLIC_ENGINEERING_SOURCES_2026-12-21.json` for six 
 ## 2026-12-22 — Claude Code document source review
 
 See `docs/reviews/CLAUDE_CODE_DOCUMENT_PUBLIC_SOURCES_2026-12-22.json`. Canonical identities deduplicated; existing categories, historical records, Discovery cursor and holds preserved. Source links only, no upstream code, account operations, or runtime assessment.
+
+
+## 2026-12-22 — Atlas competitive benchmark reference set
+
+Added `research/atlas-competitive-benchmark/README.md`, `sources.json` and `MASTER_BENCHMARK_PROMPT_FA.md` as a separate, public-source research index of 26 unique websites and a comparative evaluation protocol. This is reference-only; the complete benchmark is NOT_RUN. No tool registry, existing review/hold dispositions, discovery cursor, runtime permission, or site UI changed. No private information, external code, accounts, or scraped site contents were transferred. Next: execute the evidence-based comparative review before proposing product changes.

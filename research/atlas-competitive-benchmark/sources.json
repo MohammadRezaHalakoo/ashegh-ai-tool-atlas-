@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Competitive research references for Ashegh AI Tool Atlas; not catalog tool entries.",
+  "initial_reference_check_date": "2026-12-22",
+  "review_status": "BENCHMARK_PENDING",
+  "access_note": "Links were checked in the initial discovery; feature, license, pricing, performance and runtime claims require a fresh evidence-based review.",
+  "entries": [
+    {
+      "id": "benchmark-01",
+      "name": "Open Tool Atlas",
+      "url": "https://opentoolatlas.com/",
+      "group": "technical_directory",
+      "investigate": "Broad tool discovery and taxonomy",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-02",
+      "name": "DeepYard",
+      "url": "https://deepyard.dev/",
+      "group": "technical_directory",
+      "investigate": "Developer-oriented discovery and selection",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-03",
+      "name": "LF AI & Data Landscape",
+      "url": "https://landscapeapp.cncf.io/lfai/",
+      "group": "technical_directory",
+      "investigate": "Visual ecosystem map and taxonomy",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-04",
+      "name": "AI Agents Landscape",
+      "url": "https://aiagentsdirectory.com/landscape",
+      "group": "technical_directory",
+      "investigate": "Agent ecosystem visualization",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-05",
+      "name": "ForgeIndex",
+      "url": "https://forgeindex.ai/",
+      "group": "technical_directory",
+      "investigate": "Developer tool discovery and comparison",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-06",
+      "name": "OpenAlternative",
+      "url": "https://openalternative.co/",
+      "group": "technical_directory",
+      "investigate": "Open-source alternatives and structured profiles",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-07",
+      "name": "EveryAI",
+      "url": "https://every-ai.com/",
+      "group": "technical_directory",
+      "investigate": "Cross-category AI catalogue",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-08",
+      "name": "AI Agents Directory",
+      "url": "https://aiagents.directory/",
+      "group": "technical_directory",
+      "investigate": "Agent-focused discovery",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-09",
+      "name": "Skills.sh",
+      "url": "https://skills.sh/",
+      "group": "skills_mcp",
+      "investigate": "Skills discovery and adoption signals",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-10",
+      "name": "SkillsMP",
+      "url": "https://skillsmp.com/",
+      "group": "skills_mcp",
+      "investigate": "Skills search and taxonomy",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-11",
+      "name": "AI Templates",
+      "url": "https://www.aitmpl.com/",
+      "group": "skills_mcp",
+      "investigate": "Developer templates and component navigation",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-12",
+      "name": "Claude Marketplace",
+      "url": "https://claude.com/marketplace/plugins",
+      "group": "skills_mcp",
+      "investigate": "Official plugin directory",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-13",
+      "name": "Official MCP Registry",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "group": "skills_mcp",
+      "investigate": "Registry identity, metadata and versions",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-14",
+      "name": "Glama",
+      "url": "https://glama.ai/mcp/servers",
+      "group": "skills_mcp",
+      "investigate": "MCP discovery and profile details",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-15",
+      "name": "MCP.so",
+      "url": "https://mcp.so/",
+      "group": "skills_mcp",
+      "investigate": "MCP server catalogue",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-16",
+      "name": "MCP Market",
+      "url": "https://mcpmarket.com/",
+      "group": "skills_mcp",
+      "investigate": "MCP browsing and categories",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-17",
+      "name": "Smithery",
+      "url": "https://smithery.ai/",
+      "group": "skills_mcp",
+      "investigate": "MCP discovery and integration workflows; recheck current services",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-18",
+      "name": "PulseMCP",
+      "url": "https://www.pulsemcp.com/servers",
+      "group": "skills_mcp",
+      "investigate": "MCP curation and discovery; recheck submission availability",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-19",
+      "name": "Hugging Face Models",
+      "url": "https://huggingface.co/models",
+      "group": "models_api_eval",
+      "investigate": "Model filtering, versioning, cards and metadata",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-20",
+      "name": "OpenRouter Models",
+      "url": "https://openrouter.ai/models",
+      "group": "models_api_eval",
+      "investigate": "Model comparison, availability and pricing",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-21",
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "group": "models_api_eval",
+      "investigate": "Model benchmark and comparison methodology",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-22",
+      "name": "Arena",
+      "url": "https://arena.ai/leaderboard",
+      "group": "models_api_eval",
+      "investigate": "Evaluation leaderboard and methodology",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-23",
+      "name": "Free LLM API Resources",
+      "url": "https://github.com/raullenchai/free-llm-api-resources",
+      "group": "models_api_eval",
+      "investigate": "Free-access discovery; verify provider conditions",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-24",
+      "name": "Futurepedia",
+      "url": "https://www.futurepedia.io/discover",
+      "group": "general_directory",
+      "investigate": "User-oriented discovery and presentation",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-25",
+      "name": "Toolify",
+      "url": "https://www.toolify.ai/",
+      "group": "general_directory",
+      "investigate": "Broad AI-directory navigation and growth signals",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    },
+    {
+      "id": "benchmark-26",
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net/",
+      "group": "general_directory",
+      "investigate": "Alternative discovery and community contributions",
+      "scope": "PUBLIC_REFERENCE_ONLY",
+      "full_benchmark": "NOT_RUN"
+    }
+  ]
+}
