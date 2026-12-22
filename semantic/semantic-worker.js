@@ -12,35 +12,48 @@ const ASSETS={
 const localBase=new URL('./verified-model-cache/',import.meta.url).href;
 const remoteBase='https://huggingface.co/'+MODEL+'/resolve/'+REV+'/';
 const cacheName='atlas-semantic-model-'+REV;
-let model,tokenizer,meta,vec,rows,indexed,loading=false;
+let model,tokenizer,meta,vec,rows,indexed,loading=false,cacheMode=null;
 const digest=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(x=>x.toString(16).padStart(2,'0')).join('');
 const localURL=filename=>localBase+MODEL+'/'+filename;
+function storageLimit(error){return ['QuotaExceededError','SecurityError','NotSupportedError','InvalidStateError'].includes(error?.name)}
 async function verifiedCache(id){
- if(!('caches' in self)||!crypto.subtle)throw Error('Secure browser cache is unavailable. Use ordinary search.');
- const cache=await caches.open(cacheName);
+ if(!crypto.subtle)throw Error('Secure browser cryptography is unavailable. Use ordinary search.');
+ let cache=null,persistent=false;
+ if('caches' in self){
+  try{cache=await caches.open(cacheName);persistent=true}catch(e){if(!storageLimit(e))throw e;}
+ }
+ // Some browsers impose a low storage quota. Verified bytes may instead be
+ // held for this one explicitly activated session, then freed after inference
+ // initialization; there is never a hash bypass or automatic remote query.
+ const session=new Map();
  for(const [name,[size,sha]] of Object.entries(ASSETS)){
-  const key=localURL(name);
-  let response=await cache.match(key),bytes=response&&await response.arrayBuffer();
-  if(bytes&&(bytes.byteLength!==size||await digest(bytes)!==sha)){await cache.delete(key);bytes=null;}
+  const key=localURL(name);let bytes=null;
+  if(cache)try{const response=await cache.match(key);bytes=response&&await response.arrayBuffer();
+   if(bytes&&(bytes.byteLength!==size||await digest(bytes)!==sha)){await cache.delete(key);bytes=null;}
+  }catch(e){if(!storageLimit(e))throw e;cache=null;persistent=false;bytes=null;}
   const cached=!!bytes;
   if(!bytes){
    const remote=remoteBase+name;
-   // No application text, identifiers, auth, or credentials in these GETs.
    const res=await fetch(remote,{method:'GET',mode:'cors',credentials:'omit',referrerPolicy:'no-referrer',redirect:'follow',cache:'no-store'});
    if(!res.ok)throw Error('Public model asset unavailable: '+name);
    bytes=await res.arrayBuffer();
    if(bytes.byteLength!==size||await digest(bytes)!==sha)throw Error('Public model asset integrity check failed: '+name);
-   await cache.put(key,new Response(bytes,{headers:{'Content-Type':name.endsWith('.json')?'application/json':'application/octet-stream','Content-Length':String(size)}}));
+   if(cache&&persistent)try{
+    await cache.put(key,new Response(bytes,{headers:{'Content-Type':name.endsWith('.json')?'application/json':'application/octet-stream','Content-Length':String(size)}}));
+   }catch(e){if(!storageLimit(e))throw e;persistent=false;}
+   if(!persistent)session.set(name,bytes);
   }
   self.postMessage({id,type:'progress',file:name,cached,bytes:size});
  }
- // Only known, preverified local files are served to the tokenizer/model library.
- return {match:async name=>{let key;try{const u=new URL(String(name),self.location.href);key=u.href;}catch(_){return undefined;}
-  for(const file of Object.keys(ASSETS))if(key===localURL(file)||key===remoteBase+file)return await cache.match(localURL(file));
-  return undefined;},put:async()=>{throw Error('Unexpected model-library cache write');}};
+ const adapter={match:async name=>{let key;try{const u=new URL(String(name),self.location.href);key=u.href;}catch(_){return undefined;}
+  for(const file of Object.keys(ASSETS))if(key===localURL(file)||key===remoteBase+file){
+   if(session.has(file)){const bytes=session.get(file);return new Response(bytes,{headers:{'Content-Type':file.endsWith('.json')?'application/json':'application/octet-stream','Content-Length':String(bytes.byteLength)}});}
+   return cache?await cache.match(localURL(file)):undefined;
+  }return undefined;},put:async()=>{throw Error('Unexpected model-library cache write');}};
+ return {adapter,mode:session.size||!persistent?'session':'persistent',release:()=>session.clear()};
 }
 async function initialize(id){
- if(model)return {indexedCount:indexed.size,currentCount:rows.length};
+ if(model)return {indexedCount:indexed.size,currentCount:rows.length,cacheMode};
  if(loading)throw Error('Model is already loading');
  loading=true;
  try{
@@ -55,14 +68,15 @@ async function initialize(id){
   indexed=new Map();for(let i=0;i<snapshot.length;i++){const x=snapshot[i],y=current.get(x.id);if(y&&['id','name','description','category','url'].every(k=>x[k]===y[k]))indexed.set(x.id,{row:y,offset:i});}
   if(!indexed.size)throw Error('Indexed sources changed. Ordinary catalogue remains available.');
   vec=new Float32Array(bytes);if(vec.length!==snapshot.length*384)throw Error('Invalid vector dimensions');
-  const customCache=await verifiedCache(id);
+  const verified=await verifiedCache(id);cacheMode=verified.mode;
   const {AutoTokenizer,AutoModel,env}=await import('./runtime/transformers.web.js');
   env.allowRemoteModels=false;env.allowLocalModels=true;env.localModelPath=localBase;
-  env.useBrowserCache=false;env.useCustomCache=true;env.customCache=customCache;
+  env.useBrowserCache=false;env.useWasmCache=false;env.useCustomCache=true;env.customCache=verified.adapter;
   if(env.backends?.onnx?.wasm){env.backends.onnx.wasm.wasmPaths=new URL('./runtime/',import.meta.url).href;env.backends.onnx.wasm.numThreads=1;}
   tokenizer=await AutoTokenizer.from_pretrained(MODEL,{revision:REV,local_files_only:true});
   model=await AutoModel.from_pretrained(MODEL,{revision:REV,local_files_only:true,dtype:'q8',device:'wasm'});
-  return {indexedCount:indexed.size,currentCount:rows.length};
+  verified.release();
+  return {indexedCount:indexed.size,currentCount:rows.length,cacheMode};
  }finally{loading=false;}
 }
 function sigmoid(x){return 1/(1+Math.exp(-Math.max(-30,Math.min(30,x))))}

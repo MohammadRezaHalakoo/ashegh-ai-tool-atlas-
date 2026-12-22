@@ -78,6 +78,23 @@ def main():
    expect(page.locator('#sem-status')).to_contain_text('Selected evidence filter is unavailable')
    expect(page.locator('#sem-results article')).to_have_count(0)
    page.locator('#sem-stop').click()
+   normal_extra=len(remote)-cold_requests
+   page.locator('#sem-cache').click()
+   expect(page.locator('#sem-status')).to_have_text('Local model cache cleared.')
+   page.close()
+   # Deterministic failure injection: a real Chromium worker loads the actual
+   # verified assets, but its storage writes are rejected like a quota-limited
+   # browser. The app must use session-only memory, not skip integrity checks.
+   original=(ROOT/'semantic/semantic-worker.js').read_text()
+   prefix="Cache.prototype.put=function(){return Promise.reject(new DOMException('Injected storage quota','QuotaExceededError'))};\n"
+   ctx.route('**/semantic/semantic-worker.js',lambda route:route.fulfill(status=200,content_type='application/javascript',body=prefix+original))
+   page=ctx.new_page();page.goto(base+'/semantic/index.html',wait_until='networkidle')
+   before_quota=len(remote);quota=init()
+   expect(page.locator('#sem-coverage')).to_contain_text('Storage limit: this model is active for this session only')
+   quota_gets=len(remote)-before_quota;assert quota_gets>0
+   before_search=len(remote);quota_result=search(cases[0]);assert set(quota_result['ids'])&set(cases[0]['relevant'])
+   assert len(remote)==before_search,'quota-mode query caused external network'
+   page.locator('#sem-stop').click();expect(page.locator('#sem-q')).to_be_disabled()
    assert not denied,'unexpected network request'
    browser.close()
  finally:server.shutdown()
@@ -85,7 +102,7 @@ def main():
  recall=sum(len(set(x['ids'])&set(x['relevant']))/len(x['relevant']) for x in pos)/len(pos)
  abstain=sum(not x['ids'] for x in neg)
  gate='PASS_PRODUCTION_ROUTE_BROWSER_LAB' if recall>=.8 and abstain==len(neg) and not denied and not any(x['overflow'] or x['violations'] for x in ui) else 'FAIL_PRODUCTION_ROUTE'
- receipt={'scope':'Known v6 compatibility regression on actual production route and WASM; Chromium lab only, no field mobile performance or runtime certification.','gate':gate,'mean_anchor_recall_at5':recall,'negative_abstentions':abstain,'negative_count':len(neg),'positive_count':len(pos),'cold_seconds':cold,'warm_seconds':warm,'median_query_ms':sorted(x['latency_ms'] for x in results)[len(results)//2],'model_asset_gets':cold_requests,'external_requests_after_init':len(remote)-cold_requests,'denied':denied,'ui':ui,'strict_filter':f,'results':results}
+ receipt={'scope':'Known v6 compatibility regression on actual production route and WASM; Chromium lab only, no field mobile performance or runtime certification.','gate':gate,'mean_anchor_recall_at5':recall,'negative_abstentions':abstain,'negative_count':len(neg),'positive_count':len(pos),'cold_seconds':cold,'warm_seconds':warm,'median_query_ms':sorted(x['latency_ms'] for x in results)[len(results)//2],'model_asset_gets':cold_requests,'external_requests_after_init':normal_extra,'quota_session_seconds':quota,'quota_asset_gets':quota_gets,'quota_result':quota_result,'denied':denied,'ui':ui,'strict_filter':f,'results':results}
  Path('semantic-production-receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
  print('::notice::'+json.dumps({k:v for k,v in receipt.items() if k not in ('results','ui')},separators=(',',':')))
  if gate!='PASS_PRODUCTION_ROUTE_BROWSER_LAB':raise SystemExit(2)
