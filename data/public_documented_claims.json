@@ -721,6 +721,47 @@
       }
     },
     {
+      "id": "github:github/spec-kit",
+      "source_pin": "de21c84401dca640007d5b741e054ae6fd210b4f",
+      "source_checked_date": "2026-12-22",
+      "review_state": "PINNED_PUBLIC_DOCUMENTATION_ONLY",
+      "root_license_label": "MIT",
+      "claims": [
+        {
+          "field": "capability",
+          "value": "Specification-driven development toolkit: requirements, design plan, dependency-ordered tasks, implementation and convergence.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/quickstart.md",
+          "blob_sha": "09672106ce829dc574c06f0698911ebc80d3bead",
+          "scope": "PINNED_UPSTREAM_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "requirements",
+          "value": "Specify CLI documentation lists Python 3.11+ and uv; agent-specific prerequisites and command syntax vary.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/README.md",
+          "blob_sha": "b71d8d47713640c0e37ce7403cf9fbf2e3e60d32",
+          "scope": "README_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        },
+        {
+          "field": "limitations",
+          "value": "Generated agent skills and commands depend on the selected integration. Native discovery, host execution, dependency rights and implementation quality are not verified.",
+          "claim_type": "UPSTREAM_DOCUMENTATION_SUMMARY",
+          "source_url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/integrations/index.md",
+          "blob_sha": "096e0dda78a7f0291ac7fa92603839aa96582500",
+          "scope": "PINNED_UPSTREAM_DOCUMENTATION",
+          "independent_runtime": "NOT_RUN"
+        }
+      ],
+      "root_terms": {
+        "status": "EXCERPT_READ_NOT_LEGAL_AUDIT",
+        "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/LICENSE",
+        "blob_sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a"
+      }
+    },
+    {
       "id": "github:huggingface/transformers",
       "source_pin": "d21dedb0b9e270a24da1f0df4cc169510b54dd8d",
       "source_checked_date": "2026-12-22",

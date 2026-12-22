@@ -6,7 +6,7 @@ class CompareStudioTests(unittest.TestCase):
         script=r"""
 const assert=require('node:assert/strict'),fs=require('node:fs'),m=require('./assets/compare-studio.js'),base=require('./assets/compare-tools.js');
 const read=p=>JSON.parse(fs.readFileSync(p)),allowed=base.catalogIndex(read('data/public_examples.json')),source=read('compare/studio-evidence.json'),claims=m.claimsIndex(read('data/public_documented_claims.json'),allowed),r=m.validateStudio(source,allowed);
-assert.equal(r.groups.length,2);assert.equal(r.cohorts.length,2);assert.equal(claims.size,48);
+assert.equal(r.groups.length,2);assert.equal(r.cohorts.length,2);assert.equal(claims.size,JSON.parse(fs.readFileSync("data/public_documented_claims.json","utf8")).items.length);assert.equal(claims.get("github:github/spec-kit").size,3);
 assert.equal(claims.get('github:openai/whisper').get('deployment').value,'Local inference reference');
 assert.equal(m.safeSource('https://github.com.evil.test/a/b/blob/'+'a'.repeat(40)+'/README','a'.repeat(40)),'');
 assert.equal(m.safeSource('https://github.com/a/b/blob/'+'b'.repeat(40)+'/README','a'.repeat(40)),'');

@@ -4,14 +4,14 @@
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
     "public_catalogue": 401,
-    "pinned_records": 366,
-    "pinned_documentation": 292,
-    "pinned_root_terms": 365,
-    "single_reported_root_label": 281,
-    "without_pinned_records": 35
+    "pinned_records": 367,
+    "pinned_documentation": 293,
+    "pinned_root_terms": 366,
+    "single_reported_root_label": 282,
+    "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 444,
+    "accepted_receipt_rows": 445,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 7,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 728,
-    "receipt_rows": 1212,
-    "receipts": 25,
+    "receipt_rows": 1213,
+    "receipts": 26,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -5072,6 +5072,56 @@
             "path": "LICENSE",
             "url": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/LICENSE",
             "blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:github/spec-kit",
+      "source_pin": "de21c84401dca640007d5b741e054ae6fd210b4f",
+      "receipt_date": "2026-12-22",
+      "receipts": [
+        "SPEC_KIT_SOURCE_RECEIPT_2026-12-22.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/README.md",
+          "blob_sha": "b71d8d47713640c0e37ce7403cf9fbf2e3e60d32"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/integrations/index.md",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/integrations/index.md",
+          "blob_sha": "096e0dda78a7f0291ac7fa92603839aa96582500"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/quickstart.md",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/quickstart.md",
+          "blob_sha": "09672106ce829dc574c06f0698911ebc80d3bead"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/LICENSE",
+            "blob_sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

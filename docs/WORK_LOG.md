@@ -196,3 +196,7 @@ Phase 1 search and Phase 2 evidence production base b709f271b90fb88853abb7e4ccca
 ## 2026-12-22 — Phase 4 Knowledge Graph candidate
 
 See docs/ATLAS_PHASE4_KNOWLEDGE_GRAPH_2026-12-22.md. Add 33 entities and 30 typed pinned public documentation relations to existing ecosystem, with interactive network, filters, list fallback and JSON. No private export, no inference of compatibility or runtime acceptance. Previous Phase 3 Pages artifact failure is a publication gate; record and resolve it independently before Phase 4 merge. Exact-head CI/Browser/Pages required.
+
+## 2026-12-22 — Spec Kit SDD source refresh
+
+Existing Spec Kit canonical row enriched with pinned README, MIT root terms and official workflow documentation; Persian learning references separated from verified official sources. No duplicate, no runtime, no native install. See docs/ATLAS_SPEC_KIT_INTAKE_2026-12-22.md, guide #spec-kit-sdd and source receipt. Incorporate reviewed SDD pattern into Phase 5 Project Intelligence without disrupting current release gates.
