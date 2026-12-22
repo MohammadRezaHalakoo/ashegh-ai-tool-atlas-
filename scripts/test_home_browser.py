@@ -86,7 +86,7 @@ def main():
                 domains=page.locator('#browse-domains').locator('..')
                 domains.get_by_role('link', name=re.compile('Trading research')).click()
                 expect(page.locator('#category')).to_have_value('Trading Research & Backtesting')
-                expect(page.locator('#count')).to_contain_text('2 tools shown')
+                expect(page.locator('#count')).to_contain_text(matches('', 'Trading Research & Backtesting'))
                 expect(page.get_by_role('heading',name='Backtrader',exact=True)).to_be_visible()
                 expect(page.get_by_role('heading',name='mplfinance',exact=True)).to_be_visible()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width

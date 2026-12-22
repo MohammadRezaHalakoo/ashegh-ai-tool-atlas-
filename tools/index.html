@@ -26,29 +26,100 @@
 <div class="notice"><h2><a href="../free-ai-api/index.html">Free AI Model &amp; API Atlas</a></h2><p>Browse documented free model endpoints, provider quotas separately from software tools.</p></div>
 <div class="notice"><h2><a href="../project-bootstrap/index.html">Atlas Universal Project Bootstrap &amp; Native Skills</a></h2><p>Choose project capabilities, generate Linux/Codex commands and prompts in English or Persian, and learn how to verify skill use.</p></div>
 <section class="notice" aria-labelledby="browse-domains"><h2 id="browse-domains">Browse by domain <span lang="fa" dir="rtl">| مرور موضوعی</span></h2><p>Trading research covers historical charts and testing only, not signals, advice, or live execution.</p><div class="topics"><a class="doclink" data-domain-label="Trading Research &amp; Backtesting" href="?category=Trading+Research+%26+Backtesting#catalogue">پژوهش ترید و بک‌تست / Trading research</a> <a class="doclink" data-domain-label="Learning &amp; Education" href="?category=Learning+%26+Education#catalogue">آموزش تعاملی / Interactive learning</a> <a class="doclink" data-domain-label="MCP, Skills &amp; Plugins" href="?category=MCP%2C+Skills+%26+Plugins#catalogue">Agent Skills &amp; MCP</a> <a class="doclink" data-domain-label="AI Coding" href="?category=AI+Coding#catalogue">AI Coding</a> <a class="doclink" data-domain-label="Evaluation &amp; Observability" href="?category=Evaluation+%26+Observability#catalogue">Evaluation &amp; harness observations</a> <a class="doclink" data-domain-label="Serving &amp; MLOps" href="?category=Serving+%26+MLOps#catalogue">DevOps &amp; serving</a> <a class="doclink" data-domain-label="RAG &amp; Search" href="?category=RAG+%26+Search#catalogue">RAG &amp; knowledge</a> <a class="doclink" data-domain-label="Video &amp; Content" href="?category=Video+%26+Content#catalogue">Content &amp; video</a> <a class="doclink" data-domain-label="Speech &amp; Audio" href="?category=Speech+%26+Audio#catalogue">Speech &amp; Audio</a> <a class="doclink" data-domain-label="Local Inference" href="?category=Local+Inference#catalogue">Local inference</a> <a class="doclink" data-domain-label="SEO &amp; AI Visibility" href="?category=SEO+%26+AI+Visibility#catalogue">SEO &amp; AI visibility</a></div></section>
-<div class="headrow"><div><p class="eyebrow">Public catalogue</p><h2>Explore the atlas</h2><p class="help">Search by name, topic or what you want to build.</p></div></div>
+<div class="headrow"><div><p class="eyebrow">Public catalogue</p><h2>Explore the atlas</h2><p class="help">Search by name or documented topic, including common Persian and English intents. <span lang="fa" dir="rtl">جست‌وجو با نام یا موضوع، به فارسی و انگلیسی.</span></p></div></div>
 <form id="filters" class="filters" role="search" aria-label="Filter the tool catalogue">
 <div class="field"><label for="search">Search tools</label><input id="search" name="q" type="search" placeholder="e.g. speech recognition" autocomplete="off"></div>
 <div class="field"><label for="category">Category</label><select id="category" name="category"><option value="">All categories</option></select></div>
-<div class="field"><label for="sort">Sort by</label><select id="sort" name="sort"><option value="name">Name A–Z</option><option value="category">Category</option></select></div>
+<div class="field"><label for="sort">Sort by</label><select id="sort" name="sort"><option value="name">Name A–Z</option><option value="category">Category</option><option value="relevance">Evidence relevance</option></select></div>
+<div class="field"><label for="license">Upstream SPDX metadata</label><select id="license" name="license"><option value="">All license metadata</option><option value="unknown">Unknown / no snapshot</option></select></div>
+<div class="field"><label for="archive">Repository archive snapshot</label><select id="archive" name="archive"><option value="">All source states</option><option value="not_archived">Not archived at check</option><option value="archived">Archived at check</option><option value="unknown">Unknown / no snapshot</option></select></div>
 <button type="button" class="button reset" id="reset">Clear filters</button>
 </form>
 <div id="topics" class="topics" hidden><span>Quick filters</span></div>
 <div class="results"><p id="count" aria-live="polite" aria-atomic="true">Loading public tools…</p></div>
+<p class="help" id="search-note" role="status" hidden></p><p class="help" id="metadata-note" role="status" hidden></p>
 <div id="error" class="state" hidden><p id="error-message" role="alert"></p><button class="button reset" type="button" id="retry">Try again</button></div>
 <div id="empty" class="state" hidden><p><strong>No matching tools.</strong> Try a shorter search or choose a different category.</p><button class="button reset" type="button" id="reset-empty">Show all tools</button></div>
 <div id="cards" class="grid" aria-label="Matching tools"></div>
 <noscript><p class="notice">Search requires JavaScript. You can still <a href="index.html">browse tool profiles</a> or <a href="../compare/index.html">read comparison guides</a>.</p></noscript>
 <aside class="notice"><strong>What’s checked:</strong> source links are verified. Security, license compliance, and performance are not audited. Listings are informational, not endorsements.</aside>
 </main>
-<footer class="wrap foot">Know a useful tool? <a href="https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/issues">Suggest it on GitHub</a>.</footer>
+<footer class="wrap foot"><a href="../ecosystem/freshness/index.html">Source freshness / تازگی منابع</a> · Know a useful tool? <a href="https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/issues">Suggest it on GitHub</a>.</footer>
+<script id="atlas-search-core">
+'use strict';
+// The public reference descriptions and categories are the sole positive search evidence.
+// Query aliases translate a job-to-be-done; they do not certify a tool's capabilities.
+const AtlasSearch=(()=>{
+ const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const intentRules=[
+  {id:'speech',label:'Speech recognition / transcription',aliases:['asr','speech recognition','speech transcription','speech to text','automatic speech recognition','persian asr','farsi asr','persian speech recognition','farsi speech recognition','asr فارسی','تشخیص گفتار','تشخیص گفتار فارسی','تبدیل گفتار به متن','تبدیل صوت به متن','تبدیل گفتار فارسی به متن'],category:null,terms:['speech recognition','speech transcription','whisper']},
+  {id:'local-model',label:'Local language-model references',aliases:['local llm','local language model','run llm locally','local model inference','run models locally','مدل زبانی محلی','اجرای مدل محلی','اجرای مدل زبانی محلی','مدل محلی'],category:'Local Inference',terms:['local language model','local language model runner','language model inference','run supported language models locally','local model inference','local inference engine']},
+  {id:'retrieval',label:'Retrieval & RAG references',aliases:['retrieval augmented generation','rag framework','rag frameworks','بازیابی دانش','بازیابی اطلاعات','چارچوب rag','چارچوب رگ'],category:'RAG & Search',terms:['retrieval augmented generation','retrieval framework','framework for composing retrieval','framework for connecting llm applications with external data','graph backed retrieval']},
+  {id:'sql',label:'Text-to-SQL references',aliases:['text to sql','nl to sql','natural language to sql','text2sql','nlp2sql','تبدیل متن به sql','متن به sql','متن به اس کیو ال','تبدیل زبان طبیعی به sql'],category:null,terms:['text to sql','nlp2sql','natural language to sql']},
+  {id:'mcp',label:'MCP source references',aliases:['mcp server','mcp servers','mcp tools','سرور mcp','سرور ام سی پی','ابزار mcp','ام سی پی'],category:null,terms:['mcp','model context protocol']},
+  {id:'browser-mcp',label:'MCP browser testing source references',aliases:['mcp browser','browser mcp','browser testing mcp','ام سی پی مرورگر'],domain:['MCP, Skills & Plugins','Evaluation & Observability','AI Coding'],category:null,terms:['browser','playwright','مرورگر','devtools']},
+  {id:'skill-test',label:'Agent skill workflow/test source references',aliases:['agent skill test','agent skills test','skill testing','تست اسکیل ایجنت'],domain:'MCP, Skills & Plugins',category:null,terms:['planning','testing','test','تست','بازبینی','review']},
+  {id:'skills',label:'Agent-skill source references',aliases:['agent skills','ai skills','agent skill','اسکیل ایجنت','اسکیل های ایجنت','مهارت ایجنت','مهارت های ایجنت','اسکیل هوش مصنوعی'],category:null,terms:['agent skill','skill']},
+  {id:'seo',label:'SEO & visibility research',aliases:['seo','سئو','سئوی سایت','بهینه سازی موتور جستجو'],category:'SEO & AI Visibility',terms:[]},
+  {id:'backtest',label:'Historical trading & backtesting research',aliases:['backtesting','backtest','trading research','بک تست','بکتست','پژوهش ترید','بک تست ترید'],category:'Trading Research & Backtesting',terms:[]},
+  {id:'fine-tune',label:'Fine-tuning source references',aliases:['fine tuning','finetuning','fine tune','تنظیم مجدد مدل','فاین تیون','فاین تیونینگ'],category:null,terms:['fine tuning','finetuning']},
+  {id:'quantize',label:'Model quantization source references',aliases:['quantization','model quantization','کوانتیزه سازی مدل','کوانتیزه سازی','کوانتایز'],category:null,terms:['quantization','quantized']},
+  {id:'evaluate',label:'Evaluation & observability references',aliases:['llm evaluation','agent evaluation','model evaluation','ارزیابی مدل','ارزیابی ایجنت','پایش مدل'],category:'Evaluation & Observability',terms:[]},
+  {id:'vector',label:'Vector retrieval references',aliases:['semantic search','vector search','vector database','vector databases','دیتابیس برداری','پایگاه داده برداری','جستجوی برداری'],category:null,terms:['vector search','vector database','embedding oriented database','embedding based search','semantic search','retrieval and document processing','retrieval framework']},
+  {id:'memory',label:'Agent memory source references',aliases:['agent memory','حافظه ایجنت','حافظه عامل'],category:'Agent Memory',terms:[]}
+ ];
+ function explicitIntent(query){
+  const value=normalize(query);
+  return intentRules.find(rule=>rule.aliases.some(alias=>normalize(alias)===value))||null;
+ }
+ function qualified(query){
+  const raw=normalize(query);
+  const lang=/(?:^| )(persian|farsi|فارسی)(?: |$)/u.test(raw);
+  return {languageUnverified:lang};
+ }
+ function matches(x,query,intent=explicitIntent(query)){
+  const raw=normalize(query), parts=raw.split(' ').filter(Boolean);
+  if(!parts.length)return 0;
+  const key=x.key??normalize([x.name,x.description,x.category,x.id].join(' '));
+  const source=normalize([x.name,x.description,x.id].join(' '));
+  const lexical=parts.every(term=>key.includes(term));
+  const name=normalize(x.name), ident=normalize(x.id);
+  if(name===raw||ident===raw)return 100;
+  if(intent){
+   if(intent.domain&&!(Array.isArray(intent.domain)?intent.domain.includes(x.category):x.category===intent.domain)&&!lexical)return -1;
+   const phraseMatch=intent.terms.some(phrase=>source.includes(normalize(phrase)));
+   const categoryMatch=intent.category===x.category;
+   // Category matches and literal descriptions are candidate evidence, not proof of support.
+   if(!lexical&&!phraseMatch&&!categoryMatch)return -1;
+   return (lexical?50:0)+(phraseMatch?20:0)+(categoryMatch?10:0)+(name.includes(raw)?5:0);
+  }
+  return lexical?(source.includes(raw)?60:30):-1;
+ }
+ function licenseValue(m){
+  const s=m?.license_spdx;
+  return typeof s==='string'&&/^[A-Za-z0-9.+-]{1,45}$/.test(s)&&!['UNKNOWN','NOASSERTION','NONE'].includes(s.toUpperCase())?s:'unknown';
+ }
+ function archiveValue(m){return m?.archived===true?'archived':m?.archived===false?'not_archived':'unknown'}
+ function snapshotDate(m){const d=m?.checked_at;return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}T[\d:.+-]+(?:Z)?$/.test(d)&&Number.isFinite(Date.parse(d))?d:'Unknown'}
+ function evidence(m){
+  const license=licenseValue(m), archive=archiveValue(m), date=snapshotDate(m);
+  return 'Source link verified · Upstream SPDX metadata: '+(license==='unknown'?'Unknown':license)+' · Archive snapshot: '+(archive==='not_archived'?'Not archived':archive==='archived'?'Archived':'Unknown')+' · Metadata checked: '+date+' · Runtime / security: Not evaluated';
+ }
+ function select(rows,query,filters,metadata){
+  const intent=explicitIntent(query);
+  return rows.map(x=>({x,score:matches(x,query,intent)})).filter(({x,score})=>score>=0&&(!filters.category||x.category===filters.category)&&(!filters.license||licenseValue(metadata.get(x.id))===filters.license)&&(!filters.archive||archiveValue(metadata.get(x.id))===filters.archive))
+  .sort((a,b)=>(filters.sort==='relevance'?b.score-a.score:filters.sort==='category'?a.x.category.localeCompare(b.x.category):0)||a.x.name.localeCompare(b.x.name,undefined,{sensitivity:'base'})).map(({x})=>x);
+ }
+ return {normalize,explicitIntent,qualified,matches,licenseValue,archiveValue,snapshotDate,evidence,select};
+})();
+</script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const q=$('search'),cat=$('category'),sort=$('sort'),cards=$('cards'),topics=$('topics'), count=$('count');
+const q=$('search'),cat=$('category'),sort=$('sort'),license=$('license'),archive=$('archive'),cards=$('cards'),topics=$('topics'), count=$('count');
 const topicList=[['Build agents','Agent Frameworks'],['Search & RAG','RAG & Search'],['Connect tools','MCP, Skills & Plugins'],['Run locally','Local Inference'],['Speech & audio','Speech & Audio']];
-let entries=[], snapshots=new Map(), ready=false, initial=true;
-const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+let entries=[], snapshots=new Map(), ready=false, initial=true, metadataState='loading';
+const normalize=AtlasSearch.normalize;
 const getJSON=async path=>{const r=await fetch(path);if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
 const elem=(tag,text,className)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(className)e.className=className;return e};
 function locationState(){
@@ -56,11 +127,14 @@ function locationState(){
  q.value=(p.get('q')??'').slice(0,180);
  const value=p.get('category')??'';
  cat.value=Array.from(cat.options).some(o=>o.value===value)?value:'';
- sort.value=p.get('sort')==='category'?'category':'name';
+ sort.value=['name','category','relevance'].includes(p.get('sort'))?p.get('sort'):'name';
+ const lv=p.get('license')??'';
+ if(lv==='unknown'||/^[A-Za-z0-9.+-]{1,45}$/.test(lv)){if(!Array.from(license.options).some(o=>o.value===lv))license.add(new Option('Requested metadata: '+lv,lv));license.value=lv}else license.value='';
+ archive.value=['archived','not_archived','unknown'].includes(p.get('archive'))?p.get('archive'):'';
 }
 function keepURL(){
  const url=new URL(location.href);
- for(const [k,v] of [['q',q.value.trim()],['category',cat.value],['sort',sort.value==='name'?'':sort.value]]) v?url.searchParams.set(k,v):url.searchParams.delete(k);
+ for(const [k,v] of [['q',q.value.trim()],['category',cat.value],['sort',sort.value==='name'?'':sort.value],['license',license.value],['archive',archive.value]]) v?url.searchParams.set(k,v):url.searchParams.delete(k);
  if(url.href!==location.href&&location.protocol!=='file:')history.replaceState(null,'',url);
 }
 function profileURL(id){return './'+id.slice(7).replace('/','--').toLowerCase()+'.html'}
@@ -69,11 +143,12 @@ function makeCard(x){
  const box=elem('article',null,'card'), heading=elem('h3'), title=elem('a',x.name);
  const profile=profileURL(x.id);title.href=profile;heading.append(title);
  box.append(elem('span',x.category,'pill'),heading,elem('p',x.description));
- const status=elem('div',null,'meta');status.dataset.tool=x.id;status.hidden=true;box.append(status);
+ const status=elem('div',AtlasSearch.evidence(snapshots.get(x.id)),'meta');status.dataset.tool=x.id;box.append(status);
  const foot=elem('div',null,'card-foot'),more=elem('a','View profile →');
  more.href=profile;
  more.setAttribute('aria-label','View profile: '+x.name);
  foot.append(more);
+ const compare=elem('a','Compare →');compare.href='../compare/index.html?tool='+encodeURIComponent(x.id);compare.setAttribute('aria-label','Compare: '+x.name);foot.append(compare);
  const source=matchURL(x.url);
  if(source){const g=elem('a','GitHub ↗');g.href=source;g.target='_blank';g.rel='noopener noreferrer';g.setAttribute('aria-label',x.name+' on GitHub (opens in a new tab)');foot.append(g)}
  box.append(foot);return box;
@@ -81,16 +156,18 @@ function makeCard(x){
 function updateMetadata(){
  for(const el of cards.querySelectorAll('[data-tool]')){
   const m=snapshots.get(el.dataset.tool);
-  const label=m?.archived===true?'Archived in source snapshot':(typeof m?.license_spdx==='string'&&/^[A-Za-z0-9.+-]{1,45}$/.test(m.license_spdx)&&!['UNKNOWN','NOASSERTION','NONE'].includes(m.license_spdx)?'Upstream lists '+m.license_spdx:'');
-  el.textContent=label;el.hidden=!label;
+  el.textContent=AtlasSearch.evidence(m);
  }
 }
 function render(sync=false){
  if(!ready)return;
  if(sync)keepURL();
- const terms=normalize(q.value).split(' ').filter(Boolean);
- const selected=entries.filter(x=>(!cat.value||x.category===cat.value)&&terms.every(t=>x.key.includes(t)))
-  .sort((a,b)=>(sort.value==='category'?a.category.localeCompare(b.category):0)||a.name.localeCompare(b.name,undefined,{sensitivity:'base'}));
+ const intent=AtlasSearch.explicitIntent(q.value), qualified=AtlasSearch.qualified(q.value);
+ const selected=AtlasSearch.select(entries,q.value,{category:cat.value,sort:sort.value,license:license.value,archive:archive.value},snapshots);
+ const note=$('search-note');note.hidden=!intent&&!qualified.languageUnverified;
+ note.textContent=(intent?'Intent: '+intent.label+'. Candidates match public descriptions or broad catalogue categories, not validated capability. ':'')+(qualified.languageUnverified?'Persian-language support has not been verified; check each source independently.':'');
+ const metaNote=$('metadata-note');metaNote.hidden=metadataState==='ready'||(!license.value&&!archive.value);
+ metaNote.textContent=metadataState==='loading'?'Loading optional repository metadata; matches may change.':'Metadata unavailable. No positive license or archive state can be established.';
  const total=selected.length;
  count.textContent=total+' '+(total===1?'tool':'tools')+' shown · '+entries.length+' in the public catalogue';
  $('empty').hidden=total!==0;
@@ -98,7 +175,7 @@ function render(sync=false){
  const frag=document.createDocumentFragment();for(const x of selected)frag.append(makeCard(x));
  cards.replaceChildren(frag);updateMetadata();
 }
-function reset(){q.value='';cat.value='';sort.value='name';render(true);q.focus()}
+function reset(){q.value='';cat.value='';sort.value='name';license.value='';archive.value='';render(true);q.focus()}
 async function start(){
  count.textContent='Loading public tools…';$('error').hidden=true;$('retry').disabled=true;
  try{
@@ -106,24 +183,31 @@ async function start(){
   if(!Array.isArray(data.items)||!data.items.every(x=>x&&/^github:[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(x.id)&&[x.name,x.description,x.category].every(v=>typeof v==='string')))throw Error('Invalid entries');
   entries=data.items.map(x=>({...x,key:normalize([x.name,x.description,x.category,x.id].join(' '))}));
   const categories=[...new Set(entries.map(x=>x.category))].sort();
+  cat.replaceChildren(new Option('All categories',''));topics.replaceChildren(elem('span','Quick filters'));
   for(const name of categories)cat.add(new Option(name,name));
   for(const [label,name] of topicList)if(categories.includes(name)){
    const b=elem('button',label,'chip');b.type='button';b.dataset.category=name;b.addEventListener('click',()=>{cat.value=cat.value===name?'':name;render(true)});topics.append(b);
   }
   topics.hidden=topics.children.length<=1;
   if(initial){locationState();initial=false}ready=true;render();
-  getJSON('../data/source_metadata.json').then(d=>{if(Array.isArray(d?.items)){snapshots=new Map(d.items.filter(x=>x&&typeof x.id==='string').map(x=>[x.id,x]));updateMetadata()}}).catch(()=>{});
+  getJSON('../data/source_metadata.json').then(d=>{
+   if(!Array.isArray(d?.items))throw Error('Invalid metadata');
+   snapshots=new Map(d.items.filter(x=>x&&typeof x.id==='string').map(x=>[x.id,x]));metadataState='ready';
+   const chosen=license.value, values=[...new Set(entries.map(x=>AtlasSearch.licenseValue(snapshots.get(x.id))).filter(v=>v!=='unknown'))].sort();
+   license.replaceChildren(new Option('All license metadata',''),new Option('Unknown / no snapshot','unknown'),...values.map(v=>new Option(v,v)));
+   if(chosen&&!Array.from(license.options).some(o=>o.value===chosen))license.add(new Option('Requested metadata: '+chosen,chosen));license.value=chosen;
+   render();
+  }).catch(()=>{metadataState='unavailable';render()});
  }catch{
   count.textContent='Catalogue unavailable.';$('error-message').textContent='The public catalogue couldn’t load. Try again, or use the Profiles link above.';$('error').hidden=false;
  }finally{$('retry').disabled=false}
 }
 q.maxLength=180;$('filters').addEventListener('submit',e=>{e.preventDefault();render(true)});
 q.addEventListener('input',()=>render(true));
-for(const el of [cat,sort])el.addEventListener('change',()=>render(true));
+for(const el of [cat,sort,license,archive])el.addEventListener('change',()=>render(true));
 $('reset').addEventListener('click',reset);$('reset-empty').addEventListener('click',reset);$('retry').addEventListener('click',start);
 window.addEventListener('popstate',()=>{if(ready){locationState();render()}});
 start();
 </script>
 </body>
 </html>
-
