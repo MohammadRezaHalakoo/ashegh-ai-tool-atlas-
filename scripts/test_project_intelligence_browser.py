@@ -37,7 +37,9 @@ def main():
                 documented=next(x for x in d['candidates'] if x['id']=='github:github/spec-kit')
                 assert documented['source_evidence']['source_pin']=='de21c84401dca640007d5b741e054ae6fd210b4f'
                 assert 'MISSING_PUBLIC_PIN_REVIEW' in d['review_flags']
+                expect(page.locator('#language')).to_have_accessible_name('فارسی — Change language')
                 page.locator('#language').click()
+                expect(page.locator('#language')).to_have_accessible_name('English — تغییر زبان')
                 expect(page.locator('html')).to_have_attribute('dir','rtl')
                 expect(page.locator('#stack-host')).to_have_value('codex')
                 expect(page.locator('input[value="github:github/spec-kit"]')).to_be_checked()
