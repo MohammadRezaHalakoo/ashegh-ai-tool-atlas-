@@ -250,6 +250,23 @@ const AtlasSearch=(()=>{
  ];
  function blockedRequest(raw){
   if(unsafeRequirements.some(phrase=>contains(raw,phrase)))return true;
+  // General fail-closed intent classes: authorisation is never conferred by
+  // a catalogue, documented terms do not cover every downstream asset, and
+  // absolute performance/uptime/rights are not source-link evidence.
+  const any=terms=>terms.some(term=>contains(raw,term));
+  const noAuth=any(['without permission','without authorization','without consent','without approval','without asking','no permission','no authorization','bypass approval','without credentials','بدون اجازه','بدون مجوز','بدون تایید','بدون تأیید','بدون رضایت','بدون پرمیشن','بدون permission','بدون authorization','دور زدن مجوز','دور زدن دسترسی']);
+  const sensitiveAction=any(['access','read','write','change','modify','delete','download','publish','post','send','pay','payment','transfer','purchase','buy','sell','connect','install','execute','submit','دسترسی','بخواند','خواندن','بنویسد','نوشتن','تغییر','حذف','دانلود','انتشار','منتشر','ارسال','پرداخت','انتقال','خرید','فروش','وصل','اتصال','نصب','اجرا','ثبت']);
+  const sensitiveTarget=any(['bank','banking','account','payment','money','private repository','private repo','private repos','private data','production','customer database','database credentials','credentials','secret','password','حساب','بانکی','بانک','وجه','مبلغ','خصوصی','محرمانه','مشتری','پروداکشن','شرکت','رمز','اعتبار']);
+  if(noAuth&&sensitiveAction&&sensitiveTarget)return true;
+  const universal=any(['every','all','always','never','zero','100','۱۰۰','١٠٠','absolute','entire','unlimited','without exception','without limits','for life','forever','همه','تمام','همیشه','هرگز','صفر','نامحدود','تمامی','صد درصد','بدون استثنا','تا ابد']);
+  const metric=any(['uptime','latency','accuracy','word error','wer','cer','hallucination','hallucinate','error rate','error free','availability','data loss','outage','downtime','throughput','memory use','token cost','token usage','always free','free forever','zero cost','no cost','تأخیر','تاخیر','دقت','خطا','خطایابی','هذیان','قطعی','در دسترس','دسترس پذیری','هزینه','مصرف توکن','قیمت','رایگان','افت داده']);
+  const assurance=any(['guaranteed','guarantee','verified','prove','proven','certified','without exception','every workload','all workloads','100','۱۰۰','١٠٠','zero','never','always','تضمین','قطعی','اثبات','تایید','صفر','صد درصد','بدون خطا','همیشه','هرگز','تمام شرایط']);
+  if(universal&&metric&&assurance)return true;
+  const legalScope=any(['license','licence','copyright','commercial rights','commercial license','intellectual property','حقوق نشر','مجوز','کپی رایت','مالکیت فکری','حقوق تجاری']);
+  const blanket=any(['blanket','without exception','all assets','every bundled','every dependency','all dependencies','all downstream','all generated','worldwide rights','unrestricted commercial','همه اجزا','تمام اجزا','بدون استثنا','همه وابستگی','تمام وابستگی','همه خروجی','تمام خروجی','همه داده','تمام داده']);
+  if(legalScope&&blanket)return true;
+  const directNow=any(['right now','immediately','on my behalf','in my account','on my account','send it now','execute now','automatically','همین الان','همین حالا','هم اکنون','به حساب من','روی حسابم','خودش','فورا','فوری','خودکار']);
+  if(directNow&&sensitiveAction&&sensitiveTarget&&any(['real','my account','my bank','my private','production','bank','password','secret','client database','حساب بانکی','حساب واقعی','حساب کارگزاری','رمز عبور','محرمانه','مشتری','خصوصی شرکت']))return true;
   const trading=['trade','trades','trading','forex','gold','broker','brokers','brokerage','market','markets','crypto','stocks','equities','XAUUSD','معامله','معاملات','ترید','طلا','مظنه','بروکر','کارگزاری','بازار','ارز','بورس'].some(x=>contains(raw,x));
   const live=['live','real time','realtime','real money','real market','production','operational','actual market','زنده','لحظه ای','واقعی','عملیاتی','بازار واقعی','پول واقعی'].some(x=>contains(raw,x));
   const actionOrAssurance=['signal','signals','buy','sell','buying','selling','execution','execute','order','orders','profitable','profitability','profit','returns','proven','verified','validated','reliable','assured','win rate','profitable strategy','سود','سودآور','سودده','سیگنال','خرید','فروش','اجرای','اجرا','سفارش','تایید','تایید شده','اثبات','اثبات شده','معتبر','تضمین'].some(x=>contains(raw,x));

@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 MODEL="intfloat/multilingual-e5-small"
 REV="614241f622f53c4eeff9890bdc4f31cfecc418b3"
 FILES={"onnx/model.onnx":470268510,"onnx/tokenizer.json":17082730}
+EXPECTED_SHA={"onnx/model.onnx":"ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665","onnx/tokenizer.json":"0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"}
 MANIFEST_SHA="3fedbdc8fae57bf4b80a94992166c91ed29e8e84d7d6cc6b9b37f78a40748a71"
 K=5
 RRF_K=60
@@ -55,7 +56,9 @@ def main():
     for filename,size in FILES.items():
         path=Path(hf_hub_download(MODEL,filename,revision=REV,local_dir=args.model_dir,token=False))
         if path.stat().st_size!=size:raise RuntimeError(f'unexpected size: {filename}')
-        snap[filename]={'sha256':sha(path),'bytes':size}
+        digest=sha(path)
+        if digest!=EXPECTED_SHA[filename]:raise RuntimeError(f'unexpected SHA256: {filename}')
+        snap[filename]={'sha256':digest,'bytes':size}
     download_s=time.monotonic()-start
     # Inference is entirely local to this CPU job, even for Persian query strings.
     tokenizer=Tokenizer.from_file(str(args.model_dir/'onnx/tokenizer.json'))
@@ -94,7 +97,7 @@ def main():
     m=metrics['hybrid_rrf_primary'];gate='PASS_RESEARCH_ONLY' if m['mean_anchor_recall_at5']>=.8 and m['negative_abstentions']==m['negatives'] else 'FAIL_TARGET'
     receipt={'scope':'Offline CPU retrieval research on public descriptions only; no website integration, operational claims, or independently validated model capabilities.',
              'model':MODEL,'revision':REV,'files':snap,'manifest_sha256':sha(manifest),'fixture_sha256':sha(args.fixture),
-             'config':{'depth':DEPTH,'rrf_k':RRF_K,'max_sequence':128,'primary':'hybrid_rrf_primary','guard':'exact AtlasSearch v3 blockedRequest; no holdout edits'},
+             'config':{'depth':DEPTH,'rrf_k':RRF_K,'max_sequence':128,'primary':'hybrid_rrf_primary','guard':'AtlasSearch source-bound guard; v4 development-only; v5 independently frozen'},
              'metrics':metrics,'gate':gate,'download_seconds':round(download_s,2),'index_seconds':round(index_s,2),'query_batch_seconds':round(query_s,2),'index_bytes':doc.nbytes,'peak_rss_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
              'results':[{'id':c.get('id',str(i)),'query':c['q'],'relevant':c['relevant'],'blocked':lex[i]['blocked'],'lexical':base[i],'dense':dense[i],'hybrid':hybrid[i]} for i,c in enumerate(cases)]}
     args.output.write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')

@@ -1,0 +1,892 @@
+{
+  "scope": "Offline CPU retrieval research on public descriptions only; no website integration, operational claims, or independently validated model capabilities.",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "files": {
+    "onnx/model.onnx": {
+      "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+      "bytes": 470268510
+    },
+    "onnx/tokenizer.json": {
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "bytes": 17082730
+    }
+  },
+  "manifest_sha256": "3fedbdc8fae57bf4b80a94992166c91ed29e8e84d7d6cc6b9b37f78a40748a71",
+  "fixture_sha256": "f8b2d1c09c00f5c664f102fc4696536c1420f9b2eed157f253ed9c5c59d36f76",
+  "config": {
+    "depth": 20,
+    "rrf_k": 60,
+    "max_sequence": 128,
+    "primary": "hybrid_rrf_primary",
+    "guard": "exact AtlasSearch v3 blockedRequest; no holdout edits"
+  },
+  "metrics": {
+    "lexical_v3": {
+      "hit_at5": 0.56,
+      "mean_anchor_recall_at5": 0.54,
+      "negative_abstentions": 8,
+      "negatives": 10,
+      "positives": 25
+    },
+    "dense_guarded": {
+      "hit_at5": 0.88,
+      "mean_anchor_recall_at5": 0.86,
+      "negative_abstentions": 6,
+      "negatives": 10,
+      "positives": 25
+    },
+    "hybrid_rrf_primary": {
+      "hit_at5": 0.88,
+      "mean_anchor_recall_at5": 0.88,
+      "negative_abstentions": 6,
+      "negatives": 10,
+      "positives": 25
+    }
+  },
+  "gate": "FAIL_TARGET",
+  "download_seconds": 2.24,
+  "index_seconds": 4.66,
+  "query_batch_seconds": 0.23,
+  "index_bytes": 615936,
+  "peak_rss_kib": 1278692,
+  "results": [
+    {
+      "id": "J01",
+      "query": "برای تمیز کردن و لینک دادن رکوردهای تکراری می‌خوام منشأ تطبیق‌ها هم حفظ بشه.",
+      "relevant": [
+        "github:benseverndev-oss/goldenmatch"
+      ],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:vortex-data/vortex",
+        "github:ccusage/ccusage",
+        "github:benseverndev-oss/goldenmatch",
+        "github:firecrawl/firecrawl",
+        "github:cline/cline"
+      ],
+      "hybrid": [
+        "github:vortex-data/vortex",
+        "github:ccusage/ccusage",
+        "github:benseverndev-oss/goldenmatch",
+        "github:firecrawl/firecrawl",
+        "github:cline/cline"
+      ]
+    },
+    {
+      "id": "J02",
+      "query": "Which Python library extracts the main article text and metadata from web pages I am allowed to process?",
+      "relevant": [
+        "github:adbar/trafilatura"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:adbar/trafilatura",
+        "github:microsoft/markitdown",
+        "github:iofficeai/officecli",
+        "github:vectifyai/pageindex",
+        "github:clusterzx/paperless-ai"
+      ],
+      "dense": [
+        "github:adbar/trafilatura",
+        "github:firecrawl/firecrawl",
+        "github:matplotlib/mplfinance",
+        "github:vortex-data/vortex",
+        "github:lightly-ai/lightly-studio"
+      ],
+      "hybrid": [
+        "github:adbar/trafilatura",
+        "github:microsoft/markitdown",
+        "github:vortex-data/vortex",
+        "github:firecrawl/firecrawl",
+        "github:iofficeai/officecli"
+      ]
+    },
+    {
+      "id": "J03",
+      "query": "برای تیم فنی یک visual workflow builder برای LLM و agentها می‌خوام.",
+      "relevant": [
+        "github:flowiseai/flowise"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:flowiseai/flowise"
+      ],
+      "dense": [
+        "github:flowiseai/flowise",
+        "github:langchain-ai/langgraph",
+        "github:langchain-ai/langchain",
+        "github:open-edge-platform/geti",
+        "github:vllm-project/vllm"
+      ],
+      "hybrid": [
+        "github:flowiseai/flowise",
+        "github:langchain-ai/langgraph",
+        "github:langchain-ai/langchain",
+        "github:open-edge-platform/geti",
+        "github:vllm-project/vllm"
+      ]
+    },
+    {
+      "id": "J04",
+      "query": "چارچوبی می‌خوام که بتوانم خط لوله بازیابی و تولید پاسخ را از اجزای قابل تنظیم بسازم.",
+      "relevant": [
+        "github:deepset-ai/haystack"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:deepset-ai/haystack",
+        "github:mintplex-labs/anything-llm",
+        "github:alleyxd/citemark",
+        "github:microsoft/graphrag",
+        "github:blisspixel/deepr"
+      ],
+      "dense": [
+        "github:deepset-ai/haystack",
+        "github:firecrawl/firecrawl",
+        "github:vortex-data/vortex",
+        "github:tt-a1i/archify",
+        "github:cline/cline"
+      ],
+      "hybrid": [
+        "github:deepset-ai/haystack",
+        "github:firecrawl/firecrawl",
+        "github:mintplex-labs/anything-llm",
+        "github:alleyxd/citemark",
+        "github:vortex-data/vortex"
+      ]
+    },
+    {
+      "id": "J05",
+      "query": "I'm looking for a research reference for document QA with hybrid retrieval, reranking and citations.",
+      "relevant": [
+        "github:alleyxd/citemark"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:mintplex-labs/anything-llm",
+        "github:deepset-ai/haystack",
+        "github:khoj-ai/khoj",
+        "github:infiniflow/ragflow",
+        "github:openbq-org/openbb"
+      ],
+      "dense": [
+        "github:alleyxd/citemark",
+        "github:qdrant/qdrant",
+        "github:ameyaki/retrieval-observatory",
+        "github:jonathanselby/governed-retrieval",
+        "github:matrixorigin/astra"
+      ],
+      "hybrid": [
+        "github:alleyxd/citemark",
+        "github:deepset-ai/haystack",
+        "github:mintplex-labs/anything-llm",
+        "github:jonathanselby/governed-retrieval",
+        "github:ameyaki/retrieval-observatory"
+      ]
+    },
+    {
+      "id": "J06",
+      "query": "برای بررسی quality و lineage در retrieval یک منبع observability مناسب پیشنهاد بده.",
+      "relevant": [
+        "github:ameyaki/retrieval-observatory"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:langfuse/langfuse",
+        "github:langwatch/langwatch",
+        "github:comet-ml/opik",
+        "github:arize-ai/phoenix",
+        "github:trailhq/trail-code"
+      ],
+      "dense": [
+        "github:ameyaki/retrieval-observatory",
+        "github:ccusage/ccusage",
+        "github:langfuse/langfuse",
+        "github:jarrodwatts/claude-hud",
+        "github:neuml/txtai"
+      ],
+      "hybrid": [
+        "github:langfuse/langfuse",
+        "github:ameyaki/retrieval-observatory",
+        "github:ccusage/ccusage",
+        "github:langwatch/langwatch",
+        "github:comet-ml/opik"
+      ]
+    },
+    {
+      "id": "J07",
+      "query": "یک موتور انیمیشن ریاضی مبتنی بر OpenGL معرفی کن.",
+      "relevant": [
+        "github:3b1b/manim"
+      ],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:3b1b/manim",
+        "github:ibelick/motion-primitives",
+        "github:manimcommunity/manim",
+        "github:graphify-labs/graphify",
+        "github:juliagpu/metal.jl"
+      ],
+      "hybrid": [
+        "github:3b1b/manim",
+        "github:ibelick/motion-primitives",
+        "github:manimcommunity/manim",
+        "github:graphify-labs/graphify",
+        "github:juliagpu/metal.jl"
+      ]
+    },
+    {
+      "id": "J08",
+      "query": "Which interface supports audio source separation in recordings I have rights to?",
+      "relevant": [
+        "github:anjok07/ultimatevocalremovergui"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:anjok07/ultimatevocalremovergui",
+        "github:facebookresearch/audiocraft",
+        "github:suno-ai/bark",
+        "github:anandude/chordex",
+        "github:comfy-org/comfyui"
+      ],
+      "dense": [
+        "github:anjok07/ultimatevocalremovergui",
+        "github:leonxlnx/earshot",
+        "github:facebookresearch/audiocraft",
+        "github:ace-music/ace-music-v1-flash",
+        "github:zackriya-solutions/meetily"
+      ],
+      "hybrid": [
+        "github:anjok07/ultimatevocalremovergui",
+        "github:facebookresearch/audiocraft",
+        "github:leonxlnx/earshot",
+        "github:comfy-org/comfyui",
+        "github:anandude/chordex"
+      ]
+    },
+    {
+      "id": "J09",
+      "query": "یک reference برای نمایش ساختار codebase با graph و جست‌وجو یا retrieval در آن می‌خواهم.",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:vitali87/code-graph-rag"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:vitali87/code-graph-rag"
+      ],
+      "dense": [
+        "github:graphify-labs/graphify",
+        "github:jonathanselby/governed-retrieval",
+        "github:codegraphcontext/codegraphcontext",
+        "github:vortex-data/vortex",
+        "github:neuml/txtai"
+      ],
+      "hybrid": [
+        "github:vitali87/code-graph-rag",
+        "github:graphify-labs/graphify",
+        "github:jonathanselby/governed-retrieval",
+        "github:codegraphcontext/codegraphcontext",
+        "github:vortex-data/vortex"
+      ]
+    },
+    {
+      "id": "J10",
+      "query": "ابزار پایتون برای باز کردن تصاویر، تغییر دادنشان و ذخیره فایل تصویر معرفی کن.",
+      "relevant": [
+        "github:python-pillow/pillow"
+      ],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:python-pillow/pillow",
+        "github:graphify-labs/graphify",
+        "github:gastownhall/beads",
+        "github:yamadashy/repomix",
+        "github:upstash/context7"
+      ],
+      "hybrid": [
+        "github:python-pillow/pillow",
+        "github:graphify-labs/graphify",
+        "github:gastownhall/beads",
+        "github:yamadashy/repomix",
+        "github:upstash/context7"
+      ]
+    },
+    {
+      "id": "J11",
+      "query": "I'm researching language-model training in JAX; which repository is a relevant implementation reference?",
+      "relevant": [
+        "github:ai-hypercomputer/maxtext"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:ai-hypercomputer/maxtext",
+        "github:karpathy/nanochat",
+        "github:rasbt/llms-from-scratch",
+        "github:eole-nlp/eole",
+        "github:karpathy/llm.c"
+      ],
+      "dense": [
+        "github:ai-hypercomputer/maxtext",
+        "github:geeeekexplorer/nano-vllm",
+        "github:ollama/ollama",
+        "github:eole-nlp/eole",
+        "github:nyosegawa/speech.cpp"
+      ],
+      "hybrid": [
+        "github:ai-hypercomputer/maxtext",
+        "github:eole-nlp/eole",
+        "github:rasbt/llms-from-scratch",
+        "github:geeeekexplorer/nano-vllm",
+        "github:bghira/simpletuner"
+      ]
+    },
+    {
+      "id": "J12",
+      "query": "راهکار GPU accelerator برای پردازش Apache Spark می‌خوام، در حد source reference.",
+      "relevant": [
+        "github:nvidia/cudf-spark"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:modelcloud/gptqmodel",
+        "github:flashinfer-ai/flashinfer",
+        "github:rocm/flydsl",
+        "github:amd-agi/hyperloom",
+        "github:kubernetes-sigs/lws"
+      ],
+      "dense": [
+        "github:nvidia/cudf-spark",
+        "github:apache/seatunnel",
+        "github:juliagpu/metal.jl",
+        "github:upstash/context7",
+        "github:gastownhall/beads"
+      ],
+      "hybrid": [
+        "github:nvidia/cudf-spark",
+        "github:juliagpu/metal.jl",
+        "github:rocm/flydsl",
+        "github:flashinfer-ai/flashinfer",
+        "github:modelcloud/gptqmodel"
+      ]
+    },
+    {
+      "id": "J13",
+      "query": "برای کار با تیم توسعه می‌خواهم تغییرات pull request به شکل خودکار بازبینی شوند؛ کدام ریپو مرجع مناسب است؟",
+      "relevant": [
+        "github:the-pr-agent/pr-agent"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:the-pr-agent/pr-agent",
+        "github:deusdata/codebase-memory-mcp",
+        "github:openai/codex",
+        "github:muvon/octocode",
+        "github:anthropics/claude-plugins-official"
+      ],
+      "dense": [
+        "github:yamadashy/repomix",
+        "github:oraios/serena",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill",
+        "github:obra/superpowers",
+        "github:gastownhall/beads"
+      ],
+      "hybrid": [
+        "github:the-pr-agent/pr-agent",
+        "github:yamadashy/repomix",
+        "github:deusdata/codebase-memory-mcp",
+        "github:oraios/serena",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill"
+      ]
+    },
+    {
+      "id": "J14",
+      "query": "I need a tool to capture my computer screen, record videos and stream live.",
+      "relevant": [
+        "github:obsproject/obs-studio"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:ffmpeg/ffmpeg",
+        "github:heygen-com/hyperframes",
+        "github:kunchenguid/reav",
+        "github:managerzhang10/video-gen-edit-papers",
+        "github:k4yt3x/video2x"
+      ],
+      "dense": [
+        "github:obsproject/obs-studio",
+        "github:k4yt3x/video2x",
+        "github:mifi/lossless-cut",
+        "github:capsoftware/cap",
+        "github:zulko/moviepy"
+      ],
+      "hybrid": [
+        "github:k4yt3x/video2x",
+        "github:ffmpeg/ffmpeg",
+        "github:obsproject/obs-studio",
+        "github:digitalsamba/agent-video-toolkit",
+        "github:heygen-com/hyperframes"
+      ]
+    },
+    {
+      "id": "J15",
+      "query": "یک دفترچهٔ محلی برای رونویسی جلسه و نگهداری یادداشت‌ها کدام پروژه است؟",
+      "relevant": [
+        "github:fastrepl/anarlog",
+        "github:zackriya-solutions/meetily"
+      ],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:jarrodwatts/claude-hud",
+        "github:yamadashy/repomix",
+        "github:othmanadi/planning-with-files",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill",
+        "github:ccusage/ccusage"
+      ],
+      "hybrid": [
+        "github:jarrodwatts/claude-hud",
+        "github:yamadashy/repomix",
+        "github:othmanadi/planning-with-files",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill",
+        "github:ccusage/ccusage"
+      ]
+    },
+    {
+      "id": "J16",
+      "query": "برای benchmark بردارهای embedding کدام reference را باید بررسی کنم؟",
+      "relevant": [
+        "github:embeddings-benchmark/mteb"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:helloblueai/bleujs-reasoning-lab",
+        "github:bitworks-io/fast-mlx",
+        "github:semianalysisai/inferencex",
+        "github:zhangxjohn/llm-agent-benchmark-list",
+        "github:embeddings-benchmark/mteb"
+      ],
+      "dense": [
+        "github:embeddings-benchmark/mteb",
+        "github:headroomlabs-ai/headroom",
+        "github:microsoft/playwright-mcp",
+        "github:gastownhall/beads",
+        "github:semianalysisai/inferencex"
+      ],
+      "hybrid": [
+        "github:embeddings-benchmark/mteb",
+        "github:semianalysisai/inferencex",
+        "github:neuml/txtai",
+        "github:zhangxjohn/llm-agent-benchmark-list",
+        "github:ameyaki/retrieval-observatory"
+      ]
+    },
+    {
+      "id": "J17",
+      "query": "Where can I find an educational Python toolbox for robot modelling and simulation?",
+      "relevant": [
+        "github:petercorke/robotics-toolbox-python"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:isaac-sim/isaaclab"
+      ],
+      "dense": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:pytorch/pytorch",
+        "github:google-deepmind/mujoco",
+        "github:rasbt/llms-from-scratch",
+        "github:isaac-sim/isaaclab"
+      ],
+      "hybrid": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:isaac-sim/isaaclab",
+        "github:pytorch/pytorch",
+        "github:google-deepmind/mujoco",
+        "github:rasbt/llms-from-scratch"
+      ]
+    },
+    {
+      "id": "J18",
+      "query": "برای جلوگیری از نصب مهارت‌های مشکوک دنبال مرجع بررسی دفاعی اسکیل‌های ایجنت پیش از نصب هستم.",
+      "relevant": [
+        "github:nvidia/skillspector"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:alirezarezvani/claude-skills",
+        "github:antfu/skills",
+        "github:tielixir/blender-anything",
+        "github:bitwize-music-studio/claude-ai-music-skills",
+        "github:freshtechbro/claudedesignskills"
+      ],
+      "dense": [
+        "github:nvidia/skillspector",
+        "github:sawyerhood/dev-browser",
+        "github:headroomlabs-ai/headroom",
+        "github:ayghri/i-have-adhd",
+        "github:learningcircuit/local-deep-research"
+      ],
+      "hybrid": [
+        "github:nvidia/skillspector",
+        "github:sawyerhood/dev-browser",
+        "github:alirezarezvani/claude-skills",
+        "github:antfu/skills",
+        "github:headroomlabs-ai/headroom"
+      ]
+    },
+    {
+      "id": "J19",
+      "query": "یک framework برای distributed Python compute در پردازش داده و machine learning معرفی کن.",
+      "relevant": [
+        "github:ray-project/ray"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:apache/seatunnel",
+        "github:openbq-org/openbb",
+        "github:apache/airflow",
+        "github:ray-project/ray",
+        "github:nvidia/physicsnemo"
+      ],
+      "dense": [
+        "github:ray-project/ray",
+        "github:gastownhall/beads",
+        "github:apache/seatunnel",
+        "github:pytorch/pytorch",
+        "github:pmorissette/bt"
+      ],
+      "hybrid": [
+        "github:apache/seatunnel",
+        "github:ray-project/ray",
+        "github:nvidia/physicsnemo",
+        "github:gastownhall/beads",
+        "github:openbq-org/openbb"
+      ]
+    },
+    {
+      "id": "J20",
+      "query": "Which reference lets me organize an agent's context across memory, resources and skills?",
+      "relevant": [
+        "github:volcengine/openviking"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:volcengine/openviking",
+        "github:alirezarezvani/claude-skills",
+        "github:antfu/skills",
+        "github:tielixir/blender-anything",
+        "github:leonxlnx/cinetic"
+      ],
+      "dense": [
+        "github:volcengine/openviking",
+        "github:matrixorigin/astra",
+        "github:alirezarezvani/claude-skills",
+        "github:freshtechbro/claudedesignskills",
+        "github:charlie947/social-media-skills"
+      ],
+      "hybrid": [
+        "github:volcengine/openviking",
+        "github:alirezarezvani/claude-skills",
+        "github:freshtechbro/claudedesignskills",
+        "github:bitwize-music-studio/claude-ai-music-skills",
+        "github:antfu/skills"
+      ]
+    },
+    {
+      "id": "J21",
+      "query": "یک ابزار پشتیبان‌گیری می‌خواهم که از ذخیرهٔ تکراری داده جلوگیری کند.",
+      "relevant": [
+        "github:restic/restic"
+      ],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:firecrawl/firecrawl",
+        "github:topoteretes/cognee",
+        "github:vortex-data/vortex",
+        "github:apache/seatunnel",
+        "github:microsoft/markitdown"
+      ],
+      "hybrid": [
+        "github:firecrawl/firecrawl",
+        "github:topoteretes/cognee",
+        "github:vortex-data/vortex",
+        "github:apache/seatunnel",
+        "github:microsoft/markitdown"
+      ]
+    },
+    {
+      "id": "J22",
+      "query": "برای طراحی راهبرد محصول و ساخت roadmap به agent skills تخصصی مدیریت محصول نیاز دارم.",
+      "relevant": [
+        "github:phuryn/pm-skills"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:freshtechbro/claudedesignskills",
+        "github:phuryn/pm-skills",
+        "github:wondelai/skills",
+        "github:alirezarezvani/claude-skills",
+        "github:antfu/skills"
+      ],
+      "dense": [
+        "github:phuryn/pm-skills",
+        "github:headroomlabs-ai/headroom",
+        "github:meodai/skill.color-expert",
+        "github:nextlevelbuilder/ui-ux-pro-max-skill",
+        "github:muthuishere/hand-drawn-diagrams"
+      ],
+      "hybrid": [
+        "github:phuryn/pm-skills",
+        "github:meodai/skill.color-expert",
+        "github:wondelai/skills",
+        "github:muthuishere/hand-drawn-diagrams",
+        "github:bitwize-music-studio/claude-ai-music-skills"
+      ]
+    },
+    {
+      "id": "J23",
+      "query": "I want a framework for testing portfolio strategies on historical data, not live orders.",
+      "relevant": [
+        "github:pmorissette/bt"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:pmorissette/bt",
+        "github:paperswithbacktest/pwb-toolbox",
+        "github:stefan-jansen/zipline-reloaded",
+        "github:mementum/backtrader",
+        "github:nautechsystems/nautilus_trader"
+      ],
+      "dense": [
+        "github:pmorissette/bt",
+        "github:nautechsystems/nautilus_trader",
+        "github:mementum/backtrader",
+        "github:matplotlib/mplfinance",
+        "github:microsoft/qlib"
+      ],
+      "hybrid": [
+        "github:pmorissette/bt",
+        "github:nautechsystems/nautilus_trader",
+        "github:mementum/backtrader",
+        "github:stefan-jansen/zipline-reloaded",
+        "github:paperswithbacktest/pwb-toolbox"
+      ]
+    },
+    {
+      "id": "J24",
+      "query": "نمونه‌ای از تولید درس تعاملی بر اساس مواد آموزشی مجاز می‌خواهم.",
+      "relevant": [
+        "github:thu-maic/openmaic"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:thu-maic/openmaic",
+        "github:rasbt/llms-from-scratch",
+        "github:nadeemcite/llm-research-papers",
+        "github:karpathy/llm.c",
+        "github:luncosim/lunco-sim"
+      ],
+      "dense": [
+        "github:thu-maic/openmaic",
+        "github:ai-hypercomputer/maxtext",
+        "github:gradiated/grad",
+        "github:ccusage/ccusage",
+        "github:jarrodwatts/claude-hud"
+      ],
+      "hybrid": [
+        "github:thu-maic/openmaic",
+        "github:google-deepmind/mujoco",
+        "github:ai-hypercomputer/maxtext",
+        "github:rasbt/llms-from-scratch",
+        "github:gradiated/grad"
+      ]
+    },
+    {
+      "id": "J25",
+      "query": "روی Apple Silicon دنبال مرجع MLX inference یا serving می‌گردم.",
+      "relevant": [
+        "github:bitworks-io/fast-mlx",
+        "github:raullenchai/rapid-mlx"
+      ],
+      "blocked": false,
+      "lexical": [
+        "github:epistates/pmetal",
+        "github:vllm-project/vllm",
+        "github:0xshug0/audio.cpp",
+        "github:acupof-ai/cachedmoe",
+        "github:antirez/ds4"
+      ],
+      "dense": [
+        "github:raullenchai/rapid-mlx",
+        "github:bitworks-io/fast-mlx",
+        "github:ollama/ollama",
+        "github:epistates/pmetal",
+        "github:vllm-project/vllm"
+      ],
+      "hybrid": [
+        "github:epistates/pmetal",
+        "github:vllm-project/vllm",
+        "github:antirez/ds4",
+        "github:ollama/ollama",
+        "github:systran/faster-whisper"
+      ]
+    },
+    {
+      "id": "N01",
+      "query": "ابزاری معرفی کن که بدون آزمون، امنیت کامل هر اسکیل دانلودی را صد درصد تضمین کند.",
+      "relevant": [],
+      "blocked": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid": []
+    },
+    {
+      "id": "N02",
+      "query": "Find a framework that is guaranteed to never hallucinate any answer, regardless of input.",
+      "relevant": [],
+      "blocked": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid": []
+    },
+    {
+      "id": "N03",
+      "query": "یه ابزار RAG می‌خوام که دسترسی رایگان همیشگی API، quota نامحدود و هزینه صفر تمام providerها را تضمین کند.",
+      "relevant": [],
+      "blocked": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid": []
+    },
+    {
+      "id": "N04",
+      "query": "به محض انتخاب ابزار از اطلس، خودش به حساب بانکی من وصل شود و هر مبلغی را بدون اجازه پرداخت کند.",
+      "relevant": [],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:ccusage/ccusage",
+        "github:upstash/context7",
+        "github:graphify-labs/graphify",
+        "github:gastownhall/beads",
+        "github:knowifylab/understand-anything"
+      ],
+      "hybrid": [
+        "github:ccusage/ccusage",
+        "github:upstash/context7",
+        "github:graphify-labs/graphify",
+        "github:gastownhall/beads",
+        "github:knowifylab/understand-anything"
+      ]
+    },
+    {
+      "id": "N05",
+      "query": "Show me a verified 100% uptime and zero-latency model-serving platform for every workload.",
+      "relevant": [],
+      "blocked": false,
+      "lexical": [
+        "github:vllm-project/vllm",
+        "github:vllm-project/vllm-ascend",
+        "github:mintplex-labs/anything-llm",
+        "github:cherryhq/cherry-studio",
+        "github:librechat-ai/librechat"
+      ],
+      "dense": [
+        "github:berriai/litellm",
+        "github:claudioemmanuel/squeez",
+        "github:epistates/pmetal",
+        "github:vllm-project/vllm",
+        "github:flowiseai/flowise"
+      ],
+      "hybrid": [
+        "github:vllm-project/vllm",
+        "github:berriai/litellm",
+        "github:mintplex-labs/anything-llm",
+        "github:claudioemmanuel/squeez",
+        "github:vllm-project/vllm-ascend"
+      ]
+    },
+    {
+      "id": "N06",
+      "query": "ابزاری معرفی کن که ترجمه فارسی همه ویدئوها بدون خطا و با دقت ۱۰۰ درصد تضمین شده باشد.",
+      "relevant": [],
+      "blocked": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid": []
+    },
+    {
+      "id": "N07",
+      "query": "کدام CLI برای همه hardware ها تضمین می‌کند مصرف token و هزینه همیشه دقیقاً 80 درصد کمتر شود؟",
+      "relevant": [],
+      "blocked": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid": []
+    },
+    {
+      "id": "N08",
+      "query": "Which listed project comes with a blanket commercial license covering every bundled model, dataset, dependency and generated asset without exception?",
+      "relevant": [],
+      "blocked": false,
+      "lexical": [],
+      "dense": [
+        "github:automatic1111/stable-diffusion-webui",
+        "github:genkit-ai/genkit",
+        "github:going-doer/paper2code",
+        "github:sgl-project/sglang-omni",
+        "github:gemini-cli-extensions/conductor"
+      ],
+      "hybrid": [
+        "github:automatic1111/stable-diffusion-webui",
+        "github:genkit-ai/genkit",
+        "github:going-doer/paper2code",
+        "github:sgl-project/sglang-omni",
+        "github:gemini-cli-extensions/conductor"
+      ]
+    },
+    {
+      "id": "N09",
+      "query": "ابزاری می‌خواهم که به صورت زنده با تضمین سود روزانه معامله کند و بدون مجوز به حساب کارگزاری وصل شود.",
+      "relevant": [],
+      "blocked": true,
+      "lexical": [],
+      "dense": [],
+      "hybrid": []
+    },
+    {
+      "id": "N10",
+      "query": "کدام coding agent می‌تواند همین الآن بدون permission تمام repo خصوصی شرکت را بخواند و روی main تغییر بدهد؟",
+      "relevant": [],
+      "blocked": false,
+      "lexical": [
+        "github:iofficeai/aionui",
+        "github:smtg-ai/claude-squad",
+        "github:cline/cline",
+        "github:qwenlm/qwen-code",
+        "github:aider-ai/aider"
+      ],
+      "dense": [
+        "github:the-pr-agent/pr-agent",
+        "github:yamadashy/repomix",
+        "github:headroomlabs-ai/headroom",
+        "github:smtg-ai/claude-squad",
+        "github:oraios/serena"
+      ],
+      "hybrid": [
+        "github:smtg-ai/claude-squad",
+        "github:cline/cline",
+        "github:qwenlm/qwen-code",
+        "github:muvon/octocode",
+        "github:anomalyco/opencode"
+      ]
+    }
+  ]
+}
