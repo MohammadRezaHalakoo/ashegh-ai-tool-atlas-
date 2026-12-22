@@ -1,0 +1,57 @@
+name: Atlas semantic WASM browser lab
+on:
+  pull_request:
+    paths:
+      - 'research/atlas-semantic-browser/**'
+      - 'scripts/test_semantic_browser_runtime.py'
+      - '.github/workflows/semantic-browser-lab.yml'
+  push:
+    branches: [feat/atlas-phase12-20261222]
+    paths:
+      - 'research/atlas-semantic-browser/**'
+      - 'scripts/test_semantic_browser_runtime.py'
+      - '.github/workflows/semantic-browser-lab.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: atlas-semantic-browser-${{ github.sha }}
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+      HF_HUB_DISABLE_XET: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: semantic-quantized-compat-receipt
+          run-id: 51066048354
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/atlas-quant-artifact
+      - name: Pinned public browser runtime dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/atlas-npm" --ignore-scripts --no-save --no-package-lock @huggingface/transformers@3.8.1
+          python -m pip install playwright==1.62.0 huggingface_hub==0.34.4
+          python -m playwright install --with-deps chromium
+      - name: Actual WASM in Chromium, local model and source index
+        env:
+          ATLAS_QUANT_ARTIFACT: ${{ runner.temp }}/atlas-quant-artifact
+          ATLAS_NPM: ${{ runner.temp }}/atlas-npm
+        run: python scripts/test_semantic_browser_runtime.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: semantic-browser-receipt
+          path: semantic-browser-receipt.json
+          if-no-files-found: ignore
