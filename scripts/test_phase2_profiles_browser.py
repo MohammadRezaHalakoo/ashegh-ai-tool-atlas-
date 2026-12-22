@@ -39,7 +39,9 @@ def main():
                     page.add_script_tag(path=os.environ['ATLAS_AXE_PATH'])
                     axe=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})")
                     found=[{'id':v['id'],'targets':[n['target'] for n in v['nodes']][:8]} for v in axe['violations']]
-                    if excess or found or errors:failures.append({'route':route,'width':width,'overflow':excess,'violations':found,'page_errors':errors})
+                    if excess or found or errors:
+                        offenders=page.evaluate("()=>Array.from(document.querySelectorAll('body *')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,8).map(e=>({tag:e.tagName,cls:e.className,text:(e.innerText||'').slice(0,100)}))") if excess else []
+                        failures.append({'route':route,'width':width,'overflow':excess,'violations':found,'page_errors':errors,'overflow_targets':offenders})
                     observations.append({'route':route,'width':width,'violations':len(found),'overflow':excess})
                     page.close()
             browser.close()
