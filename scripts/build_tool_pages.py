@@ -27,6 +27,7 @@ def directory(home):
         .replace('href="project-bootstrap/index.html"', 'href="../project-bootstrap/index.html"')
         .replace('href="ecosystem/index.html"', 'href="../ecosystem/index.html"')
         .replace('href="ecosystem/freshness/index.html"', 'href="../ecosystem/freshness/index.html"')
+        .replace('href="ecosystem/topics/index.html"', 'href="../ecosystem/topics/index.html"')
         .replace('href="tools/index.html"', 'href="index.html"')
         .replace('<body>', '<body class="browse-only">')
         .replace('A field guide to open AI tooling', 'Public tool profiles')
@@ -162,6 +163,8 @@ def build():
     evidence = {x["id"]: x for x in snapshot["items"]}
     build_bootstrap()
     build_ecosystem()
+    from build_topic_guides import build as build_topics
+    build_topics()
     entries = json.loads(DATA.read_text(encoding="utf-8"))["items"]
     ids = [x["id"].lower() for x in entries]
     assert len(ids) == len(set(ids)) and len(entries) >= 24
@@ -173,7 +176,7 @@ def build():
     (OUT / "index.html").write_text(listing.rstrip("\n") + "\n", encoding="utf-8")
     for x in entries:
         (OUT / (slug(x) + ".html")).write_text(profile(nav, x, evidence[x["id"]], pin_snapshot.get(x["id"]), claims.get(x["id"])) + "\n", encoding="utf-8")
-    routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/", "project-bootstrap/", "ecosystem/", "ecosystem/ai-build-guide/", "ecosystem/freshness/", "ecosystem/graph/"]
+    routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/", "project-bootstrap/", "ecosystem/", "ecosystem/ai-build-guide/", "ecosystem/freshness/", "ecosystem/graph/", "ecosystem/topics/"]
     if (ROOT/"semantic/index.html").is_file():routes.append("semantic/")
     routes += ["tools/" + slug(x) + ".html" for x in entries]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{route}</loc></url>" for route in routes) + "\n</urlset>\n"

@@ -14,3 +14,24 @@ body:
       label: Use case and evidence
     validations:
       required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source revision or observation date
+      description: Exact commit, released version, or date (if unknown, state unknown).
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: License and evidence scope
+      description: Specify upstream license or unknown, the proposed claim, and any unverified limitations. Public sources only.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Review boundaries
+      options:
+        - label: I have included no credentials, personal data or private records, and understand submission is not publication.
+          required: true
