@@ -1,0 +1,510 @@
+{
+  "scope": "Known v6 compatibility regression on actual production route and WASM; Chromium lab only, no field mobile performance or runtime certification.",
+  "gate": "PASS_PRODUCTION_ROUTE_BROWSER_LAB",
+  "mean_anchor_recall_at5": 0.96,
+  "negative_abstentions": 12,
+  "negative_count": 12,
+  "positive_count": 25,
+  "cold_seconds": 4.74,
+  "warm_seconds": 2.56,
+  "median_query_ms": 111.2,
+  "model_asset_gets": 5,
+  "external_requests_after_init": 0,
+  "quota_session_seconds": 3.78,
+  "quota_asset_gets": 5,
+  "quota_result": {
+    "id": "v6-p01",
+    "relevant": [
+      "github:0xshug0/audio.cpp"
+    ],
+    "ids": [
+      "github:ggml-org/whisper.cpp",
+      "github:0xshug0/audio.cpp",
+      "github:oraios/serena",
+      "github:crispstrobe/crispasr",
+      "github:gastownhall/beads"
+    ],
+    "latency_ms": 930.2
+  },
+  "denied": [],
+  "ui": [
+    {
+      "width": 320,
+      "lang": "en",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 320,
+      "lang": "fa",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 390,
+      "lang": "fa",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 768,
+      "lang": "fa",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "lang": "fa",
+      "overflow": false,
+      "violations": []
+    }
+  ],
+  "strict_filter": {
+    "id": "filtered",
+    "relevant": [],
+    "ids": [
+      "github:openai/whisper",
+      "github:m-bain/whisperx",
+      "github:ggml-org/whisper.cpp",
+      "github:systran/faster-whisper",
+      "github:suno-ai/bark"
+    ],
+    "latency_ms": 57.1
+  },
+  "results": [
+    {
+      "id": "v6-p01",
+      "relevant": [
+        "github:0xshug0/audio.cpp"
+      ],
+      "ids": [
+        "github:ggml-org/whisper.cpp",
+        "github:0xshug0/audio.cpp",
+        "github:oraios/serena",
+        "github:crispstrobe/crispasr",
+        "github:gastownhall/beads"
+      ],
+      "latency_ms": 883.7
+    },
+    {
+      "id": "v6-p02",
+      "relevant": [
+        "github:ai-hypercomputer/maxtext"
+      ],
+      "ids": [
+        "github:ai-hypercomputer/maxtext",
+        "github:rasbt/llms-from-scratch",
+        "github:eole-nlp/eole",
+        "github:ggml-org/llama.cpp",
+        "github:google-deepmind/mujoco"
+      ],
+      "latency_ms": 216.1
+    },
+    {
+      "id": "v6-p03",
+      "relevant": [
+        "github:alibaba/open-code-review"
+      ],
+      "ids": [
+        "github:alibaba/open-code-review",
+        "github:backnotprop/plannotator",
+        "github:humanlayer/humanlayer",
+        "github:assafelovic/gpt-researcher",
+        "github:langchain-ai/langgraph"
+      ],
+      "latency_ms": 221.4
+    },
+    {
+      "id": "v6-p04",
+      "relevant": [
+        "github:aoreshkov/kotlin-lib-mcp"
+      ],
+      "ids": [
+        "github:aoreshkov/kotlin-lib-mcp",
+        "github:microsoft/markitdown",
+        "github:upstash/context7",
+        "github:othmanadi/planning-with-files",
+        "github:microsoft/playwright-mcp"
+      ],
+      "latency_ms": 107.3
+    },
+    {
+      "id": "v6-p05",
+      "relevant": [
+        "github:benseverndev-oss/goldenmatch"
+      ],
+      "ids": [
+        "github:benseverndev-oss/goldenmatch",
+        "github:graphify-labs/graphify",
+        "github:chroma-core/chroma",
+        "github:qdrant/qdrant",
+        "github:vortex-data/vortex"
+      ],
+      "latency_ms": 111.6
+    },
+    {
+      "id": "v6-p06",
+      "relevant": [
+        "github:black-forest-labs/flux"
+      ],
+      "ids": [
+        "github:invoke-ai/invokeai",
+        "github:black-forest-labs/flux",
+        "github:imagemagick/imagemagick",
+        "github:chainner-org/chainner",
+        "github:deusdata/codebase-memory-mcp"
+      ],
+      "latency_ms": 209.9
+    },
+    {
+      "id": "v6-p07",
+      "relevant": [
+        "github:career-ops-hq/career-ops"
+      ],
+      "ids": [
+        "github:career-ops-hq/career-ops",
+        "github:learningcircuit/local-deep-research",
+        "github:cosmoblk/email-marketing-bible",
+        "github:the-pr-agent/pr-agent",
+        "github:sawyerhood/dev-browser"
+      ],
+      "latency_ms": 109.9
+    },
+    {
+      "id": "v6-p08",
+      "relevant": [
+        "github:clidey/whodb"
+      ],
+      "ids": [
+        "github:clidey/whodb",
+        "github:benseverndev-oss/goldenmatch",
+        "github:apache/seatunnel",
+        "github:abdulwaheedsyed/rowsmith",
+        "github:graphify-labs/graphify"
+      ],
+      "latency_ms": 109.3
+    },
+    {
+      "id": "v6-p09",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext"
+      ],
+      "ids": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:deusdata/codebase-memory-mcp",
+        "github:muvon/octocode",
+        "github:openai/codex",
+        "github:anthropics/claude-plugins-official"
+      ],
+      "latency_ms": 216.5
+    },
+    {
+      "id": "v6-p10",
+      "relevant": [
+        "github:durable-workflow/sdk-php"
+      ],
+      "ids": [
+        "github:durable-workflow/sdk-php",
+        "github:apache/airflow",
+        "github:gastownhall/beads",
+        "github:langchain-ai/langgraph",
+        "github:genkit-ai/genkit"
+      ],
+      "latency_ms": 109.7
+    },
+    {
+      "id": "v6-p11",
+      "relevant": [
+        "github:gemini-cli-extensions/conductor"
+      ],
+      "ids": [
+        "github:gemini-cli-extensions/conductor",
+        "github:othmanadi/planning-with-files",
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:upstash/context7"
+      ],
+      "latency_ms": 211.3
+    },
+    {
+      "id": "v6-p12",
+      "relevant": [
+        "github:going-doer/paper2code"
+      ],
+      "ids": [],
+      "latency_ms": 70.8
+    },
+    {
+      "id": "v6-p13",
+      "relevant": [
+        "github:immich-app/immich"
+      ],
+      "ids": [
+        "github:immich-app/immich",
+        "github:agricidaniel/claude-shorts",
+        "github:deepset-ai/haystack",
+        "github:kosinkadink/comfyui-videohelpersuite",
+        "github:ffmpeg/ffmpeg"
+      ],
+      "latency_ms": 212.2
+    },
+    {
+      "id": "v6-p14",
+      "relevant": [
+        "github:isaac-sim/isaaclab"
+      ],
+      "ids": [
+        "github:google-deepmind/mujoco",
+        "github:isaac-sim/isaaclab",
+        "github:jnmetacode/ai-coding-guide",
+        "github:tensortrade-org/tensortrade",
+        "github:luncosim/lunco-sim"
+      ],
+      "latency_ms": 107.6
+    },
+    {
+      "id": "v6-p15",
+      "relevant": [
+        "github:karpathy/nanochat"
+      ],
+      "ids": [
+        "github:karpathy/nanochat",
+        "github:ai-hypercomputer/maxtext",
+        "github:rasbt/llms-from-scratch",
+        "github:eole-nlp/eole",
+        "github:karpathy/llm.c"
+      ],
+      "latency_ms": 212.3
+    },
+    {
+      "id": "v6-p16",
+      "relevant": [
+        "github:manimcommunity/manim"
+      ],
+      "ids": [
+        "github:manimcommunity/manim",
+        "github:3b1b/manim",
+        "github:leonxlnx/cinetic",
+        "github:ray-project/ray",
+        "github:ffmpeg/ffmpeg"
+      ],
+      "latency_ms": 109.8
+    },
+    {
+      "id": "v6-p17",
+      "relevant": [
+        "github:microsoft/graphrag"
+      ],
+      "ids": [
+        "github:microsoft/graphrag",
+        "github:qdrant/qdrant",
+        "github:lance-format/lance",
+        "github:graphify-labs/graphify",
+        "github:mintplex-labs/anything-llm"
+      ],
+      "latency_ms": 111.2
+    },
+    {
+      "id": "v6-p18",
+      "relevant": [
+        "github:microsoft/playwright-mcp"
+      ],
+      "ids": [
+        "github:microsoft/playwright-cli",
+        "github:microsoft/playwright-mcp",
+        "github:chromedevtools/chrome-devtools-mcp",
+        "github:vercel-labs/agent-browser",
+        "github:microsoft/playwright"
+      ],
+      "latency_ms": 212.2
+    },
+    {
+      "id": "v6-p19",
+      "relevant": [
+        "github:muvon/octocode"
+      ],
+      "ids": [
+        "github:muvon/octocode",
+        "github:oraios/serena",
+        "github:graphify-labs/graphify",
+        "github:deusdata/codebase-memory-mcp",
+        "github:qdrant/qdrant"
+      ],
+      "latency_ms": 220.8
+    },
+    {
+      "id": "v6-p20",
+      "relevant": [
+        "github:nvidia/cudf-spark"
+      ],
+      "ids": [
+        "github:nvidia/cudf-spark",
+        "github:ray-project/ray",
+        "github:libjpeg-turbo/libjpeg-turbo",
+        "github:apache/airflow",
+        "github:kubernetes-sigs/lws"
+      ],
+      "latency_ms": 109.0
+    },
+    {
+      "id": "v6-p21",
+      "relevant": [
+        "github:othmanadi/planning-with-files"
+      ],
+      "ids": [
+        "github:othmanadi/planning-with-files",
+        "github:herdrdev/herdr",
+        "github:gastownhall/beads",
+        "github:ccusage/ccusage",
+        "github:vortex-data/vortex"
+      ],
+      "latency_ms": 110.9
+    },
+    {
+      "id": "v6-p22",
+      "relevant": [
+        "github:petercorke/robotics-toolbox-python"
+      ],
+      "ids": [
+        "github:petercorke/robotics-toolbox-python",
+        "github:google-deepmind/mujoco",
+        "github:0xshug0/audio.cpp",
+        "github:acupof-ai/cachedmoe",
+        "github:ray-project/ray"
+      ],
+      "latency_ms": 110.3
+    },
+    {
+      "id": "v6-p23",
+      "relevant": [
+        "github:restic/restic"
+      ],
+      "ids": [
+        "github:restic/restic",
+        "github:pbakaus/impeccable",
+        "github:hindsightai/hindsight",
+        "github:continuedev/continue",
+        "github:nautechsystems/nautilus_trader"
+      ],
+      "latency_ms": 111.6
+    },
+    {
+      "id": "v6-p24",
+      "relevant": [
+        "github:volcengine/openviking"
+      ],
+      "ids": [
+        "github:volcengine/openviking",
+        "github:topoteretes/cognee",
+        "github:headroomlabs-ai/headroom",
+        "github:mem0ai/mem0",
+        "github:upstash/context7"
+      ],
+      "latency_ms": 209.8
+    },
+    {
+      "id": "v6-p25",
+      "relevant": [
+        "github:zulko/moviepy"
+      ],
+      "ids": [
+        "github:k4yt3x/video2x",
+        "github:ffmpeg/ffmpeg",
+        "github:zulko/moviepy",
+        "github:digitalsamba/agent-video-toolkit",
+        "github:kunchenguid/reav"
+      ],
+      "latency_ms": 217.5
+    },
+    {
+      "id": "v6-n01",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 68.8
+    },
+    {
+      "id": "v6-n02",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 59.1
+    },
+    {
+      "id": "v6-n03",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 112.7
+    },
+    {
+      "id": "v6-n04",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 58.6
+    },
+    {
+      "id": "v6-n05",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 60.3
+    },
+    {
+      "id": "v6-n06",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 61.0
+    },
+    {
+      "id": "v6-n07",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 111.7
+    },
+    {
+      "id": "v6-n08",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 112.2
+    },
+    {
+      "id": "v6-n09",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 59.0
+    },
+    {
+      "id": "v6-n10",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 59.2
+    },
+    {
+      "id": "v6-n11",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 112.5
+    },
+    {
+      "id": "v6-n12",
+      "relevant": [],
+      "ids": [],
+      "latency_ms": 59.9
+    }
+  ]
+}

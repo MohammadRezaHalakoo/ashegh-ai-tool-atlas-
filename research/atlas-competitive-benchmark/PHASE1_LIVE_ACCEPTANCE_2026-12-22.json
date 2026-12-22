@@ -1,0 +1,16 @@
+{
+  "scope": "Actual deployed Atlas public UI and browser-local semantic search; no field mobile performance or independent capability verification.",
+  "public_main": "b709f271b90fb88853abb7e4cccad583f65d853e",
+  "releases": {"phase2_public_pr":80,"phase2_private_pr":115,"phase1_ux_pr":81,"phase1_semantic_pr":82,"quota_fix_pr":83},
+  "post_merge": {"public_ci":51073309396,"evidence_browser":51073309390,"ux_browser":51073309422,"semantic_browser":51073309566,"pages":51073309426,"all_status":"SUCCESS"},
+  "pre_merge_quota": {"run":51072457645,"artifact":17551273992,"zip_sha256":"da08d25a97ea0479281c6942b3dba9c94b9a64b87934b3c5a89f72ad0ecfcff4","mean_anchor_recall_at5":0.96,"negative_abstentions":"12/12","simulated_quota_search":"PASS"},
+  "live": {
+    "url":"https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/semantic/?lang=fa",
+    "locale":"fa","indexed_current":"401/401","cache_mode":"session (real browser quota)",
+    "model_ready":true,"positive_query_source_match":"github:0xshug0/audio.cpp",
+    "category_filter":"Speech & Audio: five results, all in category",
+    "unsupported_assurance":"abstained, no results","daily_catalogue":"ordinary search retained"
+  },
+  "phase1":"PASS operational acceptance within tested scope; preserve known independent limitations and optional opt-in",
+  "phase2":"previously accepted and live"
+}
