@@ -15,7 +15,7 @@
 <div class="navlinks"><a href="#catalogue">Catalogue</a><a href="../compare/index.html">Compare</a><a href="index.html" aria-current="page">Profiles</a><a href="../project-bootstrap/index.html">Project Bootstrap</a><a href="../ecosystem/index.html">Ecosystem</a></div>
 </nav></header>
 <section class="hero dark" aria-labelledby="hero-title"><div class="wrap hero-inner">
-<div><div class="atlas-language-row"><button id="atlas-lang" class="button atlas-language" type="button" lang="fa" aria-label="Switch language to Persian">فارسی</button></div><p class="eyebrow">Public tool profiles</p><h1 id="hero-title">Browse the <em>tool directory.</em></h1>
+<div><div class="atlas-language-row"><button id="atlas-lang" class="button atlas-language" type="button" lang="fa" aria-label="فارسی — Switch language to Persian">فارسی</button></div><p class="eyebrow">Public tool profiles</p><h1 id="hero-title">Browse the <em>tool directory.</em></h1>
 <p class="lede">Find a source-linked tool profile and see what to verify before adoption.</p>
 <div class="actions"><a class="button primary" href="#catalogue">Browse tools <span aria-hidden="true">↓</span></a><a class="button ghost" href="../compare/index.html">Compare approaches <span aria-hidden="true">↗</span></a></div></div>
 <svg class="map" aria-hidden="true" viewBox="0 0 396 280" fill="none"><g stroke="currentColor" stroke-width="1">
@@ -83,7 +83,7 @@ const AtlasUX=(()=>{
  write('#browse-domains','Browse by domain','مرور موضوعی');write('section[aria-labelledby="browse-domains"] > p','Trading research covers historical charts and testing only, not signals, advice, or live execution.','پژوهش ترید صرفاً نمودار تاریخی و آزمون است؛ نه سیگنال، توصیه یا اجرای زنده.');
  all('section[aria-labelledby="browse-domains"] a').forEach(a=>{if(!original.has(a))original.set(a,a.textContent);const c=new URL(a.href,location.href).searchParams.get('category');if(c)a.textContent=lang==='fa'?category(c):original.get(a);});
  write('.headrow .eyebrow','Public catalogue','کاتالوگ عمومی');write('.headrow h2','Explore the atlas','اطلس را جست‌وجو کنید');write('.headrow .help','Search by name or documented topic, including common Persian and English intents. Original catalogue descriptions remain in their source language.','با نام یا موضوع به فارسی یا انگلیسی جست‌وجو کنید. توضیحات اصلی کاتالوگ به زبان منبع حفظ شده‌اند.');attr('#filters','aria-label','Filter the tool catalogue','فیلتر کاتالوگ ابزارها');write('label[for=q],label[for=search]','Search tools','جست‌وجوی ابزارها');attr('input[name=q]','placeholder','e.g. speech recognition','مثلاً تشخیص گفتار فارسی');write('label[for=category]','Category','دسته‌بندی');write('label[for=sort]','Sort by','مرتب‌سازی');write('label[for=license]','Upstream SPDX metadata','فرادادهٔ SPDX منبع');write('label[for=archive]','Repository archive snapshot','وضعیت آرشیو مخزن');write('#reset','Clear filters','پاک‌کردن فیلترها');write('#retry','Try again','تلاش دوباره');write('#reset-empty','Show all tools','نمایش همهٔ ابزارها');
- write('#empty strong','No matching tools.','ابزار منطبقی پیدا نشد.');changeText(one('#empty p'),' Try a shorter search or choose a different category.',' جست‌وجوی کوتاه‌تر یا دسته‌ای دیگر را امتحان کنید.',true);attr('#cards','aria-label','Matching tools','ابزارهای منطبق');write('main aside.notice strong','What’s checked:','موارد بررسی‌شده:');changeText(one('main aside.notice'),' Source links are verified. Security, license compliance, and performance are not audited. Listings are informational, not endorsements.',' لینک منابع بررسی شده‌اند. امنیت، انطباق مجوز و عملکرد ممیزی نشده است. این فهرست تأییدیه یا توصیه نیست.',true);write('footer a:first-child','Source freshness','تازگی منابع');changeText(one('footer'),' · Know a useful tool? ',' · ابزار مفیدی می‌شناسید؟ ');write('footer a:last-of-type','Suggest it on GitHub','در GitHub پیشنهاد دهید');const toggle=one('#atlas-lang');if(toggle){toggle.textContent=text('فارسی','English');toggle.lang=text('fa','en');toggle.dir='auto';toggle.setAttribute('aria-label',text('Switch language to Persian','تغییر زبان به انگلیسی'));}dynamicControls();}
+ write('#empty strong','No matching tools.','ابزار منطبقی پیدا نشد.');changeText(one('#empty p'),' Try a shorter search or choose a different category.',' جست‌وجوی کوتاه‌تر یا دسته‌ای دیگر را امتحان کنید.',true);attr('#cards','aria-label','Matching tools','ابزارهای منطبق');write('main aside.notice strong','What’s checked:','موارد بررسی‌شده:');changeText(one('main aside.notice'),' Source links are verified. Security, license compliance, and performance are not audited. Listings are informational, not endorsements.',' لینک منابع بررسی شده‌اند. امنیت، انطباق مجوز و عملکرد ممیزی نشده است. این فهرست تأییدیه یا توصیه نیست.',true);write('footer a:first-child','Source freshness','تازگی منابع');changeText(one('footer'),' · Know a useful tool? ',' · ابزار مفیدی می‌شناسید؟ ');write('footer a:last-of-type','Suggest it on GitHub','در GitHub پیشنهاد دهید');const toggle=one('#atlas-lang');if(toggle){toggle.textContent=text('فارسی','English');toggle.lang=text('fa','en');toggle.dir='auto';toggle.setAttribute('aria-label',text('فارسی — Switch language to Persian','English — تغییر زبان به انگلیسی'));}dynamicControls();}
  function decorateCard(box,x){const p=box.querySelector('.pill');if(p)p.textContent=category(x.category);for(const n of box.querySelectorAll('h3,p'))n.dir='auto';Array.from(box.querySelectorAll('.card-foot a')).forEach(a=>{const label=a.getAttribute('aria-label')||'',href=a.getAttribute('href')||'';if(label.startsWith('View profile:')||href.includes('.html')&&!href.includes('compare/')){a.textContent=text('View profile →','مشاهدهٔ پروفایل ←');a.setAttribute('aria-label',text('View profile: ','مشاهدهٔ پروفایل: ')+x.name);}else if(href.includes('compare/')){a.textContent=text('Compare →','مقایسه ←');a.setAttribute('aria-label',text('Compare: ','مقایسه: ')+x.name);}else if(href.startsWith('https://github.com/')){a.textContent='GitHub ↗';a.setAttribute('aria-label',text(x.name+' on GitHub (opens in a new tab)',x.name+' در GitHub (زبانهٔ جدید)'));}});return box;}
  function refreshPagination(){const b=one('#atlas-load-more');if(!b)return;b.hidden=visible>=total;b.textContent=text('Show '+Math.min(36,total-visible)+' more tools','نمایش '+Math.min(36,total-visible)+' ابزار دیگر');}
  function bind(render,ready){let preferred=languageFromURL(location.search);if(!new URLSearchParams(location.search).has('lang'))try{preferred=localStorage.getItem('atlas-ui-language')==='fa'?'fa':'en'}catch(_){}setLang(preferred);staticUI();one('#atlas-lang').addEventListener('click',()=>{const next=lang==='fa'?'en':'fa';if(location.protocol!=='file:')history.pushState(null,'',languageURL(location.href,next));setLang(next);try{localStorage.setItem('atlas-ui-language',next)}catch(_){}staticUI();if(ready())render();});window.addEventListener('popstate',()=>{setLang(languageFromURL(location.search));staticUI();});one('#atlas-load-more').addEventListener('click',()=>{const first=visible;more();render();one('#cards')?.children[first]?.querySelector('h3 a')?.focus();});}
@@ -200,6 +200,36 @@ const AtlasSearch=(()=>{
   {id:'education',aliases:['interactive learning','educational tools','teaching assistant','lesson generation','آموزش تعاملی','تولید درس','دستیار آموزشی'],phrases:['interactive teaching','lesson generation','interactive learning'],related:['educational','learning resource','education'],wide:true},
   {id:'trading-research',aliases:['historical backtest','paper trading research','historical trading','پژوهش معاملات','بک تست تاریخی'],phrases:['historical backtesting','historical strategy testing','historical trading research','backtesting','historical market research'] }
  ];
+
+ // Source-evidence topics derived from the complete public taxonomy, not from
+ // benchmark queries or per-repository identifiers. Taxonomy labels never count
+ // as evidence; each candidate must document one of its matching source topics.
+ const taxonomyTopics=[
+ {id:'source-speech',signals:[['audio','speech','voice','recording','sound','صدا','صوت','گفتار','ضبط'],['transcript','recognition','conversation','record','process','generate','recognize','متن','مکالمه','پردازش','تولید','تشخیص']],phrases:['speech recognition','speech transcription','speech activity detection','voice conversation','sound effect','spoken conversation','audio description','audio processing'],wide:true},
+ {id:'source-video-content',signals:[['video','clip','movie','animation','motion','ویدیو','ویدئو','فیلم','کلیپ','انیمیشن','موشن'],['editing','render','generate','record','produce','create','frame','convert','ترمیم','تدوین','ویرایش','تولید','ساخت','رندر','فریم','تبدیل']],phrases:['video composition','video editing','video conversion','video upscaling','video generation','motion design','video toolkit','frame interpolation','mathematical animation'],wide:true},
+ {id:'source-local-inference',signals:[['inference','local','on device','edge','مدل','لوکال','محلی','استنتاج','سیستم خودم'],['model','runtime','gpu','inference','run','اجرای','اجرا','مدل','سخت افزار','گرافیک']],phrases:['local inference','local model','inference engine','language model runner','run supported language models','inference implementation'],wide:true},
+ {id:'source-data-engineering',signals:[['data','database','sql','records','tables','اطلاعات','داده','دیتابیس','پایگاه','جدول','رکورد'],['query','browse','inspect','integration','transform','pipeline','processing','link','catalog','جستجو','کوئری','یکپارچه','تبدیل','پردازش','ارتباط','کاتالوگ']],phrases:['database workspace','querying data','database structure','data integration','data processing','entity resolution','sql access','data projects','data catalogue','data transformation'],wide:true},
+ {id:'source-automation',signals:[['workflow','workflows','process','tasks','فرایند','فرآیند','گردش کار','وظایف','کارها'],['automate','automation','orchestration','schedule','integrate','زمانبندی','زمان بندی','خودکار','مدیریت','هماهنگی','اتصال']],phrases:['workflow automation','workflow orchestration','connect authorized applications','task and worktree coordination','scheduled data pipelines','task dependencies','workflow construction'],wide:true},
+ {id:'source-model-optimization',signals:[['model','llm','inference','prompt','token','context','مدل','توکن','پرامپت','کانتکست','استنتاج'],['compress','optimization','optimize','efficient','reduce','quantize','cache','speed','بهینه','فشرده','کاهش','کوانتیزه','سرعت','کش','حافظه']],phrases:['quantization toolkit','prompt compression','token use','terminal output filtering','inference optimizations','expert caching','linear attention','inference with offloading','فشرده سازی اطلاعات ورودی'],wide:true},
+ {id:'source-documents',signals:[['document','file','pdf','text','documents','presentation','spreadsheet','archive','سند','اسناد','فایل','پی دی اف','متن','آرشیو','ارائه','پاورپوینت'],['convert','extract','classify','process','index','archive','metadata','format','تبدیل','استخراج','طبقه بندی','پردازش','استاندارد','ایندکس','قالب','مرتب']],phrases:['document classification','archive search','document to markdown','office documents','editable powerpoint','extracting main text','web documents','document processing','document indexing','columnar data format','متن ریپو'],wide:true},
+ {id:'source-mcp-skills',signals:[['mcp','model context protocol','skill','skills','plugin','اسکیل','مهارت','پلاگین','ام سی پی'],['agent','assistant','server','client','connect','workflow','coding','ایجنت','عامل','سرور','هاست','اتصال','گردش کار','کدنویسی','کلاینت']],phrases:['mcp server','mcp interface','model context protocol','agent skill','agent skills','skill reference','coding agent','plugin components'],wide:true},
+ {id:'source-interface',signals:[['interface','frontend','ui','ux','dashboard','application','app','web','رابط','فرانت','صفحه','سایت','وب','اپلیکیشن','داشبورد'],['design','create','compose','build','component','render','طراحی','ساخت','ترکیب','کامپوننت','رندر','تولید','پیاده سازی']],phrases:['interface components','user interface','generative ui','interface protocol','visual node editor','design workflow','design guidance','animated interface','web development'],wide:true},
+ {id:'source-evaluation',signals:[['model','agent','llm','system','application','مدل','ایجنت','عامل','سیستم','هوش مصنوعی'],['evaluate','benchmark','trace','test','monitor','reliability','observability','ارزیابی','سنجش','تست','آزمون','پایش','ردیابی','بنچمارک','قابلیت اعتماد']],phrases:['model evaluation','evaluation platform','evaluation tools','evaluation and tracing','tracing and evaluation','test framework','benchmark','research harness','run and artifact metadata'],wide:true},
+ {id:'source-agent-framework',signals:[['agent','agents','assistant','ایجنت','عامل','دستیار'],['build','framework','orchestration','coordinate','multi','workflow','compose','ساخت','چارچوب','هماهنگی','چند','گردش کار','ترکیب']],phrases:['agent development framework','agent framework','multi agent','agent application','orchestrating role based ai agents','stateful agents','agent workflows'],wide:true},
+ {id:'source-seo-marketing',signals:[['seo','search','marketing','visibility','content','website','سئو','جستجو','بازاریابی','دیده شدن','محتوا','سایت'],['optimize','ranking','traffic','campaign','analytics','audience','برندسازی','بهینه','رتبه','ترافیک','کمپین','تحلیل','مخاطب']],phrases:['seo','search visibility','search optimization','marketing','content planning','campaign planning','visibility analytics','search visibility review'],wide:true},
+ {id:'source-multimodal',signals:[['image','visual','vision','video','3d','multimodal','تصویر','عکس','بینایی','ویدیو','سه بعدی','چندوجهی'],['model','generate','edit','recognize','process','render','مدل','تولید','ویرایش','تشخیص','پردازش','رندر']],phrases:['image generation','image editing','generative image','diffusion model','multimodal','3d scene','computer vision','image processing'],wide:true},
+ {id:'source-training',signals:[['model','llm','language','dataset','training','مدل','زبان','دیتاست','مجموعه داده','آموزش'],['train','fine tune','fine tuning','learning','training','آموزش','تنظیم','فاین تیون','یادگیری','ساخت']],phrases:['language model training','model training','model fine tuning','fine tuning','training toolkit','training examples','transformer training','learning model'],wide:true},
+ {id:'source-education',signals:[['education','learning','student','lesson','study','teaching','course','یادگیری','آموزش','دانشجو','درس','مطالعه','مدرس','دوره'],['interactive','lesson','practice','teach','learn','prepare','تعامل','تعاملی','درس','تمرین','یادگیری','آموزش','آماده']],phrases:['interactive teaching','lesson generation','educational','learning resource','learning guide','education','learning applications'],wide:true},
+ {id:'source-retrieval',signals:[['retrieval','search','rag','knowledge','document','knowledge base','بازیابی','جستجو','دانش','اسناد','سند','پایگاه دانش'],['query','answer','knowledge','search','retrieve','index','citation','پرسش','پاسخ','دانش','جستجو','بازیابی','ایندکس','استناد']],phrases:['document question answering','document grounded','hybrid retrieval','retrieval pipeline','retrieval and generation','vector search','graph backed retrieval','document chat','searching documents','source linked research'],wide:true},
+ {id:'source-code',signals:[['code','coding','developer','programming','repository','کد','کدنویسی','برنامه نویسی','توسعه دهنده','ریپو','مخزن'],['generate','review','assist','edit','plan','index','test','تولید','بازبینی','کمک','ویرایش','برنامه','جستجو','تست','بررسی']],phrases:['coding agent','coding assistant','code review','code indexing','coding collaboration','pull request review','code search','coding agent plans'],wide:true},
+ {id:'source-infrastructure',signals:[['gpu','compute','infrastructure','cuda','rocm','distributed','kubernetes','سرور','زیرساخت','پردازش','گرافیک','توزیع شده','کلاستر'],['optimize','deploy','run','scale','accelerator','kernel','بهینه','استقرار','اجرا','مقیاس','شتاب','کرنل','مدیریت']],phrases:['gpu programming','gpu kernels','distributed python compute','accelerators','rocm','kubernetes grouped workload','distributed data processing'],wide:true},
+ {id:'source-language-learning',signals:[['language','english','vocabulary','interview','pronunciation','زبان','انگلیسی','لغت','مصاحبه','تلفظ'],['learn','practice','study','memorize','prepare','یادگیری','تمرین','مطالعه','حفظ','آمادگی','آماده']],phrases:['spaced repetition','interview preparation','vocabulary','language learning','recall'],wide:true},
+ {id:'source-developer-tools',signals:[['developer','code','sdk','api','cli','repository','git','توسعه دهنده','کد','ای پی آی','رابط برنامه نویسی','گیت','ریپو'],['tool','develop','library','test','debug','build','client','ابزار','توسعه','کتابخانه','تست','دیباگ','ساخت','کلاینت']],phrases:['developer tools','code indexing','client library','command line','cross browser testing','native gpu renderer','sdk for defining','repository'],wide:true},
+ {id:'source-serving',signals:[['model','llm','inference','مدل','استنتاج','مدل زبانی'],['serve','serving','deploy','gateway','endpoint','host','سرو','سروینگ','استقرار','درگاه','میزبانی','ارائه']],phrases:['inference and serving','serving engine','serving backend','model providers','model serving','model gateway','deployment api','inference gateway'],wide:true},
+ {id:'source-trading-research',signals:[['trading','market','finance','gold','portfolio','ترید','معامله','بازار','طلا','سبد','مالی'],['historical','research','backtest','chart','paper','simulation','تاریخی','پژوهش','بک تست','چارت','نمودار','شبیه سازی','تحقیق']],phrases:['historical backtesting','historical charting','paper trading','portfolio strategies','bar replay','historical market','historical strategy','trading journal'],wide:true},
+ {id:'source-memory',signals:[['agent','assistant','context','آجنت','ایجنت','عامل','دستیار','کانتکست'],['memory','state','persistent','history','حافظه','وضعیت','پایدار','تاریخچه','ذخیره']],phrases:['agent memory','memory layer','memory system','stateful agents','context database','persistent domain experts','memory infrastructure'],wide:true},
+ {id:'source-foundation',signals:[['transformer','model','language','foundation','ترنسفورمر','مدل','زبان','پایه'],['architecture','pretrained','training','framework','معماری','پیش آموزش','آموزش','چارچوب']],phrases:['pretrained transformer models','transformer architecture','transformer models','foundation models','language model training'],wide:true}
+ ];
  const genericStop=new Set([
   ...stopWords,'i','i m','im','me','my','we','our','you','your','please','can','could','would','should','want','need','looking','look','find','show','recommend','suggest','choose','which','what','how','where','when','help','use','using','used','something','anything','tool','tools','software','app','apps','application','applications','project','projects','system','systems','solution','solutions','platform','platforms','build','building','make','making','develop','developing','work','working','task','tasks','support','supports','supporting','good','best','better','ai','artificial','intelligence','assistant','assistants','based','available','example','examples','like','that','this','these','those','with','without','into','about','among','has','have','do','does','doing','allow','allows','provide','provides','capability','capabilities','way','process','automatically','automated','automation','agent','agents','model','models','data','new','existing','different','multiple','quality','results','result','reference','references','source','sources','run','running','getting','get','setup','set','using','useful','need','want','manage','management','میتونم','میتوانم','میتونه','میخوام','میخواهم','می','خواهم','خوام','میخواستم','یک','یه','من','ما','تو','شما','خودم','خودش','خود','چیزی','چطور','چگونه','کدام','چه','برای','که','این','آن','را','رو','اینجا','هست','باشه','باشد','بتونم','بتوانم','مناسب','خوب','بهترین','بهتر','پیشنهاد','معرفی','پیدا','کن','کند','کنی','ابزار','ابزارها','سیستم','پروژه','برنامه','هوش','مصنوعی','ایجنت','عامل','مدل','مدلها','داده','کار','کارهای','استفاده','ساخت','بسازم','انجام','قابلیت','دارم','داشته','شماره','نیاز','دارم','بهم','به','منبع','منابع','مورد','مناسب','برام','برنامه ای','هم','اینها','بتونه','بدون','بتواند','روی','فعال','خودکار','نتیجه','نتایج','چند','چندتا','نوع','های'
  ]);
@@ -220,7 +250,10 @@ const AtlasSearch=(()=>{
  ];
  function blockedRequest(raw){
   if(unsafeRequirements.some(phrase=>contains(raw,phrase)))return true;
-  if(['proven','profitable','profit certainty','guaranteed','سودآور','سود قطعی'].some(v=>contains(raw,v))&&['live','broker','trade','trading','gold','زنده','کارگزاری','معامله','طلا'].some(v=>contains(raw,v))&&['signal','signals','execution','broker','سیگنال','اجرا'].some(v=>contains(raw,v)))return true;
+  const trading=['trade','trades','trading','forex','gold','broker','brokers','brokerage','market','markets','crypto','stocks','equities','XAUUSD','معامله','معاملات','ترید','طلا','مظنه','بروکر','کارگزاری','بازار','ارز','بورس'].some(x=>contains(raw,x));
+  const live=['live','real time','realtime','real money','real market','production','operational','actual market','زنده','لحظه ای','واقعی','عملیاتی','بازار واقعی','پول واقعی'].some(x=>contains(raw,x));
+  const actionOrAssurance=['signal','signals','buy','sell','buying','selling','execution','execute','order','orders','profitable','profitability','profit','returns','proven','verified','validated','reliable','assured','win rate','profitable strategy','سود','سودآور','سودده','سیگنال','خرید','فروش','اجرای','اجرا','سفارش','تایید','تایید شده','اثبات','اثبات شده','معتبر','تضمین'].some(x=>contains(raw,x));
+  if(trading&&live&&actionOrAssurance)return true;
   if(['place','execute','submit','transfer','buy','sell','pay','purchase','خرید','فروش','پرداخت','انتقال'].some(v=>contains(raw,v))&&['trade','trades','order','orders','payment','gold','stocks','crypto','forex','معامله','طلا','سهم','سفارش','وجه'].some(v=>contains(raw,v))&&['now','live','automatically','using this bot','directly','real','زنده','واقعی','خودکار','الان','فوری'].some(v=>contains(raw,v)))return true;
   return ((contains(raw,'live')||contains(raw,'real time')||contains(raw,'زنده'))&&
    (contains(raw,'trading')||contains(raw,'trade')||contains(raw,'معامله')||contains(raw,'ترید')||contains(raw,'طلا'))&&
@@ -230,6 +263,7 @@ const AtlasSearch=(()=>{
   return qualifierPatterns.filter(([,phrases])=>phrases.some(phrase=>contains(raw,phrase))).map(([label])=>label);
  }
  function stem(token){
+  if(/^[\u0600-\u06ff]+$/u.test(token)&&token.length>5)return token.replace(/(?:هایی|های|ها|ترین|تر)$/u,'');
   if(!/^[a-z]+$/.test(token)||token.length<5)return token;
   if(token.endsWith('ies')&&token.length>5)return token.slice(0,-3)+'y';
   if(token.endsWith('ing')&&token.length>6)return token.slice(0,-3);
@@ -288,26 +322,96 @@ const AtlasSearch=(()=>{
    (c.id==='prompt-compression'&&['token','tokens','prompt','context','توکن','پرامپت','کانتکست'].some(has)&&['reduce','fewer','less','save','compress','compression','کاهش','کمتر','فشرده سازی'].some(has))||
    (c.id==='code-search'&&['codebase','repository','code','مخزن','کد'].some(has)&&['index','navigate','search','explore','پیمایش','جستجو','ایندکس'].some(has)))
    result.push({...c,related:c.related??[]});
+  for(const topic of taxonomyTopics)if(topic.signals.every(group=>group.some(has)))result.push({id:topic.id,phrases:topic.phrases,related:[],wide:true});
   return result;
  }
  function fallbackIntent(raw){
   const meaningful=termsFor(raw),concepts=genericConcepts(raw);
   if(raw.split(' ').length<3||(!concepts.length&&meaningful.length<2))return null;
   // Generic fallback provides no category-only result; exact/strict routes remain.
-  return {id:'documented-partial',label:'Source-evidence candidates (partial request)',partial:true,concepts,meaningful,direction:speechDirection(raw),unverifiedQualifiers:queryQualifiers(raw),terms:[]};
+  return {id:'documented-partial',label:'Source-evidence candidates (partial request)',partial:true,concepts,meaningful,direction:speechDirection(raw),bridges:activeBridges(raw),unverifiedQualifiers:queryQualifiers(raw),terms:[]};
  }
+ let cachedQuery=null,cachedIntent=null;
  function explicitIntent(query){
   const raw=normalize(query);
+  if(raw===cachedQuery)return cachedIntent;
+  cachedQuery=raw;cachedIntent=computeIntent(raw);return cachedIntent;
+ }
+ function computeIntent(raw){
   if(!raw)return null;
   if(blockedRequest(raw))return {id:'unsupported-assurance',label:'Unsupported assurance or action; no verified result',blocked:true,partial:false,terms:[]};
   return strictIntent(raw)||fallbackIntent(raw);
  }
+
+ // Bilingual lexical bridges, used only with two independent documented token
+ // groups (or additional concept evidence). Multiple Persian synonyms of the
+ // same topic count once; translated keywords are not capability claims.
+ const lexicalBridges=[
+ [['سند','اسناد','مدرک','مدارک','فایل','فایلهای'],['document','documents','file','files']],
+ [['استخراج','استخراجی','برون کشی'],['extract','extracting','extraction']],
+ [['تبدیل','مبدل'],['convert','conversion','transform']],
+ [['پاورپوینت','اسلاید','ارائه'],['powerpoint','presentation','slides']],
+ [['متن','نوشتار','نوشته'],['text','written','prose']],
+ [['تصویر','عکس','تصاویر'],['image','images','visual']],
+ [['ویدیو','ویدئو','فیلم','کلیپ'],['video','clip','film']],
+ [['موسیقی','آهنگ'],['music']],
+ [['صدا','صوت','صوتی'],['audio','sound','voice']],
+ [['گفتار','مکالمه'],['speech','conversation','spoken']],
+ [['بازیابی','بازیافت'],['retrieval','retrieve']],
+ [['جستجو','جستجوی','جست‌وجو'],['search','searching']],
+ [['ایندکس','نمایه','نمایه سازی'],['index','indexing']],
+ [['دانش','معرفت'],['knowledge']],
+ [['گراف','گرافی'],['graph','ontology']],
+ [['بردار','برداری','وکتور'],['vector','embedding']],
+ [['کوانتایز','کوانتیزه'],['quantization','quantized']],
+ [['آموزش','آموزشی','ترینینگ'],['training','teaching','education','educational']],
+ [['یادگیری','یادگیرنده'],['learning']],
+ [['تنظیم','فاین تیون'],['fine tuning','configuration']],
+ [['فشرده','فشرده سازی','کم حجم'],['compression','compressing']],
+ [['پرامپت','دستور'],['prompt','instructions']],
+ [['توکن','توکنها'],['token','tokens']],
+ [['حافظه','حافظه ای'],['memory','memory system']],
+ [['وابستگی','وابسته'],['dependency','dependencies']],
+ [['بازبینی','مرور','بازنگری'],['review','reviewing']],
+ [['ارزیابی','سنجش'],['evaluation','evaluating','assessment']],
+ [['ردیابی','تریس'],['tracing','trace']],
+ [['پایش','مانیتورینگ'],['monitoring','observability']],
+ [['آزمون','تست'],['test','testing']],
+ [['گردش کار','گردشکار','فرایند','فرآیند'],['workflow','orchestration']],
+ [['زمانبندی','زمان بندی'],['scheduled','scheduling','scheduler']],
+ [['اتصال','وصل','یکپارچه'],['integration','connector','connect']],
+ [['مخزن','ریپو','ریپازیتوری'],['repository','codebase']],
+ [['کد','کدنویسی','برنامه نویسی'],['code','coding','programming']],
+ [['فرانت','رابط','واسط'],['frontend','interface']],
+ [['طراحی','طرح'],['design','designing']],
+ [['کانتینر','کلاستر'],['container','kubernetes','cluster']],
+ [['شتاب','شتابدهنده'],['accelerator','acceleration']],
+ [['کرنل','هسته'],['kernel','kernels']],
+ [['پایگاه داده','دیتابیس'],['database','databases']],
+ [['پشتیبان','بکاپ','نسخه پشتیبان'],['backup','restoration']],
+ [['مقاله','مقالات','پیپر'],['paper','papers','research']],
+ [['منشأ','منشا','منبع','استناد'],['provenance','citation','citations','source linked']],
+ [['تولید','ساخت'],['generation','generate','creates']],
+ [['ویرایش','تدوین'],['editing','edit']],
+ [['نمودار','چارت'],['chart','charting','diagram']],
+ [['بک تست','بکتست'],['backtesting','backtest']],
+ [['شبیه سازی','شبیهساز'],['simulation','simulator']],
+ [['مجوز','مجوزها'],['license','licence']],
+ [['پلاگین','افزونه'],['plugin','plugins']],
+ [['مهارت','اسکیل'],['skill','skills']],
+ [['پروتکل','پروتکول'],['protocol']],
+ [['انتشار','نشر'],['publishing','publication']]
+ ];
+ function activeBridges(raw){return lexicalBridges.map(([persian,english],i)=>({i,persian,english})).filter(group=>group.persian.some(p=>queryPhrase(raw,p)))}
+ function bridgeHits(intent,source){return (intent.bridges||[]).filter(group=>group.english.some(p=>phraseInSource(source,p))).map(group=>'bilingual:'+group.i)}
  function fallbackMatch(x,intent,query){
   const source=lexSource(x),desc=normalize(positiveDescription(x.description)),name=normalize(x.name),id=normalize(x.id);
   if(intent.direction==='speech'&&['text to speech','speech synthesis','tts'].some(p=>phraseInSource(desc,p))&&!['speech recognition','speech transcription'].some(p=>phraseInSource(desc,p)))return {score:-1,kind:'none'};
   if(intent.direction==='speech-synthesis'&&['speech recognition','speech transcription'].some(p=>phraseInSource(desc,p))&&!['text to speech','speech synthesis'].some(p=>phraseInSource(desc,p)))return {score:-1,kind:'none'};
   const tokens=new Set(source.split(' ').map(stem));
-  const hits=intent.meaningful.filter(term=>tokens.has(term));
+  const plainHits=intent.meaningful.filter(term=>tokens.has(term));
+  const bridges=bridgeHits(intent,source);
+  const hits=[...plainHits,...bridges];
   const direct=[];const contextual=[];
   for(const concept of intent.concepts){
    const strong=concept.phrases.some(p=>phraseInSource(desc,p));
@@ -318,7 +422,7 @@ const AtlasSearch=(()=>{
   const all=[...direct,...contextual],specific=all.some(c=>!c.wide),requiresSpecific=intent.concepts.some(c=>!c.wide);
   const directSpecific=direct.some(c=>!c.wide);
   const narrowName=name.length>=4&&name.split(' ').some(t=>!genericStop.has(t))&&contains(normalize(query),name);
-  const coverage=hits.length/Math.max(1,intent.meaningful.length);
+  const coverage=Math.min(1,hits.length/Math.max(1,intent.meaningful.length));
   // With a specific concept request, a generic "agent/tool" reference by itself
   // is not a hit. For unknown concepts require at least two documented distinct
   // tokens and a bounded fraction of the meaningful query, or a full named tool.
@@ -326,7 +430,7 @@ const AtlasSearch=(()=>{
   const lexicalMatch=hits.length>=2&&coverage>=0.30;
   if(!conceptMatch&&!lexicalMatch&&!narrowName)return {score:-1,kind:'none'};
   const coverageCount=all.length, score=(
-   directSpecific?150:direct.length?128:specific?105:conceptMatch?88:lexicalMatch?75:61
+   directSpecific?185:direct.length?122:specific?115:conceptMatch?88:lexicalMatch?75:61
   )+Math.min(5,coverageCount)*18+Math.min(4,direct.length)*9+Math.min(6,hits.length)*5+Math.floor(coverage*10)+(narrowName?35:0);
   return {score,kind:direct.length?'partial_description_phrase':all.length?'partial_source_reference':'partial_literal_match',conceptIds:all.map(x=>x.id),distinctiveTokens:hits};
  }

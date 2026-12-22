@@ -54,3 +54,12 @@ html[data-atlas-ui][dir=rtl] .hero h1,html[data-atlas-ui][dir=rtl] .headrow h2{f
 @media(max-width:540px){html[data-atlas-ui] .filters{grid-template-columns:minmax(0,1fr)}html[data-atlas-ui] .hero-inner{padding-block:1.6rem 2.3rem}html[data-atlas-ui] .navlinks a{font-size:.85rem}html[data-atlas-ui] .atlas-language-row{margin-block:0 .4rem}}
 .notice code,.notice li,.evidence-grid dd{overflow-wrap:anywhere;word-break:break-word}
 #category-suggestions-options .chip{min-height:44px}
+
+/* Evidence from browser QA: a native button needs an explicit dark background,
+   and content may wrap without concealing horizontal overflow. */
+#atlas-site-lang,#language.bootstrap-language{background:#102e27;color:#f5fff3;border-color:#78998b;max-width:100%;white-space:normal}
+#atlas-site-lang:hover,#language.bootstrap-language:hover{background:#244a3f}
+#atlas-site-lang:focus-visible,#language.bootstrap-language:focus-visible{outline-color:var(--mint)}
+.api-directory .wrap,.api-directory .notice,.api-directory .field{min-width:0;overflow-wrap:anywhere}
+.api-directory .field>*{max-width:100%;min-width:0}
+.api-directory .navlinks{min-width:0;max-width:100%}

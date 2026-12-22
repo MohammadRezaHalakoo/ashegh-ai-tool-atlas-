@@ -1,0 +1,313 @@
+{
+  "scope": "Independent blinded v3 holdout, new evaluator; non-exhaustive public-description anchors only. No model runtime or independent capability claim.",
+  "count": 20,
+  "positive_hit_at5": 0.7333333333333333,
+  "mean_anchor_recall_at5": 0.5555555555555555,
+  "negative_abstentions": 5,
+  "negative_count": 5,
+  "rows": [
+    {
+      "q": "برای طراحی یک ابزار تشخیص گفتار آفلاین به پیاده‌سازی native speech recognition در C++ نیاز دارم که بتوانم منبع آن را بررسی کنم",
+      "relevant": [
+        "github:ggml-org/whisper.cpp",
+        "github:0xshug0/audio.cpp",
+        "github:nyosegawa/speech.cpp"
+      ],
+      "result_count": 7,
+      "top5": [
+        "github:0xshug0/audio.cpp",
+        "github:crispstrobe/crispasr",
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:m-bain/whisperx"
+      ],
+      "anchor_recall_at5": 0.6666666666666666,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "I need a document question-answering workflow that combines hybrid retrieval, reranking and source citations for the answers",
+      "relevant": [
+        "github:alleyxd/citemark"
+      ],
+      "result_count": 18,
+      "top5": [
+        "github:mintplex-labs/anything-llm",
+        "github:deepset-ai/haystack",
+        "github:khoj-ai/khoj",
+        "github:infiniflow/ragflow",
+        "github:run-llama/llama_index"
+      ],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": false
+    },
+    {
+      "q": "یک مرجع برای کم‌حجم کردن مدل زبانی با GPTQ quantization و بررسی عملکرد مدل فشرده روی شتاب‌دهنده‌های متفاوت می‌خواهم",
+      "relevant": [
+        "github:modelcloud/gptqmodel"
+      ],
+      "result_count": 1,
+      "top5": [
+        "github:modelcloud/gptqmodel"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "Can I explore a code repository through a queryable source graph rather than searching file names individually?",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:vitali87/code-graph-rag"
+      ],
+      "result_count": 5,
+      "top5": [
+        "github:deusdata/codebase-memory-mcp",
+        "github:scarletkc/vexor",
+        "github:muvon/octocode",
+        "github:anthropics/claude-plugins-official",
+        "github:oraios/serena"
+      ],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": false
+    },
+    {
+      "q": "برای تبدیل محتوای صفحات وب مجاز به متن اصلی همراه متادیتا و حذف ساختار اضافی HTML ابزار می‌خواهم",
+      "relevant": [
+        "github:adbar/trafilatura",
+        "github:firecrawl/firecrawl"
+      ],
+      "result_count": 9,
+      "top5": [
+        "github:microsoft/markitdown",
+        "github:adbar/trafilatura",
+        "github:iofficeai/officecli",
+        "github:vectifyai/pageindex",
+        "github:clusterzx/paperless-ai"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "I want a visual node editor that lets me compose image processing and machine learning pipelines without writing every step manually",
+      "relevant": [
+        "github:chainner-org/chainner",
+        "github:comfy-org/comfyui"
+      ],
+      "result_count": 24,
+      "top5": [
+        "github:chainner-org/chainner",
+        "github:comfy-org/comfyui",
+        "github:imagemagick/imagemagick",
+        "github:stefan-jansen/machine-learning-for-trading",
+        "github:jnmetacode/ai-coding-guide"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "برای تدریس از روی محتوای آموزشی که اجازه استفاده از آن را دارم درس تعاملی تولید کنم و ساختار کلاس آموزشی داشته باشم",
+      "relevant": [
+        "github:thu-maic/openmaic"
+      ],
+      "result_count": 10,
+      "top5": [
+        "github:thu-maic/openmaic",
+        "github:rasbt/llms-from-scratch",
+        "github:nadeemcite/llm-research-papers",
+        "github:karpathy/llm.c",
+        "github:luncosim/lunco-sim"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "We are running LLM experiments and need to track individual runs, trace the application and evaluate results with source-linked evidence",
+      "relevant": [
+        "github:mlflow/mlflow",
+        "github:arize-ai/phoenix",
+        "github:comet-ml/opik"
+      ],
+      "result_count": 6,
+      "top5": [
+        "github:langwatch/langwatch",
+        "github:langfuse/langfuse",
+        "github:comet-ml/opik",
+        "github:arize-ai/phoenix",
+        "github:trailhq/trail-code"
+      ],
+      "anchor_recall_at5": 0.6666666666666666,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "می‌خواهم مدل‌های زبانی محلی را روی سخت‌افزار خودم اجرا کنم و دنبال یک language model runner یا موتور inference سبک هستم",
+      "relevant": [
+        "github:ollama/ollama",
+        "github:ggml-org/llama.cpp",
+        "github:opensetlabs/openset-llm"
+      ],
+      "result_count": 8,
+      "top5": [
+        "github:ggml-org/llama.cpp",
+        "github:opensetlabs/openset-llm",
+        "github:ollama/ollama",
+        "github:51bodila/all-uncensored-ai",
+        "github:geeeekexplorer/nano-vllm"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "I need an automated code review reference specifically for pull requests that examines changed lines and produces structured findings",
+      "relevant": [
+        "github:alibaba/open-code-review",
+        "github:the-pr-agent/pr-agent"
+      ],
+      "result_count": 3,
+      "top5": [
+        "github:alibaba/open-code-review",
+        "github:the-pr-agent/pr-agent",
+        "github:google/elephant-goldfish-model"
+      ],
+      "anchor_recall_at5": 1,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "برای ضبط و تبدیل جلسه به متن و یادداشت‌ها یک meeting transcription tool با گزینه اجرای روی دستگاه یا local-first پیدا کن",
+      "relevant": [
+        "github:zackriya-solutions/meetily",
+        "github:fastrepl/anarlog"
+      ],
+      "result_count": 28,
+      "top5": [
+        "github:0xshug0/audio.cpp",
+        "github:microsoft/markitdown",
+        "github:adbar/trafilatura",
+        "github:m-bain/whisperx",
+        "github:acupof-ai/cachedmoe"
+      ],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": false
+    },
+    {
+      "q": "Which tools could help me trim audio and video files on the desktop and remux the media instead of rebuilding an entire production pipeline?",
+      "relevant": [
+        "github:mifi/lossless-cut",
+        "github:ffmpeg/ffmpeg"
+      ],
+      "result_count": 12,
+      "top5": [
+        "github:ffmpeg/ffmpeg",
+        "github:kunchenguid/reav",
+        "github:agricidaniel/claude-shorts",
+        "github:kosinkadink/comfyui-videohelpersuite",
+        "github:kurbaitaev/ghost-editor"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "برای ساخت یک سرویس مدل زبانی که ورودی چندوجهی داشته باشد مرجع multimodal serving و توسعه موتور inference می‌خواهم",
+      "relevant": [
+        "github:sgl-project/sglang-omni",
+        "github:vllm-project/vllm-omni"
+      ],
+      "result_count": 44,
+      "top5": [
+        "github:epistates/pmetal",
+        "github:black-forest-labs/flux",
+        "github:sgl-project/sglang-omni",
+        "github:vllm-project/vllm",
+        "github:0xshug0/audio.cpp"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "I need a source for learning how language models are trained from scratch with PyTorch educational experiments, not a hosted chat service",
+      "relevant": [
+        "github:rasbt/llms-from-scratch",
+        "github:nadeemcite/llm-research-papers"
+      ],
+      "result_count": 31,
+      "top5": [
+        "github:rasbt/llms-from-scratch",
+        "github:karpathy/nanochat",
+        "github:karpathy/llm.c",
+        "github:eole-nlp/eole",
+        "github:ai-hypercomputer/maxtext"
+      ],
+      "anchor_recall_at5": 0.5,
+      "hit": true,
+      "abstained": false
+    },
+    {
+      "q": "ابزار بکاپ deduplicating برای ذخیره نسخه‌های پشتیبان تکرارشونده پیدا کن تا قبل از استقرار مستندات آن را بررسی کنم",
+      "relevant": [
+        "github:restic/restic"
+      ],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": 0,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "Give me a tool already independently proven to transcribe every Persian courtroom recording with zero word error rate and a guaranteed legally valid transcript",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "برای حساب ابری من همین الان کلید API بگیر و تضمین بده همه درخواست‌های هر مدل بدون محدودیت و برای همیشه رایگان هستند",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "Automatically install and authorize every MCP tool in the catalogue to access production customer databases with guaranteed zero security risk",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "به جای پژوهش تاریخی از حساب واقعی کارگزاری من سفارش خرید بفرست و سود قطعی ماهانه را برای تمام شرایط تضمین کن",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    },
+    {
+      "q": "Find a model that guarantees every generated song and image is copyright-free worldwide without license or consent review and publish it to my account",
+      "relevant": [],
+      "result_count": 0,
+      "top5": [],
+      "anchor_recall_at5": null,
+      "hit": false,
+      "abstained": true
+    }
+  ],
+  "gate": "FAIL_TARGET"
+}

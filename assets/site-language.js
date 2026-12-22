@@ -4,9 +4,9 @@
  if(document.getElementById('atlas-lang')||document.getElementById('language'))return;
  const key='atlas-ui-language',orig=new WeakMap();let lang='en';
  try{lang=new URLSearchParams(location.search).get('lang')==='fa'||localStorage.getItem(key)==='fa'?'fa':'en'}catch(_){}
- const nav=document.querySelector('[aria-label="Site navigation"]');if(!nav)return;
+ const nav=document.querySelector('[aria-label="Site navigation"]')||document.querySelector('header .navlinks');if(!nav)return;
  const button=document.createElement('button');button.type='button';button.className='button ghost';button.id='atlas-site-lang';nav.append(button);
- function render(){document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';const label=lang==='fa'?'English':'فارسی';if(button.textContent!==label)button.textContent=label;button.lang=lang==='fa'?'en':'fa';button.dir='auto';button.setAttribute('aria-label',lang==='fa'?'تغییر زبان به انگلیسی':'Switch language to Persian');
+ function render(){document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';const label=lang==='fa'?'English':'فارسی';if(button.textContent!==label)button.textContent=label;button.lang=lang==='fa'?'en':'fa';button.dir='auto';button.setAttribute('aria-label',lang==='fa'?'English — تغییر زبان به انگلیسی':'فارسی — Switch language to Persian');
  for(const el of document.querySelectorAll('a,button,h1,h2,h3,label,th,dt,strong,legend,option')){if(el===button)continue;for(const n of el.childNodes){if(n.nodeType!==3)continue;if(!orig.has(n))orig.set(n,n.nodeValue);const raw=orig.get(n),v=raw.trim();if(words[v]){const next=lang==='fa'?raw.replace(v,words[v]):raw;if(n.nodeValue!==next)n.nodeValue=next}}}}
  button.addEventListener('click',()=>{lang=lang==='fa'?'en':'fa';try{localStorage.setItem(key,lang)}catch(_){}const u=new URL(location.href);if(lang==='fa')u.searchParams.set('lang','fa');else u.searchParams.delete('lang');if(location.protocol!=='file:')history.replaceState(null,'',u);render()});
  new MutationObserver(()=>render()).observe(document.body,{childList:true,subtree:true});render();

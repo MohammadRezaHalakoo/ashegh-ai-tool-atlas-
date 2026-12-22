@@ -16,3 +16,8 @@ Do not mark Phase 1 accepted before independent search holdout and real browser 
 
 ## Validation / rollback
 Local Python suite 63 tests (plus Node state assertions) passed before latest search repair. Preserve 401 IDs and 413 sitemap routes; public catalog data and API sections untouched. All code and generated pages from existing builders, no parallel architecture, no auto-install. Exact-head CI and release proof required; revert isolated implementation PR to roll back.
+
+## Subsequent validation, same day
+- Blind v2: 10/15 positive Hit@5, mean anchor Recall@5 52.8%, 5/5 negatives abstained. Blind v3 after generic taxonomy-level semantic bridge: 11/15 (73.3%) Hit@5, 55.6% mean anchor recall and 5/5 negatives abstained. Independent threshold 80% mean anchor recall remains FAIL; no query-specific tuning or unsupported capability claims. Preserve all three receipts. Next evaluate source-grounded semantic retrieval against a new frozen independent holdout; no phase acceptance yet.
+- Exact v2 browser CI run 51050424065 failed: locale sort test compared Python ordering to JS collator; axe identified language-switch visible-label and contrast violations and API page mobile overflow. Candidate repairs align the sort test to actual locale ordering, ensure accessible visible labels and explicit contrast, and allow responsive API content wrapping. Actual candidate CI must confirm repairs; no assumed pass.
+- Local v3 suite: 65/65 PASS before these browser-specific repairs; 401 generated tool profiles and 413 sitemap routes. Private Phase 2 PR #115 merged and post-merge CI passed (private repo, no public export). Public PR stays draft pending acceptance.

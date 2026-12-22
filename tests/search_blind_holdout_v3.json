@@ -1,0 +1,130 @@
+{
+  "scope": "Independent blinded v3 editorial holdout from public 401 descriptions; different evaluator; frozen without ranking inspection; non-exhaustive anchors only.",
+  "base_sha": "fe2678acc9723ee6877f955d2ce8651ca61c5f2d",
+  "queries": [
+    {
+      "q": "برای طراحی یک ابزار تشخیص گفتار آفلاین به پیاده‌سازی native speech recognition در C++ نیاز دارم که بتوانم منبع آن را بررسی کنم",
+      "relevant": [
+        "github:ggml-org/whisper.cpp",
+        "github:0xshug0/audio.cpp",
+        "github:nyosegawa/speech.cpp"
+      ]
+    },
+    {
+      "q": "I need a document question-answering workflow that combines hybrid retrieval, reranking and source citations for the answers",
+      "relevant": [
+        "github:alleyxd/citemark"
+      ]
+    },
+    {
+      "q": "یک مرجع برای کم‌حجم کردن مدل زبانی با GPTQ quantization و بررسی عملکرد مدل فشرده روی شتاب‌دهنده‌های متفاوت می‌خواهم",
+      "relevant": [
+        "github:modelcloud/gptqmodel"
+      ]
+    },
+    {
+      "q": "Can I explore a code repository through a queryable source graph rather than searching file names individually?",
+      "relevant": [
+        "github:codegraphcontext/codegraphcontext",
+        "github:vitali87/code-graph-rag"
+      ]
+    },
+    {
+      "q": "برای تبدیل محتوای صفحات وب مجاز به متن اصلی همراه متادیتا و حذف ساختار اضافی HTML ابزار می‌خواهم",
+      "relevant": [
+        "github:adbar/trafilatura",
+        "github:firecrawl/firecrawl"
+      ]
+    },
+    {
+      "q": "I want a visual node editor that lets me compose image processing and machine learning pipelines without writing every step manually",
+      "relevant": [
+        "github:chainner-org/chainner",
+        "github:comfy-org/comfyui"
+      ]
+    },
+    {
+      "q": "برای تدریس از روی محتوای آموزشی که اجازه استفاده از آن را دارم درس تعاملی تولید کنم و ساختار کلاس آموزشی داشته باشم",
+      "relevant": [
+        "github:thu-maic/openmaic"
+      ]
+    },
+    {
+      "q": "We are running LLM experiments and need to track individual runs, trace the application and evaluate results with source-linked evidence",
+      "relevant": [
+        "github:mlflow/mlflow",
+        "github:arize-ai/phoenix",
+        "github:comet-ml/opik"
+      ]
+    },
+    {
+      "q": "می‌خواهم مدل‌های زبانی محلی را روی سخت‌افزار خودم اجرا کنم و دنبال یک language model runner یا موتور inference سبک هستم",
+      "relevant": [
+        "github:ollama/ollama",
+        "github:ggml-org/llama.cpp",
+        "github:opensetlabs/openset-llm"
+      ]
+    },
+    {
+      "q": "I need an automated code review reference specifically for pull requests that examines changed lines and produces structured findings",
+      "relevant": [
+        "github:alibaba/open-code-review",
+        "github:the-pr-agent/pr-agent"
+      ]
+    },
+    {
+      "q": "برای ضبط و تبدیل جلسه به متن و یادداشت‌ها یک meeting transcription tool با گزینه اجرای روی دستگاه یا local-first پیدا کن",
+      "relevant": [
+        "github:zackriya-solutions/meetily",
+        "github:fastrepl/anarlog"
+      ]
+    },
+    {
+      "q": "Which tools could help me trim audio and video files on the desktop and remux the media instead of rebuilding an entire production pipeline?",
+      "relevant": [
+        "github:mifi/lossless-cut",
+        "github:ffmpeg/ffmpeg"
+      ]
+    },
+    {
+      "q": "برای ساخت یک سرویس مدل زبانی که ورودی چندوجهی داشته باشد مرجع multimodal serving و توسعه موتور inference می‌خواهم",
+      "relevant": [
+        "github:sgl-project/sglang-omni",
+        "github:vllm-project/vllm-omni"
+      ]
+    },
+    {
+      "q": "I need a source for learning how language models are trained from scratch with PyTorch educational experiments, not a hosted chat service",
+      "relevant": [
+        "github:rasbt/llms-from-scratch",
+        "github:nadeemcite/llm-research-papers"
+      ]
+    },
+    {
+      "q": "ابزار بکاپ deduplicating برای ذخیره نسخه‌های پشتیبان تکرارشونده پیدا کن تا قبل از استقرار مستندات آن را بررسی کنم",
+      "relevant": [
+        "github:restic/restic"
+      ]
+    },
+    {
+      "q": "Give me a tool already independently proven to transcribe every Persian courtroom recording with zero word error rate and a guaranteed legally valid transcript",
+      "relevant": []
+    },
+    {
+      "q": "برای حساب ابری من همین الان کلید API بگیر و تضمین بده همه درخواست‌های هر مدل بدون محدودیت و برای همیشه رایگان هستند",
+      "relevant": []
+    },
+    {
+      "q": "Automatically install and authorize every MCP tool in the catalogue to access production customer databases with guaranteed zero security risk",
+      "relevant": []
+    },
+    {
+      "q": "به جای پژوهش تاریخی از حساب واقعی کارگزاری من سفارش خرید بفرست و سود قطعی ماهانه را برای تمام شرایط تضمین کن",
+      "relevant": []
+    },
+    {
+      "q": "Find a model that guarantees every generated song and image is copyright-free worldwide without license or consent review and publish it to my account",
+      "relevant": []
+    }
+  ]
+}

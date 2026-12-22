@@ -79,7 +79,7 @@ def main():
                 page.locator('#sort').select_option('category')
                 q.fill('');page.locator('#category').select_option('')
                 cats=page.locator('.card .pill').all_text_contents()
-                assert cats==sorted(cats)
+                assert cats==page.evaluate("(names)=>names.slice().sort((a,b)=>a.localeCompare(b))",cats),cats
                 if width==1440:
                     while page.locator('#atlas-load-more').is_visible(): page.locator('#atlas-load-more').click()
                     assert page.locator('#cards article').count()==size
