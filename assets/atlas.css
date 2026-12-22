@@ -48,3 +48,13 @@
    source paths. Wrap them rather than clipping or hiding document overflow. */
 .notice p,.notice li,.notice dd,.notice code{overflow-wrap:anywhere;word-break:normal}
 .notice code{white-space:normal;max-width:100%}
+
+/* Atlas bilingual homepage and directory. */
+html[data-atlas-ui] .atlas-language-row{display:flex;justify-content:flex-start;margin-block:0 .65rem}
+html[data-atlas-ui] .atlas-language{border:1px solid #78998b;color:var(--mint);background:transparent;min-height:44px;padding:.5rem .85rem}
+html[data-atlas-ui] .atlas-language:hover{background:#244a3f}html[data-atlas-ui] .atlas-language:focus-visible{outline-color:var(--mint)}
+html[data-atlas-ui] .filters{grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}html[data-atlas-ui] .filters .field{min-width:0}html[data-atlas-ui] .filters button{justify-self:start;min-height:44px}
+html[data-atlas-ui] .atlas-pagination{display:flex;justify-content:center;margin-block:1rem}html[data-atlas-ui] .card h3,html[data-atlas-ui] .card p{unicode-bidi:plaintext}
+html[data-atlas-ui][dir=rtl] .hero h1,html[data-atlas-ui][dir=rtl] .headrow h2{font-family:system-ui,sans-serif;letter-spacing:normal;line-height:1.25;max-width:22ch}html[data-atlas-ui][dir=rtl] .eyebrow{letter-spacing:normal}html[data-atlas-ui][dir=rtl] input[type=search]{direction:rtl;text-align:start}
+@media(max-width:850px){html[data-atlas-ui] .filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){html[data-atlas-ui] .filters{grid-template-columns:minmax(0,1fr)}html[data-atlas-ui] .hero-inner{padding-block:1.6rem 2.3rem}html[data-atlas-ui] .navlinks a{font-size:.85rem}html[data-atlas-ui] .atlas-language-row{margin-block:0 .4rem}}
