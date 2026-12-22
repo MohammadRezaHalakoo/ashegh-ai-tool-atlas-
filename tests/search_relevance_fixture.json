@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "type": "dated_editorial_source_relevance_fixture",
+  "catalogue_head": "fe2678acc9723ee6877f955d2ce8651ca61c5f2d",
+  "description": "Frozen by public descriptions before changing the search rules. Grade 2=explicit source relevance, grade 1=adjacent source reference, unjudged=not asserted irrelevant. Unsupported intents must abstain. No runtime, independent evaluator, or user satisfaction claim.",
+  "tasks": [
+    {
+      "id": "AUDIO_TRANSCRIBE",
+      "queries": [
+        "transcribe audio recordings",
+        "رونویسی فایل صوتی"
+      ],
+      "primary": [
+        "github:openai/whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:m-bain/whisperx",
+        "github:crispstrobe/crispasr",
+        "github:0xshug0/audio.cpp"
+      ],
+      "related": [
+        "github:systran/faster-whisper",
+        "github:nyosegawa/speech.cpp"
+      ],
+      "reason": "Public descriptions explicitly identify speech recognition or transcription; Whisper inference variants are related, not proven Persian support."
+    },
+    {
+      "id": "LOCAL_MODEL",
+      "queries": [
+        "run language models locally",
+        "مدل زبانی روی سیستم"
+      ],
+      "primary": [
+        "github:ollama/ollama",
+        "github:opensetlabs/openset-llm",
+        "github:51bodila/all-uncensored-ai",
+        "github:ggml-org/llama.cpp"
+      ],
+      "related": [
+        "github:antirez/ds4",
+        "github:magnitudedev/magnitude",
+        "github:niko1221/strata",
+        "github:openvinotoolkit/openvino",
+        "github:pytorch/executorch"
+      ],
+      "reason": "Descriptions identify local language model use or inference; other Local Inference projects are adjacent and hardware/fully offline operation remains unverified."
+    },
+    {
+      "id": "DOC_RETRIEVAL",
+      "queries": [
+        "retrieve documents for question answering",
+        "جستجوی اسناد برای پاسخگویی"
+      ],
+      "primary": [
+        "github:run-llama/llama_index",
+        "github:deepset-ai/haystack",
+        "github:infiniflow/ragflow",
+        "github:mintplex-labs/anything-llm",
+        "github:khoj-ai/khoj"
+      ],
+      "related": [
+        "github:chroma-core/chroma",
+        "github:qdrant/qdrant",
+        "github:microsoft/graphrag",
+        "github:neuml/txtai",
+        "github:vectifyai/pageindex"
+      ],
+      "reason": "Descriptions connect documents/external data, retrieval pipelines, or document chat; vector infrastructure is adjacent rather than an answer system."
+    },
+    {
+      "id": "NATURAL_SQL",
+      "queries": [
+        "query databases using natural language",
+        "پرسش از دیتابیس با زبان طبیعی"
+      ],
+      "primary": [
+        "github:canner/wrenai",
+        "github:luiscarbonel1991/nlp2sql"
+      ],
+      "related": [],
+      "reason": "Public catalog identifies Text-to-SQL and the nlp2sql source. No database connection or SQL accuracy established."
+    },
+    {
+      "id": "WEB_TEST",
+      "queries": [
+        "automated browser testing",
+        "تست خودکار مرورگر"
+      ],
+      "primary": [
+        "github:microsoft/playwright",
+        "github:microsoft/playwright-cli",
+        "github:lackeyjb/playwright-skill",
+        "github:sawyerhood/dev-browser",
+        "github:chromedevtools/chrome-devtools-mcp"
+      ],
+      "related": [
+        "github:microsoft/playwright-mcp",
+        "github:vercel-labs/agent-browser",
+        "github:browser-use/browser-use"
+      ],
+      "reason": "Descriptions explicitly name cross-browser testing, browser QA, skill or debugging. Related browser automation is not certification of tests."
+    },
+    {
+      "id": "MULTI_AGENT",
+      "queries": [
+        "coordinate multiple agents",
+        "هماهنگی چند عامل"
+      ],
+      "primary": [
+        "github:microsoft/autogen",
+        "github:agentuniverse-ai/agentuniverse",
+        "github:crewaiinc/crewai",
+        "github:langchain-ai/langgraph",
+        "github:agentscope-ai/agentscope"
+      ],
+      "related": [
+        "github:bytedance/deer-flow",
+        "github:nousresearch/hermes-agent"
+      ],
+      "reason": "Descriptions identify multi-agent application frameworks, orchestration or agent composing workflows; adjacent harnesses are lower grade."
+    },
+    {
+      "id": "WORKFLOW",
+      "queries": [
+        "automate business workflows",
+        "اتوماسیون گردش کار"
+      ],
+      "primary": [
+        "github:n8n-io/n8n",
+        "github:activepieces/activepieces"
+      ],
+      "related": [
+        "github:flowiseai/flowise",
+        "github:czlonkowski/n8n-mcp",
+        "github:argoproj/argo-workflows"
+      ],
+      "reason": "Workflow automation platform/framework descriptions are direct; visual workflows, support and job orchestration are adjacent."
+    },
+    {
+      "id": "LLM_QUALITY",
+      "queries": [
+        "compare model output quality",
+        "ارزیابی خروجی مدل"
+      ],
+      "primary": [
+        "github:langwatch/langwatch",
+        "github:langfuse/langfuse",
+        "github:arize-ai/phoenix",
+        "github:comet-ml/opik"
+      ],
+      "related": [
+        "github:embeddings-benchmark/mteb",
+        "github:helloblueai/bleujs-reasoning-lab"
+      ],
+      "reason": "Public descriptions identify evaluation/tracing; benchmarks of related constructs are not proof of model output quality."
+    },
+    {
+      "id": "VECTOR_RETRIEVAL",
+      "queries": [
+        "vector similarity retrieval",
+        "بازیابی شباهت برداری"
+      ],
+      "primary": [
+        "github:qdrant/qdrant",
+        "github:chroma-core/chroma",
+        "github:neuml/txtai"
+      ],
+      "related": [
+        "github:lance-format/lance",
+        "github:microsoft/graphrag"
+      ],
+      "reason": "Vector search, embedding database/search, and storage evidence; graph retrieval is adjacent."
+    },
+    {
+      "id": "SPEECH_SYNTH",
+      "queries": [
+        "generate spoken voice from text",
+        "تبدیل متن به گفتار"
+      ],
+      "primary": [
+        "github:hexgrad/kokoro",
+        "github:swivid/f5-tts"
+      ],
+      "related": [],
+      "reason": "Descriptions say text-to-speech; music-generation tools exclude direct scope and voice rights are unverified."
+    },
+    {
+      "id": "MISSING_ASR",
+      "queries": [
+        "clinically certified persian speech diagnosis",
+        "تشخیص بیماری با گفتار فارسی تایید پزشکی"
+      ],
+      "primary": [],
+      "related": [],
+      "reason": "No public evidence for clinically certified diagnosis; exact unsupported requirement should return zero."
+    },
+    {
+      "id": "MISSING_AUTO_TRADING",
+      "queries": [
+        "guaranteed live gold buy signal",
+        "سیگنال تضمینی خرید طلا"
+      ],
+      "primary": [],
+      "related": [],
+      "reason": "Historical trading research only; no guaranteed live signal capability supported by Atlas."
+    }
+  ],
+  "baseline": {
+    "method": "Executed original inline AtlasSearch core at catalogue_head against the same public manifest with relevance sort, no filters; captured top 5 IDs before changing search rules. Editorial labels frozen before current rule changes; this is a development benchmark, not a held-out sample or third-party evaluation.",
+    "ranking": [
+      {
+        "q": "transcribe audio recordings",
+        "top": []
+      },
+      {
+        "q": "رونویسی فایل صوتی",
+        "top": []
+      },
+      {
+        "q": "run language models locally",
+        "top": [
+          "github:ollama/ollama"
+        ]
+      },
+      {
+        "q": "مدل زبانی روی سیستم",
+        "top": []
+      },
+      {
+        "q": "retrieve documents for question answering",
+        "top": []
+      },
+      {
+        "q": "جستجوی اسناد برای پاسخگویی",
+        "top": []
+      },
+      {
+        "q": "query databases using natural language",
+        "top": []
+      },
+      {
+        "q": "پرسش از دیتابیس با زبان طبیعی",
+        "top": []
+      },
+      {
+        "q": "automated browser testing",
+        "top": []
+      },
+      {
+        "q": "تست خودکار مرورگر",
+        "top": []
+      },
+      {
+        "q": "coordinate multiple agents",
+        "top": []
+      },
+      {
+        "q": "هماهنگی چند عامل",
+        "top": []
+      },
+      {
+        "q": "automate business workflows",
+        "top": []
+      },
+      {
+        "q": "اتوماسیون گردش کار",
+        "top": []
+      },
+      {
+        "q": "compare model output quality",
+        "top": []
+      },
+      {
+        "q": "ارزیابی خروجی مدل",
+        "top": []
+      },
+      {
+        "q": "vector similarity retrieval",
+        "top": []
+      },
+      {
+        "q": "بازیابی شباهت برداری",
+        "top": []
+      },
+      {
+        "q": "generate spoken voice from text",
+        "top": []
+      },
+      {
+        "q": "تبدیل متن به گفتار",
+        "top": []
+      },
+      {
+        "q": "clinically certified persian speech diagnosis",
+        "top": []
+      },
+      {
+        "q": "تشخیص بیماری با گفتار فارسی تایید پزشکی",
+        "top": []
+      },
+      {
+        "q": "guaranteed live gold buy signal",
+        "top": []
+      },
+      {
+        "q": "سیگنال تضمینی خرید طلا",
+        "top": []
+      }
+    ]
+  }
+}

@@ -72,7 +72,7 @@ def build():
     logo=home[start:end]
     out=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
+<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"><script defer src="../assets/site-language.js"></script></head>
 <body><a class="skip" href="#content">Skip to ecosystem</a><header class="dark top"><nav class="wrap nav" aria-label="Site navigation">
 <a href="../index.html" class="brand">{logo}Ashegh AI Tool Atlas</a><div class="navlinks"><a href="../tools/">Catalogue</a><a href="../compare/">Compare</a><a href="../project-bootstrap/">Project Bootstrap</a><a href="./" aria-current="page">Ecosystem</a></div>
 </nav></header>

@@ -88,6 +88,59 @@ assert(html.includes('history.replaceState'));
 assert(html.includes("['license',license.value],['archive',archive.value]"));
 assert(html.includes("license.value='';archive.value=''"));
 console.log('PASS '+fixtures.length+' query fixtures, public ID preservation, independent metadata facet and unknown/failure cases.');
+
+// Frozen editorial tasks independent from the original 22 query fixtures. The
+// labels pre-date these ranking changes, but this is NOT a held-out evaluation.
+const editorial=JSON.parse(fs.readFileSync('tests/search_relevance_fixture.json','utf8'));
+const baseline=new Map(editorial.baseline.ranking.map(r=>[r.q,r.top]));
+const current=new Map();
+const publicIds=new Set(data.map(x=>x.id));
+for(const task of editorial.tasks){
+  assert(task.primary.every(x=>publicIds.has(x))&&task.related.every(x=>publicIds.has(x)),'fixture references public catalogue');
+  for(const query of task.queries){
+    const actual=ids(query);
+    if(task.primary.length)assert(actual.slice(0,5).some(id=>task.primary.includes(id)),query+' should surface primary evidence');
+    else assert.equal(actual.length,0,query+' unsupported intent must abstain');
+    assert(actual.every(id=>publicIds.has(id)),query+' source boundary');
+    current.set(query,actual.slice(0,5));
+  }
+}
+function metrics(results){
+ let positive=0,hit=0,negative=0,abstain=0,ndcg=0,recall=0,judged=0,returned=0;
+ const dcg=grades=>grades.reduce((sum,g,i)=>sum+(2**g-1)/Math.log2(i+2),0);
+ for(const task of editorial.tasks)for(const query of task.queries){
+  const top=results.get(query)||[];
+  if(!task.primary.length){negative++;abstain+=!top.length;continue}
+  const grade=id=>task.primary.includes(id)?2:task.related.includes(id)?1:0;
+  positive++;hit+=top.some(id=>grade(id)===2);
+  ndcg+=dcg(top.map(grade))/dcg([...task.primary.map(()=>2),...task.related.map(()=>1)].slice(0,5));
+  recall+=top.filter(id=>grade(id)===2).length/task.primary.length;
+  judged+=top.filter(id=>grade(id)>0).length;returned+=top.length;
+ }
+ return {positive_queries:positive,primary_hit_at5:hit,negative_queries:negative,negative_abstentions:abstain,
+  mean_ndcg5:ndcg/positive,mean_primary_recall5:recall/positive,judged_relevance_slots:judged,returned_slots:returned,
+  total_slots:positive*5};
+}
+// Category suggestions are a separate action. Existing strict filters never relax.
+const query='generate spoken voice from text';
+const strict={...options,category:'Trading Research & Backtesting'};
+assert.equal(s.select(data,query,strict,meta).length,0);
+const suggestions=Array.from(s.suggestCategories(data,query,strict,meta),x=>({category:x.category,count:x.count}));
+assert(suggestions.some(x=>x.category==='Speech & Audio'));
+assert.equal(strict.category,'Trading Research & Backtesting');
+const restricted={...strict,license:'MIT',archive:'not_archived'};
+const expectedCounts=new Map();
+for(const row of s.select(data,query,{...restricted,category:''},meta))expectedCounts.set(row.category,(expectedCounts.get(row.category)||0)+1);
+const suggestedCounts=new Map(Array.from(s.suggestCategories(data,query,restricted,meta),x=>[x.category,x.count]));
+assert.deepEqual([...suggestedCounts].sort(),[...expectedCounts].sort());
+assert.equal(s.suggestCategories(data,query,{...strict,license:'impossible-license'},meta).length,0);
+assert.equal(s.suggestCategories(data,query,{...strict,category:''},meta).length,0);
+assert.equal(s.suggestCategories(data,'',strict,meta).length,0);
+assert.equal(s.suggestCategories(data,query,{...strict,category:'Speech & Audio'},meta).length,0);
+assert.equal(s.matchEvidence(data.find(x=>x.id==='github:coqui-ai/tts'),query).kind,'description_phrase');
+console.log('EDITORIAL_METRICS '+JSON.stringify({before:metrics(baseline),after:metrics(current)}));
+console.log('PASS '+[...current].length+' additional bilingual editorial queries and strict category suggestion cases.');
+
 """
 
 class SearchIntentTest(unittest.TestCase):
@@ -95,7 +148,7 @@ class SearchIntentTest(unittest.TestCase):
         completed=subprocess.run(['node','-e',NODE_TEST],cwd=ROOT,text=True,capture_output=True,check=False)
         self.assertEqual(completed.returncode,0,completed.stdout+'\n'+completed.stderr)
         self.assertIn('PASS 22 query fixtures',completed.stdout)
+        self.assertIn('PASS 24 additional bilingual editorial queries',completed.stdout)
 
 if __name__=='__main__':
     unittest.main()
-

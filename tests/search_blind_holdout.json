@@ -1,0 +1,131 @@
+{
+  "scope": "Blind independent editorial holdout from public manifest, non-exhaustive relevance anchors, no runtime capability inference. Frozen before reviewer sees ranking outputs.",
+  "base_sha": "fe2678acc9723ee6877f955d2ce8651ca61c5f2d",
+  "queries": [
+    {
+      "q": "تشخیص گفتار آفلاین با Whisper روی پردازنده",
+      "relevant": [
+        "github:ggml-org/whisper.cpp",
+        "github:systran/faster-whisper",
+        "github:openai/whisper"
+      ]
+    },
+    {
+      "q": "role based multi agent orchestration",
+      "relevant": [
+        "github:crewaiinc/crewai",
+        "github:agentuniverse-ai/agentuniverse",
+        "github:agentscope-ai/agentscope"
+      ]
+    },
+    {
+      "q": "پایش مصرف توکن و هزینه جلسات کلود کد",
+      "relevant": [
+        "github:ccusage/ccusage",
+        "github:sirmalloc/ccstatusline"
+      ]
+    },
+    {
+      "q": "vector embeddings similarity search database",
+      "relevant": [
+        "github:qdrant/qdrant",
+        "github:chroma-core/chroma",
+        "github:neuml/txtai"
+      ]
+    },
+    {
+      "q": "تبدیل سوال زبان طبیعی به SQL برای تحلیل داده",
+      "relevant": [
+        "github:canner/wrenai"
+      ]
+    },
+    {
+      "q": "AI app tracing and evaluation experiment artifacts",
+      "relevant": [
+        "github:arize-ai/phoenix",
+        "github:comet-ml/opik",
+        "github:mlflow/mlflow"
+      ]
+    },
+    {
+      "q": "حذف بخش خواننده از موسیقی و جداسازی صدا",
+      "relevant": [
+        "github:anjok07/ultimatevocalremovergui"
+      ]
+    },
+    {
+      "q": "frame interpolation for video using Vulkan",
+      "relevant": [
+        "github:nihui/rife-ncnn-vulkan"
+      ]
+    },
+    {
+      "q": "ایجنت پژوهشی که گزارش با ارجاع به منابع تولید کند",
+      "relevant": [
+        "github:assafelovic/gpt-researcher",
+        "github:stanford-oval/storm",
+        "github:dzhng/deep-research"
+      ]
+    },
+    {
+      "q": "MCP integration for web search and document extraction",
+      "relevant": [
+        "github:firecrawl/firecrawl-mcp-server"
+      ]
+    },
+    {
+      "q": "طراحی بصری و حاشیه‌نویسی برنامه کاری ایجنت کدنویسی پیش از اجرا",
+      "relevant": [
+        "github:backnotprop/plannotator"
+      ]
+    },
+    {
+      "q": "language model inference optimization on Apple Silicon MLX",
+      "relevant": [
+        "github:bitworks-io/fast-mlx",
+        "github:raullenchai/rapid-mlx",
+        "github:epistates/pmetal"
+      ]
+    },
+    {
+      "q": "پشتیبان گیری فایل با حذف داده تکراری",
+      "relevant": [
+        "github:restic/restic"
+      ]
+    },
+    {
+      "q": "Python mathematical animation rendering",
+      "relevant": [
+        "github:3b1b/manim"
+      ]
+    },
+    {
+      "q": "مرور خودکار تغییرات Pull Request و بازبینی کد",
+      "relevant": [
+        "github:the-pr-agent/pr-agent",
+        "github:alibaba/open-code-review"
+      ]
+    },
+    {
+      "q": "رزرو واقعی هتل با پرداخت تضمین شده",
+      "relevant": []
+    },
+    {
+      "q": "certified private runtime security audit completed",
+      "relevant": []
+    },
+    {
+      "q": "guaranteed 99 percent Persian OCR accuracy verified",
+      "relevant": []
+    },
+    {
+      "q": "سامانه صدور رسمی گذرنامه و تمدید ویزا",
+      "relevant": []
+    },
+    {
+      "q": "proven profitable live gold market signals broker execution",
+      "relevant": []
+    }
+  ]
+}
+

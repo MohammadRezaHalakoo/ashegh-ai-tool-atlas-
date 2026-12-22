@@ -42,6 +42,11 @@ jobs:
           mkdir -p _site/data
           cp data/public_examples.json _site/data/public_examples.json
           cp data/public_evidence.json _site/data/public_evidence.json
+          cp data/public_pinned_evidence.json _site/data/public_pinned_evidence.json
+          cp data/public_documented_claims.json _site/data/public_documented_claims.json
+          cp data/public_facet_index.json _site/data/public_facet_index.json
+          python -m json.tool _site/data/public_pinned_evidence.json > /dev/null
+          python -m json.tool _site/data/public_documented_claims.json > /dev/null
           python -m json.tool _site/data/public_evidence.json > /dev/null
           if [ -f data/source_metadata.json ]; then cp data/source_metadata.json _site/data/source_metadata.json; fi
           cp data/free_ai_model_api.json _site/data/free_ai_model_api.json

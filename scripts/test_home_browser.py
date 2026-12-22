@@ -29,7 +29,7 @@ def main():
         found=sum((category is None or x['category']==category)
                   and all(t in norm(' '.join(x[k] for k in ('name','description','category','id')))
                           for t in norm(query).split()) for x in items)
-        return f'{found} {"tool" if found==1 else "tools"} shown'
+        return f'{found} matching {"tool" if found==1 else "tools"}'
 
     subprocess.run([sys.executable, str(root/'scripts/build_tool_pages.py')], check=True)
     server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root.parent)))
@@ -46,7 +46,12 @@ def main():
                 count=page.locator('#count')
                 expect(count).to_contain_text(matches(''))
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
-                assert page.locator('#cards article').count()==size
+                assert page.locator('#cards article').count()==min(36,size)
+                page.locator('#atlas-lang').focus(); page.keyboard.press('Enter')
+                expect(page.locator('html')).to_have_attribute('lang','fa'); expect(page.locator('html')).to_have_attribute('dir','rtl')
+                expect(count).to_contain_text(f'{size} ابزار منطبق')
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+                page.locator('#atlas-lang').click();expect(page.locator('html')).to_have_attribute('lang','en');expect(page.locator('html')).to_have_attribute('dir','ltr')
                 if args.screenshots and width in (390,1440):
                     args.screenshots.mkdir(parents=True,exist_ok=True)
                     page.screenshot(path=str(args.screenshots/('Atlas-mobile.png' if width==390 else 'Atlas-desktop.png')))
@@ -55,7 +60,7 @@ def main():
                 expect(count).to_contain_text(matches('n8n'))
                 expect(page.get_by_role('heading',name='n8n',exact=True)).to_be_visible()
                 q.fill('recognition whisper')
-                expect(count).to_contain_text(matches('recognition whisper'))
+                expect(count).to_contain_text('matching');expect(page.get_by_role('heading',name='whisper',exact=True)).to_be_visible()
                 q.fill('not-an-atlas-tool-987')
                 expect(page.get_by_text('No matching tools.',exact=True)).to_be_visible()
                 page.get_by_role('button',name='Show all tools').click()
@@ -76,6 +81,8 @@ def main():
                 cats=page.locator('.card .pill').all_text_contents()
                 assert cats==sorted(cats)
                 if width==1440:
+                    while page.locator('#atlas-load-more').is_visible(): page.locator('#atlas-load-more').click()
+                    assert page.locator('#cards article').count()==size
                     for href in page.locator('#cards h3 a').evaluate_all('(links)=>links.map(a=>a.href)'):
                         res=page.request.get(href);assert res.ok,href
                     for a in page.locator('.card-foot a[target=_blank]').all():

@@ -38,7 +38,7 @@ if(typeof document!=='undefined'){
  const labels={
  en:{intro:'Prepare a project, select capabilities and generate commands and prompts locally.',configTitle:'Project configurator',modeLabel:'Workflow',profileLabel:'Project profiles',multi:'Select one or more profiles (Ctrl/Command or Shift).',projectLabel:'Absolute project path',taskLabel:'Task (optional)',skillsTitle:'Suggested capabilities',commandsTitle:'Linux / Codex commands',commandsLabel:'Review commands before running',commandNote:'This website does not run commands or install software. Commented installation commands require your explicit review.',promptTitle:'Codex prompt',promptNote:'Paste into a fresh session in your project.',promptLabel:'Generated prompt',registryTitle:'Native Skills Registry',referencesTitle:'Public reference documentation',footer:'No credentials, uploads or inference calls. Inputs stay in this page.'},
  fa:{intro:'محیط پروژه را آماده کنید، قابلیت‌ها را انتخاب کنید و دستور و پرامپت را به‌صورت محلی دریافت کنید.',configTitle:'تنظیم پروژه',modeLabel:'نوع عملیات',profileLabel:'پروفایل‌های پروژه',multi:'یک یا چند پروفایل انتخاب کنید (Ctrl/Command یا Shift).',projectLabel:'مسیر مطلق پروژه',taskLabel:'وظیفه (اختیاری)',skillsTitle:'قابلیت‌های پیشنهادی',commandsTitle:'دستورات Linux / Codex',commandsLabel:'قبل از اجرا دستورات را بررسی کنید',commandNote:'سایت دستوری اجرا نمی‌کند و نرم‌افزاری نصب نمی‌کند. نصب‌های کامنت‌شده نیاز به بررسی و تأیید شما دارند.',promptTitle:'پرامپت Codex',promptNote:'در جلسه جدید Codex در پروژه وارد کنید.',promptLabel:'پرامپت تولیدشده',registryTitle:'رجیستری Native Skills',referencesTitle:'مستندات عمومی',footer:'بدون اعتبارنامه، ارسال داده یا اجرای مدل. ورودی‌ها در همین صفحه می‌مانند.'}};
- let lang='en';$('source').value='/home/user/reviewed-skills/my-skill';
+ let lang='en';try{lang=new URLSearchParams(location.search).get('lang')==='fa'||localStorage.getItem('atlas-ui-language')==='fa'?'fa':'en'}catch(_){}$('source').value='/home/user/reviewed-skills/my-skill';
 
  const stackSelection=new Set();
  const stackRolesFa={design:'طراحی',browser_testing:'آزمون مرورگر',docs_retrieval:'بازیابی مستندات',vector_store:'ذخیره‌ساز برداری',orchestrator:'هماهنگ‌کننده',model_runtime:'محیط اجرای مدل',workflow_skill:'مهارت گردش‌کار',evaluation:'ارزیابی',security_review:'بازبینی امنیت',backup:'پشتیبان‌گیری'};
@@ -87,7 +87,7 @@ if(typeof document!=='undefined'){
    $('modules').replaceChildren(...config.modules.map(m=>{const sec=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');sec.className='card';h.textContent=m.title[lang];p.textContent=m.text[lang];sec.append(h,p);return sec}));
    document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();renderStack();
  }
- $('language').addEventListener('click',()=>{lang=lang==='en'?'fa':'en';localize()});
+ $('language').addEventListener('click',()=>{lang=lang==='en'?'fa':'en';try{localStorage.setItem('atlas-ui-language',lang)}catch(_){}localize()});
  for(const id of ['project','source','task','mode','profiles'])$(id).addEventListener('input',render);
  $('profiles').addEventListener('input',renderStack);
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.value);$('copy-status').textContent=lang==='fa'?'کپی شد':'Copied'}catch{el.focus();el.select();$('copy-status').textContent=lang==='fa'?'متن را دستی کپی کنید':'Copy the selected text manually'}}));
