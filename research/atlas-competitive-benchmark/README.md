@@ -41,3 +41,11 @@ These 26 external public references were selected for competitive product resear
 - [Atlas public baseline and actual task results](atlas-public-baseline-2026-12-22.json)
 
 Full interactive benchmark is not complete; results are provisional and the public UI was not changed.
+
+## C4 practical interaction follow-up — 2026-12-22
+- [Persian supplemental report](C4_REPORT_FA_2026-12-22.md)
+- [26 browser dispositions and owned QA](C4_INTERACTION_RECEIPTS_2026-12-22.json)
+- [20 query fixtures](C4_SEARCH_FIXTURES_2026-12-22.json) / [CSV](C4_SEARCH_FIXTURES_2026-12-22.csv)
+- [Technical SEO receipts](C4_SEO_RECEIPTS_2026-12-22.json)
+
+23 sampled paths verified, one click effect unverified, two browser access blockers. Full mobile, accessibility, performance and runtime not established. No UI changes.
