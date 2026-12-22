@@ -33,6 +33,17 @@ def main():
   x=SITE/'runtime/transformers.web.min.js'
   if x.exists():shutil.copy(x,SITE/'runtime/transformers.web.js')
  assert (SITE/'runtime/transformers.web.js').exists(),list(dist.iterdir())
+ # Bare npm imports (e.g. onnxruntime-common) are not valid in a browser
+ # worker. Use the actual pinned esbuild bundle, and copy runtime WASM modules
+ # from the installed onnxruntime-web package. No CDN script execution.
+ bundle=Path(os.environ['RUNNER_TEMP'])/'atlas-web-runtime/transformers.web.js'
+ assert bundle.is_file(),bundle
+ shutil.copy(bundle,SITE/'runtime/transformers.web.js')
+ ortdist=NPM/'node_modules/onnxruntime-web/dist'
+ if ortdist.exists():
+  for x in ortdist.iterdir():
+   if x.is_file() and x.name.startswith('ort-wasm') and x.suffix in ('.wasm','.mjs'):
+    shutil.copy(x,SITE/'runtime'/x.name)
  dest=SITE/'models'/MODEL
  for filename in ['config.json','tokenizer_config.json','special_tokens_map.json','tokenizer.json','onnx/model_quantized.onnx']:
   p=Path(hf_hub_download(MODEL,filename,revision=REV,local_dir=dest,token=False))

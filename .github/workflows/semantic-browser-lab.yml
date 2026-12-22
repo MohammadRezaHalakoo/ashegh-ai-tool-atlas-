@@ -41,7 +41,9 @@ jobs:
           path: ${{ runner.temp }}/atlas-quant-artifact
       - name: Pinned public browser runtime dependencies
         run: |
-          npm install --prefix "$RUNNER_TEMP/atlas-npm" --ignore-scripts --no-save --no-package-lock @huggingface/transformers@3.8.1
+          npm install --prefix "$RUNNER_TEMP/atlas-npm" --ignore-scripts --no-save --no-package-lock @huggingface/transformers@3.8.1 esbuild@0.25.0
+          mkdir -p "$RUNNER_TEMP/atlas-web-runtime"
+          "$RUNNER_TEMP/atlas-npm/node_modules/.bin/esbuild" "$RUNNER_TEMP/atlas-npm/node_modules/@huggingface/transformers/dist/transformers.web.js" --bundle --platform=browser --format=esm --outfile="$RUNNER_TEMP/atlas-web-runtime/transformers.web.js"
           python -m pip install playwright==1.62.0 huggingface_hub==0.34.4
           python -m playwright install --with-deps chromium
       - name: Actual WASM in Chromium, local model and source index
