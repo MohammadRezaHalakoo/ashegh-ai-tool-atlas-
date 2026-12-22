@@ -1,0 +1,34 @@
+name: Compare Studio browser QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  compare-studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned browser QA dependencies
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/atlas-qa" --ignore-scripts --no-package-lock --no-save axe-core@4.14.1
+      - name: Compare Studio acceptance
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_compare_studio_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase3-compare-browser-receipt
+          path: phase3-browser-receipt.json
+          if-no-files-found: ignore
