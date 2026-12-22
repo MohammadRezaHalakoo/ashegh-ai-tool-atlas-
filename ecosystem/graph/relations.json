@@ -1,0 +1,595 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "Public documentation relationships only. Not a dependency solver, compatibility guarantee, install permission or runtime verification.",
+  "nodes": [
+    {
+      "id": "concept:agent-development",
+      "label": "LLM agent development",
+      "type": "task"
+    },
+    {
+      "id": "concept:agent-skills",
+      "label": "Agent Skills standard / skill format",
+      "type": "skill-format"
+    },
+    {
+      "id": "concept:agentic-retrieval",
+      "label": "Agentic retrieval applications",
+      "type": "task"
+    },
+    {
+      "id": "concept:alignment",
+      "label": "Word-level forced alignment",
+      "type": "task"
+    },
+    {
+      "id": "concept:asr",
+      "label": "Automatic speech recognition",
+      "type": "task"
+    },
+    {
+      "id": "concept:claude-code",
+      "label": "Claude Code",
+      "type": "host"
+    },
+    {
+      "id": "concept:codex-app",
+      "label": "Codex App",
+      "type": "host"
+    },
+    {
+      "id": "concept:ctranslate2",
+      "label": "CTranslate2 inference engine",
+      "type": "dependency"
+    },
+    {
+      "id": "concept:cuda-cudnn",
+      "label": "CUDA / cuDNN GPU libraries",
+      "type": "dependency"
+    },
+    {
+      "id": "concept:cuda-toolkit",
+      "label": "CUDA toolkit for GPU mode",
+      "type": "dependency"
+    },
+    {
+      "id": "concept:ggml",
+      "label": "ggml inference technology",
+      "type": "dependency"
+    },
+    {
+      "id": "concept:llm-inference",
+      "label": "LLM inference",
+      "type": "task"
+    },
+    {
+      "id": "concept:llm-serving",
+      "label": "LLM API serving",
+      "type": "task"
+    },
+    {
+      "id": "concept:mcp",
+      "label": "Model Context Protocol (MCP)",
+      "type": "protocol"
+    },
+    {
+      "id": "concept:model-management-api",
+      "label": "Model-management REST API",
+      "type": "interface"
+    },
+    {
+      "id": "concept:vector-search",
+      "label": "Vector search",
+      "type": "task"
+    },
+    {
+      "id": "concept:whisper",
+      "label": "Whisper model family",
+      "type": "model-family"
+    },
+    {
+      "id": "github:anthropics/skills",
+      "label": "frontend-design",
+      "type": "catalogue-tool",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/anthropics/skills"
+    },
+    {
+      "id": "github:ffmpeg/ffmpeg",
+      "label": "FFmpeg",
+      "type": "catalogue-tool",
+      "category": "Video & Content",
+      "url": "https://github.com/FFmpeg/FFmpeg"
+    },
+    {
+      "id": "github:ggml-org/llama.cpp",
+      "label": "llama.cpp",
+      "type": "catalogue-tool",
+      "category": "Local Inference",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "github:ggml-org/whisper.cpp",
+      "label": "whisper.cpp",
+      "type": "catalogue-tool",
+      "category": "Speech & Audio",
+      "url": "https://github.com/ggml-org/whisper.cpp"
+    },
+    {
+      "id": "github:langchain-ai/langchain",
+      "label": "LangChain",
+      "type": "catalogue-tool",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "id": "github:m-bain/whisperx",
+      "label": "WhisperX",
+      "type": "catalogue-tool",
+      "category": "Speech & Audio",
+      "url": "https://github.com/m-bain/whisperX"
+    },
+    {
+      "id": "github:modelcontextprotocol/python-sdk",
+      "label": "python-sdk",
+      "type": "catalogue-tool",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/modelcontextprotocol/python-sdk"
+    },
+    {
+      "id": "github:modelcontextprotocol/servers",
+      "label": "MCP Servers",
+      "type": "catalogue-tool",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "label": "superpowers",
+      "type": "catalogue-tool",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "id": "github:ollama/ollama",
+      "label": "ollama",
+      "type": "catalogue-tool",
+      "category": "Local Inference",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "github:openai/whisper",
+      "label": "whisper",
+      "type": "catalogue-tool",
+      "category": "Speech & Audio",
+      "url": "https://github.com/openai/whisper"
+    },
+    {
+      "id": "github:pytorch/pytorch",
+      "label": "PyTorch",
+      "type": "catalogue-tool",
+      "category": "Model Training",
+      "url": "https://github.com/pytorch/pytorch"
+    },
+    {
+      "id": "github:qdrant/qdrant",
+      "label": "qdrant",
+      "type": "catalogue-tool",
+      "category": "RAG & Search",
+      "url": "https://github.com/qdrant/qdrant"
+    },
+    {
+      "id": "github:run-llama/llama_index",
+      "label": "llama_index",
+      "type": "catalogue-tool",
+      "category": "RAG & Search",
+      "url": "https://github.com/run-llama/llama_index"
+    },
+    {
+      "id": "github:systran/faster-whisper",
+      "label": "faster-whisper",
+      "type": "catalogue-tool",
+      "category": "Speech & Audio",
+      "url": "https://github.com/SYSTRAN/faster-whisper"
+    },
+    {
+      "id": "github:vllm-project/vllm",
+      "label": "vLLM",
+      "type": "catalogue-tool",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/vllm-project/vllm"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e001",
+      "from": "github:openai/whisper",
+      "to": "concept:whisper",
+      "type": "implements-model",
+      "reason": "Reference implementation of OpenAI’s Whisper model family.",
+      "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+      "source_pin": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "source_blob": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e002",
+      "from": "github:openai/whisper",
+      "to": "github:pytorch/pytorch",
+      "type": "requires",
+      "reason": "README describes training/testing and codebase compatibility using PyTorch.",
+      "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+      "source_pin": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "source_blob": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e003",
+      "from": "github:openai/whisper",
+      "to": "github:ffmpeg/ffmpeg",
+      "type": "requires",
+      "reason": "README requires FFmpeg command-line software for audio processing.",
+      "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+      "source_pin": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "source_blob": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e004",
+      "from": "github:openai/whisper",
+      "to": "concept:asr",
+      "type": "supports-task",
+      "reason": "Multilingual speech recognition is documented.",
+      "source_url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md",
+      "source_pin": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "source_blob": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e005",
+      "from": "github:ggml-org/whisper.cpp",
+      "to": "concept:whisper",
+      "type": "implements-model",
+      "reason": "C/C++ inference implementation of the Whisper family.",
+      "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+      "source_pin": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+      "source_blob": "2717ce978e086bc492b76f1a0a1737b31f530966",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e006",
+      "from": "github:ggml-org/whisper.cpp",
+      "to": "concept:asr",
+      "type": "supports-task",
+      "reason": "Native Whisper inference is the documented purpose.",
+      "source_url": "https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/README.md",
+      "source_pin": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
+      "source_blob": "2717ce978e086bc492b76f1a0a1737b31f530966",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e007",
+      "from": "github:systran/faster-whisper",
+      "to": "concept:whisper",
+      "type": "implements-model",
+      "reason": "Implementation of the Whisper family.",
+      "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_blob": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e008",
+      "from": "github:systran/faster-whisper",
+      "to": "concept:ctranslate2",
+      "type": "uses-backend",
+      "reason": "README documents CTranslate2 as the inference engine.",
+      "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_blob": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e009",
+      "from": "github:systran/faster-whisper",
+      "to": "concept:cuda-cudnn",
+      "type": "conditional-prerequisite",
+      "reason": "CUDA/cuDNN libraries are documented for GPU mode only; CPU mode differs.",
+      "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_blob": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e010",
+      "from": "github:systran/faster-whisper",
+      "to": "concept:asr",
+      "type": "supports-task",
+      "reason": "Whisper transcription is the documented purpose.",
+      "source_url": "https://github.com/SYSTRAN/faster-whisper/blob/619594221564e7928c830db85773aa407a047dcc/README.md",
+      "source_pin": "619594221564e7928c830db85773aa407a047dcc",
+      "source_blob": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e011",
+      "from": "github:m-bain/whisperx",
+      "to": "github:systran/faster-whisper",
+      "type": "uses-backend",
+      "reason": "README names faster-whisper as its ASR backend.",
+      "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+      "source_pin": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "source_blob": "931de933b73f675c3b2337a01b803ca55bba6460",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e012",
+      "from": "github:m-bain/whisperx",
+      "to": "concept:alignment",
+      "type": "supports-task",
+      "reason": "Documented alignment and timestamp workflow.",
+      "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+      "source_pin": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "source_blob": "931de933b73f675c3b2337a01b803ca55bba6460",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e013",
+      "from": "github:m-bain/whisperx",
+      "to": "concept:asr",
+      "type": "supports-task",
+      "reason": "Whisper transcription is documented.",
+      "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+      "source_pin": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "source_blob": "931de933b73f675c3b2337a01b803ca55bba6460",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e014",
+      "from": "github:m-bain/whisperx",
+      "to": "concept:cuda-toolkit",
+      "type": "conditional-prerequisite",
+      "reason": "GPU acceleration requires CUDA toolkit; CPU-only mode skips this step.",
+      "source_url": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md",
+      "source_pin": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "source_blob": "931de933b73f675c3b2337a01b803ca55bba6460",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e015",
+      "from": "github:ggml-org/llama.cpp",
+      "to": "concept:ggml",
+      "type": "uses-backend",
+      "reason": "README describes inference built on ggml.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+      "source_pin": "de66854b32405bd7a174e32a4b7f6782cc960ed9",
+      "source_blob": "36e23c84b4774576465386decfe5d9f1f0911b9e",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e016",
+      "from": "github:ggml-org/llama.cpp",
+      "to": "concept:llm-inference",
+      "type": "supports-task",
+      "reason": "Local or cloud model inference is documented.",
+      "source_url": "https://github.com/ggml-org/llama.cpp/blob/de66854b32405bd7a174e32a4b7f6782cc960ed9/README.md",
+      "source_pin": "de66854b32405bd7a174e32a4b7f6782cc960ed9",
+      "source_blob": "36e23c84b4774576465386decfe5d9f1f0911b9e",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e017",
+      "from": "github:ollama/ollama",
+      "to": "concept:llm-inference",
+      "type": "supports-task",
+      "reason": "README documents running language models.",
+      "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+      "source_pin": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
+      "source_blob": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e018",
+      "from": "github:ollama/ollama",
+      "to": "concept:model-management-api",
+      "type": "exposes-interface",
+      "reason": "README describes a model-management REST API.",
+      "source_url": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/README.md",
+      "source_pin": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
+      "source_blob": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e019",
+      "from": "github:vllm-project/vllm",
+      "to": "concept:llm-serving",
+      "type": "supports-task",
+      "reason": "Serving library and API-server interface documented.",
+      "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+      "source_pin": "7ac6bdd52a8df98ebb461b154887216195c33882",
+      "source_blob": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e020",
+      "from": "github:vllm-project/vllm",
+      "to": "concept:llm-inference",
+      "type": "supports-task",
+      "reason": "Inference and serving for LLMs documented.",
+      "source_url": "https://github.com/vllm-project/vllm/blob/7ac6bdd52a8df98ebb461b154887216195c33882/README.md",
+      "source_pin": "7ac6bdd52a8df98ebb461b154887216195c33882",
+      "source_blob": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e021",
+      "from": "github:modelcontextprotocol/servers",
+      "to": "concept:mcp",
+      "type": "implements-protocol",
+      "reason": "README defines these as educational MCP reference implementations.",
+      "source_url": "https://github.com/modelcontextprotocol/servers/blob/27190e142ff46b7795382ebdb54bff916d751726/README.md",
+      "source_pin": "27190e142ff46b7795382ebdb54bff916d751726",
+      "source_blob": "93219eea1b689f9214fd79876946042635ee7ab8",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e022",
+      "from": "github:modelcontextprotocol/servers",
+      "to": "github:modelcontextprotocol/python-sdk",
+      "type": "references",
+      "reason": "README lists the Python MCP SDK among SDK choices; not a dependency of every server.",
+      "source_url": "https://github.com/modelcontextprotocol/servers/blob/27190e142ff46b7795382ebdb54bff916d751726/README.md",
+      "source_pin": "27190e142ff46b7795382ebdb54bff916d751726",
+      "source_blob": "93219eea1b689f9214fd79876946042635ee7ab8",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e023",
+      "from": "github:anthropics/skills",
+      "to": "concept:agent-skills",
+      "type": "documents-format",
+      "reason": "README describes self-contained skills and references the Agent Skills standard.",
+      "source_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md",
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_blob": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e024",
+      "from": "github:anthropics/skills",
+      "to": "concept:claude-code",
+      "type": "documents-host",
+      "reason": "README documents trying skills in Claude Code; no host acceptance inferred.",
+      "source_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md",
+      "source_pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_blob": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e025",
+      "from": "github:obra/superpowers",
+      "to": "concept:agent-skills",
+      "type": "documents-format",
+      "reason": "README describes a methodology composed of skills; not independent conformance certification.",
+      "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_blob": "881663f720be7160e1502c790eab011796d3f278",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e026",
+      "from": "github:obra/superpowers",
+      "to": "concept:claude-code",
+      "type": "documents-host",
+      "reason": "README documents Claude Code support; no install or invocation tested.",
+      "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_blob": "881663f720be7160e1502c790eab011796d3f278",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e027",
+      "from": "github:obra/superpowers",
+      "to": "concept:codex-app",
+      "type": "documents-host",
+      "reason": "README documents a Codex App plugin route; actual host availability not tested.",
+      "source_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+      "source_pin": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_blob": "881663f720be7160e1502c790eab011796d3f278",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e028",
+      "from": "github:langchain-ai/langchain",
+      "to": "concept:agent-development",
+      "type": "supports-task",
+      "reason": "Framework for agent and LLM application composition.",
+      "source_url": "https://github.com/langchain-ai/langchain/blob/4445f18c351a983007d009d9ea80c883eedf2732/README.md",
+      "source_pin": "4445f18c351a983007d009d9ea80c883eedf2732",
+      "source_blob": "aeea8c38765f4a33c777e8755ac2f439132ffbb0",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e029",
+      "from": "github:run-llama/llama_index",
+      "to": "concept:agentic-retrieval",
+      "type": "supports-task",
+      "reason": "Framework for agentic retrieval applications.",
+      "source_url": "https://github.com/run-llama/llama_index/blob/84453fa82764fb8053e4ab9e32d68be486f1230d/README.md",
+      "source_pin": "84453fa82764fb8053e4ab9e32d68be486f1230d",
+      "source_blob": "572527a8f5293bcf001366da01e51549280ff2e0",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "e030",
+      "from": "github:qdrant/qdrant",
+      "to": "concept:vector-search",
+      "type": "supports-task",
+      "reason": "Vector search and retrieval database documented.",
+      "source_url": "https://github.com/qdrant/qdrant/blob/59dc45d1027ff33546093a6448b28a53d719544b/README.md",
+      "source_pin": "59dc45d1027ff33546093a6448b28a53d719544b",
+      "source_blob": "cf4c1c5213148ed9d6388654f9d3e75b06504bc9",
+      "source_checked_date": "2026-12-22",
+      "evidence_state": "UPSTREAM_DOCUMENTATION_ONLY",
+      "runtime": "NOT_RUN"
+    }
+  ]
+}

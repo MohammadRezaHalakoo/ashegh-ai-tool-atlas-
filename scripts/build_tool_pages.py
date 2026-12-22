@@ -173,7 +173,7 @@ def build():
     (OUT / "index.html").write_text(listing.rstrip("\n") + "\n", encoding="utf-8")
     for x in entries:
         (OUT / (slug(x) + ".html")).write_text(profile(nav, x, evidence[x["id"]], pin_snapshot.get(x["id"]), claims.get(x["id"])) + "\n", encoding="utf-8")
-    routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/", "project-bootstrap/", "ecosystem/", "ecosystem/ai-build-guide/", "ecosystem/freshness/"]
+    routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/", "project-bootstrap/", "ecosystem/", "ecosystem/ai-build-guide/", "ecosystem/freshness/", "ecosystem/graph/"]
     if (ROOT/"semantic/index.html").is_file():routes.append("semantic/")
     routes += ["tools/" + slug(x) + ".html" for x in entries]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"  <url><loc>{BASE}{route}</loc></url>" for route in routes) + "\n</urlset>\n"

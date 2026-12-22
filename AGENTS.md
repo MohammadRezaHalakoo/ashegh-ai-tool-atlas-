@@ -209,3 +209,7 @@ Isolate validated public provenance and profile documentation from draft Phase 1
 ## 2026-12-22 — Phase 3 Compare Studio
 
 Phase 1 search and Phase 2 evidence production base b709f271b90fb88853abb7e4cccad583f65d853e. Upgrade existing comparison page to documented per-field evidence, six source-grounded alternatives, two separately scoped upstream benchmark cohorts, decision-focus controls and shareable query state. See docs/ATLAS_PHASE3_COMPARE_STUDIO_2026-12-22.md. No universal winner, price entitlement, privacy/security approval, independent runtime or benchmark claim; no private exports or catalogue changes. Exact-head CI, real browser and Pages verification required before release; Phase 4 remains separate.
+
+## 2026-12-22 — Phase 4 Knowledge Graph candidate
+
+See docs/ATLAS_PHASE4_KNOWLEDGE_GRAPH_2026-12-22.md. Add 33 entities and 30 typed pinned public documentation relations to existing ecosystem, with interactive network, filters, list fallback and JSON. No private export, no inference of compatibility or runtime acceptance. Previous Phase 3 Pages artifact failure is a publication gate; record and resolve it independently before Phase 4 merge. Exact-head CI/Browser/Pages required.

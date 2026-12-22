@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-22",
+  "scope": "Public source only; existing identity enriched. External learning links are separate from official sources. No software installed or tested.",
+  "records": [
+    {
+      "id": "github:github/spec-kit",
+      "canonical_repository": "github/spec-kit",
+      "source_pin": "de21c84401dca640007d5b741e054ae6fd210b4f",
+      "public": "PROFILE_UPDATED",
+      "runtime": "NOT_RUN",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob_sha": "b71d8d47713640c0e37ce7403cf9fbf2e3e60d32",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/LICENSE"
+        },
+        {
+          "path": "docs/quickstart.md",
+          "blob_sha": "09672106ce829dc574c06f0698911ebc80d3bead",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/quickstart.md"
+        },
+        {
+          "path": "docs/integrations/index.md",
+          "blob_sha": "096e0dda78a7f0291ac7fa92603839aa96582500",
+          "url": "https://github.com/github/spec-kit/blob/de21c84401dca640007d5b741e054ae6fd210b4f/docs/integrations/index.md"
+        }
+      ]
+    }
+  ],
+  "external_learning_references": [
+    {
+      "url": "https://t.me/pishgamanai1403/31",
+      "status": "USER_SUPPLIED_LINK_REACHED_CONTENT_NOT_FULLY_VERIFIED",
+      "type": "PERSIAN_TUTORIAL"
+    },
+    {
+      "url": "https://ai-imp.ir/",
+      "status": "USER_SUPPLIED_SITE_ACCESS_UNVERIFIED",
+      "type": "PERSIAN_LEARNING_PROVIDER"
+    }
+  ]
+}
