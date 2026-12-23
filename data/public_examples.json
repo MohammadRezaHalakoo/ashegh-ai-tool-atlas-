@@ -151,6 +151,13 @@
       "description": "Agentic runtime reference combining orchestration, context handling and observability; efficiency and security claims unverified."
     },
     {
+      "id": "github:agenticfabriq/mnemiq",
+      "name": "mnemiq",
+      "category": "Data Engineering",
+      "url": "https://github.com/agenticfabriq/mnemiq",
+      "description": "Text-to-SQL architecture with configurable query generation and evaluation stages; use only with authorized databases."
+    },
+    {
       "id": "github:agents-tools/agents-core",
       "name": "Agents Core",
       "category": "Developer Tooling",
@@ -184,6 +191,13 @@
       "category": "Interfaces",
       "description": "SDK for native generative UI across mobile platforms.",
       "url": "https://github.com/AGenUI/AGenUI"
+    },
+    {
+      "id": "github:agenxy/dibs",
+      "name": "dibs",
+      "category": "Developer Tooling",
+      "url": "https://github.com/Agenxy/dibs",
+      "description": "Coordination board for concurrent coding agents, showing overlapping work and pending human decisions."
     },
     {
       "id": "github:aglyn/aglyn",
@@ -543,11 +557,25 @@
       "description": "Example lakehouse for collecting and organizing serverless inference benchmark measurements."
     },
     {
+      "id": "github:askimo-ai/askimo",
+      "name": "askimo",
+      "category": "Interfaces",
+      "url": "https://github.com/askimo-ai/askimo",
+      "description": "Desktop workspace for model chat, retrieval and agent tools with local and external provider options."
+    },
+    {
       "id": "github:assafelovic/gpt-researcher",
       "name": "GPT Researcher",
       "category": "RAG & Search",
       "url": "https://github.com/assafelovic/gpt-researcher",
       "description": "Research-agent framework for assembling source-linked research reports; findings and tool execution not reproduced."
+    },
+    {
+      "id": "github:athulkrishnan/zionstats-rs",
+      "name": "zionstats-rs",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/athulkrishnan/zionstats-rs",
+      "description": "Rust-based GPU-monitoring daemon and terminal interface for local model infrastructure."
     },
     {
       "id": "github:aunysillyme-dev/aunx-skills",
@@ -767,6 +795,13 @@
       "description": "Text-to-SQL and analytics reference with path-specific licensing; no database connection or SQL correctness tested."
     },
     {
+      "id": "github:caotaiyi/remvu",
+      "name": "remvu",
+      "category": "Agent Memory",
+      "url": "https://github.com/caotaiyi/remvu",
+      "description": "Portable project context and checkpoint records for handoffs between coding-agent sessions."
+    },
+    {
       "id": "github:capsoftware/cap",
       "name": "Cap",
       "category": "Video & Content",
@@ -814,6 +849,13 @@
       "category": "Video & Content",
       "url": "https://github.com/charlie947/social-media-skills",
       "description": "Agent skill collection for content planning, writing voice, thumbnails and draft review. No social accounts were connected."
+    },
+    {
+      "id": "github:chenxi-only-y/little_crew",
+      "name": "Little_Crew",
+      "category": "Video & Content",
+      "url": "https://github.com/Chenxi-Only-Y/Little_Crew",
+      "description": "Release-candidate workspace for structured storyboard, scene and animation production; model and media rights remain separate."
     },
     {
       "id": "github:cherryhq/cherry-studio",
@@ -905,6 +947,13 @@
       "category": "RAG & Search",
       "description": "Builds a queryable source-code graph for repository exploration.",
       "url": "https://github.com/CodeGraphContext/CodeGraphContext"
+    },
+    {
+      "id": "github:codrihub/memora",
+      "name": "memora",
+      "category": "Agent Memory",
+      "url": "https://github.com/Codrihub/memora",
+      "description": "Self-hosted memory vault with an MCP interface for storing and retrieving agent notes; access controls require independent evaluation."
     },
     {
       "id": "github:cogniztech/stateroot",
@@ -1075,6 +1124,13 @@
       "url": "https://github.com/DeusData/codebase-memory-mcp"
     },
     {
+      "id": "github:dfch/biz.dfch.specmgr",
+      "name": "biz.dfch.SpecMgr",
+      "category": "Developer Tooling",
+      "url": "https://github.com/dfch/biz.dfch.SpecMgr",
+      "description": "Specification artifact manager with an ISO 29148-oriented workflow and MCP interface."
+    },
+    {
       "id": "github:dietrichgebert/ponytail",
       "name": "Ponytail",
       "category": "MCP, Skills & Plugins",
@@ -1108,6 +1164,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/dominikmartn/nothing-design-skill",
       "description": "An independent design skill inspired by monochrome industrial interface styling; not an official Nothing product."
+    },
+    {
+      "id": "github:drakulavich/kesha-voice-kit",
+      "name": "kesha-voice-kit",
+      "category": "Speech & Audio",
+      "url": "https://github.com/drakulavich/kesha-voice-kit",
+      "description": "Local speech recognition and speech synthesis integration toolkit; model and voice rights require separate review."
     },
     {
       "id": "github:dreamor/memvault",
@@ -1901,6 +1964,13 @@
       "description": "Community integration reference for NotebookLM research workflows. No Google account or documents were connected."
     },
     {
+      "id": "github:joiha-steven/quireink",
+      "name": "quireink",
+      "category": "Video & Content",
+      "url": "https://github.com/joiha-steven/quireink",
+      "description": "Self-hosted blog with agent-assisted editing and SQLite storage; hosting and content rights are separate."
+    },
+    {
       "id": "github:jonathanselby/governed-mcp",
       "name": "Governed MCP",
       "category": "MCP, Skills & Plugins",
@@ -2025,6 +2095,13 @@
       "category": "Automation & Integration",
       "description": "Workflow orchestration reference; no scheduler or remote actions configured.",
       "url": "https://github.com/kestra-io/kestra"
+    },
+    {
+      "id": "github:kevcltsai/visual-agent-map",
+      "name": "visual-agent-map",
+      "category": "Learning & Education",
+      "url": "https://github.com/kevcltsai/visual-agent-map",
+      "description": "Obsidian research workspace for visual topic mapping and editable Markdown notes with AI-assisted investigation."
     },
     {
       "id": "github:kevin-liu-01/turboslide",
@@ -2242,6 +2319,13 @@
       "category": "Document Processing",
       "description": "Dataset curation interface; annotations and data not uploaded.",
       "url": "https://github.com/lightly-ai/lightly-studio"
+    },
+    {
+      "id": "github:listener-ai-macau/listener-type",
+      "name": "Listener-Type",
+      "category": "Speech & Audio",
+      "url": "https://github.com/Listener-ai-Macau/Listener-Type",
+      "description": "Desktop speech dictation interface; model and installer terms are separate from source licensing."
     },
     {
       "id": "github:liuyoshio/mcp-compass",
@@ -2622,6 +2706,13 @@
       "url": "https://github.com/modelscope/mcore-bridge"
     },
     {
+      "id": "github:moooossee/moose",
+      "name": "moose",
+      "category": "Interfaces",
+      "url": "https://github.com/moooossee/moose",
+      "description": "Linux desktop client for conversations with local models and optional cloud providers."
+    },
+    {
       "id": "github:moruku36/ai-governance-control",
       "name": "AI Governance Control",
       "category": "Evaluation & Observability",
@@ -2825,6 +2916,13 @@
       "description": "Example TFX pipeline for two-tower recommendation model training and evaluation."
     },
     {
+      "id": "github:nosistech/governance-templates",
+      "name": "governance-templates",
+      "category": "Learning & Education",
+      "url": "https://github.com/nosistech/governance-templates",
+      "description": "AI governance reference templates for organizational policies, tool registers and vendor review; not legal advice."
+    },
+    {
       "id": "github:nousresearch/hermes-agent",
       "name": "Hermes Agent",
       "category": "Agent Frameworks",
@@ -2951,6 +3049,13 @@
       "url": "https://github.com/open-edge-platform/geti"
     },
     {
+      "id": "github:open-glassbeetle/glassbeetle",
+      "name": "glassbeetle",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/Open-Glassbeetle/glassbeetle",
+      "description": "Local-first workspace integrating multiple models and agent orchestration; provider access and credentials are separate."
+    },
+    {
       "id": "github:open-webui/open-webui",
       "name": "open-webui",
       "category": "Interfaces",
@@ -3056,6 +3161,13 @@
       "url": "https://github.com/ovidiuboticiu/de-ce-se-abtine-consilierul"
     },
     {
+      "id": "github:pantheongpu/pantheonsim",
+      "name": "pantheonsim",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/pantheongpu/pantheonsim",
+      "description": "CPU simulation of GPU program behavior for development and teaching; not a GPU performance benchmark."
+    },
+    {
       "id": "github:paperclipai/paperclip",
       "name": "Paperclip",
       "category": "Agent Frameworks",
@@ -3089,6 +3201,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/perplexityai/modelcontextprotocol",
       "description": "Official MCP interface for Perplexity APIs; service plan and data handling not verified."
+    },
+    {
+      "id": "github:perrylink/dsh-research-report",
+      "name": "dsh-research-report",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/PerryLink/dsh-research-report",
+      "description": "Research-report tooling for evidence snapshots, claim verification records and versioned report manifests."
     },
     {
       "id": "github:petercorke/robotics-toolbox-python",
@@ -3448,6 +3567,13 @@
       "description": "A customizable terminal status line for Claude Code that displays model, branch and token-usage information. Custom commands and installation were not reviewed."
     },
     {
+      "id": "github:sitor-ai/frametell",
+      "name": "frametell",
+      "category": "Video & Content",
+      "url": "https://github.com/sitor-ai/frametell",
+      "description": "Agent-assisted explainer-video editing workspace; media and model usage rights require separate checks."
+    },
+    {
       "id": "github:skypilot-org/skypilot",
       "name": "SkyPilot",
       "category": "AI Infrastructure",
@@ -3565,6 +3691,13 @@
       "category": "SEO & AI Visibility",
       "description": "Reusable prompt and research workflows for SEO and content planning. No account connection, publishing or token savings verified.",
       "url": "https://github.com/Sunil-M02/curiosity-engine"
+    },
+    {
+      "id": "github:sunilmehta-si/kubernetes-secure-mlops-pipeline",
+      "name": "kubernetes-secure-mlops-pipeline",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/sunilmehta-si/kubernetes-secure-mlops-pipeline",
+      "description": "Example Kubernetes pipeline for model evaluation, provenance, deployment validation and rollback."
     },
     {
       "id": "github:suno-ai/bark",
@@ -3992,6 +4125,13 @@
       "category": "AI Coding",
       "url": "https://github.com/yangzichao/JustSessions",
       "description": "macOS interface for managing coding-agent sessions; local transcript access requires separate review."
+    },
+    {
+      "id": "github:ydpzg/python-buxike",
+      "name": "python-buxike",
+      "category": "Learning & Education",
+      "url": "https://github.com/ydpzg/python-buxike",
+      "description": "Source code for generating Chinese-language Python lesson videos; lesson, branding and media rights are separate."
     },
     {
       "id": "github:yt-dlp/yt-dlp",
