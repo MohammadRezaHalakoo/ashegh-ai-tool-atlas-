@@ -4,21 +4,21 @@
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
     "public_catalogue": 550,
-    "pinned_records": 515,
-    "pinned_documentation": 441,
-    "pinned_root_terms": 514,
-    "single_reported_root_label": 430,
-    "without_pinned_records": 35
+    "pinned_records": 516,
+    "pinned_documentation": 442,
+    "pinned_root_terms": 515,
+    "single_reported_root_label": 431,
+    "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 593,
+    "accepted_receipt_rows": 594,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
     "missing_or_invalid_pin": 33,
     "multiple_reported_root_labels": 0,
     "multiple_valid_revisions": 15,
-    "negative_or_unknown_disposition": 14,
+    "negative_or_unknown_disposition": 13,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 722,
     "receipt_rows": 1362,
@@ -9149,6 +9149,44 @@
             "path": "LICENSE.md",
             "url": "https://github.com/janestreet/agent_skills/blob/45a7e47ad18b692e0df94df5619bc38b482f3d51/LICENSE.md",
             "blob_sha": "cb7afe58fa6a98b61f7a572e3318b98c28f91955"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:jdeun/schemarouter",
+      "source_pin": "bbe466d5b7fd9284db9b1f467633186bf89c7d68",
+      "receipt_date": "2026-12-23",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE04_2026-12-23.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/JDeun/SchemaRouter/blob/bbe466d5b7fd9284db9b1f467633186bf89c7d68/README.md",
+          "blob_sha": "ba976e66bd259a1e64f9e32574c2c8f184f66511"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/JDeun/SchemaRouter/blob/bbe466d5b7fd9284db9b1f467633186bf89c7d68/LICENSE",
+            "blob_sha": "8c8987c6821b353e39a76184444a3d0f6e2ec79f"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
