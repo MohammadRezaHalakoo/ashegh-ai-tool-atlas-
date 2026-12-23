@@ -220,3 +220,8 @@ Added 30 independently reverified public upstream source profiles with exact pin
 ## 2026-12-23 — TinyASR and Anchoochak source intake
 
 Two independently verified GPL upstream speech-to-text references; source metadata only, no execution, installation, security or model/dependency license acceptance. Private Discovery cursor unaffected.
+
+
+## 2026-12-23 — Public source reconciliation wave 03
+
+Added 41 independently reverified public upstream source profiles with exact pinned README/root terms. Independent source identity and root-terms references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE03_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.

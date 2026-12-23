@@ -102,6 +102,13 @@
       "description": "Engineering workflow skills from requirements through review and release. MIT root; behaviors and integrations not tested."
     },
     {
+      "id": "github:adeelahmad/lense",
+      "name": "Lens",
+      "category": "RAG & Search",
+      "url": "https://github.com/adeelahmad/lense",
+      "description": "Local-model knowledge graph and cited retrieval interface for connected data; storage and connector security not tested."
+    },
+    {
       "id": "github:aesoteric-labs/basalt",
       "name": "Basalt",
       "category": "Local Inference",
@@ -130,11 +137,32 @@
       "url": "https://github.com/agbossjs/agboss"
     },
     {
+      "id": "github:agent-sh/agentsys",
+      "name": "AgentSys",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/agent-sh/agentsys",
+      "description": "Modular runtime and orchestration system for AI agent plugins and skills."
+    },
+    {
       "id": "github:agentic-os-org/anolisa",
       "name": "ANOLISA",
       "category": "Agent Frameworks",
       "url": "https://github.com/agentic-os-org/ANOLISA",
       "description": "Agentic runtime reference combining orchestration, context handling and observability; efficiency and security claims unverified."
+    },
+    {
+      "id": "github:agents-tools/agents-core",
+      "name": "Agents Core",
+      "category": "Developer Tooling",
+      "url": "https://github.com/agents-tools/agents-core",
+      "description": "Swift libraries for resolving agent components, locks and instructions; credential handling not audited."
+    },
+    {
+      "id": "github:agents-tools/cli",
+      "name": "Agents CLI",
+      "category": "Developer Tooling",
+      "url": "https://github.com/agents-tools/cli",
+      "description": "Command-line manager for version-pinned agent skills, instructions and related components."
     },
     {
       "id": "github:agentscope-ai/agentscope",
@@ -254,6 +282,13 @@
       "category": "RAG & Search",
       "description": "Document question-answering reference using hybrid retrieval, reranking and citations; accuracy not evaluated.",
       "url": "https://github.com/alleyxd/Citemark"
+    },
+    {
+      "id": "github:ambystechcom/ambykit",
+      "name": "AmbyKit",
+      "category": "AI Coding",
+      "url": "https://github.com/ambystechcom/AmbyKit",
+      "description": "Specification-driven development workflow combining UI design, planning and task execution guidance."
     },
     {
       "id": "github:amd-agi/hyperloom",
@@ -410,6 +445,13 @@
       "description": "Official MCP interface to the Apify actor catalogue. No data collection, actor execution or account permissions were enabled."
     },
     {
+      "id": "github:apify/crawlee-python",
+      "name": "Crawlee for Python",
+      "category": "Data Engineering",
+      "url": "https://github.com/apify/crawlee-python",
+      "description": "Python web-crawling and browser automation library; access permissions and data rights must be verified."
+    },
+    {
       "id": "github:apple/container",
       "name": "container",
       "category": "Developer Tooling",
@@ -438,11 +480,39 @@
       "description": "Tracing and evaluation tools for AI applications."
     },
     {
+      "id": "github:arm-pz/caffeinity-skills",
+      "name": "Caffeinity Skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/arm-pz/caffeinity-skills",
+      "description": "Collection of agent skills and workflow templates for writing, SEO, release checks and learning."
+    },
+    {
+      "id": "github:arm-pz/skills-site",
+      "name": "Skills Site",
+      "category": "Learning & Education",
+      "url": "https://github.com/arm-pz/skills-site",
+      "description": "Static site generator and publication pipeline for skill, mod and workflow catalogue pages."
+    },
+    {
+      "id": "github:aruintelligence/aml-core",
+      "name": "ĀML Core",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/aruintelligence/aml-core",
+      "description": "Policy and accountability layer for proposed agent interfaces; authorization guarantees not independently tested."
+    },
+    {
       "id": "github:assafelovic/gpt-researcher",
       "name": "GPT Researcher",
       "category": "RAG & Search",
       "url": "https://github.com/assafelovic/gpt-researcher",
       "description": "Research-agent framework for assembling source-linked research reports; findings and tool execution not reproduced."
+    },
+    {
+      "id": "github:aunysillyme-dev/aunx-skills",
+      "name": "Aunx Skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/aunysillyme-dev/aunx-skills",
+      "description": "Reusable skill references for evidence checks, command output, refactors and other agent reliability issues."
     },
     {
       "id": "github:automatic1111/stable-diffusion-webui",
@@ -585,6 +655,20 @@
       "description": "Rust tool reference for local agent memory, documentation search and code graphs."
     },
     {
+      "id": "github:bompus/house-rules",
+      "name": "House Rules",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/bompus/house-rules",
+      "description": "Reusable rule and skill references for AI coding assistants."
+    },
+    {
+      "id": "github:bompus/swarmail",
+      "name": "Swarmail",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/bompus/swarmail",
+      "description": "Messaging coordination between coding-agent sessions across machines; network and permissions not tested."
+    },
+    {
       "id": "github:bowen-stack/docqa",
       "name": "DocQA",
       "category": "RAG & Search",
@@ -718,6 +802,13 @@
       "description": "Coding agent interface; execution and permissions need local approval."
     },
     {
+      "id": "github:cloudai-x/claude-workflow-v2",
+      "name": "Project Starter",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/CloudAI-X/claude-workflow-v2",
+      "description": "Coding-agent workflow collection with specialist agents, skills, hooks and mode commands."
+    },
+    {
       "id": "github:cloudai-x/threejs-skills",
       "url": "https://github.com/cloudai-x/threejs-skills",
       "name": "three.js Skills",
@@ -837,6 +928,13 @@
       "url": "https://github.com/czlonkowski/n8n-mcp"
     },
     {
+      "id": "github:dassmod/auditable-front-desk",
+      "name": "Auditable Front Desk",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/dassmod/auditable-front-desk",
+      "description": "Fictional clinic scheduling agent demonstration with inspectable decision records; not clinical production software."
+    },
+    {
       "id": "github:datajuicer/data-juicer",
       "name": "Data-Juicer",
       "category": "Data Engineering",
@@ -849,6 +947,13 @@
       "category": "Interfaces",
       "description": "Local DWG/DXF viewing and editing source; no project files processed.",
       "url": "https://github.com/daugf2527/maiyulao-cad"
+    },
+    {
+      "id": "github:davepoon/buildwithclaude",
+      "name": "Build with Claude",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/davepoon/buildwithclaude",
+      "description": "Collection of Claude Code skills, agents, commands, hooks and marketplaces; referenced components not audited."
     },
     {
       "id": "github:davila7/claude-code-templates",
@@ -905,6 +1010,13 @@
       "category": "Video & Content",
       "url": "https://github.com/digitalsamba/agent-video-toolkit",
       "description": "Agent workflow documentation for scripting, producing and reviewing video."
+    },
+    {
+      "id": "github:djarvur/cc-mplace",
+      "name": "Djarvur Plugin Marketplace",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/Djarvur/cc-mplace",
+      "description": "Static plugin registry for coding-agent hosts; linked plugins are not security-approved."
     },
     {
       "id": "github:dkaraush/tinyasr",
@@ -1005,6 +1117,13 @@
       "description": "Marketing workflow skills, references only."
     },
     {
+      "id": "github:etanhey/brainlayer",
+      "name": "BrainLayer",
+      "category": "Agent Memory",
+      "url": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent contextual memory and retrieval tooling for agent sessions; privacy and storage behavior untested."
+    },
+    {
       "id": "github:every-app/open-seo",
       "name": "OpenSEO",
       "category": "SEO & AI Visibility",
@@ -1052,6 +1171,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/facebookresearch/demucs",
       "description": "Archived historical music source separation research for hybrid spectrogram and waveform models; the upstream repository is no longer maintained."
+    },
+    {
+      "id": "github:farion1231/cc-switch",
+      "name": "CC Switch",
+      "category": "Developer Tooling",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "Configuration manager for coding assistants and their model providers, MCPs and skills; credential handling untested."
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -1208,6 +1334,13 @@
       "description": "MCP server that exposes Figma design context for implementation workflows. No Figma files or account access were used."
     },
     {
+      "id": "github:gmickel/flow-next",
+      "name": "Flow Next",
+      "category": "AI Coding",
+      "url": "https://github.com/gmickel/flow-next",
+      "description": "Coding workflow router for specification, implementation, tests and independent review receipts."
+    },
+    {
       "id": "github:gogoymh/auto-ontology-mcp",
       "name": "Auto Ontology MCP",
       "category": "RAG & Search",
@@ -1227,6 +1360,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/going-doer/Paper2Code",
       "description": "ML research project for generating implementation code from papers. Source rights and accuracy are separate."
+    },
+    {
+      "id": "github:gongrzhe/quickchart-mcp-server",
+      "name": "QuickChart MCP Server",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/GongRzhe/Quickchart-MCP-Server",
+      "description": "Archived source reference for a chart-generation MCP using QuickChart; external service and data handling untested."
     },
     {
       "id": "github:google-deepmind/mujoco",
@@ -1313,11 +1453,25 @@
       "url": "https://github.com/gsaini/system-one-models-getting-started"
     },
     {
+      "id": "github:gudastudio/codexmcp",
+      "name": "Codex MCP",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/GuDaStudio/codexmcp",
+      "description": "MCP integration linking Claude Code with Codex for collaborative coding; authorization and execution untested."
+    },
+    {
       "id": "github:hanyeol/model-compose",
       "name": "model-compose",
       "category": "Multimodal AI",
       "description": "Declarative component pipelines for model, speech, vision and agent workloads.",
       "url": "https://github.com/hanyeol/model-compose"
+    },
+    {
+      "id": "github:hashgraph-online/awesome-codex-plugins",
+      "name": "Awesome Codex & ChatGPT Plugins",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
+      "description": "Curated directory of plugins, skills and resources for Codex and ChatGPT; third-party entries not audited."
     },
     {
       "id": "github:headroomlabs-ai/headroom",
@@ -1369,6 +1523,13 @@
       "description": "Code-driven video composition; browser and external-provider behavior not tested."
     },
     {
+      "id": "github:hfadhlullah/kaizen",
+      "name": "Kaizen",
+      "category": "AI Coding",
+      "url": "https://github.com/hfadhlullah/kaizen",
+      "description": "Plan-approve-build-review workflow for AI-assisted software and content creation."
+    },
+    {
       "id": "github:hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
       "name": "Hindsight",
@@ -1388,6 +1549,13 @@
       "category": "RAG & Search",
       "description": "Graph-enhanced retrieval source; no user data loaded.",
       "url": "https://github.com/HKUDS/LightRAG"
+    },
+    {
+      "id": "github:hu3rror/pi-matt-subagent",
+      "name": "Pi Matt Subagent",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/hu3rror/pi-matt-subagent",
+      "description": "Pi plugin adapting published subagent workflow instructions; separately sourced content and installation not assessed."
     },
     {
       "id": "github:huggingface/diffusers",
@@ -1425,6 +1593,13 @@
       "description": "Research implementation for interpolating intermediate frames in video."
     },
     {
+      "id": "github:iamlukethedev/hermes3d",
+      "name": "Hermes3D",
+      "category": "Interfaces",
+      "url": "https://github.com/iamlukethedev/Hermes3D",
+      "description": "Self-hosted 3D workspace for displaying AI agent teams; runtime untested."
+    },
+    {
       "id": "github:iart-ai/motion-skills",
       "url": "https://github.com/iart-ai/motion-skills",
       "name": "Motion Skills",
@@ -1458,6 +1633,13 @@
       "category": "Multimodal AI",
       "url": "https://github.com/immich-app/immich",
       "description": "Self-hosted photo and video management with machine-learning search."
+    },
+    {
+      "id": "github:imsid/mashpy",
+      "name": "Mash",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/imsid/mashpy",
+      "description": "Self-hosted durable Python runtime for collaborative agentic applications."
     },
     {
       "id": "github:infiniflow/ragflow",
@@ -1558,6 +1740,13 @@
       "description": "Reference project for applying governance to retrieval workflows."
     },
     {
+      "id": "github:jovidecroock/pracht",
+      "name": "Pracht",
+      "category": "Developer Tooling",
+      "url": "https://github.com/JoviDeCroock/pracht",
+      "description": "Tooling for projecting a shared application graph to browser and agent interfaces."
+    },
+    {
       "id": "github:juliagpu/metal.jl",
       "name": "Metal.jl",
       "category": "AI Infrastructure",
@@ -1626,6 +1815,13 @@
       "category": "Data Engineering",
       "url": "https://github.com/kameshsampath/ossie-to-sql",
       "description": "Unofficial educational semantic-model-to-read-only-SQL compiler demo using Python, SQLGlot and database backends."
+    },
+    {
+      "id": "github:kanaworksai-hue/sonicproof",
+      "name": "Sonicproof",
+      "category": "Speech & Audio",
+      "url": "https://github.com/kanaworksai-hue/sonicproof",
+      "description": "Audio quality-checking and ranking workflow for AI-generated sound; quality claims not independently tested."
     },
     {
       "id": "github:karanchhunchha/agent-eval-harness",
@@ -1873,6 +2069,13 @@
       "description": "Directory and recommendation interface; no server or hosted connection reviewed."
     },
     {
+      "id": "github:llmquant/awesome-trading-agents",
+      "name": "Awesome Trading Agents",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/LLMQuant/awesome-trading-agents",
+      "description": "Directory of trading-agent research sources only; no financial advice, execution or backtest validation."
+    },
+    {
       "id": "github:lnkiai/m3e-canvas",
       "name": "M3E Canvas",
       "category": "Interfaces",
@@ -2020,6 +2223,13 @@
       "description": "Blueprint and draft documentation for tenant-aware retrieval, not a finished production application."
     },
     {
+      "id": "github:meganemura/nukadoko",
+      "name": "Nukadoko",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/meganemura/nukadoko",
+      "description": "Typed step-contract and execution-evidence tools for checking generated implementations."
+    },
+    {
       "id": "github:mem0ai/mem0",
       "name": "mem0",
       "category": "Agent Memory",
@@ -2139,6 +2349,13 @@
       "url": "https://github.com/mindfold-ai/Trellis"
     },
     {
+      "id": "github:mindsdb/mindshub",
+      "name": "MindsHub",
+      "category": "Interfaces",
+      "url": "https://github.com/mindsdb/mindshub",
+      "description": "Agent workspace for knowledge work and software development with a choice of models."
+    },
+    {
       "id": "github:mintplex-labs/anything-llm",
       "name": "AnythingLLM",
       "category": "RAG & Search",
@@ -2188,11 +2405,25 @@
       "url": "https://github.com/modelscope/mcore-bridge"
     },
     {
+      "id": "github:moruku36/ai-governance-control",
+      "name": "AI Governance Control",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/moruku36/ai-governance-control",
+      "description": "Experimental human-reviewed change governance for AI-assisted software; release authority not validated."
+    },
+    {
       "id": "github:mrnerf/lichtfeld-studio",
       "name": "LichtFeld Studio",
       "category": "Interfaces",
       "description": "3D scene editing and rendering research source.",
       "url": "https://github.com/MrNeRF/LichtFeld-Studio"
+    },
+    {
+      "id": "github:mrsumitbd/sieve",
+      "name": "SIEVE",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/mrsumitbd/sieve",
+      "description": "Configurable repository corpus builder for software-engineering evaluation; dataset rights require separate checks."
     },
     {
       "id": "github:msitarzewski/agency-agents",
@@ -2249,6 +2480,13 @@
       "category": "Trading Research & Backtesting",
       "url": "https://github.com/nautechsystems/nautilus_trader",
       "description": "Research and simulation reference for event-driven historical backtests. Broker connectivity and live execution were not approved or tested."
+    },
+    {
+      "id": "github:neomjs/neo-agent-brain",
+      "name": "Neo Agent Brain",
+      "category": "Agent Memory",
+      "url": "https://github.com/neomjs/neo-agent-brain",
+      "description": "Agent operating-system and contextual knowledge components for software engineering research."
     },
     {
       "id": "github:nestarc/nestjs-rag",
@@ -2321,6 +2559,13 @@
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
+      "id": "github:numman-ali/n-skills",
+      "name": "n-skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/numman-ali/n-skills",
+      "description": "Multi-agent skill marketplace and curated reusable skill references; components individually unreviewed."
+    },
+    {
       "id": "github:nutlope/hallmark",
       "name": "Hallmark",
       "category": "Interfaces",
@@ -2354,6 +2599,13 @@
       "category": "Evaluation & Observability",
       "description": "Defensive scanner for reviewing agent skills before installation. No scanning, model calls, or accuracy validation performed.",
       "url": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "id": "github:nyldn/claude-octopus",
+      "name": "Claude Octopus",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/nyldn/claude-octopus",
+      "description": "Multi-model review and orchestration workflow for coding agents; external provider access and behavior untested."
     },
     {
       "id": "github:nyosegawa/speech.cpp",
@@ -2685,6 +2937,13 @@
       "url": "https://github.com/restic/restic"
     },
     {
+      "id": "github:revanthpobala/pinescript-vscode-extension",
+      "name": "Pine Script Pro",
+      "category": "Developer Tooling",
+      "url": "https://github.com/revanthpobala/pinescript-vscode-extension",
+      "description": "Editor integration for Pine Script development; compiler parity and trading use not validated."
+    },
+    {
       "id": "github:rfgplk/fibmalloc",
       "url": "https://github.com/rfgplk/fibmalloc",
       "name": "fibmalloc",
@@ -2790,6 +3049,13 @@
       "description": "Semantic file and code search tool with documented agent integration. No repository content was indexed or transmitted."
     },
     {
+      "id": "github:scrapy/scrapy",
+      "name": "Scrapy",
+      "category": "Data Engineering",
+      "url": "https://github.com/scrapy/scrapy",
+      "description": "Python framework for structured website data extraction; authorized sources and data rights must be established separately."
+    },
+    {
       "id": "github:semenchikpaha/kepler-llm",
       "name": "KeplerAI",
       "category": "Local Inference",
@@ -2858,6 +3124,13 @@
       "category": "AI Infrastructure",
       "description": "Infrastructure orchestration for AI jobs; no cloud resources provisioned.",
       "url": "https://github.com/skypilot-org/skypilot"
+    },
+    {
+      "id": "github:slastrina/rattleboard",
+      "name": "Rattleboard",
+      "category": "Interfaces",
+      "url": "https://github.com/slastrina/rattleboard",
+      "description": "Self-hosted split-flap-style message board for local desktop or container use; integration untested."
     },
     {
       "id": "github:smtg-ai/claude-squad",
@@ -3056,6 +3329,13 @@
       "url": "https://github.com/Tracer-Cloud/opensre"
     },
     {
+      "id": "github:tradesdontlie/pine-script-v6-extension",
+      "name": "Pine Script v6 Language Server",
+      "category": "Developer Tooling",
+      "url": "https://github.com/tradesdontlie/pine-script-v6-extension",
+      "description": "Editor extension for Pine Script static diagnostics and completions; no native compilation or trading validation."
+    },
+    {
       "id": "github:tradingview/lightweight-charts",
       "name": "Lightweight Charts",
       "category": "Trading Research & Backtesting",
@@ -3236,6 +3516,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/vyralcontent/content-skills",
       "description": "Short-form content writing skills for hooks, scripts and carousels; source corpus rights and growth claims not independently evaluated."
+    },
+    {
+      "id": "github:wahidyankf/ose-rules",
+      "name": "OSE Rules",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/wahidyankf/ose-rules",
+      "description": "Reference catalogue for reusable governance, planning and agent-skill artifacts."
     },
     {
       "id": "github:wan-video/wan2.1",
