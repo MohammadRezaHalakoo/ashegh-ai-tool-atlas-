@@ -11,6 +11,20 @@
       "url": "https://github.com/0xShug0/audio.cpp"
     },
     {
+      "id": "github:1jehuang/jcode",
+      "name": "jcode",
+      "category": "AI Coding",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "Rust coding-agent harness for parallel sessions in a shared background process."
+    },
+    {
+      "id": "github:21st-dev/magic-mcp",
+      "name": "Magic MCP (21st MCP compatibility proxy)",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/21st-dev/magic-mcp",
+      "description": "Current repository is legacy compatibility proxy for new 21st MCP service; not current standalone original Magic MCP. No service/OAuth/component rights approval."
+    },
+    {
       "id": "github:3b1b/manim",
       "name": "ManimGL",
       "category": "Video & Content",
@@ -123,6 +137,13 @@
       "url": "https://github.com/AgriciDaniel/claude-ads"
     },
     {
+      "id": "github:agricidaniel/claude-blog",
+      "name": "claude-blog",
+      "category": "SEO & AI Visibility",
+      "url": "https://github.com/AgriciDaniel/claude-blog",
+      "description": "Blog writing and content review skill; source metadata only."
+    },
+    {
       "id": "github:agricidaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
       "name": "Claude SEO",
@@ -177,6 +198,13 @@
       "category": "RAG & Search",
       "description": "Drafts reusable workflows from a documented body of expertise; attribution and source rights are separate.",
       "url": "https://github.com/alchaincyf/nuwa-skill"
+    },
+    {
+      "id": "github:alexsmedile/hormozi-skills",
+      "name": "hormozi-skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/alexsmedile/hormozi-skills",
+      "description": "Marketing framework skill references; third-party methods not endorsed."
     },
     {
       "id": "github:alibaba/open-code-review",
@@ -240,6 +268,13 @@
       "category": "Language Learning",
       "description": "Spaced repetition for recall, not conversation or pronunciation scoring.",
       "url": "https://github.com/ankitects/anki"
+    },
+    {
+      "id": "github:anomalyco/blood",
+      "name": "blood",
+      "category": "Developer Tooling",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "Pre-alpha systems programming language for native code and WebAssembly; no production readiness or cryptographic audit."
     },
     {
       "id": "github:anomalyco/hex",
@@ -345,6 +380,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/apify/apify-mcp-server",
       "description": "Official MCP interface to the Apify actor catalogue. No data collection, actor execution or account permissions were enabled."
+    },
+    {
+      "id": "github:apple/container",
+      "name": "container",
+      "category": "Developer Tooling",
+      "url": "https://github.com/apple/container",
+      "description": "Swift-based Linux container runtime using lightweight virtual machines on Apple silicon Macs; macOS 26+ required."
     },
     {
       "id": "github:arc53/docsgpt",
@@ -732,6 +774,13 @@
       "description": "An open registry of Claude Code agents, commands, skills, hooks and MCP configurations; reference only, with individual components and permissions unreviewed."
     },
     {
+      "id": "github:deepseek-ai/3fs",
+      "name": "3FS",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "Distributed AI storage reference; requires compatible RDMA SSD storage and network infrastructure, no performance claim or deployment verified."
+    },
+    {
       "id": "github:deepseek-ai/deepseek-harness",
       "name": "DeepSeek Harness",
       "category": "Agent Frameworks",
@@ -830,6 +879,13 @@
       "url": "https://github.com/Epistates/pmetal"
     },
     {
+      "id": "github:ericosiu/ai-marketing-skills",
+      "name": "ai-marketing-skills",
+      "category": "SEO & AI Visibility",
+      "url": "https://github.com/ericosiu/ai-marketing-skills",
+      "description": "Marketing workflow skills, references only."
+    },
+    {
       "id": "github:every-app/open-seo",
       "name": "OpenSEO",
       "category": "SEO & AI Visibility",
@@ -842,6 +898,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/EveryInc/compound-engineering-plugin",
       "description": "Source reference for code planning, review and workflow skills; no hooks enabled."
+    },
+    {
+      "id": "github:exa-labs/exa-mcp-server",
+      "name": "Exa MCP Server",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "description": "Official Exa MCP integration for search, content fetching and research; remote service cost, retention and terms separate."
     },
     {
       "id": "github:expectedparrot/edsl",
@@ -912,6 +975,13 @@
       "category": "Automation & Integration",
       "url": "https://github.com/FlowiseAI/Flowise",
       "description": "Visual builder for LLM and agent workflows."
+    },
+    {
+      "id": "github:foundationagents/metagpt",
+      "name": "MetaGPT",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "description": "Multi-agent role-coordination framework. Existing private historical ID preserved; add public canonical reference only."
     },
     {
       "id": "github:freshtechbro/claudedesignskills",
@@ -1059,6 +1129,13 @@
       "category": "Multimodal AI",
       "url": "https://github.com/google/GNM",
       "description": "Research reference for parametric three-dimensional human head geometry."
+    },
+    {
+      "id": "github:google/skills",
+      "name": "skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/google/skills",
+      "description": "Collection of agent skills covering Google products and Cloud technologies; permissions, account access, billing and each skill are untested."
     },
     {
       "id": "github:googleapis/google-api-python-client",
@@ -1222,6 +1299,13 @@
       "url": "https://github.com/ibelick/motion-primitives"
     },
     {
+      "id": "github:ibelick/ui-skills",
+      "name": "UI Skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/ibelick/ui-skills",
+      "description": "Catalogue and CLI/MCP discovery for design-engineering skills, with references to independent external skill sources."
+    },
+    {
       "id": "github:imagemagick/imagemagick",
       "name": "ImageMagick",
       "category": "Developer Tooling",
@@ -1346,6 +1430,13 @@
       "category": "Video & Content",
       "url": "https://github.com/k4yt3x/video2x",
       "description": "Video upscaling and frame interpolation tool."
+    },
+    {
+      "id": "github:kaankiziltug/logo-design-skill",
+      "name": "Logo Design Skill",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "description": "Agent skill for research-driven logo concept design, SVG construction and identity documentation."
     },
     {
       "id": "github:kaiwu5/awesome-ai4ai",
@@ -1514,6 +1605,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/langfuse/langfuse",
       "description": "Open-source observability and evaluation platform."
+    },
+    {
+      "id": "github:langgenius/dify",
+      "name": "dify",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Visual agent/workflow editor. Multi-tenant use requires written authorization and frontend branding preserved; source-only profile."
     },
     {
       "id": "github:langwatch/langwatch",
@@ -1698,6 +1796,13 @@
       "description": "Event-driven historical backtesting reference; live integrations not reviewed."
     },
     {
+      "id": "github:mengto/skills",
+      "name": "Skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skill collection for web interface design, games, animations and visual scene workflows; assets subject to separate rights."
+    },
+    {
       "id": "github:meodai/skill.color-expert",
       "name": "Color Expert Skill",
       "category": "MCP, Skills & Plugins",
@@ -1716,7 +1821,7 @@
       "name": "autogen",
       "category": "Agent Frameworks",
       "url": "https://github.com/microsoft/autogen",
-      "description": "Framework for multi-agent application development."
+      "description": "Archived, read-only multi-agent framework; historical study only, not an active framework recommendation."
     },
     {
       "id": "github:microsoft/graphrag",
@@ -1971,6 +2076,13 @@
       "url": "https://github.com/NVIDIA/cudf-spark"
     },
     {
+      "id": "github:nvidia/noca",
+      "name": "NOCA",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "Experimental computer-use agent research toolkit for studying task execution and permissions on isolated targets."
+    },
+    {
       "id": "github:nvidia/physicsnemo",
       "name": "NVIDIA PhysicsNeMo",
       "category": "Model Training",
@@ -1999,6 +2111,13 @@
       "description": "روش برنامه‌ریزی، توسعه، تست و بازبینی"
     },
     {
+      "id": "github:obra/superpowers-marketplace",
+      "name": "superpowers-marketplace",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/obra/superpowers-marketplace",
+      "description": "Marketplace metadata for Superpowers skills; no installation."
+    },
+    {
       "id": "github:obsidianmd/obsidian-skills",
       "name": "Obsidian Skills",
       "category": "Automation & Integration",
@@ -2011,6 +2130,13 @@
       "category": "Video & Content",
       "url": "https://github.com/obsproject/obs-studio",
       "description": "Desktop application for screen capture, recording, and streaming."
+    },
+    {
+      "id": "github:oil-oil/oil-ui",
+      "name": "Oil UI",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/oil-oil/oil-ui",
+      "description": "UI/UX design workflow skill for AI coding agents, including three-direction comparison and screenshot recreation."
     },
     {
       "id": "github:ollama/ollama",
@@ -2137,6 +2263,13 @@
       "category": "Interfaces",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "Design critique and audit vocabulary; no installer or skill execution tested."
+    },
+    {
+      "id": "github:perplexityai/modelcontextprotocol",
+      "name": "Perplexity API Platform MCP",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/perplexityai/modelcontextprotocol",
+      "description": "Official MCP interface for Perplexity APIs; service plan and data handling not verified."
     },
     {
       "id": "github:petercorke/robotics-toolbox-python",
@@ -2293,6 +2426,13 @@
       "url": "https://github.com/runboubou/boubou"
     },
     {
+      "id": "github:ryze-ai-adgent/open-seo-mcp-claude-skills",
+      "name": "open-seo-mcp-claude-skills",
+      "category": "SEO & AI Visibility",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "description": "SEO MCP and Claude skill collection; distinct from every-app/open-seo."
+    },
+    {
       "id": "github:samuraigpt/generative-media-skills",
       "name": "Generative Media Skills",
       "category": "Multimodal AI",
@@ -2347,6 +2487,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "Examples for building language-model applications and retrieval workflows."
+    },
+    {
+      "id": "github:significant-gravitas/autogpt",
+      "name": "AutoGPT",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "Source-only agent project reference. Platform license differs from classic MIT; no account, deployment or platform rights approved."
     },
     {
       "id": "github:sindresorhus/awesome",
@@ -2622,6 +2769,13 @@
       "url": "https://github.com/vercel-labs/agent-browser"
     },
     {
+      "id": "github:vercel-labs/skills",
+      "name": "skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "Skill discovery directory and CLI reference."
+    },
+    {
       "id": "github:vercel/vercel",
       "url": "https://github.com/vercel/vercel",
       "name": "Vercel CLI",
@@ -2699,6 +2853,13 @@
       "url": "https://github.com/vortex-data/vortex"
     },
     {
+      "id": "github:vyralcontent/content-skills",
+      "name": "Vyral Content Skills",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/vyralcontent/content-skills",
+      "description": "Short-form content writing skills for hooks, scripts and carousels; source corpus rights and growth claims not independently evaluated."
+    },
+    {
       "id": "github:wan-video/wan2.1",
       "name": "Wan2.1",
       "category": "Video & Content",
@@ -2725,6 +2886,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/wondelai/skills",
       "description": "Agent skill library for software development, product design, operations and marketing frameworks."
+    },
+    {
+      "id": "github:wrong-nebula/sculta",
+      "name": "sculta",
+      "category": "Interfaces",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "Source reference to Rust 3D modelling engine and MCP; copyleft distribution and integration obligations remain to be assessed, no benchmark or runtime verified."
     },
     {
       "id": "github:wshobson/agents",
@@ -2797,11 +2965,25 @@
       "description": "Directory only; rights and safety of listed components vary."
     },
     {
+      "id": "github:zubair-trabzada/ai-marketing-claude",
+      "name": "ai-marketing-claude",
+      "category": "SEO & AI Visibility",
+      "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "description": "Marketing and content planning skills."
+    },
+    {
       "id": "github:zubair-trabzada/geo-seo-claude",
       "name": "GEO-SEO",
       "category": "SEO & AI Visibility",
       "description": "Auditing guidance for website visibility in search and AI-generated answers.",
       "url": "https://github.com/zubair-trabzada/geo-seo-claude"
+    },
+    {
+      "id": "github:zubeidhendricks/youtube-mcp-server",
+      "name": "YouTube MCP Server",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/ZubeidHendricks/youtube-mcp-server",
+      "description": "Community MCP client for YouTube API video and channel management, not an official Google server; no API keys, data reads, upload, comments or account access tested."
     },
     {
       "id": "github:zulko/moviepy",
