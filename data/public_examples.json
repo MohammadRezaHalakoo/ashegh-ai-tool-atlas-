@@ -480,6 +480,13 @@
       "description": "Unified gateway and interface for model providers."
     },
     {
+      "id": "github:bessouat40/raglight",
+      "name": "RAGLight",
+      "category": "RAG & Search",
+      "url": "https://github.com/Bessouat40/RAGLight",
+      "description": "Typed Python toolkit for composing retrieval-augmented generation pipelines with injected model, embedding and vector store providers."
+    },
+    {
       "id": "github:bghira/simpletuner",
       "name": "SimpleTuner",
       "category": "Serving & MLOps",
@@ -641,6 +648,13 @@
       "url": "https://github.com/claudioemmanuel/squeez"
     },
     {
+      "id": "github:clickhouse/loom",
+      "name": "ClickHouse Loom",
+      "category": "Agent Memory",
+      "url": "https://github.com/ClickHouse/loom",
+      "description": "Self-hosted context service connecting coding-agent memory, code symbols, documentation and history."
+    },
+    {
       "id": "github:clidey/whodb",
       "name": "WhoDB",
       "category": "Data Engineering",
@@ -746,6 +760,13 @@
       "description": "Speech recognition project reference; accuracy and model terms not tested."
     },
     {
+      "id": "github:crmne/ruby_llm",
+      "name": "RubyLLM",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/crmne/ruby_llm",
+      "description": "Ruby framework providing a common API for model interactions, tools, agents and evaluation."
+    },
+    {
       "id": "github:czlonkowski/n8n-mcp",
       "name": "n8n MCP",
       "category": "MCP, Skills & Plugins",
@@ -793,6 +814,13 @@
       "category": "RAG & Search",
       "description": "Framework for composing retrieval and generation pipelines from configurable components.",
       "url": "https://github.com/deepset-ai/haystack"
+    },
+    {
+      "id": "github:deltropy/deltarag-studio",
+      "name": "DeltaRAG Studio",
+      "category": "RAG & Search",
+      "url": "https://github.com/Deltropy/DeltaRAG-Studio",
+      "description": "Research knowledge engine for incremental document ingestion, source citations and temporal validity; hosted service not assessed."
     },
     {
       "id": "github:deusdata/codebase-memory-mcp",
@@ -872,6 +900,13 @@
       "url": "https://github.com/eole-nlp/eole"
     },
     {
+      "id": "github:eosc-data-commons/data-commons-search",
+      "name": "EOSC Data Commons Search",
+      "category": "RAG & Search",
+      "url": "https://github.com/EOSC-Data-Commons/data-commons-search",
+      "description": "Dataset discovery service exposing natural-language search and an MCP interface for open-access data sources."
+    },
+    {
       "id": "github:epistates/pmetal",
       "name": "PMetal",
       "category": "Model Optimization",
@@ -926,6 +961,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/facebookresearch/audiocraft",
       "description": "PyTorch research code for audio and music generation; weights and training-data rights are separate."
+    },
+    {
+      "id": "github:facebookresearch/demucs",
+      "name": "Demucs",
+      "category": "Speech & Audio",
+      "url": "https://github.com/facebookresearch/demucs",
+      "description": "Archived historical music source separation research for hybrid spectrogram and waveform models; the upstream repository is no longer maintained."
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -1010,6 +1052,13 @@
       "category": "Automation & Integration",
       "url": "https://github.com/gastownhall/beads",
       "description": "پایش وظایف و وابستگی‌ها با Git"
+    },
+    {
+      "id": "github:gchq/bailo",
+      "name": "Bailo",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/gchq/Bailo",
+      "description": "Machine learning lifecycle management and collaboration; no deployment or compliance assessment."
     },
     {
       "id": "github:geeeekexplorer/nano-vllm",
@@ -1150,6 +1199,13 @@
       "category": "Interfaces",
       "description": "Chrome team guidance for implementing modern web features.",
       "url": "https://github.com/GoogleChrome/modern-web-guidance"
+    },
+    {
+      "id": "github:googlecloudplatform/agent-starter-pack",
+      "name": "Agent Starter Pack",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/GoogleCloudPlatform/agent-starter-pack",
+      "description": "Archived Google Cloud AI agent template project, replaced upstream by Agents CLI. Retained as a historical source reference."
     },
     {
       "id": "github:gradiated/grad",
@@ -1418,6 +1474,20 @@
       "url": "https://github.com/JuliaGPU/Metal.jl"
     },
     {
+      "id": "github:junaidjameel773/ragbench",
+      "name": "ragbench",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/Junaidjameel773/ragbench",
+      "description": "Evaluation harness for RAG retrieval, citation quality, faithfulness and handling unanswerable questions."
+    },
+    {
+      "id": "github:justinchuby/nxrt",
+      "name": "nxrt",
+      "category": "Local Inference",
+      "url": "https://github.com/justinchuby/nxrt",
+      "description": "Pre-release Rust inference and serving stack for ONNX models and model orchestration; compatibility depends on operators."
+    },
+    {
       "id": "github:k-sandhu/experiment-notebooks",
       "name": "Experiment Notebooks",
       "category": "Evaluation & Observability",
@@ -1451,6 +1521,20 @@
       "name": "FFmpeg Skill",
       "category": "Video & Content",
       "description": "Media conversion guidance; no binaries run."
+    },
+    {
+      "id": "github:kameshsampath/ossie-to-sql",
+      "name": "ossie-to-sql",
+      "category": "Data Engineering",
+      "url": "https://github.com/kameshsampath/ossie-to-sql",
+      "description": "Unofficial educational semantic-model-to-read-only-SQL compiler demo using Python, SQLGlot and database backends."
+    },
+    {
+      "id": "github:karanchhunchha/agent-eval-harness",
+      "name": "AgentEval Harness",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/Karanchhunchha/agent-eval-harness",
+      "description": "Python reference for deterministic regression scorers, tool-call checks and cost and latency budgets."
     },
     {
       "id": "github:karpathy/llm.c",
@@ -1570,6 +1654,13 @@
       "category": "Evaluation & Observability",
       "description": "Browser-testing skill reference for authorized web QA. No skill installed or browser automation executed.",
       "url": "https://github.com/lackeyjb/playwright-skill"
+    },
+    {
+      "id": "github:lakshaychhaba0001-sys/openbench-ai",
+      "name": "OpenBench AI",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/lakshaychhaba0001-sys/openbench-ai",
+      "description": "Python toolkit for benchmark comparisons, confidence intervals, repeated runs and judge and dataset evaluation."
     },
     {
       "id": "github:lance-format/lance",
@@ -1726,6 +1817,13 @@
       "url": "https://github.com/m-bain/whisperX"
     },
     {
+      "id": "github:m-sadeghsalami/persian-rag-assistant",
+      "name": "Persian RAG Assistant",
+      "category": "RAG & Search",
+      "url": "https://github.com/M-SadeghSalami/persian-rag-assistant",
+      "description": "Persian-aware document question-answering reference with hybrid retrieval and cited passages; external connectors not assessed."
+    },
+    {
       "id": "github:magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "name": "Magnitude",
@@ -1780,6 +1878,20 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/mattpocock/skills",
       "description": "Composable engineering skills for scoping, development and testing. MIT root; individual skill behavior not tested."
+    },
+    {
+      "id": "github:mattral/flashspec",
+      "name": "FlashSpec",
+      "category": "Model Optimization",
+      "url": "https://github.com/Mattral/FlashSpec",
+      "description": "Speculative-decoding reference for Hugging Face causal models with a CUDA graph fast path; performance unverified."
+    },
+    {
+      "id": "github:md-shafiuddin-shajib/aspnetcore-rag-starter",
+      "name": "ASP.NET Core RAG Starter",
+      "category": "RAG & Search",
+      "url": "https://github.com/md-shafiuddin-shajib/aspnetcore-rag-starter",
+      "description": "Blueprint and draft documentation for tenant-aware retrieval, not a finished production application."
     },
     {
       "id": "github:mem0ai/mem0",
@@ -2006,6 +2118,13 @@
       "description": "Research and simulation reference for event-driven historical backtests. Broker connectivity and live execution were not approved or tested."
     },
     {
+      "id": "github:nestarc/nestjs-rag",
+      "name": "NestJS RAG",
+      "category": "RAG & Search",
+      "url": "https://github.com/nestarc/nestjs-rag",
+      "description": "Module for document indexing, tenant-scoped retrieval and revision-aware source citations in NestJS."
+    },
+    {
       "id": "github:neuml/txtai",
       "name": "txtai",
       "category": "RAG & Search",
@@ -2130,6 +2249,20 @@
       "category": "Video & Content",
       "url": "https://github.com/obsproject/obs-studio",
       "description": "Desktop application for screen capture, recording, and streaming."
+    },
+    {
+      "id": "github:oceanbase/powercontext",
+      "name": "PowerContext",
+      "category": "Agent Memory",
+      "url": "https://github.com/oceanbase/powercontext",
+      "description": "Context service for agent memory, handoffs, knowledge and scope isolation. Upstream efficiency claims not independently tested."
+    },
+    {
+      "id": "github:oeg-upm/cq4oe-benchmark",
+      "name": "CQ4OE",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/oeg-upm/cq4oe-benchmark",
+      "description": "Research benchmark for ontology generation from competency questions; dataset rights and results not independently reviewed."
     },
     {
       "id": "github:oil-oil/oil-ui",
@@ -2349,6 +2482,13 @@
       "description": "Algorithmic trading engine listed for historical research only; no broker connection or execution."
     },
     {
+      "id": "github:qwed-ai/qwed-verification",
+      "name": "QWED Verification",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/QWED-AI/qwed-verification",
+      "description": "Verification toolkit for model-generated math, logic and SQL, with documented agent policy guards."
+    },
+    {
       "id": "github:qwenlm/qwen-code",
       "name": "Qwen Code",
       "category": "AI Coding",
@@ -2445,6 +2585,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/sawyerhood/dev-browser",
       "description": "Browser automation skill reference for testing authorized pages. No browser sessions were accessed."
+    },
+    {
+      "id": "github:scaleapi/agentenv-framework",
+      "name": "AgentEnv Framework",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/scaleapi/agentenv-framework",
+      "description": "SDK and CLI for constructing versioned agent evaluation environments and task graders."
     },
     {
       "id": "github:scarletkc/vexor",
@@ -2636,6 +2783,13 @@
       "description": "Ruby language implementation in Zig; listed for language-tool research."
     },
     {
+      "id": "github:tensorblock/awesome-mcp-servers",
+      "name": "TensorBlock MCP Index",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers",
+      "description": "Curated MCP server directory with project profiles and API metadata; listing is not approval of individual servers."
+    },
+    {
       "id": "github:tensortrade-org/tensortrade",
       "name": "TensorTrade",
       "category": "Trading Research & Backtesting",
@@ -2704,6 +2858,13 @@
       "category": "Interfaces",
       "description": "Design and visualization source; asset and deployment scope separate.",
       "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "id": "github:turbo-tan/tqllm",
+      "name": "tqLLM",
+      "category": "Local Inference",
+      "url": "https://github.com/turbo-tan/tqllm",
+      "description": "C++ inference engine targeting CUDA, Metal and Vulkan; model compatibility and performance not measured."
     },
     {
       "id": "github:twentyhq/twenty",
@@ -2942,6 +3103,13 @@
       "category": "Interfaces",
       "description": "Python UI framework; example integrations are not enabled.",
       "url": "https://github.com/zauberzeug/nicegui"
+    },
+    {
+      "id": "github:zed-industries/gpui",
+      "name": "GPUI",
+      "category": "Interfaces",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "Pre-1.0 Rust GPU-accelerated UI framework from Zed; supports native platforms and WebAssembly."
     },
     {
       "id": "github:zhangxjohn/llm-agent-benchmark-list",

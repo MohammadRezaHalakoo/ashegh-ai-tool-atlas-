@@ -256,3 +256,8 @@ From Phase 6 main `df0df1f1daa36920fdbd82418f042f458e7bcc73`: add public task to
 ## 2026-12-23 — Image source reconciliation
 
 Added 26 independent upstream source profiles; historical AutoGen clarified. See docs/reviews/IMAGE_SOURCE_RECONCILIATION_2026-12-23.json. No runtime, security or license compliance claim. No private notes.
+
+
+## 2026-12-23 — Public source reconciliation wave 01
+
+Added 24 independently reverified public upstream source profiles with exact pinned README/root terms. Two recorded upstream renames and two archived historical references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE01_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.
