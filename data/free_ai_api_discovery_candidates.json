@@ -30,8 +30,8 @@
     "openrouter:qwen/qwen3-coder:free"
   ],
   "state": "METADATA_ONLY",
-  "checked_at": "2026-12-22T12:54:42+00:00",
-  "source_catalog_date": "2026-12-22",
+  "checked_at": "2026-12-23T12:35:23+00:00",
+  "source_catalog_date": "2026-12-23",
   "models": [
     {
       "id": "agnes:agnes-2.0-flash",
@@ -888,6 +888,22 @@
       "reported_tool_calling": true
     },
     {
+      "id": "alibaba-token-plan-cn:qwen4-35b-a3b",
+      "provider": "alibaba-token-plan-cn",
+      "model_id": "qwen4-35b-a3b",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_tool_calling": true
+    },
+    {
       "id": "alibaba-token-plan-cn:qwen4-max",
       "provider": "alibaba-token-plan-cn",
       "model_id": "qwen4-max",
@@ -1333,6 +1349,22 @@
       "reported_input_modalities": [
         "image",
         "pdf",
+        "text",
+        "video"
+      ],
+      "reported_tool_calling": true
+    },
+    {
+      "id": "alibaba-token-plan:qwen4-35b-a3b",
+      "provider": "alibaba-token-plan",
+      "model_id": "qwen4-35b-a3b",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "image",
         "text",
         "video"
       ],
@@ -3068,20 +3100,6 @@
       "id": "kilo:scaledown/toolcall",
       "provider": "kilo",
       "model_id": "scaledown/toolcall",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "text"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "kilo:scaledown/toolcall-fast:free",
-      "provider": "kilo",
-      "model_id": "scaledown/toolcall-fast:free",
       "source_url": "https://models.dev/api.json",
       "state": "DISCOVERED_UNREVIEWED",
       "runtime_status": "NOT_RUN",
@@ -5461,20 +5479,6 @@
       "reported_tool_calling": true
     },
     {
-      "id": "openrouter:scaledown/toolcall-fast:free",
-      "provider": "openrouter",
-      "model_id": "scaledown/toolcall-fast:free",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "text"
-      ],
-      "reported_tool_calling": true
-    },
-    {
       "id": "openrouter:scaledown/toolcall:free",
       "provider": "openrouter",
       "model_id": "scaledown/toolcall:free",
@@ -7644,7 +7648,7 @@
     },
     {
       "id": "openrouter",
-      "reported_model_count": 26,
+      "reported_model_count": 27,
       "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
       "state": "COMMUNITY_REPORT_ONLY",
       "approved_for_execution": false
