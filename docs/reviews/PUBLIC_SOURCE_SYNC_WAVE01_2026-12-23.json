@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-23",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:facebookresearch/demucs",
+      "canonical_repository": "facebookresearch/demucs",
+      "source_pin": "e976d93ecc3865e5757426930257e200846a520a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fe7e77b992b7918eba9491119d313abf5bc3eff1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a45a376fb0fcd4a3de06b6c096e62028929a2dcb"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:googlecloudplatform/agent-starter-pack",
+      "canonical_repository": "GoogleCloudPlatform/agent-starter-pack",
+      "source_pin": "0db0669e17a61c4581075fd0a258b8b8153ac812",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ed9f6acf1fd88bf6c659de02f3487a5b12a4d08e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:crmne/ruby_llm",
+      "canonical_repository": "crmne/ruby_llm",
+      "source_pin": "fe5d07ded58d8f803f8c0cb775e1992ddd047dca",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "53a1d3b6892d4b1d7a12a0292a2670a51ef686ce"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5ef6ffa2e799809fd043e610325ed45aa2d4c1c1"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:oceanbase/powercontext",
+      "canonical_repository": "oceanbase/powercontext",
+      "source_pin": "8b9dde9f9bbd47691e0c1ce41456a971d69b7333",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "10dbaa8d7530d62ecd28fff8332c5badf0ebaa81"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:zed-industries/gpui",
+      "canonical_repository": "zed-industries/gpui",
+      "source_pin": "103068cf4d334032c25729e9eb34fca8035776b4",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d72fc45d8f4708e25af3b2dbec0a3a621b300cfe"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "blob": "461a0fe5ba20a096c281a2686da08fef79f534a3"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tensorblock/awesome-mcp-servers",
+      "canonical_repository": "TensorBlock/awesome-mcp-servers",
+      "source_pin": "6a4808e18fac26832e740a39fe30fee7b67bc133",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1ef6b7f2bf1616e830f4a3ab96b78180e750d689"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "272081db895274f943b9da471078ce54ab174c1d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:bessouat40/raglight",
+      "canonical_repository": "Bessouat40/RAGLight",
+      "source_pin": "6394bab3da668b2c376145dcc0bfad1c899245f8",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c2aad9fcaf941199a077c851b500f2674bf550e2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "29880d70c356392af861ae9654bdc00f54c01001"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:clickhouse/loom",
+      "canonical_repository": "ClickHouse/loom",
+      "source_pin": "12b71c2c1df92e889109640151ca49bf8cf52d3f",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b440710af715b9dfbc87ccae55dcf874629c5a2b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ebd8172dc3c385792fb7b73835d15fadc6edf987"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:scaleapi/agentenv-framework",
+      "canonical_repository": "scaleapi/agentenv-framework",
+      "source_pin": "6fef50814e7e4e8b1f3946af5ea217e4c2f98cd2",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2bde04d3e532e28a370bf2187c3d2d1a2ff94e83"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "51af41670688ed2c38ce7b454bb9f6ed232e20a6"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:gchq/bailo",
+      "canonical_repository": "gchq/Bailo",
+      "source_pin": "de7c559b1ee1ff97a812047a0cddf448eb9d8400",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "92af177e77a65f2c1718016d0761519da4d07d38"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "e411b422fcd3977c89afd74aa3b0c9af6ce9e7b8"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:turbo-tan/tqllm",
+      "canonical_repository": "turbo-tan/tqllm",
+      "source_pin": "fc22c29b0be508294b237a2c0e3454eefe554b46",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "db94475db79b721ce76ca0dfce0773776295832a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7cd40e552f41493c9a4ac5934ac471285e7ae871"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:kameshsampath/ossie-to-sql",
+      "canonical_repository": "kameshsampath/ossie-to-sql",
+      "source_pin": "6cec5b15bf6e6143737263c7c99789dbea8279d8",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5dc3438478b5266ccc5125576de9abbe10001a20"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6f75f2f181040aab0e15e0f65022c010326167ee"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:m-sadeghsalami/persian-rag-assistant",
+      "canonical_repository": "M-SadeghSalami/persian-rag-assistant",
+      "source_pin": "41ff5d6d1607e905d529e771f9a5ed393830cad9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "391a3f2edadd1d04bb32415811df78ce812394f4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3ef6d856856f2b91a9c6a595bc439fdc0747255c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:karanchhunchha/agent-eval-harness",
+      "canonical_repository": "Karanchhunchha/agent-eval-harness",
+      "source_pin": "ef95fe89aff8c46597b1105a79718428b5567c07",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2fc3bb77c67bce056c6624ccfe4d92eeaa1bcb9c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9758a2deecf6d30fa5694603008f01d3b4f1a1ca"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:qwed-ai/qwed-verification",
+      "canonical_repository": "QWED-AI/qwed-verification",
+      "source_pin": "6055f2f05728991c4ff80b56ce18d118b13f8436",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2e6e2cf661a5d066574cf6eb7bfe803f095eac32"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f4329db34f5768ad1b3bd6de25d84272589c31db"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:eosc-data-commons/data-commons-search",
+      "canonical_repository": "EOSC-Data-Commons/data-commons-search",
+      "source_pin": "3c0886c25f5111bc1d48bf5ebb91e70331a7c83f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6558901df467154ccfef86f1e9ba92ad502010d9"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "71970b20e10ccc311c902241752886a38f1d1634"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:oeg-upm/cq4oe-benchmark",
+      "canonical_repository": "oeg-upm/cq4oe-benchmark",
+      "source_pin": "affae91a4f29752f811b9becf338b5793ca972fa",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7fd7441de61c5dc25850a891a9ad566c9be57ac8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mattral/flashspec",
+      "canonical_repository": "Mattral/FlashSpec",
+      "source_pin": "5ef9ec6e4659492cd063be0ad01d0a944d7c27e0",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6b1062253554ae2a7fa2dfda343619200a421f06"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:md-shafiuddin-shajib/aspnetcore-rag-starter",
+      "canonical_repository": "md-shafiuddin-shajib/aspnetcore-rag-starter",
+      "source_pin": "0fbdcfc1c3034e2e8158664ada0d676f565c667a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3199545c7d6667e08556eed06147b44b90e67d24"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1ec8bb3ee7b83d73ae7d1bf57e97c3e3e9be60c9"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:nestarc/nestjs-rag",
+      "canonical_repository": "nestarc/nestjs-rag",
+      "source_pin": "95b83393ba326417ee71af7bfea4d79e1a34b3b9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a21bc4e0f1fe27b9541ec34b205b1cd1cc9cdd27"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8c4e0cabf3a198e1e5b1b0690e59dfd4a2126ec6"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:lakshaychhaba0001-sys/openbench-ai",
+      "canonical_repository": "lakshaychhaba0001-sys/openbench-ai",
+      "source_pin": "855eda8b27796dcd3e1b3e86fcb375d9b9e474f8",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fec65449bf5ec41dc94baf5f573532066be22932"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "65b662897cfe386f333b734ab9ab59fba1864fa6"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:junaidjameel773/ragbench",
+      "canonical_repository": "Junaidjameel773/ragbench",
+      "source_pin": "50926f6aa73f8c53d0fefd9042642e926b4756db",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6834082a2c6a65a2b60d3bd84df12ebb0e541e53"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "cfa59f3c2508a862cc2a4fb4c0cd8dfb9392892d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:justinchuby/nxrt",
+      "canonical_repository": "justinchuby/nxrt",
+      "source_pin": "99395d12b1e80540aa1f8c1fb066756d4b2a0914",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "654bd5ae19cc1339c5d703138ea248c3a5e5faf3"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3ff0c8674ccaa6bf48daf0af9cc79d437783631d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "public_upstream_rename": {
+        "previous_public_repository": "justinchuby/onnx-genai",
+        "canonical_repository": "justinchuby/nxrt",
+        "github_repository_id": 1298384505
+      }
+    },
+    {
+      "id": "github:deltropy/deltarag-studio",
+      "canonical_repository": "Deltropy/DeltaRAG-Studio",
+      "source_pin": "41b10e3a8d18b1e9365e23debc0065c459854554",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a190e56d94eeec1d12738e9d5fa133ba36d9d388"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "public_upstream_rename": {
+        "previous_public_repository": "deltarag-studio/deltarag",
+        "canonical_repository": "Deltropy/DeltaRAG-Studio",
+        "github_repository_id": 1484349094
+      }
+    }
+  ],
+  "added_count": 24,
+  "historical_archive_count": 2,
+  "runtime": "NOT_RUN"
+}
