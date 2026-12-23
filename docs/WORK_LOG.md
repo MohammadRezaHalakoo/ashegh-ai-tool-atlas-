@@ -200,3 +200,8 @@ See docs/ATLAS_PHASE4_KNOWLEDGE_GRAPH_2026-12-22.md. Add 33 entities and 30 type
 ## 2026-12-22 — Spec Kit SDD source refresh
 
 Existing Spec Kit canonical row enriched with pinned README, MIT root terms and official workflow documentation; Persian learning references separated from verified official sources. No duplicate, no runtime, no native install. See docs/ATLAS_SPEC_KIT_INTAKE_2026-12-22.md, guide #spec-kit-sdd and source receipt. Incorporate reviewed SDD pattern into Phase 5 Project Intelligence without disrupting current release gates.
+
+
+## 2026-12-23 — Image source reconciliation
+
+Added 26 independent upstream source profiles; historical AutoGen clarified. See docs/reviews/IMAGE_SOURCE_RECONCILIATION_2026-12-23.json. No runtime, security or license compliance claim. No private notes.

@@ -70,6 +70,10 @@ def build():
     home=(ROOT/'index.html').read_text(encoding='utf-8')
     start=home.index('<svg',home.index('class="brand"')); end=home.index('</svg>',start)+6
     logo=home[start:end]
+    source_file=ROOT/'data/official_service_references.json'
+    services=json.loads(source_file.read_text(encoding="utf-8"))["items"] if source_file.exists() else []
+    service_links="".join(f'<li><a href="{esc(x["url"],quote=True)}" rel="noopener noreferrer">{esc(x["name"])}</a></li>' for x in services)
+    service_section=f'<section class="notice"><h2>Official service references | مستندات رسمی سرویس‌ها</h2><p>Documentation links only; not GitHub repository profiles. Account access, pricing, licenses and runtime have not been independently approved. | صرفاً لینک رسمی؛ بدون تأیید اتصال حساب یا اجرای سرویس.</p><ul class="checklist">{service_links}</ul></section>' if services else ""
     out=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
@@ -92,7 +96,7 @@ def build():
 <p lang="fa" dir="rtl">ثبت منبع به معنی نصب، اجرای اسکیل یا تأیید امنیت نیست. بخش ترید فقط برای چارت تاریخی و بک‌تست است.</p></section>
 <section aria-labelledby="all-categories"><div class="headrow"><h2 id="all-categories">All catalogue categories <span lang="fa" dir="rtl">| همهٔ دسته‌ها</span></h2></div><div class="grid">{''.join(cards)}</div></section>
 {relationship_map(items)}
-</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer><script src="../assets/ecosystem-map.js" defer></script></body></html>
+{service_section}</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer><script src="../assets/ecosystem-map.js" defer></script></body></html>
 """
     dest=ROOT/'ecosystem'/'index.html'
     dest.parent.mkdir(exist_ok=True)
