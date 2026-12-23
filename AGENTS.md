@@ -234,3 +234,8 @@ Added 26 independent upstream source profiles; historical AutoGen clarified. See
 ## 2026-12-23 — Public source reconciliation wave 01
 
 Added 24 independently reverified public upstream source profiles with exact pinned README/root terms. Two recorded upstream renames and two archived historical references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE01_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.
+
+
+## 2026-12-23 — Public source reconciliation wave 02
+
+Added 30 independently reverified public upstream source profiles with exact pinned README/root terms. Independent source identity and root-terms references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE02_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.
