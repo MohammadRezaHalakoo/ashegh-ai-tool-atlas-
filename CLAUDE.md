@@ -286,3 +286,8 @@ Added 26 independently reverified public upstream source profiles with exact pin
 ## 2026-12-23 — Archived source evidence repair
 
 SchemaRouter remains an archived historical source-only reference. Normalize its Wave04 disposition to ADDED_REFERENCE so the existing evidence builder admits its already verified README and MIT root license pins. No change to public tool count, no execution or production recommendation.
+
+
+## 2026-12-23 — Public source reconciliation wave 05
+
+Added 36 independently reverified public upstream source profiles with exact pinned README/root terms. Independent source identity and root-terms references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE05_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.

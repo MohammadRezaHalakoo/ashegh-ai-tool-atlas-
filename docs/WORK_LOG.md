@@ -230,3 +230,8 @@ Added 41 independently reverified public upstream source profiles with exact pin
 ## 2026-12-23 — Public source reconciliation wave 04
 
 Added 26 independently reverified public upstream source profiles with exact pinned README/root terms. Independent source identity and root-terms references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE04_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.
+
+
+## 2026-12-23 — Public source reconciliation wave 05
+
+Added 36 independently reverified public upstream source profiles with exact pinned README/root terms. Independent source identity and root-terms references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE05_2026-12-23.json. Preserve source-only editorial rules; CI and Pages must verify.
