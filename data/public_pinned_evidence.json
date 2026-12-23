@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 481,
-    "pinned_records": 447,
-    "pinned_documentation": 373,
-    "pinned_root_terms": 446,
-    "single_reported_root_label": 362,
+    "public_catalogue": 483,
+    "pinned_records": 449,
+    "pinned_documentation": 375,
+    "pinned_root_terms": 448,
+    "single_reported_root_label": 364,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 525,
+    "accepted_receipt_rows": 527,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 12,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 723,
-    "receipt_rows": 1293,
-    "receipts": 29,
+    "receipt_rows": 1295,
+    "receipts": 30,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -4808,6 +4808,44 @@
             "path": "LICENSE",
             "url": "https://github.com/digitalsamba/agent-video-toolkit/blob/eb5923ca9de8879c3855fd64f3384162a3357b7d/LICENSE",
             "blob_sha": "09859d8077a8d3f22e13ef42afb0ebed1b1737fe"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:dkaraush/tinyasr",
+      "source_pin": "39021c5372df3d311c9968583c60331e03ab097b",
+      "receipt_date": "2026-12-23",
+      "receipts": [
+        "TINYASR_ANCHOOCHAK_2026-12-23_SOURCE_RECEIPT.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/dkaraush/tinyasr/blob/39021c5372df3d311c9968583c60331e03ab097b/README.md",
+          "blob_sha": "e33bdd5ebf74f7753dd5724f8b8dd1a613c3d9cc"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "GPL-3.0",
+        "reported_labels": [
+          "GPL-3.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/dkaraush/tinyasr/blob/39021c5372df3d311c9968583c60331e03ab097b/LICENSE",
+            "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -10721,6 +10759,44 @@
             "path": "LICENSE.txt",
             "url": "https://github.com/mlflow/mlflow/blob/e72fe2ec594257db41b7178210644ef7201766af/LICENSE.txt",
             "blob_sha": "db7cb10b5e330d56b40370bc178974ccabe71458"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:mmte/anchochak",
+      "source_pin": "48eac0b7564a065c19794115a2ba4ef532f2ae52",
+      "receipt_date": "2026-12-23",
+      "receipts": [
+        "TINYASR_ANCHOOCHAK_2026-12-23_SOURCE_RECEIPT.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/MMTE/anchochak/blob/48eac0b7564a065c19794115a2ba4ef532f2ae52/README.md",
+          "blob_sha": "92592019e0a1253caac7662921e1dca9d52671e6"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "GPL-3.0",
+        "reported_labels": [
+          "GPL-3.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/MMTE/anchochak/blob/48eac0b7564a065c19794115a2ba4ef532f2ae52/LICENSE",
+            "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

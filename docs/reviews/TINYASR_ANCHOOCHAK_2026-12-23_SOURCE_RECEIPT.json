@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-23",
+  "scope": "Independent upstream source-only references; no binary/model redistribution or runtime/security/license acceptance.",
+  "records": [
+    {
+      "id": "github:dkaraush/tinyasr",
+      "canonical_repository": "dkaraush/tinyasr",
+      "source_pin": "39021c5372df3d311c9968583c60331e03ab097b",
+      "root_license": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e33bdd5ebf74f7753dd5724f8b8dd1a613c3d9cc"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "homepage": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "id": "github:mmte/anchochak",
+      "canonical_repository": "MMTE/anchochak",
+      "source_pin": "48eac0b7564a065c19794115a2ba4ef532f2ae52",
+      "root_license": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "92592019e0a1253caac7662921e1dca9d52671e6"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "homepage": "https://mmte.github.io/anchochak/"
+    }
+  ],
+  "added_count": 2,
+  "runtime": "NOT_RUN",
+  "notes": [
+    "TinyASR model source: https://huggingface.co/TelegramMessenger/TinyASR; upstream description links Telegram Android integration, not universal Telegram deployment or independent accuracy validation.",
+    "Anchoochak builds around TinyASR; no claim runtime was verified. GPL source-reference only; model/dependency/data terms separate."
+  ]
+}
