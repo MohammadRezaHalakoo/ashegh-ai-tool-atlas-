@@ -25,6 +25,13 @@
       "description": "Current repository is legacy compatibility proxy for new 21st MCP service; not current standalone original Magic MCP. No service/OAuth/component rights approval."
     },
     {
+      "id": "github:2503e51092-rstack/claim",
+      "name": "CLAIM",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/2503e51092-RStack/CLAIM",
+      "description": "Research artifact for preregistered pairwise LLM and prompt comparison with statistical gates; published claims not independently reproduced."
+    },
+    {
       "id": "github:3b1b/manim",
       "name": "ManimGL",
       "category": "Video & Content",
@@ -37,6 +44,13 @@
       "description": "CLI that checks GPU, RAM and disk to select a compatible local language model and configure its context window with Ollama. Supports original and modified model variants. Documentation reference only: installer, optional remote bridge and benchmarks not independently tested.",
       "category": "Local Inference",
       "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "id": "github:abdullah6446469/fastapi_learning",
+      "name": "FastAPI ONNX Inference Microservice",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/Abdullah6446469/fastapi_learning",
+      "description": "Inference-service example with FastAPI, ONNX Runtime, asynchronous batching and metrics."
     },
     {
       "id": "github:abdulwaheedsyed/rowsmith",
@@ -88,6 +102,13 @@
       "description": "Engineering workflow skills from requirements through review and release. MIT root; behaviors and integrations not tested."
     },
     {
+      "id": "github:aesoteric-labs/basalt",
+      "name": "Basalt",
+      "category": "Local Inference",
+      "url": "https://github.com/aesoteric-labs/basalt",
+      "description": "Local MoE-model inference engine reference for NVIDIA Hopper and Blackwell GPUs, unbenchmarked."
+    },
+    {
       "id": "github:affaan-m/ecc",
       "url": "https://github.com/affaan-m/ECC",
       "name": "ECC",
@@ -107,6 +128,13 @@
       "category": "Evaluation & Observability",
       "description": "Typed agent-harness language and compilation framework reference; installation and verification claims not tested.",
       "url": "https://github.com/agbossjs/agboss"
+    },
+    {
+      "id": "github:agentic-os-org/anolisa",
+      "name": "ANOLISA",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/agentic-os-org/ANOLISA",
+      "description": "Agentic runtime reference combining orchestration, context handling and observability; efficiency and security claims unverified."
     },
     {
       "id": "github:agentscope-ai/agentscope",
@@ -522,6 +550,13 @@
       "url": "https://github.com/blader/humanizer"
     },
     {
+      "id": "github:blakestone-x/prebrief",
+      "name": "Prebrief",
+      "category": "Agent Memory",
+      "url": "https://github.com/blakestone-x/prebrief",
+      "description": "Context orchestration reference for handing off ongoing work between agent sessions."
+    },
+    {
       "id": "github:blisspixel/deepr",
       "name": "Deepr",
       "category": "Evaluation & Observability",
@@ -541,6 +576,20 @@
       "name": "Vibe Kanban",
       "category": "Automation & Integration",
       "description": "Task and worktree coordination; permissions were not configured."
+    },
+    {
+      "id": "github:bobcat88/footnote",
+      "name": "Footnote",
+      "category": "Agent Memory",
+      "url": "https://github.com/bobcat88/footnote",
+      "description": "Rust tool reference for local agent memory, documentation search and code graphs."
+    },
+    {
+      "id": "github:bowen-stack/docqa",
+      "name": "DocQA",
+      "category": "RAG & Search",
+      "url": "https://github.com/Bowen-Stack/DocQA",
+      "description": "Document QA reference combining document parsing, hybrid retrieval, citations and evaluation."
     },
     {
       "id": "github:brickerp/commercial-grab",
@@ -697,6 +746,13 @@
       "url": "https://github.com/CodeGraphContext/CodeGraphContext"
     },
     {
+      "id": "github:cogniztech/stateroot",
+      "name": "StateRoot",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/CognizTech/stateroot",
+      "description": "Federated persistent meta-harness reference for agent delegation and work handoffs; integration and access boundaries not assessed."
+    },
+    {
       "id": "github:comet-ml/opik",
       "name": "Opik",
       "category": "Evaluation & Observability",
@@ -744,6 +800,13 @@
       "category": "SEO & AI Visibility",
       "url": "https://github.com/cosmoblk/email-marketing-bible",
       "description": "Agent skill reference for planning email content and lifecycle campaigns. No messages were sent."
+    },
+    {
+      "id": "github:cranot/roam-code",
+      "name": "Roam Code",
+      "category": "AI Coding",
+      "url": "https://github.com/Cranot/roam-code",
+      "description": "Local code intelligence for tracing calls, reviewing code changes and comparing algorithms through a CLI and MCP interface."
     },
     {
       "id": "github:crewaiinc/crewai",
@@ -851,6 +914,13 @@
       "description": "An independent design skill inspired by monochrome industrial interface styling; not an official Nothing product."
     },
     {
+      "id": "github:dungactvn/kma-ai-lab",
+      "name": "KMAI",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/dungactvn/kma-ai-lab",
+      "description": "GraphRAG research artifacts for provenance-aware retrieval experiments and reproducibility checks."
+    },
+    {
       "id": "github:durable-workflow/sdk-php",
       "name": "Durable Workflow SDK for PHP",
       "category": "Developer Tooling",
@@ -891,6 +961,13 @@
       "name": "Emil Kowalski Design Skills",
       "category": "Interfaces",
       "description": "Interface and motion guidance for designers and engineers."
+    },
+    {
+      "id": "github:emirhannavdar/agentmemory",
+      "name": "AgentMemory",
+      "category": "Agent Memory",
+      "url": "https://github.com/emirhannavdar/AgentMemory",
+      "description": "Local Git intelligence and persistent coding-agent memory using SQLite and an MCP interface; private retention and permissions not assessed."
     },
     {
       "id": "github:eole-nlp/eole",
@@ -1383,6 +1460,13 @@
       "description": "Retrieval and document-processing engine for agent workflows; no service or corpus was connected."
     },
     {
+      "id": "github:infosystemic/duck-duck-llama",
+      "name": "Duck Duck Llama",
+      "category": "Local Inference",
+      "url": "https://github.com/InfoSystemic/duck-duck-llama",
+      "description": "CPU-only sparse mixture-of-experts inference reference targeting multi-socket Linux systems; benchmarks unverified."
+    },
+    {
       "id": "github:invoke-ai/invokeai",
       "name": "Invoke",
       "category": "Interfaces",
@@ -1472,6 +1556,13 @@
       "category": "AI Infrastructure",
       "description": "Julia bindings and GPU programming tools for the Apple Metal framework.",
       "url": "https://github.com/JuliaGPU/Metal.jl"
+    },
+    {
+      "id": "github:junaidjameel773/exptrack",
+      "name": "exptrack",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/Junaidjameel773/exptrack",
+      "description": "Lightweight experiment tracking reference for recording parameters and metrics in SQLite and comparing runs."
     },
     {
       "id": "github:junaidjameel773/ragbench",
@@ -1605,6 +1696,13 @@
       "category": "Video & Content",
       "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
       "description": "ComfyUI nodes for loading video, working with image sequences, and assembling output video."
+    },
+    {
+      "id": "github:krapcys1-maker/adaptive-agent-memory-research",
+      "name": "Adaptive Agent Memory Research",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research",
+      "description": "Controlled research comparing memory conditions in agent tasks; results and data rights not independently reproduced."
     },
     {
       "id": "github:kterfan/farsi-sub",
@@ -1789,6 +1887,13 @@
       "description": "Decorative interactive isometric figures, not a workflow engine."
     },
     {
+      "id": "github:lucatamsapienza/glance",
+      "name": "Glance",
+      "category": "Agent Memory",
+      "url": "https://github.com/LucaTamSapienza/glance",
+      "description": "Terminal Markdown reader and editor for managing notes as an agent context layer."
+    },
+    {
       "id": "github:lucidrains/x-transformers",
       "name": "x-transformers",
       "category": "Foundation Models",
@@ -1852,11 +1957,25 @@
       "url": "https://github.com/ManimCommunity/manim"
     },
     {
+      "id": "github:mardokhpc/ulpgrad",
+      "name": "ulpgrad",
+      "category": "Developer Tooling",
+      "url": "https://github.com/MardokHPC/ulpgrad",
+      "description": "Header-only C++ and CUDA numerical function reference; stated error bounds not independently tested."
+    },
+    {
       "id": "github:margbug01/openbar",
       "name": "OpenBar",
       "category": "Trading Research & Backtesting",
       "url": "https://github.com/margbug01/OpenBar",
       "description": "Native charting reference with documented bar replay, paper trading, Pine v5/v6 support and an opt-in local API. Compatibility and market coverage not tested."
+    },
+    {
+      "id": "github:margincode-dev/open-margincode",
+      "name": "Open Margincode",
+      "category": "Agent Memory",
+      "url": "https://github.com/margincode-dev/open-margincode",
+      "description": "Shared coding-agent memory with code-anchored notes, context packs, tasks and review workflows; account and data handling not assessed."
     },
     {
       "id": "github:matplotlib/mplfinance",
@@ -2174,6 +2293,13 @@
       "url": "https://github.com/Niko1221/Strata"
     },
     {
+      "id": "github:ninmu-labs/jaikooo",
+      "name": "Jaikooo",
+      "category": "Local Inference",
+      "url": "https://github.com/Ninmu-Labs/jaikooo",
+      "description": "Linux LLM inference engine targeting AMD Strix Halo hardware; compatibility and throughput unverified."
+    },
+    {
       "id": "github:nousresearch/hermes-agent",
       "name": "Hermes Agent",
       "category": "Agent Frameworks",
@@ -2370,6 +2496,13 @@
       "description": "برنامه، یافته و پیشرفت ماندگار در فایل برای تحویل کار"
     },
     {
+      "id": "github:ourostack/desk",
+      "name": "Desk",
+      "category": "Agent Memory",
+      "url": "https://github.com/ourostack/desk",
+      "description": "Git-backed state tracking for long-running coding-agent tasks, lessons and handoffs."
+    },
+    {
       "id": "github:ovidiuboticiu/de-ce-se-abtine-consilierul",
       "name": "De ce se abține consilierul?",
       "category": "Evaluation & Observability",
@@ -2396,6 +2529,13 @@
       "category": "Interfaces",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "Design critique and audit vocabulary; no installer or skill execution tested."
+    },
+    {
+      "id": "github:pedronahum/tlaloc",
+      "name": "Tlaloc",
+      "category": "Developer Tooling",
+      "url": "https://github.com/pedronahum/tlaloc",
+      "description": "Compile-time automatic differentiation and GPU compute reference for Kotlin."
     },
     {
       "id": "github:perplexityai/modelcontextprotocol",
@@ -2431,6 +2571,13 @@
       "category": "Evaluation & Observability",
       "description": "UI testing patterns for authorized mobile builds; runner and account behavior deferred.",
       "url": "https://github.com/pierridotite/mobile-agent-testers"
+    },
+    {
+      "id": "github:pmipheta/llm-inference-gateway",
+      "name": "LLM Inference Gateway",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/pmipheta/llm-inference-gateway",
+      "description": "Local AMD GPU serving gateway example with routing, streaming, caching and retrieval integration."
     },
     {
       "id": "github:pmorissette/bt",
@@ -2531,6 +2678,13 @@
       "description": "Memory allocator library; no performance or memory-safety testing."
     },
     {
+      "id": "github:rick1330/ibex-harness",
+      "name": "IBEX Harness",
+      "category": "Agent Memory",
+      "url": "https://github.com/Rick1330/ibex-harness",
+      "description": "Self-hosted memory and context infrastructure reference for AI agents."
+    },
+    {
       "id": "github:rindig/icm-architect",
       "name": "ICM Architect",
       "category": "Agent Frameworks",
@@ -2545,11 +2699,25 @@
       "description": "Self-hosted charting, bar replay and paper-trading reference. No broker connection, gold coverage or performance validation."
     },
     {
+      "id": "github:rmems/blackwell-kernel-lab",
+      "name": "Blackwell Kernel Lab",
+      "category": "Model Training",
+      "url": "https://github.com/rmems/blackwell-kernel-lab",
+      "description": "CUDA training and fine-tuning kernel experiments for Blackwell GPUs."
+    },
+    {
       "id": "github:rocm/flydsl",
       "name": "FlyDSL",
       "category": "Model Optimization",
       "url": "https://github.com/ROCm/FlyDSL",
       "description": "Domain-specific language for developing GPU kernels in the ROCm ecosystem."
+    },
+    {
+      "id": "github:royosherove/superglass",
+      "name": "Superglass",
+      "category": "Interfaces",
+      "url": "https://github.com/royosherove/superglass",
+      "description": "Local software architecture diagram editor with 2D and 3D views, diagram automation interfaces and traffic simulation; results not benchmarked."
     },
     {
       "id": "github:run-llama/llama_index",
@@ -2587,6 +2755,13 @@
       "description": "Browser automation skill reference for testing authorized pages. No browser sessions were accessed."
     },
     {
+      "id": "github:sayomiyori/miyori",
+      "name": "Miyori",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/sayomiyori/Miyori",
+      "description": "Self-hosted agent workspace reference for local GPU model serving, MCP and media routing; throughput claims unverified."
+    },
+    {
       "id": "github:scaleapi/agentenv-framework",
       "name": "AgentEnv Framework",
       "category": "Evaluation & Observability",
@@ -2599,6 +2774,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/scarletkc/vexor",
       "description": "Semantic file and code search tool with documented agent integration. No repository content was indexed or transmitted."
+    },
+    {
+      "id": "github:semenchikpaha/kepler-llm",
+      "name": "KeplerAI",
+      "category": "Local Inference",
+      "url": "https://github.com/semenchikpaha/kepler-llm",
+      "description": "CPU/GPU LLM inference reference for NVIDIA Kepler devices."
     },
     {
       "id": "github:semianalysisai/inferencex",
@@ -2676,6 +2858,13 @@
       "category": "Evaluation & Observability",
       "description": "Defensive inventory and security review reference for installed agent components. No local configuration, skills or logs were scanned or shared.",
       "url": "https://github.com/snyk/agent-scan"
+    },
+    {
+      "id": "github:sotream/normkompass",
+      "name": "Normkompass",
+      "category": "RAG & Search",
+      "url": "https://github.com/sotream/normkompass",
+      "description": "Citation-grounded retrieval reference for regulated documents using a German legal-text demo corpus; not legal advice or verified legal accuracy."
     },
     {
       "id": "github:spiceai/spiceai",
@@ -2776,6 +2965,13 @@
       "description": "CTranslate2-based Whisper inference implementation."
     },
     {
+      "id": "github:tahadeab-ai/edge-modelops-registry",
+      "name": "Edge ModelOps Registry",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/tahadeab-ai/edge-modelops-registry",
+      "description": "Model registry reference for edge deployments, metadata and digest verification."
+    },
+    {
       "id": "github:tenderlove/zruby",
       "url": "https://github.com/tenderlove/zruby",
       "name": "ZRuby",
@@ -2816,6 +3012,13 @@
       "category": "Multimodal AI",
       "url": "https://github.com/TiElixir/blender-anything",
       "description": "Agent skill for reconstructing editable Blender scenes from authorized video."
+    },
+    {
+      "id": "github:tiendil/feeds.fun",
+      "name": "Feeds Fun",
+      "category": "Interfaces",
+      "url": "https://github.com/Tiendil/feeds.fun",
+      "description": "News reader for tagging, scoring and filtering feed items with optional model-assisted labeling; external providers and data flows not assessed."
     },
     {
       "id": "github:timescale/pg-aiguide",
@@ -3082,6 +3285,13 @@
       "name": "yt-dlp",
       "category": "Video & Content",
       "description": "Media metadata and download project; use only with permission and applicable site terms."
+    },
+    {
+      "id": "github:yuer-dsl/codex-probe",
+      "name": "Codex Probe",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/yuer-dsl/codex-probe",
+      "description": "Workflow diagnostics and acceptance-test reference for comparing agent prompts, outcomes and regressions."
     },
     {
       "id": "github:yusufkaraaslan/skill_seekers",
