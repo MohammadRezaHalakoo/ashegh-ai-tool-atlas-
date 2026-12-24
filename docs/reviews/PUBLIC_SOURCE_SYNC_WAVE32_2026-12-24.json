@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:alexsis71/postgresql-openai-release",
+      "canonical_repository": "alexsis71/postgresql-openai-release",
+      "source_pin": "e7aa435279603e4d848136abeac97f27f3d8948e",
+      "root_license": "PostgreSQL",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b81cf9aaf290a657792cb54f31a9bce40a249f7b"
+        },
+        {
+          "path": "README.md",
+          "blob": "e042efa908573f1784a4288f77889bef0fb53b98"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:batuhanyilmaz26/agentostat",
+      "canonical_repository": "BatuhanYilmaz26/agentostat",
+      "source_pin": "d4bee34fa9d64980446b35157b1a2b0e0dc9ca8c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "7db5c16f7968697afcd4f28ad73109c38d370e66"
+        },
+        {
+          "path": "README.md",
+          "blob": "5d2f3ad405a0bad986446c96acf4f8890d2e1f5c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:blossom-rt/pattern-recognition-isolet",
+      "canonical_repository": "blossom-rt/pattern-recognition-isolet",
+      "source_pin": "e26d47c77a74819828a21c554d4332df2acefc41",
+      "root_license": "MIT-code;CC-BY-4.0-docs",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b1018312a56b6f419ab07ac17bb70614cddaf7f5"
+        },
+        {
+          "path": "README.md",
+          "blob": "fd9cedc0e55955be0b13dbbc5d4a90cb230149d7"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:cyberfracture/nuski",
+      "canonical_repository": "cyberfracture/nuski",
+      "source_pin": "464c14f364ba2ee731b2aba1abafa8856de6d8ae",
+      "root_license": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041"
+        },
+        {
+          "path": "README.md",
+          "blob": "67f364ec1bb1ec288729803747baa5432e707388"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:data-ai-platform/dsh-semantic-layer",
+      "canonical_repository": "data-ai-platform/dsh-semantic-layer",
+      "source_pin": "aaecead8b4dcd8091034dab1fd67e44d5ee6e473",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4b05389666febeffc6a045b558a396563f62d5b4"
+        },
+        {
+          "path": "README.md",
+          "blob": "c3e0083b447a26e2998c18b33c7f009d1148e586"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:dcz66614/warmupmap",
+      "canonical_repository": "dcz66614/warmupmap",
+      "source_pin": "8f95781740cc63694adcf90c58d6c75fc8f40e61",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "9045c67e68a54faffb90c271fcf30cdc0e59be99"
+        },
+        {
+          "path": "README.md",
+          "blob": "8fed78473b0efbc356bb205d16a29b858b9ec3bf"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ebaker/nix-devenv-templates",
+      "canonical_repository": "ebaker/nix-devenv-templates",
+      "source_pin": "0493993ec365b8dbbed121c82deaf39c687d7978",
+      "root_license": "0BSD",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "21df5960f255f90a8a705e3b91d7d91a8f119fd9"
+        },
+        {
+          "path": "README.md",
+          "blob": "e95bd791921ead72226425c82312d4ee0d4dd011"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:fabwaseem/prowess",
+      "canonical_repository": "fabwaseem/prowess",
+      "source_pin": "142ff232c8b13fda4931ef92548303193d0fa79d",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "cde36f736997e68924be59b2868598cc55c60cab"
+        },
+        {
+          "path": "README.md",
+          "blob": "efc6dd33acbbb94cfedd6d8b0ab87e4abe07eec8"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 8,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

@@ -74,6 +74,21 @@ def build():
     services=json.loads(source_file.read_text(encoding="utf-8"))["items"] if source_file.exists() else []
     service_links="".join(f'<li><a href="{esc(x["url"],quote=True)}" rel="noopener noreferrer">{esc(x["name"])}</a></li>' for x in services)
     service_section=f'<section class="notice"><h2>Official service references | مستندات رسمی سرویس‌ها</h2><p>Documentation links only; not GitHub repository profiles. Account access, pricing, licenses and runtime have not been independently approved. | صرفاً لینک رسمی؛ بدون تأیید اتصال حساب یا اجرای سرویس.</p><ul class="checklist">{service_links}</ul></section>' if services else ""
+    official_file=ROOT/'data/official_registry_references.json'
+    official=json.loads(official_file.read_text(encoding="utf-8"))["items"] if official_file.exists() else []
+    registry_links=[]
+    from urllib.parse import urlparse
+    for item in official:
+        url=item.get("pinned_source_url") or item.get("version_url")
+        parsed=urlparse(url or "")
+        if parsed.scheme!="https" or parsed.netloc not in {"huggingface.co","www.npmjs.com","pypi.org"}:
+            raise ValueError("Unexpected official registry reference URL")
+        if item.get("runtime")!="NOT_RUN":
+            raise ValueError("Registry source reference cannot imply runtime acceptance")
+        ref=item.get("revision") or item.get("version")
+        kind="Model card / exact revision" if item["kind"]=="model" else "Package / publisher-declared version"
+        registry_links.append(f'<li data-registry-id="{esc(item["id"],quote=True)}"><a href="{esc(url,quote=True)}" rel="noopener noreferrer">{esc(item["name"])}</a> · {esc(kind)} · <code>{esc(ref)}</code> · declared terms: {esc(item["registry_license"])} · runtime NOT_RUN</li>')
+    registry_section=f'<section class="notice" id="official-registry-references"><h2>Official model and package registry references | منابع رجیستری مدل و بسته</h2><p>{len(official)} separate registry records, not additional GitHub tool profiles. Model cards and exact revisions, or publisher-declared package versions only. No weights or packages downloaded, no API access/free entitlement or runtime/security acceptance. Package release digests are published metadata, not independently recomputed.</p><p lang="fa" dir="rtl">این منابع جدا از شمار ابزارهای گیت‌هاب‌اند؛ صرفاً کارت مدل، نسخه یا دادهٔ رسمی رجیستری، بدون تأیید اجرا یا دسترسی رایگان.</p><ul class="checklist">{"".join(registry_links)}</ul></section>' if official else ""
     out=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
@@ -96,7 +111,7 @@ def build():
 <p lang="fa" dir="rtl">ثبت منبع به معنی نصب، اجرای اسکیل یا تأیید امنیت نیست. بخش ترید فقط برای چارت تاریخی و بک‌تست است.</p></section>
 <section aria-labelledby="all-categories"><div class="headrow"><h2 id="all-categories">All catalogue categories <span lang="fa" dir="rtl">| همهٔ دسته‌ها</span></h2></div><div class="grid">{''.join(cards)}</div></section>
 {relationship_map(items)}
-{service_section}</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer><script src="../assets/ecosystem-map.js" defer></script></body></html>
+{service_section}{registry_section}</main><footer class="wrap foot"><a href="../index.html">Back to Atlas</a> · Sources only, not endorsements.</footer><script src="../assets/ecosystem-map.js" defer></script></body></html>
 """
     dest=ROOT/'ecosystem'/'index.html'
     dest.parent.mkdir(exist_ok=True)

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:librosa/librosa",
+      "canonical_repository": "librosa/librosa",
+      "source_pin": "052e15f59e858bc32effb31323284a73314eb0c3",
+      "root_license": "ISC",
+      "evidence": [
+        {
+          "path": "LICENSE.md",
+          "blob": "22233a208b8776abdab2efcfb5ee34af616cb1ef"
+        },
+        {
+          "path": "README.md",
+          "blob": "8bb350a2f89beb4ab3294c36e0aff6bb88d89182"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:csteinmetz1/pyloudnorm",
+      "canonical_repository": "csteinmetz1/pyloudnorm",
+      "source_pin": "b8d67bfd3ce5deef872f688fcfa491a0ca69fddd",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "2684041cb9e484ece9a351f9098c00cccc5003f9"
+        },
+        {
+          "path": "README.md",
+          "blob": "3d59317cef91973d1dfdb6954f144099ad107fdd"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
