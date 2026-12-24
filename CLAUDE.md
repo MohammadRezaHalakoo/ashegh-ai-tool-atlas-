@@ -358,3 +358,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 585 metadata-screened; 260 independently pinned source-reference profiles admitted, 325 explicit blockers/remaining source evidence requirements. Separate wave receipts in docs/reviews/. Preserve earlier holds, source-only boundaries, original private provenance, and frozen discovery cursor; no provider credentials, code installation, benchmark or runtime claims. Exact CI/Pages gates required.
 
 2026-12-24 Waves 23–27 + explicit TradingAgents: 269 source-only references; public 1413, private 3865. Exact root provenance, no runtime or dependency/security acceptance; fixed cursor 210 and prior holds preserved. Per-wave receipts in docs.
+
+2026-12-24 Waves 28–35 + explicit audio QA: 174 source-only repository references; 8 separate official model/package registry references; public 1587, private 4139. Exact root provenance, no runtime or dependency/security acceptance; fixed cursor 210 and prior holds preserved. Per-wave receipts in docs.

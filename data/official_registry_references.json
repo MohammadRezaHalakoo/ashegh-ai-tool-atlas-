@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "scope": "Separate official registry source references only, not count of GitHub tools or free API access.",
+  "items": [
+    {
+      "id": "huggingface:generalreasoning/relic-y2k-20b-chat",
+      "kind": "model",
+      "name": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "canonical_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "registry_metadata_url": "https://huggingface.co/api/models/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "revision": "1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
+      "pinned_source_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/tree/1a4170aab71bb16ebc1455c1d95ab3f3d8293e44",
+      "proposed_category": "Foundation Models",
+      "registry_license": "apache-2.0",
+      "license_evidence_type": "CARD_AND_PINNED_ROOT_TERMS",
+      "model_card_evidence": [
+        {
+          "path": "LICENSE",
+          "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/1a4170aab71bb16ebc1455c1d95ab3f3d8293e44/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        },
+        {
+          "path": "NOTICE",
+          "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/1a4170aab71bb16ebc1455c1d95ab3f3d8293e44/NOTICE",
+          "sha256": "869b2c7fec981497be99f259b15858cf12284723cd589f903ea45fd5b4287a08",
+          "bytes": 52,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        },
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/1a4170aab71bb16ebc1455c1d95ab3f3d8293e44/README.md",
+          "sha256": "57a1eba665b2e5ce93a42ab078e2bcc93f005d35849a01b6cd6e381cdeb346b0",
+          "bytes": 12093,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "huggingface:huggingfaceswarms/smolswarm-9b",
+      "kind": "model",
+      "name": "HuggingFaceSwarms/SmolSwarm-9B",
+      "canonical_url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "registry_metadata_url": "https://huggingface.co/api/models/HuggingFaceSwarms/SmolSwarm-9B",
+      "revision": "55ca9d12254c77e106da4db89efb69212258b451",
+      "pinned_source_url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/tree/55ca9d12254c77e106da4db89efb69212258b451",
+      "proposed_category": "Foundation Models",
+      "registry_license": "apache-2.0",
+      "license_evidence_type": "PINNED_CARD_DECLARATION_ONLY",
+      "model_card_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/blob/55ca9d12254c77e106da4db89efb69212258b451/README.md",
+          "sha256": "72cec467d6685dda1099a37809759eb4f614d308ed3cb4028932a3600f5c6bb9",
+          "bytes": 19472,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "huggingface:ista-daslab/muse-glimmer-1.5-30b-gsq-rco-gguf",
+      "kind": "model",
+      "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "canonical_url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "registry_metadata_url": "https://huggingface.co/api/models/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "revision": "910b6e20c9764098ef08b708df2e2be98a3c8394",
+      "pinned_source_url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF/tree/910b6e20c9764098ef08b708df2e2be98a3c8394",
+      "proposed_category": "Model Optimization",
+      "registry_license": "apache-2.0",
+      "license_evidence_type": "PINNED_CARD_DECLARATION_ONLY",
+      "model_card_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF/blob/910b6e20c9764098ef08b708df2e2be98a3c8394/README.md",
+          "sha256": "9eba83ae956784885453319c1babe538cc7d1b8afaa5632f1bdb2876bd06e171",
+          "bytes": 17286,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "huggingface:meta-models/muse-glimmer-1.5-30b",
+      "kind": "model",
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "canonical_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "registry_metadata_url": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B",
+      "revision": "4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+      "pinned_source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+      "proposed_category": "Foundation Models",
+      "registry_license": "apache-2.0",
+      "license_evidence_type": "CARD_AND_PINNED_ROOT_TERMS",
+      "model_card_evidence": [
+        {
+          "path": "LICENSE",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        },
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md",
+          "sha256": "3b95f2f4f54dddb7096d71d6218dcf711b7c1f815610d5baa50c3ec329ca42d6",
+          "bytes": 17412,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "huggingface:meta-models/muse-glimmer-1.5-30b-gguf",
+      "kind": "model",
+      "name": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "canonical_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "registry_metadata_url": "https://huggingface.co/api/models/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+      "pinned_source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/tree/916bf4e6737f6e99751310a7d4c569f21da516aa",
+      "proposed_category": "Model Optimization",
+      "registry_license": "apache-2.0",
+      "license_evidence_type": "CARD_AND_PINNED_ROOT_TERMS",
+      "model_card_evidence": [
+        {
+          "path": "LICENSE",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/blob/916bf4e6737f6e99751310a7d4c569f21da516aa/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        },
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/blob/916bf4e6737f6e99751310a7d4c569f21da516aa/README.md",
+          "sha256": "333487b16f53ce0c97e250fc5b65b042eef59436ad79ffdac7e853c51328531f",
+          "bytes": 17532,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "huggingface:nvidia/nvidia-nemotron-3.5-decision-8b-nvfp4",
+      "kind": "model",
+      "name": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "canonical_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "registry_metadata_url": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "revision": "0fd7092f83574b762c23aef162fe79b1c651b368",
+      "pinned_source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/tree/0fd7092f83574b762c23aef162fe79b1c651b368",
+      "proposed_category": "Model Optimization",
+      "registry_license": "openmdw-1.1",
+      "license_evidence_type": "CARD_AND_PINNED_ROOT_TERMS",
+      "model_card_evidence": [
+        {
+          "path": "LICENSE",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/blob/0fd7092f83574b762c23aef162fe79b1c651b368/LICENSE",
+          "sha256": "2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df",
+          "bytes": 2619,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        },
+        {
+          "path": "NOTICE",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/blob/0fd7092f83574b762c23aef162fe79b1c651b368/NOTICE",
+          "sha256": "26947ba8f9a8b3c1195d8e29b90f5d62e19634c6b7441e9d0fe094257469842d",
+          "bytes": 794,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        },
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/blob/0fd7092f83574b762c23aef162fe79b1c651b368/README.md",
+          "sha256": "c79a6ab5aa87c1511f6ef707589c5df93000c90993fbfec3627e7fe9cc763fe5",
+          "bytes": 29955,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "huggingface:unsloth/muse-glimmer-1.5-30b-gguf",
+      "kind": "model",
+      "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "canonical_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "registry_metadata_url": "https://huggingface.co/api/models/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "revision": "3fd47b689ebdc2e160b537717cae869a85e1811a",
+      "pinned_source_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/tree/3fd47b689ebdc2e160b537717cae869a85e1811a",
+      "proposed_category": "Model Optimization",
+      "registry_license": "apache-2.0",
+      "license_evidence_type": "PINNED_CARD_DECLARATION_ONLY",
+      "model_card_evidence": [
+        {
+          "path": "README.md",
+          "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/blob/3fd47b689ebdc2e160b537717cae869a85e1811a/README.md",
+          "sha256": "8711a27248ab384647213867745d68f192c4397bbf1ff6fe9bef6283553d1fc5",
+          "bytes": 13935,
+          "hash_verification": "PINNED_READ_TEXT_MATCHED_INDEPENDENT_HTTPS_RAW_SHA256"
+        }
+      ],
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "weights_downloaded": false,
+      "weights_entitlement_verified": false,
+      "scope_note": "Public model registry and exact-revision text evidence only. No weights, data, API access, pricing, licenses of upstream training data, performance or safety verified.",
+      "description": "Model card and exact revision reference only."
+    },
+    {
+      "id": "npm:@paperclipai/hermes-paperclip-adapter",
+      "kind": "package",
+      "name": "@paperclipai/hermes-paperclip-adapter",
+      "canonical_url": "https://www.npmjs.com/package/@paperclipai/hermes-paperclip-adapter",
+      "registry_metadata_url": "https://registry.npmjs.org/@paperclipai%2Fhermes-paperclip-adapter/latest",
+      "version": "2026.1221.0",
+      "version_url": "https://www.npmjs.com/package/@paperclipai/hermes-paperclip-adapter/v/2026.1221.0",
+      "proposed_category": "Agent Frameworks",
+      "registry_license": "MIT",
+      "license_evidence_type": "REGISTRY_DECLARED",
+      "release_digest": {
+        "integrity": "sha512-WQ/3UFqFYVLHHSnPWr9mMnN4wrQsGQ+IKwH1JpqJmOx85DgVZYD5jOdG/vtFB6zVUsM4zmn7mCQjQKRJO7IS2A==",
+        "shasum": "1bdc9a24cfd4137752da82111e1017b90d52dc58"
+      },
+      "public_disposition": "VERIFIED_REGISTRY_SOURCE_REFERENCE",
+      "runtime": "NOT_RUN",
+      "verified_registry_metadata": true,
+      "package_downloaded": false,
+      "artifact_digest_independently_recomputed": false,
+      "scope_note": "Published registry metadata and release digest only; package bytes, dependency rights, provider access, pricing, safety and runtime not validated.",
+      "description": "Package registry version and publisher-declared release metadata only."
+    }
+  ]
+}
