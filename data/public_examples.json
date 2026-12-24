@@ -109,6 +109,13 @@
       "description": "Local-model knowledge graph and cited retrieval interface for connected data; storage and connector security not tested."
     },
     {
+      "id": "github:aerele/jarvis",
+      "name": "jarvis",
+      "category": "Automation & Integration",
+      "url": "https://github.com/aerele/jarvis",
+      "description": "ERPNext-oriented assistant reference for querying organizational information and preparing reviewed workflows."
+    },
+    {
       "id": "github:aesoteric-labs/basalt",
       "name": "Basalt",
       "category": "Local Inference",
@@ -282,6 +289,13 @@
       "category": "RAG & Search",
       "description": "Drafts reusable workflows from a documented body of expertise; attribution and source rights are separate.",
       "url": "https://github.com/alchaincyf/nuwa-skill"
+    },
+    {
+      "id": "github:alexi5000/techtideai2",
+      "name": "TechTideAI2",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/Alexi5000/TechTideAI2",
+      "description": "Multi-agent business orchestration harness with run records, approvals and evaluation examples."
     },
     {
       "id": "github:alexsmedile/hormozi-skills",
@@ -725,11 +739,25 @@
       "description": "Task and worktree coordination; permissions were not configured."
     },
     {
+      "id": "github:blueteam-ou/agent-fabric",
+      "name": "agent-fabric",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/BlueTeam-OU/agent-fabric",
+      "description": "Agent-team infrastructure for identity, roles, project memory and coordination across repositories."
+    },
+    {
       "id": "github:bobcat88/footnote",
       "name": "Footnote",
       "category": "Agent Memory",
       "url": "https://github.com/bobcat88/footnote",
       "description": "Rust tool reference for local agent memory, documentation search and code graphs."
+    },
+    {
+      "id": "github:bojieli/opentallas",
+      "name": "OpenTallas",
+      "category": "Model Optimization",
+      "url": "https://github.com/bojieli/OpenTallas",
+      "description": "Exploratory research on model-specific inference silicon, compiler and runtime models; hardware feasibility claims are not independently validated."
     },
     {
       "id": "github:bompus/house-rules",
@@ -870,6 +898,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/Chestnuts-Sisyphus/gittok",
       "description": "GitHub project discovery and browsing interface with generated summaries and categorization."
+    },
+    {
+      "id": "github:chirag8405/notary",
+      "name": "Notary",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/Chirag8405/Notary",
+      "description": "Reference monitor research for evaluating indirect prompt injection defenses and agent provenance."
     },
     {
       "id": "github:chroma-core/chroma",
@@ -1087,6 +1122,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/davila7/claude-code-templates",
       "description": "An open registry of Claude Code agents, commands, skills, hooks and MCP configurations; reference only, with individual components and permissions unreviewed."
+    },
+    {
+      "id": "github:deepak20466/selfheal-mcp-agent",
+      "name": "selfheal-mcp-agent",
+      "category": "AI Coding",
+      "url": "https://github.com/Deepak20466/selfheal-mcp-agent",
+      "description": "Incident-to-patch research project with scoped repository tools, isolated tests and reviewable changes."
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -1894,6 +1936,13 @@
       "description": "Command-line tooling for working with office documents; no private files processed."
     },
     {
+      "id": "github:ipsupport-llc/dra-driver-dri",
+      "name": "dra-driver-dri",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/ipsupport-llc/dra-driver-dri",
+      "description": "Kubernetes resource-allocation driver for GPU memory sharing using Linux render devices."
+    },
+    {
       "id": "github:isaac-sim/isaaclab",
       "name": "Isaac Lab",
       "category": "Learning & Education",
@@ -1964,6 +2013,13 @@
       "description": "Community integration reference for NotebookLM research workflows. No Google account or documents were connected."
     },
     {
+      "id": "github:john-broadway/proximo",
+      "name": "proximo",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/john-broadway/proximo",
+      "description": "Governance-oriented Proxmox client for reviewed infrastructure plans and tracked changes; no production operations tested."
+    },
+    {
       "id": "github:joiha-steven/quireink",
       "name": "quireink",
       "category": "Video & Content",
@@ -1990,6 +2046,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/JoviDeCroock/pracht",
       "description": "Tooling for projecting a shared application graph to browser and agent interfaces."
+    },
+    {
+      "id": "github:jposluns/grc_library",
+      "name": "grc_library",
+      "category": "Learning & Education",
+      "url": "https://github.com/jposluns/grc_library",
+      "description": "Reference library for AI governance, risk and operational control documentation; third-party standards and usage rights are separate."
     },
     {
       "id": "github:juliagpu/metal.jl",
@@ -2333,6 +2396,13 @@
       "name": "MCP Compass",
       "category": "MCP, Skills & Plugins",
       "description": "Directory and recommendation interface; no server or hosted connection reviewed."
+    },
+    {
+      "id": "github:ljwzhaoxiaoniu/dlr",
+      "name": "DLR",
+      "category": "Data Engineering",
+      "url": "https://github.com/ljwzhaoxiaoniu/DLR",
+      "description": "Semantic modeling research with a graph and vector-store service for data-agent workflows; reported benchmarks not reproduced."
     },
     {
       "id": "github:llmquant/awesome-trading-agents",
@@ -2755,6 +2825,13 @@
       "description": "Agent role templates for projects; no app or rules imported."
     },
     {
+      "id": "github:mstar-project/mstar",
+      "name": "mstar",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/mstar-project/mstar",
+      "description": "Multimodal model serving framework; individual model weights and provider requirements are separate."
+    },
+    {
       "id": "github:munsik-kim/inference-lab",
       "name": "Inference Lab (DIOVA)",
       "category": "Evaluation & Observability",
@@ -2900,6 +2977,13 @@
       "category": "Local Inference",
       "description": "Local model hosting workspace; no performance or isolation acceptance.",
       "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "id": "github:ninadphalak/llm-shield-proxy",
+      "name": "LLM-Shield-Proxy",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/ninadphalak/LLM-Shield-Proxy",
+      "description": "Privacy-oriented LLM request proxy with redaction and restoration components; privacy claims not independently tested."
     },
     {
       "id": "github:ninmu-labs/jaikooo",
@@ -3061,6 +3145,13 @@
       "category": "Interfaces",
       "url": "https://github.com/open-webui/open-webui",
       "description": "Self-hostable web interface for AI systems."
+    },
+    {
+      "id": "github:opena2a-org/ai-trust",
+      "name": "ai-trust",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/opena2a-org/ai-trust",
+      "description": "Package risk metadata client for AI tool and agent dependencies; upstream trust scores are not an independent security audit."
     },
     {
       "id": "github:openai/codex",
@@ -3252,6 +3343,13 @@
       "description": "Research code for quantized expert storage and fine-tuning of mixture-of-experts language models."
     },
     {
+      "id": "github:plainsightx/geo-agent",
+      "name": "geo-agent",
+      "category": "RAG & Search",
+      "url": "https://github.com/PlainSightX/geo-agent",
+      "description": "Geospatial question-answering demonstration on public map and planning references; map data and regulatory text have separate terms."
+    },
+    {
       "id": "github:pmipheta/llm-inference-gateway",
       "name": "LLM Inference Gateway",
       "category": "Serving & MLOps",
@@ -3432,6 +3530,20 @@
       "category": "Interfaces",
       "url": "https://github.com/royosherove/superglass",
       "description": "Local software architecture diagram editor with 2D and 3D views, diagram automation interfaces and traffic simulation; results not benchmarked."
+    },
+    {
+      "id": "github:rsasaki0109/localization_zoo",
+      "name": "localization_zoo",
+      "category": "Learning & Education",
+      "url": "https://github.com/rsasaki0109/localization_zoo",
+      "description": "Research collection of localization and odometry algorithm implementations for robotics education and comparison."
+    },
+    {
+      "id": "github:rsasaki0109/rust_robotics",
+      "name": "rust_robotics",
+      "category": "Learning & Education",
+      "url": "https://github.com/rsasaki0109/rust_robotics",
+      "description": "Rust implementations of robotics algorithms for learning and research."
     },
     {
       "id": "github:run-llama/llama_index",
@@ -3686,6 +3798,13 @@
       "description": "Recoverable agent workflow research with checkpoint and failure-recovery concepts."
     },
     {
+      "id": "github:structurescomp/dismech-rods",
+      "name": "dismech-rods",
+      "category": "Learning & Education",
+      "url": "https://github.com/StructuresComp/dismech-rods",
+      "description": "Research simulator for deformation and mechanics of soft structures and robots."
+    },
+    {
       "id": "github:sunil-m02/curiosity-engine",
       "name": "Curiosity Engine",
       "category": "SEO & AI Visibility",
@@ -3733,6 +3852,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/SYSTRAN/faster-whisper",
       "description": "CTranslate2-based Whisper inference implementation."
+    },
+    {
+      "id": "github:tadayukiokada/ggml-hexagon-fusa",
+      "name": "ggml-hexagon-fusa",
+      "category": "Local Inference",
+      "url": "https://github.com/TadayukiOkada/ggml-hexagon-fusa",
+      "description": "An out-of-tree ggml backend for specific Hexagon DSP firmware; hardware and dependency compatibility not independently tested."
     },
     {
       "id": "github:tahadeab-ai/edge-modelops-registry",
