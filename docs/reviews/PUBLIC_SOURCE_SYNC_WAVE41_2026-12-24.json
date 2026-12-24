@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:ktwu01/benchmark-radar",
+      "canonical_repository": "ktwu01/benchmark-radar",
+      "source_pin": "dd40e1c8892601dc3181ec1e43c6fe04f9829a5e",
+      "root_license": "MIT; separate AGPL site and noncommercial data/content",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "70f398e045a581eae72911044cee7a0417975a4f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e0218f7aa7614b82465e3f3dc7db8246a5f241d3"
+        },
+        {
+          "path": "site/LICENSE",
+          "blob": "0c97efd25b5974b974ed9a8a18207bc4f55bb338"
+        },
+        {
+          "path": "LICENSE-CONTENT.md",
+          "blob": "6676f4cad01c26b30fc0e5f7f208fa6475463aaf"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:uncoil-dev/uncoil",
+      "canonical_repository": "Uncoil-dev/Uncoil",
+      "source_pin": "dd8a6a112f65410b71c3cedc6bcae5cfd9683bc8",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6ab12d6007e00a87124c8adef7bf72574c2c4136"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ac567327566448b3f95311c3427b6b2f48e66b26"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

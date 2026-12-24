@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:giskard-ai/giskard-oss",
+      "canonical_repository": "Giskard-AI/giskard-oss",
+      "source_pin": "569cc5caeb643f68aedfc96e65ab2d17279857b5",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d1ac2bcc39c92e296a399bcbcd7ac71929fb70d2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "78040238f14c904fc8e5dcff0c08fc31807518a5"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:deepset-ai/haystack-core-integrations",
+      "canonical_repository": "deepset-ai/haystack-core-integrations",
+      "source_pin": "ea66b12bc463c188836ba8b03d93af1579953fb0",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6d732d3f4df118cb4101f7e3b7cc116e6d3e47b4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6134ab324fc80538d039c03e7545943343d7f105"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:amphoralabs/amphora",
+      "canonical_repository": "amphoralabs/amphora",
+      "source_pin": "0915b65873b43b549d900ea31598155855b13dda",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "22b092c49a9fb011b45d7079ad6e7968c0d89a9c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c3198696c3431a156c1036ad23c4a6dc3fdac863"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:lisresearchgroup/math-rsi",
+      "canonical_repository": "lisresearchgroup/math-rsi",
+      "source_pin": "c49408bb791aa7efde21f605459c0f41ddcfef61",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6be0c7505dbb61e2628b032f15c8adf19d97502a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8fe03d26d87a5e5d4934ee50039ff255eb67406a"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:vincenzo-afk/intelis-agent",
+      "canonical_repository": "vincenzo-afk/Intelis-Agent",
+      "source_pin": "a6ec98174e37ddc43624083b579d4632ee25ed01",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ac5317448e7b7289f0f4746e39c1fa7b4a170cb5"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a5aa8fef986cee95b1df67991815eb201e5491f3"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 5,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

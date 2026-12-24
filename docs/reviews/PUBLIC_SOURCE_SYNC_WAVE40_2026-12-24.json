@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:firefly1office/whale-memory",
+      "canonical_repository": "firefly1office/whale-memory",
+      "source_pin": "6a444beb61af82eb29a3db8027877ac35ad12711",
+      "root_license": "MIT; separate AGPL desktop component",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "20449755ffbca4b4c3d7fd495cc2d73a64417b8f"
+        },
+        {
+          "path": "README.en.md",
+          "blob": "ec26978d13060d84d1811fc2761b2f1d50743618"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f7929ffcb9e882b98547a2fa9518dab80510bd79"
+        },
+        {
+          "path": "desk/LICENSE",
+          "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 1,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

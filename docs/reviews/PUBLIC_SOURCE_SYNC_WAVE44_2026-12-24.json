@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:sfrangulov/minirag-mcp",
+      "canonical_repository": "sfrangulov/minirag-mcp",
+      "source_pin": "d366aa999f75580a1c0833b019d895ae00f511be",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e7de50e4ff7d99ba49bd1b225c176d735ba68820"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "09d89734a368d85f85c2260e1041c7b6718445e2"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:padraigobrien08/stepwise",
+      "canonical_repository": "Padraigobrien08/Stepwise",
+      "source_pin": "30eaea41b856b064463db68b3608ed6ad4c48019",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ba69a72f51244be47a350e2b8013b9285edbef74"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9386bfeccc091942010e0e7298ee56cfd5d029c6"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ayush-s-tomar/agentic-rag-research-assistant",
+      "canonical_repository": "ayush-s-tomar/agentic-rag-research-assistant",
+      "source_pin": "c3929f71dd1d2cf9a1e310b6cef7437a211b8839",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c34a985fd07cbaa30f61ff135a5370891e3d51b1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ef3f75086ee299eb4b6d6a63ef325377e6ad1f7f"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:jmmana/sqlguardllm",
+      "canonical_repository": "jmmana/sqlguardllm",
+      "source_pin": "d014c13245fb4057f42d1f7bc46536ae1ae395a5",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "052d62c72c0dc5ed3a06413adc1d5f7a3d91117a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1800a3f338e2b5d6222f033f88465d39b9307eff"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:neul-labs/ormai",
+      "canonical_repository": "neul-labs/ormai",
+      "source_pin": "8e316748d3ce658075d8324989f4f8cc6b7b9367",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8ef5906c90193d506f48143c6953d02b21b8c2df"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d60aedf8c7c5a26243e98dbaf6cb8a0e82b9bcfc"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 5,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

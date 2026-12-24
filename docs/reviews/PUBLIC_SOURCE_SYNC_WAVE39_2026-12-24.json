@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:kirodotdev/kirocrew",
+      "canonical_repository": "kirodotdev/KiroCrew",
+      "source_pin": "461532ad2dab4e110a91ff24c5654a2036d60c94",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2780972058d4ce6d0bc9fe5927d89f1431a1a4fa"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:nexu-io/opengame",
+      "canonical_repository": "nexu-io/opengame",
+      "source_pin": "b04a5bd0d046902b480cdda3230a81b57f7807d6",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "64ada37d7645ba34cac163b643cb184a77a12df4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:amrito-kundu/llmscribe",
+      "canonical_repository": "AMRITO-KUNDU/llmscribe",
+      "source_pin": "b7bb05c555c29f1eef70d676f42780fc69e2c242",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "597ccc43f01e5e30ff51a9180fbe5cacff34cf52"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:dbpprt/dieter",
+      "canonical_repository": "dbpprt/dieter",
+      "source_pin": "a830e316808e8b85af0849bbe98157d5693f6e3a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "86f9e44de7cfbbfe3b57654fa848d8b5b14282ff"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "200e5738e21093590ceab918cc8605bb9ddb0d55"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 4,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

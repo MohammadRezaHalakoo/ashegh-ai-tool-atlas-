@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:kr4ckhe4d/local-llm-benchmarks",
+      "canonical_repository": "kr4ckhe4d/local-llm-benchmarks",
+      "source_pin": "f50a73cd266e82494965719ec565f2f190400acc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0f0be01739a17403aa05432bec8f7ded24262fb4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6230b752572e43e830bc767c2ead8adde94bb67c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tenstorrent/tt-metal",
+      "canonical_repository": "tenstorrent/tt-metal",
+      "source_pin": "936b91553a4c89f4838397420e5dfde3bd0893af",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "864c89c10e1dc3a6d940c7cc10eda93282cec02d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "9d76862875a74a8236ffc7d5b76674913e0f3b4f"
+        },
+        {
+          "path": "LICENSE_understanding.txt",
+          "blob": "e93218c0424c17e09b70942c35ae71d73dd9794c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:jakubtomsu/ravn",
+      "canonical_repository": "jakubtomsu/ravn",
+      "source_pin": "007415c49a051e131b63437fb3fe1676f4cf77d0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "896c8b168d4dea2db9c2b2d69451934ad3df143d"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "671365fc9f5ea69e23388067a56fdf0b8c157285"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 3,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
