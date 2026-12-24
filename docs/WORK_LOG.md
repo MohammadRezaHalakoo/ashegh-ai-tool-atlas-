@@ -290,3 +290,8 @@ Added 40 independently reverified public upstream source profiles with exact pin
 ## 2026-12-24 — Public source reconciliation wave 16
 
 Added 5 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE16_2026-12-24.json. Exact-head tests and Pages verification required.
+
+
+## 2026-12-24 — Trading Desk open-source research / Wave 17
+
+26 independent upstream source-only research references for historical evaluation, portfolio reporting, journal/dashboard, data schema and time-series methods. Exact pinned root docs; no execution, data access, account credentials, broker connection, signals or benchmark claim. Preserve current HOLDs, alias identities, and existing discovery cursor. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE17_2026-12-24.json.

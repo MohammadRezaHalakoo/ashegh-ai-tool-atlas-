@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:ml4t/diagnostic",
+      "canonical_repository": "ml4t/diagnostic",
+      "source_pin": "9e94401a8df000c4a6385bd7c794a5f6651f226b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "103f352dfefcbf329a53ee3fa1aa051cb3ade3da"
+        },
+        {
+          "path": "README.md",
+          "blob": "b0dbec890dfa50db47df91b1da867dca00771133"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:eslazarev/purged-cross-validation",
+      "canonical_repository": "eslazarev/purged-cross-validation",
+      "source_pin": "374e84d1da8972ad31a98ace0b159de77b80ae39",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "fa3f2c562dfa3f4a23828b368b87e055b5ec63f1"
+        },
+        {
+          "path": "README.md",
+          "blob": "79ec2c30dcf12b8be68a96e5f6e48717d9ff5643"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:skfolio/skfolio",
+      "canonical_repository": "skfolio/skfolio",
+      "source_pin": "f12502222bce8f38522a54537272beee593bdd20",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "96b2a96a077c8daad196a2fc093e585942f67101"
+        },
+        {
+          "path": "README.rst",
+          "blob": "c213800983659e9946a45711086512fc2a2e7d5a"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ranaroussi/quantstats",
+      "canonical_repository": "ranaroussi/quantstats",
+      "source_pin": "d1a214fb906e76f974f45cdccf923b601c67a756",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "README.md",
+          "blob": "fa7a47c223b0b8ee5069c4ba633b54e6b0d1db80"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mhallsmoore/qstrader",
+      "canonical_repository": "mhallsmoore/qstrader",
+      "source_pin": "4c59e1584e83fcc2be644b820f827c0dd1b45c02",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "dd6697a629d210020c84ee305d2398726c6c4395"
+        },
+        {
+          "path": "README.md",
+          "blob": "967f7b815cd09b41607470e8a961167aba14176a"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pmorissette/ffn",
+      "canonical_repository": "pmorissette/ffn",
+      "source_pin": "e8650d4d36c6df1a5138394124c9d1af7a7ded0a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "73da17e081f72c9360ae1a9cb071776f44a2453b"
+        },
+        {
+          "path": "README.md",
+          "blob": "43e9699f551bf75b4c097401df296f09c9c39e29"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:cvxgrp/cvxportfolio",
+      "canonical_repository": "cvxgrp/cvxportfolio",
+      "source_pin": "351c782b9b8b395c1a5f886b77e0d55f1bc9396e",
+      "root_license": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "53d1f3d01864c35841739c55aeba9700657627b7"
+        },
+        {
+          "path": "README.rst",
+          "blob": "5ad5b8e4968ae76bba5c26ec81c9c90b05c31407"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:luxalgo/trade-journal",
+      "canonical_repository": "LuxAlgo/trade-journal",
+      "source_pin": "31b99fd9470cb63829fa29c474d2744f9fc05c74",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "98a68df305c9485e8688cbbc1382801b66b6da04"
+        },
+        {
+          "path": "README.md",
+          "blob": "36c1fbefedcfb5978b07ca3193aa73caa20597a1"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:thequantum-dev/journedge",
+      "canonical_repository": "TheQuantum-Dev/journedge",
+      "source_pin": "bfd12e2b659f127ed8b7eaf2d7cea62176c1da8b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "f25171ec8c4765af60a387392509cfd970b814f6"
+        },
+        {
+          "path": "README.md",
+          "blob": "fe9b523e6c9320b2d1a01c0cbc6477b14d31bce3"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:marketcalls/openstatz",
+      "canonical_repository": "marketcalls/openstatz",
+      "source_pin": "b8b0459a8ee55f124112b5e83598d669c8c63409",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "4da7b04c2fa9a1b5abacc62572e57d8aca05825a"
+        },
+        {
+          "path": "README.md",
+          "blob": "1b204b2eaa282073c90914367df19993fb0f0f5d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:klinecharts/klinechart",
+      "canonical_repository": "klinecharts/KLineChart",
+      "source_pin": "4a67cb9c0ac5395b0f0c65197ba5c1230b09cda0",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "ac33124ef8e02673bb53df28a1f5372293ba572c"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "f7811d3f51a02453288fc5c99b238fce279d80ce"
+        },
+        {
+          "path": "README.md",
+          "blob": "b39c563e90b9f9e355c4aa726ecdce26bab2cf11"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:earlisreal/ejournal",
+      "canonical_repository": "earlisreal/eJournal",
+      "source_pin": "ea3bd2c218034feb1b1ca3b187538e17a01aa47b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4a2e4bebfc013d94ed884f9bddc8beead62d9c65"
+        },
+        {
+          "path": "README.md",
+          "blob": "f3045d47387bd035b15f05b5c5cf8ae44244c72d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:honzaprikryl/tradenza",
+      "canonical_repository": "HonzaPrikryl/Tradenza",
+      "source_pin": "5be6f31c2330ee51efbe23c0bc4d4c3a296bd5bd",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "03a7bf010919077f91e44b5b7734d088a7dff70a"
+        },
+        {
+          "path": "README.md",
+          "blob": "ac0ef59e5cfb39cf219c1899eaf6bb83e9786868"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tarcisioallyson/forexreplaysystem",
+      "canonical_repository": "tarcisioallyson/forexreplaysystem",
+      "source_pin": "987ff29a9d5c547d4d456039bc5872a3583c4421",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "188b11a0483d46fd1376af1473d219c1508f10e0"
+        },
+        {
+          "path": "README.md",
+          "blob": "018abd54baffcbf0607fef9aa6323b32b714bda8"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:stefan-jansen/pyfolio-reloaded",
+      "canonical_repository": "stefan-jansen/pyfolio-reloaded",
+      "source_pin": "1379aa98bf18e7b0ede08fd9767a158c7007d194",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "99d6c89b3ff1b8d91a14d3167df1ed45dc0268f5"
+        },
+        {
+          "path": "README.md",
+          "blob": "5c997eeefbc84c4536e2e257053651e501300762"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:blue-yonder/tsfresh",
+      "canonical_repository": "blue-yonder/tsfresh",
+      "source_pin": "5e5d84e4df6b6db840b8b8fa7226102202a847f7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "8bfb04f23477f39c877dfa93054f1c50ec0198b3"
+        },
+        {
+          "path": "README.md",
+          "blob": "4fd6c3779e4667177913c3573ebcb64317a5be09"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:aeon-toolkit/aeon",
+      "canonical_repository": "aeon-toolkit/aeon",
+      "source_pin": "e97dadc35a3fbc52532a7fe24d6ecc34dbdd7980",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4b43a1098f32b71a797b1abc222b2fa540cc52dc"
+        },
+        {
+          "path": "README.md",
+          "blob": "4e791ed4d8965303c6847d4df216f1a27a22ad2b"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:sktime/sktime",
+      "canonical_repository": "sktime/sktime",
+      "source_pin": "a1bf0ac3dfda95c0398ddb3d2a247527daa8185a",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "e321b92c174d19654c0bf83f6ee73f50b024f92c"
+        },
+        {
+          "path": "README.md",
+          "blob": "fc7876a5bb8138a36ca57bcc9d7d254566dff29b"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:nixtla/statsforecast",
+      "canonical_repository": "Nixtla/statsforecast",
+      "source_pin": "16c33ee2bf9a4699e7fb1b57902d396a1fd9c08d",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c9ab762f4eeb5b3161f467d31e9854911ec3bc4a"
+        },
+        {
+          "path": "README.md",
+          "blob": "ff442b83c2495bc383e151d4cc1e7009e0db93b4"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:statsmodels/statsmodels",
+      "canonical_repository": "statsmodels/statsmodels",
+      "source_pin": "db016b725fd397d20f156184c9eda609f01f1158",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "47cd54eec489af242da0e1a9fe00f1ed15cf2e69"
+        },
+        {
+          "path": "README.md",
+          "blob": "e78591cae145302b49c779a9ef736a3fb22e78cd"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:deepcharles/ruptures",
+      "canonical_repository": "deepcharles/ruptures",
+      "source_pin": "c68032c198b98b73abfd3f13944f6bfd643f521a",
+      "root_license": "BSD-2-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4ec697417a14a873a6d82436ebe4a61d5f51f345"
+        },
+        {
+          "path": "README.md",
+          "blob": "29cb7efbc3bb61ef89e9bf4af36e157a4ac076c8"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tslearn-team/tslearn",
+      "canonical_repository": "tslearn-team/tslearn",
+      "source_pin": "11237286a1f5042f30d96a854863e56581240625",
+      "root_license": "BSD-2-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "e3436e07e99fe2de2c7c2aadc2ed58b2b5b2fe01"
+        },
+        {
+          "path": "README.md",
+          "blob": "78b5501e5dceffe670b4689ba3b818260776f772"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:unionai-oss/pandera",
+      "canonical_repository": "unionai-oss/pandera",
+      "source_pin": "4f955173ef206b29de13b11301498a98ab7ee781",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "77d3743720e5d45f8867207178e8155dd562e71d"
+        },
+        {
+          "path": "README.md",
+          "blob": "0d51ef9f121bc419cc263895aa4471197d9063e1"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:gerrymanoim/exchange_calendars",
+      "canonical_repository": "gerrymanoim/exchange_calendars",
+      "source_pin": "eb6e13dbd430ab3dfc9770d19a419defa99b626f",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "a49122d9e24358e10888c8ff540a1c3348dcc11d"
+        },
+        {
+          "path": "README.md",
+          "blob": "004af1618cffd6ca11621e8b8ebbd6e35de38f93"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:rsheftel/pandas_market_calendars",
+      "canonical_repository": "rsheftel/pandas_market_calendars",
+      "source_pin": "4d7203ee8f94345d74abd191eca4a066f4dd6d11",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "669a260523f584bee791fbfa075611500e0e78d2"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "01628bd0c1882b635905dd8eaf9477a76190a687"
+        },
+        {
+          "path": "README.rst",
+          "blob": "ade9e640ba36ca4b1f1b7d12dcc88d21070f632d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mortada/fredapi",
+      "canonical_repository": "mortada/fredapi",
+      "source_pin": "d0a0ba3001ebbbceafdcbdd3eb23828f0537cdff",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5c304d1a4a7b439f767990bf1360d3283e45d0ee"
+        },
+        {
+          "path": "README.md",
+          "blob": "993caa4a589813635659acd20040c70e5cc0999b"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 26,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
