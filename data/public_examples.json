@@ -2265,6 +2265,13 @@
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
+      "id": "github:cortexkit/magic-context",
+      "name": "magic-context",
+      "category": "Agent Memory",
+      "description": "Context and memory management for coding agents; retention, privacy and token-saving claims not independently tested.",
+      "url": "https://github.com/cortexkit/magic-context"
+    },
+    {
       "id": "github:cosmiclaca/cairnmark",
       "name": "CairnMark",
       "category": "Evaluation & Observability",
@@ -2354,6 +2361,13 @@
       "category": "AI Infrastructure",
       "url": "https://github.com/crocodile-labs/openmoat",
       "description": "Local policy and audit framework for controlling agent tool access; security functionality not independently evaluated."
+    },
+    {
+      "id": "github:crossgl/crosstl",
+      "name": "crosstl",
+      "category": "AI Infrastructure",
+      "description": "Intermediate-language translation of GPU shaders and compute kernels; compatibility and correctness not independently tested.",
+      "url": "https://github.com/CrossGL/crosstl"
     },
     {
       "id": "github:crzyc0d3r/mcp-sql-agent-rl",
@@ -2811,6 +2825,13 @@
       "url": "https://github.com/dharmvachhani/SetuDB"
     },
     {
+      "id": "github:dialectmaterial/extensa",
+      "name": "extensa",
+      "category": "Serving & MLOps",
+      "description": "Native C++/CUDA serving for mixture-of-experts models using storage-backed weight loading; hardware benchmarks and model rights remain unverified.",
+      "url": "https://github.com/dialectmaterial/extensa"
+    },
+    {
       "id": "github:diasso-dev/diasso-scan",
       "name": "Diasso Scan",
       "category": "Evaluation & Observability",
@@ -2900,6 +2921,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/Dodai0419/breakout-panel",
       "description": "Prototype for visualizing publicly reported repository growth; derived MIT notices included in the root license."
+    },
+    {
+      "id": "github:dokimos-dev/dokimos",
+      "name": "dokimos",
+      "category": "Evaluation & Observability",
+      "description": "Java and Kotlin LLM evaluation framework for response checks, tool calls and regression testing; no evaluation or service execution performed.",
+      "url": "https://github.com/dokimos-dev/dokimos"
     },
     {
       "id": "github:domehahn/skgate",
@@ -4370,6 +4398,13 @@
       "category": "Local Inference",
       "url": "https://github.com/hxyulin/siphon-engine",
       "description": "Native Rust inference engine spanning CPU and several GPU backends; code dual licensed, model rights separate."
+    },
+    {
+      "id": "github:hyperb1iss/sibyl",
+      "name": "sibyl",
+      "category": "Agent Memory",
+      "description": "Cross-agent knowledge graph and shared task memory; access controls, retention and runtime not assessed.",
+      "url": "https://github.com/hyperb1iss/sibyl"
     },
     {
       "id": "github:hzmmohamed/layout-probe",
@@ -6997,6 +7032,13 @@
       "description": "Local agent history retrieval reference; reported benchmarking and private-history access not independently exercised."
     },
     {
+      "id": "github:narwhal-inference/narwhal",
+      "name": "Narwhal",
+      "category": "Serving & MLOps",
+      "description": "Disaggregated LLM prefill and decode orchestration across inference engines; deployment and performance not tested.",
+      "url": "https://github.com/narwhal-inference/Narwhal"
+    },
+    {
       "id": "github:naturelle137/foliosimlab",
       "name": "FolioSimLab",
       "category": "Trading Research & Backtesting",
@@ -7107,6 +7149,13 @@
       "name": "OpenDesign",
       "category": "Interfaces",
       "description": "Design workspace; separate hosted service terms and no activation."
+    },
+    {
+      "id": "github:nexusfox88/iso-topology",
+      "name": "iso-topology",
+      "category": "Developer Tooling",
+      "description": "Editable architectural topology diagrams with plan and isometric views; no actual infrastructure connected or changed.",
+      "url": "https://github.com/NexusFox88/iso-topology"
     },
     {
       "id": "github:nghiaxh/clipforge",
@@ -8542,6 +8591,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/RoshBeed/ai-residency",
       "description": "Educational implementation projects covering ML model training, retrieval and service deployment."
+    },
+    {
+      "id": "github:rossoctl/context-guru",
+      "name": "context-guru",
+      "category": "Model Optimization",
+      "description": "Provider-agnostic context reduction and prompt-cache organization; claimed token-cost savings unverified.",
+      "url": "https://github.com/rossoctl/context-guru"
     },
     {
       "id": "github:royosherove/superglass",
@@ -10462,6 +10518,13 @@
       "description": "AI-oriented game-development workspace integrating design and code; media assets and provider rights separate."
     },
     {
+      "id": "github:wici-ai/inferssd",
+      "name": "inferssd",
+      "category": "Serving & MLOps",
+      "description": "SSD-backed mixture-of-experts inference built on llama.cpp; model terms, memory requirements and benchmarks are not independently validated.",
+      "url": "https://github.com/wici-ai/inferssd"
+    },
+    {
       "id": "github:wislonl/ai-engineering-calculators",
       "name": "AI Engineering Calculators",
       "category": "AI Infrastructure",
@@ -10558,6 +10621,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/Wyh-4/enterprise-rag-platform",
       "description": "Self-hosted multimodal document ingestion, retrieval and knowledge-base interface reference."
+    },
+    {
+      "id": "github:wzxsdf/deeprag",
+      "name": "DeepRAG",
+      "category": "RAG & Search",
+      "description": "Self-hosted corrective RAG workflow with retrieval, evidence checks, bounded retries and evaluation; deployment and dataset rights not independently tested.",
+      "url": "https://github.com/wzxsdf/DeepRAG"
     },
     {
       "id": "github:xerj-org/xerj",
@@ -10712,6 +10782,13 @@
       "category": "Agent Memory",
       "description": "Local agent-memory toolset interface for Pydantic AI.",
       "url": "https://github.com/Xylos-Labs/pydantic-ai-agent-memory-mini"
+    },
+    {
+      "id": "github:y0sif/whisrs",
+      "name": "whisrs",
+      "category": "Speech & Audio",
+      "description": "Rust Linux desktop dictation, reading and transcription interface with offline and cloud speech options; no microphone, audio or external services accessed.",
+      "url": "https://github.com/y0sif/whisrs"
     },
     {
       "id": "github:yalcinatilla-dev/atillayalcin-ai-os",
@@ -10901,6 +10978,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/Zackriya-Solutions/meetily",
       "description": "Meeting transcription and notes with on-device options. Recording permission and storage policy are separate."
+    },
+    {
+      "id": "github:zakeryzhu/agent-for-research",
+      "name": "Agent-for-Research",
+      "category": "Learning & Education",
+      "description": "Zotero-integrated research-assistant source for discovery and source review; no library, documents, browser extension or external accounts accessed.",
+      "url": "https://github.com/ZakeryZhu/Agent-for-Research"
     },
     {
       "id": "github:zauberzeug/nicegui",
