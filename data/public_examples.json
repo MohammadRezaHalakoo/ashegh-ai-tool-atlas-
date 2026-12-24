@@ -354,6 +354,13 @@
       "description": "ROCm research harness for profiling and tuning model inference; no speed or compatibility claims verified."
     },
     {
+      "id": "github:amey-thakur/llm-knowledge-lifecycle",
+      "name": "LLM-KNOWLEDGE-LIFECYCLE",
+      "category": "Learning & Education",
+      "url": "https://github.com/Amey-Thakur/LLM-KNOWLEDGE-LIFECYCLE",
+      "description": "Conceptual research framework for the lifecycle of knowledge in language models and associated evaluation metrics."
+    },
+    {
       "id": "github:ameyaki/retrieval-observatory",
       "name": "Retrieval Observatory",
       "category": "Evaluation & Observability",
@@ -373,6 +380,27 @@
       "category": "Speech & Audio",
       "description": "Chord and lyric alignment research interface for authorized music; media rights and model output not reviewed.",
       "url": "https://github.com/anandude/chordex"
+    },
+    {
+      "id": "github:aniketatgithub/compactionguard",
+      "name": "compactionguard",
+      "category": "Agent Memory",
+      "url": "https://github.com/aniketatgithub/compactionguard",
+      "description": "Context-compaction review reference for preserving project constraints and auditing retention."
+    },
+    {
+      "id": "github:aniketatgithub/conformal-gate",
+      "name": "conformal-gate",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/aniketatgithub/conformal-gate",
+      "description": "Research implementation of calibrated emission and abstention decisions for language-model responses."
+    },
+    {
+      "id": "github:aniketatgithub/shardeval",
+      "name": "shardeval",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/aniketatgithub/shardeval",
+      "description": "Evaluation reference for measuring accuracy changes when multi-turn tasks are divided into smaller contexts."
     },
     {
       "id": "github:anjok07/ultimatevocalremovergui",
@@ -774,6 +802,13 @@
       "description": "Agent-team infrastructure for identity, roles, project memory and coordination across repositories."
     },
     {
+      "id": "github:bo117/mindvm",
+      "name": "MindVM",
+      "category": "Agent Memory",
+      "url": "https://github.com/bo117/MindVM",
+      "description": "Offline research implementation of branching and virtual-memory abstractions for language-model context."
+    },
+    {
       "id": "github:bobcat88/footnote",
       "name": "Footnote",
       "category": "Agent Memory",
@@ -1131,6 +1166,13 @@
       "description": "Local policy and audit framework for controlling agent tool access; security functionality not independently evaluated."
     },
     {
+      "id": "github:ctasca/spechatch",
+      "name": "spechatch",
+      "category": "AI Coding",
+      "url": "https://github.com/ctasca/spechatch",
+      "description": "Specification-driven development workspace with atomic requirements, dependencies and linked regression tests."
+    },
+    {
       "id": "github:czlonkowski/n8n-mcp",
       "name": "n8n MCP",
       "category": "MCP, Skills & Plugins",
@@ -1271,6 +1313,13 @@
       "description": "Shared agent memory project with MCP and hybrid retrieval interfaces."
     },
     {
+      "id": "github:dslthu/trace-lab",
+      "name": "trace-lab",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/dslthu/trace-lab",
+      "description": "Observability and analysis tooling for agent trajectories and model inference-cache diagnostics."
+    },
+    {
       "id": "github:dungactvn/kma-ai-lab",
       "name": "KMAI",
       "category": "Evaluation & Observability",
@@ -1304,6 +1353,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/eai-support/eai",
       "description": "Command-line source for scaffolding and configuring enterprise AI applications."
+    },
+    {
+      "id": "github:eamonpluto/crewbus",
+      "name": "crewbus",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/eamonpluto/crewbus",
+      "description": "Local collaboration layer for coding-agent task coordination, review and persistent project records."
     },
     {
       "id": "github:eduardohenrique15/flight-delay-radar",
@@ -1374,6 +1430,13 @@
       "category": "SEO & AI Visibility",
       "url": "https://github.com/ericosiu/ai-marketing-skills",
       "description": "Marketing workflow skills, references only."
+    },
+    {
+      "id": "github:escoffier-labs/brigadestack",
+      "name": "brigadestack",
+      "category": "Agent Memory",
+      "url": "https://github.com/escoffier-labs/brigadestack",
+      "description": "Shared project-memory and task-handoff architecture for coding-agent coordination."
     },
     {
       "id": "github:esengine/deepseek-reasonix",
@@ -1495,11 +1558,25 @@
       "description": "Visual builder for LLM and agent workflows."
     },
     {
+      "id": "github:fluxvita/saveslot",
+      "name": "saveslot",
+      "category": "Data Engineering",
+      "url": "https://github.com/fluxvita/saveslot",
+      "description": "Versioned shared data store with change history and undo support for agent workflows."
+    },
+    {
       "id": "github:foundationagents/metagpt",
       "name": "MetaGPT",
       "category": "Agent Frameworks",
       "url": "https://github.com/FoundationAgents/MetaGPT",
       "description": "Multi-agent role-coordination framework. Existing private historical ID preserved; add public canonical reference only."
+    },
+    {
+      "id": "github:frankofpm/rsl",
+      "name": "RSL",
+      "category": "Model Optimization",
+      "url": "https://github.com/FrankoFPM/RSL",
+      "description": "Replication-package reference for a systematic review of edge LLM optimization; data and code terms are distinct."
     },
     {
       "id": "github:freshtechbro/claudedesignskills",
@@ -1754,6 +1831,20 @@
       "description": "MCP integration linking Claude Code with Codex for collaborative coding; authorization and execution untested."
     },
     {
+      "id": "github:hakulab/agent-memory",
+      "name": "agent-memory",
+      "category": "Agent Memory",
+      "url": "https://github.com/hakulab/agent-memory",
+      "description": "Agent memory architecture intended for persistent context across coding-assistant sessions."
+    },
+    {
+      "id": "github:hanklin9188/kvpareto",
+      "name": "KVPareto",
+      "category": "Model Optimization",
+      "url": "https://github.com/hanklin9188/KVPareto",
+      "description": "Research code for hardware-aware key-value cache layout optimization; reported speed and accuracy not reproduced."
+    },
+    {
       "id": "github:hanyeol/model-compose",
       "name": "model-compose",
       "category": "Multimodal AI",
@@ -1852,6 +1943,13 @@
       "url": "https://github.com/HKUDS/LightRAG"
     },
     {
+      "id": "github:hkust-sail/tinyexp",
+      "name": "tinyexp",
+      "category": "Learning & Education",
+      "url": "https://github.com/HKUST-SAIL/tinyexp",
+      "description": "Compact CPU-oriented deep-learning experiment examples for studying model algorithms; bundled upstream components have separate terms."
+    },
+    {
       "id": "github:hu3rror/pi-matt-subagent",
       "name": "Pi Matt Subagent",
       "category": "MCP, Skills & Plugins",
@@ -1936,6 +2034,13 @@
       "description": "Self-hosted source registry for reusable agent skills and versioned packages; deployment not tested."
     },
     {
+      "id": "github:ihorleleka/local-rag-wiki",
+      "name": "Local-Rag-Wiki",
+      "category": "RAG & Search",
+      "url": "https://github.com/ihorleleka/Local-Rag-Wiki",
+      "description": "Repository-specific retrieval service for Markdown project notes, contracts and decisions."
+    },
+    {
       "id": "github:imagemagick/imagemagick",
       "name": "ImageMagick",
       "category": "Developer Tooling",
@@ -2004,6 +2109,13 @@
       "category": "Learning & Education",
       "description": "General robot-learning simulation research framework; additional licensing and models require separate review.",
       "url": "https://github.com/isaac-sim/IsaacLab"
+    },
+    {
+      "id": "github:ivgenich/durable-upgrade-agent",
+      "name": "durable-upgrade-agent",
+      "category": "AI Coding",
+      "url": "https://github.com/ivgenich/durable-upgrade-agent",
+      "description": "Dependency-update repair workflow with separate test verification and human-approved patch review."
     },
     {
       "id": "github:jakeschincariol/founder-skill",
@@ -2489,6 +2601,13 @@
       "description": "Visual canvas project reference; no user data or external service accessed."
     },
     {
+      "id": "github:lokmen-abid/ml-linter",
+      "name": "ML-Linter",
+      "category": "Developer Tooling",
+      "url": "https://github.com/lokmen-abid/ML-Linter",
+      "description": "Static checks for common machine-learning experiment problems such as data leakage and missing reproducibility settings."
+    },
+    {
       "id": "github:lovell/sharp",
       "name": "sharp",
       "category": "Developer Tooling",
@@ -2643,6 +2762,13 @@
       "description": "Framework for diagnostic experiments after fine-tuning failures; external compute may be required."
     },
     {
+      "id": "github:mbeps/ai-client",
+      "name": "ai-client",
+      "category": "Interfaces",
+      "url": "https://github.com/mbeps/ai-client",
+      "description": "Conversational workspace with branching message history, document retrieval and external tool integrations."
+    },
+    {
       "id": "github:mcerqua/openvoiceui",
       "name": "OpenVoiceUI",
       "category": "Speech & Audio",
@@ -2776,6 +2902,13 @@
       "description": "Desktop video and audio trimming and remuxing tool based on FFmpeg."
     },
     {
+      "id": "github:milankatira/querydig",
+      "name": "querydig",
+      "category": "Developer Tooling",
+      "url": "https://github.com/milankatira/querydig",
+      "description": "Static source inspection reference for inefficient database-query patterns in application code."
+    },
+    {
       "id": "github:mindfold-ai/trellis",
       "name": "Trellis",
       "category": "MCP, Skills & Plugins",
@@ -2809,6 +2942,13 @@
       "category": "Speech & Audio",
       "description": "Offline speech-to-text CLI, OpenAI-compatible local API and Persian-first browser application built around TinyASR; TXT/SRT/VTT exports. Source reference only.",
       "url": "https://github.com/MMTE/anchochak"
+    },
+    {
+      "id": "github:model-delivery/registry",
+      "name": "registry",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/model-delivery/registry",
+      "description": "Self-hosted model and dataset registry reference; upstream asset permissions and storage requirements remain separate."
     },
     {
       "id": "github:modelcloud/gptqmodel",
@@ -2951,6 +3091,13 @@
       "description": "Workflow automation platform; inspect licensing before deployment."
     },
     {
+      "id": "github:n8n-io/nod",
+      "name": "nod",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "Personal-agent reference from n8n for computer-assisted workflows and reviewed actions; no account access or runtime tested."
+    },
+    {
       "id": "github:nadeemcite/llm-research-papers",
       "name": "LLM Research Papers",
       "category": "Learning & Education",
@@ -3054,6 +3201,13 @@
       "category": "Local Inference",
       "description": "Local model hosting workspace; no performance or isolation acceptance.",
       "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "id": "github:nikolasmarkou/fsm_llm",
+      "name": "fsm_llm",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/NikolasMarkou/fsm_llm",
+      "description": "Finite-state machine architecture for structuring language-model workflows."
     },
     {
       "id": "github:ninadphalak/llm-shield-proxy",
@@ -3420,6 +3574,13 @@
       "url": "https://github.com/pierridotite/mobile-agent-testers"
     },
     {
+      "id": "github:pinguincharming/pichy-db",
+      "name": "pichy-db",
+      "category": "Data Engineering",
+      "url": "https://github.com/pinguincharming/pichy-db",
+      "description": "Desktop database client with query organization, result comparison and an MCP interface; use only with authorized databases."
+    },
+    {
       "id": "github:pjordanandrsn/experts4bit-qlora",
       "name": "experts4bit-qlora",
       "category": "Model Optimization",
@@ -3544,6 +3705,13 @@
       "category": "Local Inference",
       "url": "https://github.com/raytone-lab/awesome-local-inference-recipes",
       "description": "Hardware and inference reference directory with source-linked measurements; data and original sources have separate terms."
+    },
+    {
+      "id": "github:rebaseandpanic/progon",
+      "name": "progon",
+      "category": "Developer Tooling",
+      "url": "https://github.com/rebaseandpanic/progon",
+      "description": "Shared test-environment workflow for structured test results and code-change evaluation."
     },
     {
       "id": "github:restic/restic",
@@ -3707,6 +3875,13 @@
       "description": "Semantic file and code search tool with documented agent integration. No repository content was indexed or transmitted."
     },
     {
+      "id": "github:sciknoworg/yescieval",
+      "name": "YESciEval",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/sciknoworg/YESciEval",
+      "description": "Scientific question-answering evaluation reference using language-model judges; accuracy claims not independently tested."
+    },
+    {
       "id": "github:scrapy/scrapy",
       "name": "Scrapy",
       "category": "Data Engineering",
@@ -3726,6 +3901,13 @@
       "category": "Evaluation & Observability",
       "description": "Benchmark and comparison project for inference systems.",
       "url": "https://github.com/SemiAnalysisAI/InferenceX"
+    },
+    {
+      "id": "github:semoglou/cart",
+      "name": "cart",
+      "category": "Data Engineering",
+      "url": "https://github.com/semoglou/cart",
+      "description": "Research code for clustering recurring narratives and constructing taxonomies; results have not been independently reproduced."
     },
     {
       "id": "github:seraphinastudios/tilewright-renderer",
@@ -3910,6 +4092,13 @@
       "description": "Research simulator for deformation and mechanics of soft structures and robots."
     },
     {
+      "id": "github:sudharsanselvaraj/token-print",
+      "name": "Token-Print",
+      "category": "Learning & Education",
+      "url": "https://github.com/Sudharsanselvaraj/Token-Print",
+      "description": "Interactive transformer architecture and tensor visualization for learning about model inference."
+    },
+    {
       "id": "github:sunil-m02/curiosity-engine",
       "name": "Curiosity Engine",
       "category": "SEO & AI Visibility",
@@ -4036,6 +4225,13 @@
       "url": "https://github.com/timescale/pg-aiguide"
     },
     {
+      "id": "github:tjdskaqks/knowledge-mcp",
+      "name": "knowledge-mcp",
+      "category": "Agent Memory",
+      "url": "https://github.com/tjdskaqks/knowledge-mcp",
+      "description": "Local knowledge and memory MCP service using relational, full-text and vector retrieval."
+    },
+    {
       "id": "github:topoteretes/cognee",
       "name": "Cognee",
       "category": "Agent Memory",
@@ -4111,6 +4307,13 @@
       "category": "Automation & Integration",
       "description": "Open-source customer relationship management platform.",
       "url": "https://github.com/twentyhq/twenty"
+    },
+    {
+      "id": "github:txltedxgod/mlflow-pipeline-orchestrator",
+      "name": "mlflow-pipeline-orchestrator",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/txltedxgod/mlflow-pipeline-orchestrator",
+      "description": "Example service for monitoring metric drift and tracking model versions."
     },
     {
       "id": "github:uditgoenka/autoresearch",
@@ -4209,6 +4412,13 @@
       "category": "Learning & Education",
       "description": "Collaborative mathematical research and notes interface for coding agents; no agent work executed.",
       "url": "https://github.com/VeryMath/co-mathematician"
+    },
+    {
+      "id": "github:victoroide/quarry-rag",
+      "name": "quarry-rag",
+      "category": "RAG & Search",
+      "url": "https://github.com/Victoroide/quarry-rag",
+      "description": "Go reference service for document ingestion, vector retrieval and grounded answers; cloud service terms separate."
     },
     {
       "id": "github:vitali87/code-graph-rag",
@@ -4344,6 +4554,13 @@
       "url": "https://github.com/wshobson/agents"
     },
     {
+      "id": "github:ximosss/visml",
+      "name": "visml",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/ximosss/visml",
+      "description": "Notebook-style reference workspace for organizing machine-learning experiment records."
+    },
+    {
       "id": "github:xinntao/real-esrgan",
       "name": "Real-ESRGAN",
       "category": "Multimodal AI",
@@ -4398,6 +4615,13 @@
       "category": "MCP, Skills & Plugins",
       "description": "Drafts skill packages from authorized documentation and repositories.",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
+    },
+    {
+      "id": "github:yuzhengyyds/agent-loft",
+      "name": "Agent-Loft",
+      "category": "Interfaces",
+      "url": "https://github.com/YuZhengYYDS/Agent-Loft",
+      "description": "Desktop-style interface for coordinating agent tasks, reviewing progress and consolidating reports."
     },
     {
       "id": "github:zackriya-solutions/meetily",
