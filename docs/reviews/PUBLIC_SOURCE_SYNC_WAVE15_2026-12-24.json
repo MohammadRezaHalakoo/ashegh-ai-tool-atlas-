@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:casoon/pine-scripts",
+      "canonical_repository": "casoon/pine-scripts",
+      "source_pin": "4b0bee278c456b92cca8d48fa1e401d012701b27",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4693362ee10a94d2d8a9a02b55852d2c8f0d4e94"
+        },
+        {
+          "path": "README.md",
+          "blob": "9acf854fc2e4c4e5969485d902afa3edb4833d0a"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:elbakramer/pynescript",
+      "canonical_repository": "elbakramer/pynescript",
+      "source_pin": "0b9b4d0b0cd40d7d98c939830ccd06527a90c4d5",
+      "root_license": "LGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0a041280bd00a9d068f503b8ee7ce35214bd24a1"
+        },
+        {
+          "path": "README.md",
+          "blob": "874993e78c03de6fb5458cc120dc1abb576e9721"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:quantmew/pinemew",
+      "canonical_repository": "quantmew/PineMew",
+      "source_pin": "aec2ed84a3566b004904a2f3acc391a784257aa0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "53ceeab0714330b363e280a967179dd37931cf6e"
+        },
+        {
+          "path": "README.md",
+          "blob": "60e8b4ee18ab7d689ad2bd06a5bdb2429a776826"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:khaymat/pyvsmc",
+      "canonical_repository": "Khaymat/pyvsmc",
+      "source_pin": "47f39c53a80635c94c78401a6f6c4ab4007f177c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c559a8d9ecf8aaaec029df671444f9ec6d7b805c"
+        },
+        {
+          "path": "README.md",
+          "blob": "092f011d97bfbeb556fe5d815ba211eb1d4db523"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tickfloor/tickfloor-strategy-research",
+      "canonical_repository": "tickfloor/tickfloor-strategy-research",
+      "source_pin": "3fdbc58613b697652fc41d5e2ece6d3020f092b7",
+      "root_license": "MIT-code; CC-BY-4.0-data",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0181b74e46d559841828f322f5adc8d431f98243"
+        },
+        {
+          "path": "LICENSE-DATA",
+          "blob": "970252810306ae37d59ed8e0c19d1e1e7bff4d2f"
+        },
+        {
+          "path": "README.md",
+          "blob": "44d106635fc55bb501deefcd91d0a6c5b92aacc6"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:steveya/backtester",
+      "canonical_repository": "steveya/backtester",
+      "source_pin": "31efa4e85cb50b581fd201f905aa476fec94ed9a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "6553a1165d98c826cd5b2b93e9dcfa9400932aed"
+        },
+        {
+          "path": "README.md",
+          "blob": "ebbe3feb3cc9799c7186d34c631cd1c9f8edceed"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:idrisimo/backtestkit",
+      "canonical_repository": "idrisimo/backtestkit",
+      "source_pin": "ab71907bd2d987c43ed6f8d9896a20ca3f0ff0bf",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "2390096e0b702c0704fa37e4b8f1bb4776aaaed2"
+        },
+        {
+          "path": "README.md",
+          "blob": "fe57d13c407815f1380703ac7374dae18fb0de1e"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:bfolkens/py-market-profile",
+      "canonical_repository": "bfolkens/py-market-profile",
+      "source_pin": "013ff8ca18a35c3fa12e7c4936c8d6205fe4abce",
+      "root_license": "BSD-root-text",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "85f8c29efebf001985510d31e9e420bbf385d437"
+        },
+        {
+          "path": "README.rst",
+          "blob": "5760440c2c294b267dc51584f1e3caede26a7964"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pedrobraiti/volume-profile-trading",
+      "canonical_repository": "pedrobraiti/volume-profile-trading",
+      "source_pin": "29248a035ae0aa03f5f5234ce4fb64fac88478f1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0a0055e5eea15d7d1dec940190c75df6c189cfe9"
+        },
+        {
+          "path": "README.md",
+          "blob": "2e3a0b9ce139f481748fde709cfabd25f5090672"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:earnforex/anchored-vwap",
+      "canonical_repository": "EarnForex/Anchored-VWAP",
+      "source_pin": "ea63d699c33ae5f0decafed00f569b442ed8ee7f",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "README.md",
+          "blob": "42b860d51d75a6d5bf9218098216a0dc083f0ac8"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:srlcarlg/srl-python-indicators",
+      "canonical_repository": "srlcarlg/srl-python-indicators",
+      "source_pin": "25e5dfaaa8fa0aba36dc7b24490fdfd5cdffaf29",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c38505788b3d02fe0ecf19a29ba11552d5e8caeb"
+        },
+        {
+          "path": "README.md",
+          "blob": "58e95a24979818bd1cebd389cad43386b717b1dd"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:phancongdong/causal-market-profile-tpo",
+      "canonical_repository": "phancongdong/causal-market-profile-tpo",
+      "source_pin": "b6bc2328b1bc4f42daf8584c68073198a77fbe27",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "14fac913ccf80234b1848540089a3bbcb6e5283d"
+        },
+        {
+          "path": "README.md",
+          "blob": "ba4cf8ea88068323869decef2c5e02b314cdcc63"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:aleremfer/caldo",
+      "canonical_repository": "aleremfer/CALDO",
+      "source_pin": "d79cd562d3719906f458e29320fef84787fb5bfe",
+      "root_license": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+        },
+        {
+          "path": "README.md",
+          "blob": "0ec005781710df31f8e45b2db5c246ac65f63e93"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ailev/fpf",
+      "canonical_repository": "ailev/FPF",
+      "source_pin": "d13c8db824f56011e9a02922b050fea0c7c1c846",
+      "root_license": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec"
+        },
+        {
+          "path": "Readme.md",
+          "blob": "8cf9aa4a897ed6129741d16ba2f30791901c9eb5"
+        },
+        {
+          "path": "LICENSING.md",
+          "blob": "91ae3e1492fae77e60363437302876674fb1ea40"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:elfenomenokim/hanapi",
+      "canonical_repository": "elfenomenokim/hanapi",
+      "source_pin": "9c5d958faed21b723ae8d3d8d656a691e69e730d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0ff8676a7382194b49d98b56b4d0cfb627e77889"
+        },
+        {
+          "path": "README.md",
+          "blob": "3df2f450cadd2e8c2def4f633669abb4de17d4ff"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:manypens-hq/manypens",
+      "canonical_repository": "manypens-hq/manypens",
+      "source_pin": "371936c294d154569298f6adcdee4bf58e0c568f",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        },
+        {
+          "path": "README.md",
+          "blob": "e784c7b944cb5cd5ac00c6f96b8a5bec5469458a"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:jbknick/codeplumb",
+      "canonical_repository": "jbknick/codeplumb",
+      "source_pin": "a17e807b1e31affada549b1d5350a116efb1047a",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "README.md",
+          "blob": "007335871286c3896022d041c9d731b9bff0e65b"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:icefox12138/socratic-tutor",
+      "canonical_repository": "Icefox12138/socratic-tutor",
+      "source_pin": "90086b475c70cc87d8ae434d4f166be0932822b7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "e702ad1d84f1bc07f05b3056c705ed8a83bb2638"
+        },
+        {
+          "path": "README.md",
+          "blob": "aaf1ab5623c7159ce9daa9d8ec744c909ef4065b"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:jyniki/agent-interview-kb",
+      "canonical_repository": "jyniki/agent-interview-kb",
+      "source_pin": "767445f85bcdfea3f376e99321f5645d5ddb605a",
+      "root_license": "MIT-code; CC-BY-SA-4.0-content",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "28ca61d2b278573b30c44692f248652f6de1df50"
+        },
+        {
+          "path": "LICENSE-content",
+          "blob": "c8df67ce57201a6db865073c77ff7fc64b7f29bc"
+        },
+        {
+          "path": "README.md",
+          "blob": "a382b78c14ac06fc2eee3b8cb51b438aba224f0e"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ramirez-ai-labs/latino-canon",
+      "canonical_repository": "ramirez-ai-labs/latino-canon",
+      "source_pin": "ff90c3c6344cf480675841d99ec454f64f3d0cb9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c1411f599ec3ed47f9650b870b285d2388a70510"
+        },
+        {
+          "path": "README.md",
+          "blob": "3cabbe5564eb3b5addb13d88dfc853a20dac7029"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:lazygreed/zako",
+      "canonical_repository": "LazyGreed/zako",
+      "source_pin": "6e0a1f4df18baecb3f0ea4d6eec23226c3fe9aae",
+      "root_license": "GPL-3.0-or-later with CUDA exception",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041"
+        },
+        {
+          "path": "LICENSE-CUDA-EXCEPTION",
+          "blob": "109453c17cd23fbe6bdc54ba9ad43052ffd92753"
+        },
+        {
+          "path": "README.md",
+          "blob": "efbb3a2aa5b3282a809b2e2cd94aa347b3c20f6c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:darkskygit/vesperforge",
+      "canonical_repository": "darkskygit/Vesperforge",
+      "source_pin": "8264c0c8faae88d1355584b5648edf0d40dec637",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        },
+        {
+          "path": "README.md",
+          "blob": "24851fe368e098afb31713e1f85fc827716ef2c5"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:dreamference/ragon",
+      "canonical_repository": "dreamference/ragon",
+      "source_pin": "218d9eec4fd964a9ec60266da13b4e9afa340a02",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        },
+        {
+          "path": "README.md",
+          "blob": "14af55594646a349e83acf6246d9711430f92144"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:osamasawalha01/supportiq",
+      "canonical_repository": "osamasawalha01/SupportIQ",
+      "source_pin": "23a744411defda10f88e55e30475de132e094cb7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "439f76b9ef1037c08e0d3e1f6f5aee4cee2e100c"
+        },
+        {
+          "path": "README.md",
+          "blob": "7ed518e8ecbcb7076bfd49895408eb0cd715d602"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:raihantririzqi/telcora",
+      "canonical_repository": "raihantririzqi/telcora",
+      "source_pin": "464ad2c4d45f6ed43a5139d3c91027ae71cce763",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "06e9a4f2c62c85f1b46ff62dc25c819602418c27"
+        },
+        {
+          "path": "README.md",
+          "blob": "691efd7fc4eab0c850909da2e74585a165ba0184"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:saadshahd/roundup",
+      "canonical_repository": "saadshahd/roundup",
+      "source_pin": "609e4ec8e03c2c3ce269eac631e07c9ceb419bb1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c817e64ae32133a466f43a3a5987f4abdca1dc9d"
+        },
+        {
+          "path": "README.md",
+          "blob": "108c1cbf27a26d3787033bed45c4506481be70a5"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:clemens33/ae",
+      "canonical_repository": "clemens33/ae",
+      "source_pin": "e8cec8f76ce341ea04e60dc4cc01e79e45392d1e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "226f31158d1d5cd59fb7893c3f84a53e864d7574"
+        },
+        {
+          "path": "README.md",
+          "blob": "ebd16f24469af8b0004f4de8b9fc0cab051ce492"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:enola-labs/enola",
+      "canonical_repository": "enola-labs/enola",
+      "source_pin": "cec327b9ea9602897751f8252185f416728f2cf9",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "02eb83f7d6955dd9024eba4030c9c9822c73b3ed"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "757d400c5d348ab6c8283ab8874083be88720dad"
+        },
+        {
+          "path": "README.md",
+          "blob": "d79d35f74669691f72046bc1b300d86c79b010a5"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ivan-magda/claude-superpowers",
+      "canonical_repository": "ivan-magda/claude-superpowers",
+      "source_pin": "de3661cbc1fd5bb78d036ca18f97465dede224cc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0c04094ef2f875430a819a5204ae563eccec6b7e"
+        },
+        {
+          "path": "README.md",
+          "blob": "97458267d82d98df8bcd34e8549f375355d45752"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:sinhaparth5/sutra",
+      "canonical_repository": "sinhaparth5/sutra",
+      "source_pin": "a9b3b32f67d1183b89b1137d2b2af2d4036f44c6",
+      "root_license": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        },
+        {
+          "path": "README.md",
+          "blob": "ba84f68e977f3f62b10d1befbc5642574a907ff0"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:splendent/edict-orca",
+      "canonical_repository": "Splendent/edict-orca",
+      "source_pin": "5786087831c8db52b79266ce3fd601c65d556057",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "69499c3250cbecc6079c69dc0e5a0f7a4be716da"
+        },
+        {
+          "path": "NOTICE.md",
+          "blob": "2a98644cb3d148dd68c22c9ee07a447e843b0cd9"
+        },
+        {
+          "path": "README.md",
+          "blob": "5c8a4db608aaefc4efbf2a8a2ac90b8351384c1c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:arnavtaxak/flowforge",
+      "canonical_repository": "arnavtaxak/flowforge",
+      "source_pin": "030537c4de4d2ebb4dc18154c0720815ea0c8e1a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0035d6ff0ecabca931c223b74c0b91b9f4937673"
+        },
+        {
+          "path": "README.md",
+          "blob": "f072db4847fd9a90627a4540a43e9eb96597e580"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:hbai-ltd/toonflow-app",
+      "canonical_repository": "HBAI-Ltd/Toonflow-app",
+      "source_pin": "51faf98863adbcdfce8058bd8cf01cc772f4f53f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "dd6492ccf3ecc63016d608be3210a5cb599d8f94"
+        },
+        {
+          "path": "README.md",
+          "blob": "ba83c8c59350e7940debb7f6f9c929190a5948d3"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:nonagenticai/conveyor",
+      "canonical_repository": "nonagenticai/conveyor",
+      "source_pin": "a7116cb9d8ec928553a2afe830057151a6c46901",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "78ff8f9c5a1d7ba65cb69198261233cebf662d6b"
+        },
+        {
+          "path": "README.md",
+          "blob": "0436a2b390d4afe1d19a8ae1de59eb3551bfb2c3"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:spellingdragon/tagent",
+      "canonical_repository": "SpellingDragon/tagent",
+      "source_pin": "3e938ccdbdc6e0403524b20d5a846f976e1e03ac",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "README.md",
+          "blob": "70469ff5c90f3b2fbc60e3cf9aff8bf7995870ce"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ishaanchowdhury1/multi-agent-ai-system-for-automated-database-insights",
+      "canonical_repository": "ishaanchowdhury1/Multi-Agent-AI-System-for-Automated-Database-Insights",
+      "source_pin": "6bf339145bec47cf21cec53562171aa6ed35ec57",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "04db954ac2a0e35ad7047cb05a91576815ed0b7f"
+        },
+        {
+          "path": "README.md",
+          "blob": "1707407688ce253f8ff8c3c4f18099810917c908"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mindzkonnected/mindzeval",
+      "canonical_repository": "MindzKonnected/mindzeval",
+      "source_pin": "0375980cc9c087443a8345ea7d5ba1974cfebe8b",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "2046fb1f1bd61440a17665d10e3ba20ad428abb5"
+        },
+        {
+          "path": "README.md",
+          "blob": "d0735ea62262bb2bbc584995fa824a72a4ab0f6f"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:kirti-purkayastha/insightpilot",
+      "canonical_repository": "kirti-purkayastha/InsightPilot",
+      "source_pin": "64def908362f2ec92818fd8f989678d17beb0d7e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "23f48f7d9d4a667b55604f08f6a2852212f18a06"
+        },
+        {
+          "path": "README.md",
+          "blob": "6ab3aa01b952cb1d80bb112cb3aa289951dee7d6"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:joaovbs96/prism-rt",
+      "canonical_repository": "joaovbs96/prism-rt",
+      "source_pin": "ad55dbae2859c559d91ffc5f917e2bf7d7970bfb",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "5a6903c53a33f627c865a49a3beb77b2154abac2"
+        },
+        {
+          "path": "README.md",
+          "blob": "95f769c9232d9a941e19368ef5769ca9d98c46cf"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:azerozero/saragossa",
+      "canonical_repository": "azerozero/saragossa",
+      "source_pin": "150608a86f119414aea8fdd56139add1f532f460",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE-APACHE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "0530ea3ae99c57bfcd6c9803f1794e3893c484f6"
+        },
+        {
+          "path": "README.md",
+          "blob": "9c287917d69b4420849dbeb51cc38c05d695bded"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 40,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

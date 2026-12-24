@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:utmapp/utm",
+      "canonical_repository": "utmapp/UTM",
+      "source_pin": "3d4b8d8cb1ce93a8b1a9610695c12487685f0c15",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        },
+        {
+          "path": "README.md",
+          "blob": "e7e1fc99f7b14be111dc31db6dde99c89ab5cfff"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:erfanzar/inferrax",
+      "canonical_repository": "erfanzar/inferrax",
+      "source_pin": "73e865941808c9824c820388ad6aa9ae50ac0fb4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "3a47ce48d8e55ec8a2fb5a384d29e81c2ed6f524"
+        },
+        {
+          "path": "README.md",
+          "blob": "e9c204781358a5694403d76666a422c234e43c7c"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:minimaxir/hacker-news-undocumented",
+      "canonical_repository": "minimaxir/hacker-news-undocumented",
+      "source_pin": "024921f118a219d2689803b4a96ef1dc063a0cf4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "aca4b0a8057d3825f9732826736d7987174156db"
+        },
+        {
+          "path": "README.md",
+          "blob": "fc1ea6fbc0e7adc0f5d8bfe125bf262f6b760261"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:clickhouse/clickstack",
+      "canonical_repository": "ClickHouse/ClickStack",
+      "source_pin": "0a6d5c844bc94d9d938f61492c5787068bc54b89",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "295e7dfdf4e5702c54af5fbab42db890c958fb7c"
+        },
+        {
+          "path": "README.md",
+          "blob": "7dfec85092cbf3adc26c59233c4945b51b4c19bb"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:rokartur/rscode",
+      "canonical_repository": "rokartur/rscode",
+      "source_pin": "388fa708494b8b2fbe105114fe84374aa1d33345",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "c98311b6648e3083725a841d676af0c2e19ac515"
+        },
+        {
+          "path": "NOTICE.txt",
+          "blob": "bcf159133f224960b859dcaacfe71c5d96eb3ff6"
+        },
+        {
+          "path": "README.md",
+          "blob": "1e443c8cd149f53dcf4a62edd528dde510c39018"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 5,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

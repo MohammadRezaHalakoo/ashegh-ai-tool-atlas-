@@ -316,3 +316,33 @@ Added 32 independently reverified public upstream source profiles with exact pin
 ## 2026-12-24 — Public source reconciliation wave 10
 
 Added 39 independently reverified public upstream source profiles with exact pinned README/root terms. Independent source identity and root-terms references, no runtime, license compliance, security or benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE10_2026-12-24.json. Preserve source-only editorial rules; CI and Pages must verify.
+
+
+## 2026-12-24 — Public source reconciliation wave 11
+
+Added 16 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE11_2026-12-24.json. Exact-head tests and Pages verification required.
+
+
+## 2026-12-24 — Public source reconciliation wave 12
+
+Added 38 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE12_2026-12-24.json. Exact-head tests and Pages verification required.
+
+
+## 2026-12-24 — Public source reconciliation wave 13
+
+Added 27 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE13_2026-12-24.json. Exact-head tests and Pages verification required.
+
+
+## 2026-12-24 — Public source reconciliation wave 14
+
+Added 21 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE14_2026-12-24.json. Exact-head tests and Pages verification required.
+
+
+## 2026-12-24 — Public source reconciliation wave 15
+
+Added 40 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE15_2026-12-24.json. Exact-head tests and Pages verification required.
+
+
+## 2026-12-24 — Public source reconciliation wave 16
+
+Added 5 independently reverified public upstream source profiles with exact pinned README/root terms. Source-only, no execution or legal/safety/benchmark claims. See docs/reviews/PUBLIC_SOURCE_SYNC_WAVE16_2026-12-24.json. Exact-head tests and Pages verification required.
