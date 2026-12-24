@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:mario-andreschak/flujo",
+      "canonical_repository": "mario-andreschak/FLUJO",
+      "source_pin": "f4dc3c81185dca7c5531e354ccbec1560c91af4f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "61d0e42bdf8c181c1af8a0999bcaf445809b6afe"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c167423e949013e16cfef7267a86ecdd5b628f5e"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:vntrevx/cataly",
+      "canonical_repository": "vntrevx/Cataly",
+      "source_pin": "ec1f54d8229bae0a95883d2b82d35a8da5029112",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3d106f2e6b7a269942e8a2441a4d97038f1fdf2d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6d8df54301f19bf9f195044cd49c42843230f787"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:savrion-app/savrion",
+      "canonical_repository": "savrion-app/savrion",
+      "source_pin": "472a72f87c41d441c3c533fc8f0801fade0a9b94",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2b8171c2c4e6e94865b6ede2dbbc1940207d02b2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1b5ec8b78e237b5c3b3d812a7c0a6589d0f7161d"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:qishuaiwen/awesome-context-to-lora",
+      "canonical_repository": "QishuaiWen/Awesome-Context-to-LoRA",
+      "source_pin": "74aceba249f23a1d3acb3e4d25299dda04584ddc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e3016a4e894c799d848db8cd65dc18a0f5cf98e7"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ff19dbd66099dadbaab324a62b19fcac9d445f7e"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:beehive-lab/tornado-insight",
+      "canonical_repository": "beehive-lab/tornado-insight",
+      "source_pin": "9199dfa959710ec29152e77e19fe7d4a0a9822c3",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bb22521d6ce2ce88c75d2f27df5afb6d4b9a61a8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8fe5fafa40ce99a4fbcc7d4c69e40f8ac7bdd31a"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 5,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

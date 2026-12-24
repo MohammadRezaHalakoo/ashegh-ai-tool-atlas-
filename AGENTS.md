@@ -336,3 +336,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-24 Wave 36 — 12 independent public upstream source-only references; public count 1599. Reviewed exact root documentation hashes from durable source receipt, refreshed canonical metadata, preserved all existing public profiles. No installation, runtime, security, dependency, commercial or account approval. Tests and exact-head CI before merge.
+
+
+2026-12-24 Wave 37 — 5 independently pinned additional public repository source-only references; public count 1604. Existing automated metadata decisions preserved. No installation, runtime, dependency, commercial or security acceptance. Exact CI required.
