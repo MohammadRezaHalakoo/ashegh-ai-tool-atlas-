@@ -30,8 +30,8 @@
     "openrouter:qwen/qwen3-coder:free"
   ],
   "state": "METADATA_ONLY",
-  "checked_at": "2026-12-23T12:35:23+00:00",
-  "source_catalog_date": "2026-12-23",
+  "checked_at": "2026-12-24T12:43:01+00:00",
+  "source_catalog_date": "2026-12-24",
   "models": [
     {
       "id": "agnes:agnes-2.0-flash",
@@ -6953,6 +6953,23 @@
       "reported_tool_calling": true
     },
     {
+      "id": "volcengine-coding-plan:coze-2.2-turbo",
+      "provider": "volcengine-coding-plan",
+      "model_id": "coze-2.2-turbo",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "audio",
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_tool_calling": true
+    },
+    {
       "id": "volcengine-coding-plan:deepseek-v4-flash",
       "provider": "volcengine-coding-plan",
       "model_id": "deepseek-v4-flash",
@@ -7079,6 +7096,23 @@
       "reported_tool_calling": true
     },
     {
+      "id": "volcengine-coding-plan:doubao-seed-2.2-turbo",
+      "provider": "volcengine-coding-plan",
+      "model_id": "doubao-seed-2.2-turbo",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "audio",
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_tool_calling": true
+    },
+    {
       "id": "volcengine-coding-plan:doubao-seed-evolving",
       "provider": "volcengine-coding-plan",
       "model_id": "doubao-seed-evolving",
@@ -7160,6 +7194,22 @@
       "id": "volcengine-coding-plan:kimi-k3.1-pro",
       "provider": "volcengine-coding-plan",
       "model_id": "kimi-k3.1-pro",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "reported_tool_calling": true
+    },
+    {
+      "id": "volcengine-coding-plan:kimi-k3.2-flash",
+      "provider": "volcengine-coding-plan",
+      "model_id": "kimi-k3.2-flash",
       "source_url": "https://models.dev/api.json",
       "state": "DISCOVERED_UNREVIEWED",
       "runtime_status": "NOT_RUN",
@@ -7599,7 +7649,7 @@
     },
     {
       "id": "kilo-code",
-      "reported_model_count": 18,
+      "reported_model_count": 16,
       "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
       "state": "COMMUNITY_REPORT_ONLY",
       "approved_for_execution": false
@@ -7648,7 +7698,7 @@
     },
     {
       "id": "openrouter",
-      "reported_model_count": 27,
+      "reported_model_count": 26,
       "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
       "state": "COMMUNITY_REPORT_ONLY",
       "approved_for_execution": false
