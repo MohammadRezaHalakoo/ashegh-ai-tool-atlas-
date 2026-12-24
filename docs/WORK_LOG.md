@@ -304,3 +304,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 2026-12-24 Waves 23–27 + explicit TradingAgents: 269 source-only references; public 1413, private 3865. Exact root provenance, no runtime or dependency/security acceptance; fixed cursor 210 and prior holds preserved. Per-wave receipts in docs.
 
 2026-12-24 Waves 28–35 + explicit audio QA: 174 source-only repository references; 8 separate official model/package registry references; public 1587, private 4139. Exact root provenance, no runtime or dependency/security acceptance; fixed cursor 210 and prior holds preserved. Per-wave receipts in docs.
+
+
+2026-12-24 Wave 36 — 12 independent public upstream source-only references; public count 1599. Reviewed exact root documentation hashes from durable source receipt, refreshed canonical metadata, preserved all existing public profiles. No installation, runtime, security, dependency, commercial or account approval. Tests and exact-head CI before merge.
