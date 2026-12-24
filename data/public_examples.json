@@ -144,6 +144,13 @@
       "description": "Agent runtime action-boundary reference with allow, block and escalation decisions and auditable evidence."
     },
     {
+      "id": "github:aeon-toolkit/aeon",
+      "name": "Aeon",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/aeon-toolkit/aeon",
+      "description": "Time-series classification, clustering, segmentation and benchmarking for offline evaluation."
+    },
+    {
       "id": "github:aerele/jarvis",
       "name": "jarvis",
       "category": "Automation & Integration",
@@ -977,6 +984,13 @@
       "description": "Task and worktree coordination; permissions were not configured."
     },
     {
+      "id": "github:blue-yonder/tsfresh",
+      "name": "TSFresh",
+      "category": "Data Engineering",
+      "url": "https://github.com/blue-yonder/tsfresh",
+      "description": "Offline time-series feature extraction and feature selection; input data rights separate."
+    },
+    {
       "id": "github:blueteam-ou/agent-fabric",
       "name": "agent-fabric",
       "category": "Agent Frameworks",
@@ -1460,6 +1474,13 @@
       "description": "Reference skill for Three.js scene planning and frame-by-frame animation rendering."
     },
     {
+      "id": "github:cvxgrp/cvxportfolio",
+      "name": "CVXPortfolio",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/cvxgrp/cvxportfolio",
+      "description": "Historical portfolio simulation and cost-model research; no actual recommendation, broker operation or optimization run."
+    },
+    {
       "id": "github:cyanseek/awesome-ai-in-the-wild",
       "name": "Awesome AI in the Wild",
       "category": "Evaluation & Observability",
@@ -1584,6 +1605,13 @@
       "category": "AI Coding",
       "url": "https://github.com/Deepak20466/selfheal-mcp-agent",
       "description": "Incident-to-patch research project with scoped repository tools, isolated tests and reviewable changes."
+    },
+    {
+      "id": "github:deepcharles/ruptures",
+      "name": "ruptures",
+      "category": "Data Engineering",
+      "url": "https://github.com/deepcharles/ruptures",
+      "description": "Offline change-point detection and segmentation library for historical series analysis."
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -1754,6 +1782,13 @@
       "description": "Local collaboration layer for coding-agent task coordination, review and persistent project records."
     },
     {
+      "id": "github:earlisreal/ejournal",
+      "name": "eJournal",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/earlisreal/eJournal",
+      "description": "Local desktop CSV journal and retrospective trade-chart analytics; optional integrations not used."
+    },
+    {
       "id": "github:earnforex/anchored-vwap",
       "name": "Anchored VWAP",
       "category": "Trading Research & Backtesting",
@@ -1885,6 +1920,13 @@
       "category": "AI Coding",
       "url": "https://github.com/esengine/DeepSeek-Reasonix",
       "description": "Archived coding-agent source reference; upstream states maintenance ended in November 2026."
+    },
+    {
+      "id": "github:eslazarev/purged-cross-validation",
+      "name": "Purged Cross-Validation",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/eslazarev/purged-cross-validation",
+      "description": "Historical time-series cross-validation, purge and embargo checks; methodology reference only, no strategy evaluated."
     },
     {
       "id": "github:etanhey/brainlayer",
@@ -2116,6 +2158,13 @@
       "category": "Agent Frameworks",
       "description": "Framework for app integrations using generative models.",
       "url": "https://github.com/genkit-ai/genkit"
+    },
+    {
+      "id": "github:gerrymanoim/exchange_calendars",
+      "name": "Exchange Calendars",
+      "category": "Data Engineering",
+      "url": "https://github.com/gerrymanoim/exchange_calendars",
+      "description": "Exchange session and holiday calendar definitions for historical timestamp alignment, not an economic event feed or live market data."
     },
     {
       "id": "github:ggml-org/llama.cpp",
@@ -2459,6 +2508,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/HKUST-SAIL/tinyexp",
       "description": "Compact CPU-oriented deep-learning experiment examples for studying model algorithms; bundled upstream components have separate terms."
+    },
+    {
+      "id": "github:honzaprikryl/tradenza",
+      "name": "Tradenza",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/HonzaPrikryl/Tradenza",
+      "description": "Self-hostable historical journal and chart review with guided CSV import; source-only."
     },
     {
       "id": "github:hu3rror/pi-matt-subagent",
@@ -2979,6 +3035,13 @@
       "description": "Analytics and retrieval copilot demonstration for public data; dataset use terms apply, no forecast validated."
     },
     {
+      "id": "github:klinecharts/klinechart",
+      "name": "KLineChart",
+      "category": "Interfaces",
+      "url": "https://github.com/klinecharts/KLineChart",
+      "description": "Customizable financial chart library for historical OHLC visualization; requires supplied data."
+    },
+    {
       "id": "github:knowifylab/understand-anything",
       "name": "Understand Anything",
       "category": "RAG & Search",
@@ -3322,6 +3385,13 @@
       "description": "Simulation project for lunar exploration education; not tested here."
     },
     {
+      "id": "github:luxalgo/trade-journal",
+      "name": "Trade Journal (LuxAlgo)",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/LuxAlgo/trade-journal",
+      "description": "Self-hosted historical trade journal with manual statement imports, retrospective calendar and replay; optional AI and data services have separate terms."
+    },
+    {
       "id": "github:luzhong-li/lumenrealm-workbench",
       "name": "Lumenrealm Workbench",
       "category": "Video & Content",
@@ -3427,6 +3497,13 @@
       "description": "Shared coding-agent memory with code-anchored notes, context packs, tasks and review workflows; account and data handling not assessed."
     },
     {
+      "id": "github:marketcalls/openstatz",
+      "name": "OpenStatz",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/marketcalls/openstatz",
+      "description": "Historical return analytics and offline interactive HTML reports; QuantStats-derived implementation with upstream attribution."
+    },
+    {
       "id": "github:marselotska/hypernous",
       "name": "Hypernous",
       "category": "Interfaces",
@@ -3530,6 +3607,13 @@
       "category": "Interfaces",
       "url": "https://github.com/meta/astryx",
       "description": "Customizable design system; source reference only."
+    },
+    {
+      "id": "github:mhallsmoore/qstrader",
+      "name": "QSTrader",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/mhallsmoore/qstrader",
+      "description": "Historical simulation research framework; maintenance recency limited, no orders or live operation tested."
     },
     {
       "id": "github:mhmdaris15/arislushai",
@@ -3679,6 +3763,13 @@
       "description": "Workspace for document chat and retrieval with local or configured model providers."
     },
     {
+      "id": "github:ml4t/diagnostic",
+      "name": "ML4T Diagnostic",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/ml4t/diagnostic",
+      "description": "Historical model and strategy evaluation library for chronological splits and selection-bias diagnostics; no performance results independently reproduced."
+    },
+    {
       "id": "github:mlflow/mlflow",
       "name": "MLflow",
       "category": "Evaluation & Observability",
@@ -3761,6 +3852,13 @@
       "category": "Interfaces",
       "url": "https://github.com/moooossee/moose",
       "description": "Linux desktop client for conversations with local models and optional cloud providers."
+    },
+    {
+      "id": "github:mortada/fredapi",
+      "name": "fredapi",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/mortada/fredapi",
+      "description": "FRED and ALFRED macroeconomic historical/revision retrieval library; free key required and series rights remain distinct from code."
     },
     {
       "id": "github:moruku36/ai-governance-control",
@@ -4013,6 +4111,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/nivoryn/nivoryn-scanner",
       "description": "Local agent configuration audit reference for identifying risky permissions and unpinned execution settings."
+    },
+    {
+      "id": "github:nixtla/statsforecast",
+      "name": "StatsForecast",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/Nixtla/statsforecast",
+      "description": "Statistical forecasting benchmark library for historical model evaluation; no forecasts or financial recommendations generated."
     },
     {
       "id": "github:nking/recommender_systems",
@@ -4470,6 +4575,13 @@
       "url": "https://github.com/pmorissette/bt"
     },
     {
+      "id": "github:pmorissette/ffn",
+      "name": "ffn",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/pmorissette/ffn",
+      "description": "Historical financial time-series analysis utilities and retrospective performance reporting; source only."
+    },
+    {
       "id": "github:pomavia-lab/model2metal",
       "name": "Model2Metal",
       "category": "Local Inference",
@@ -4617,6 +4729,13 @@
       "description": "Hybrid semantic and lexical search reference for Latino-led cinema; title data terms separate."
     },
     {
+      "id": "github:ranaroussi/quantstats",
+      "name": "QuantStats",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/ranaroussi/quantstats",
+      "description": "Offline portfolio return-series statistics, drawdown charts and performance reporting; no market feed or broker connection."
+    },
+    {
       "id": "github:rasbt/llms-from-scratch",
       "name": "Build a Large Language Model (From Scratch)",
       "category": "Learning & Education",
@@ -4755,6 +4874,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/rsasaki0109/rust_robotics",
       "description": "Rust implementations of robotics algorithms for learning and research."
+    },
+    {
+      "id": "github:rsheftel/pandas_market_calendars",
+      "name": "Pandas Market Calendars",
+      "category": "Data Engineering",
+      "url": "https://github.com/rsheftel/pandas_market_calendars",
+      "description": "Session schedule and holiday calendar library; root MIT and separate upstream notice pinned, no market feed."
     },
     {
       "id": "github:run-llama/llama_index",
@@ -5009,6 +5135,20 @@
       "description": "Agent-assisted explainer-video editing workspace; media and model usage rights require separate checks."
     },
     {
+      "id": "github:skfolio/skfolio",
+      "name": "skfolio",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/skfolio/skfolio",
+      "description": "Historical portfolio research library with cross-validation, stress tests and cost assumptions; no investment recommendations."
+    },
+    {
+      "id": "github:sktime/sktime",
+      "name": "sktime",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/sktime/sktime",
+      "description": "Unified time-series learning interface for offline model comparison and diagnostics."
+    },
+    {
       "id": "github:skypilot-org/skypilot",
       "name": "SkyPilot",
       "category": "AI Infrastructure",
@@ -5128,11 +5268,25 @@
       "description": "Knowledge-curation research system for outlining and writing reports with citations."
     },
     {
+      "id": "github:statsmodels/statsmodels",
+      "name": "Statsmodels",
+      "category": "Data Engineering",
+      "url": "https://github.com/statsmodels/statsmodels",
+      "description": "Python statistical modeling and econometric diagnostics library for historical research."
+    },
+    {
       "id": "github:stefan-jansen/machine-learning-for-trading",
       "name": "Machine Learning for Trading",
       "category": "Trading Research & Backtesting",
       "description": "Educational notebooks for quantitative research; no strategy results or trading performance validated.",
       "url": "https://github.com/stefan-jansen/machine-learning-for-trading"
+    },
+    {
+      "id": "github:stefan-jansen/pyfolio-reloaded",
+      "name": "Pyfolio Reloaded",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/stefan-jansen/pyfolio-reloaded",
+      "description": "Historical portfolio return, risk and exposure reporting from caller-supplied data; upstream reports minimal maintenance."
     },
     {
       "id": "github:stefan-jansen/zipline-reloaded",
@@ -5261,6 +5415,13 @@
       "description": "Model registry reference for edge deployments, metadata and digest verification."
     },
     {
+      "id": "github:tarcisioallyson/forexreplaysystem",
+      "name": "Forex Replay",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/tarcisioallyson/forexreplaysystem",
+      "description": "Browser-based historical bar replay using supplied CSV data; low maturity, not production-tested."
+    },
+    {
       "id": "github:tasict/opencode-plugin-cc",
       "name": "OpenCode Plugin CC",
       "category": "AI Coding",
@@ -5329,6 +5490,13 @@
       "category": "AI Coding",
       "url": "https://github.com/The-PR-Agent/pr-agent",
       "description": "Open-source automated pull-request review project, distinct from a hosted provider plan. Repository permissions were not granted."
+    },
+    {
+      "id": "github:thequantum-dev/journedge",
+      "name": "Journedge",
+      "category": "Trading Research & Backtesting",
+      "url": "https://github.com/TheQuantum-Dev/journedge",
+      "description": "Local SQLite journal with CSV imports, historical performance dashboards and review notes; no live account connection needed."
     },
     {
       "id": "github:thu-maic/openmaic",
@@ -5443,6 +5611,13 @@
       "description": "Static code audit reference with AST and Merkle-based evidence, MCP interface and SARIF export."
     },
     {
+      "id": "github:tslearn-team/tslearn",
+      "name": "tslearn",
+      "category": "Data Engineering",
+      "url": "https://github.com/tslearn-team/tslearn",
+      "description": "Time-series learning and similarity analysis research library for local datasets."
+    },
+    {
       "id": "github:tt-a1i/archify",
       "name": "Archify",
       "category": "Interfaces",
@@ -5525,6 +5700,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/Umarfarook1/rag-document-qa",
       "description": "Document question-answering example with a retrieval evaluation harness."
+    },
+    {
+      "id": "github:unionai-oss/pandera",
+      "name": "Pandera",
+      "category": "Data Engineering",
+      "url": "https://github.com/unionai-oss/pandera",
+      "description": "Dataframe schema and statistical validation for reproducible historical-data pipelines; local code separate from hosted service."
     },
     {
       "id": "github:unitycatalog/unitycatalog",
