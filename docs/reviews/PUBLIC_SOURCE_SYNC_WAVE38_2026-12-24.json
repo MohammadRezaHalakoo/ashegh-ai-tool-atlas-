@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:hash-7777/hashgentic-cli",
+      "canonical_repository": "Hash-7777/HashGentic-CLI",
+      "source_pin": "39224ef77c397c79b03a7ac0752d2d29ee7c1b16",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "aa2968e0b040f67b7f6caf1323e66c67a835a0e0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9d9af5656a8b8801311480a02751d5709d3bcd17"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:idanlevi1/rtlify",
+      "canonical_repository": "idanlevi1/rtlify",
+      "source_pin": "73103722032fbe6104fec2165cdce4032162120d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "24dd4e1e5bdfcd8ea6d6d908b8e15c8d58b766d2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c2b906c24ca82558bfc5c068369781922f49d75b"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:cairn-workspace/cairn",
+      "canonical_repository": "cairn-workspace/cairn",
+      "source_pin": "b462820eabcfe8d52d336146d7482a929f35ee32",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "86502a07c0257dc3dc4cd5dd3f9e3bada24c8844"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a70e86ac86470177012a83928fda3c282bb33301"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 3,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

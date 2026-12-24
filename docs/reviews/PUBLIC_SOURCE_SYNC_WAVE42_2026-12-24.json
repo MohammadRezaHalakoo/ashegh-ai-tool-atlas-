@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-24",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:xnhyacinth/awesome-llm-long-context-modeling",
+      "canonical_repository": "Xnhyacinth/Awesome-LLM-Long-Context-Modeling",
+      "source_pin": "c931aee1404e875f3dfe254484b39e743ce19be7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "868ada5db3df24ef6bf29baddbdba246d257d2a4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "66e5d8270e7e241662a422e04cf3f1e8b31c6be0"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:llm-jp/awesome-japanese-llm",
+      "canonical_repository": "llm-jp/awesome-japanese-llm",
+      "source_pin": "a6460b72a2797d5c9f79dfb9f55519c1db601065",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4e0db747a696a7eabd7e482eb1c6604df3d4cb20"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:llm4s/llm4s",
+      "canonical_repository": "llm4s/llm4s",
+      "source_pin": "602f48bc2bcec866da7e3f3b99ccc02952a3a0bc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a9d66de147a828e029413a5836bb3de8c84670f2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e30d6cfb859e86925c3f13bda9287ee8c4a0cf47"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ellivien/ellivien-memfrags",
+      "canonical_repository": "ellivien/ellivien-memfrags",
+      "source_pin": "00b124e60167af605d2e6fdbf87797896614e7cb",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5395095c3a0d6286c2d00dcfb37a3299f113ab17"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "29a071bb41d9599e73a62a35e96c7d03c461bc10"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "30bc38c76c182f0bf33ca11d4ebcede9991c0915"
+        }
+      ],
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 4,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

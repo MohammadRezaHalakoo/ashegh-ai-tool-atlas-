@@ -809,6 +809,20 @@
       "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
     },
     {
+      "id": "github:amphoralabs/amphora",
+      "name": "amphora",
+      "category": "Serving & MLOps",
+      "description": "Deployment governance and release assurance tooling for AI model services; no operational security testing.",
+      "url": "https://github.com/amphoralabs/amphora"
+    },
+    {
+      "id": "github:amrito-kundu/llmscribe",
+      "name": "llmscribe",
+      "category": "MCP, Skills & Plugins",
+      "description": "Filesystem MCP server for coding agents and source-file inspection; access controls and tool permissions not independently evaluated.",
+      "url": "https://github.com/AMRITO-KUNDU/llmscribe"
+    },
+    {
       "id": "github:anandude/chordex",
       "name": "Chordex",
       "category": "Speech & Audio",
@@ -1369,6 +1383,13 @@
       "url": "https://github.com/ayunater/capstone-rag"
     },
     {
+      "id": "github:ayush-s-tomar/agentic-rag-research-assistant",
+      "name": "agentic-rag-research-assistant",
+      "category": "RAG & Search",
+      "description": "Document-grounded research and answer retrieval; separate resume tool excluded.",
+      "url": "https://github.com/ayush-s-tomar/agentic-rag-research-assistant"
+    },
+    {
       "id": "github:ayxuerui/contexture",
       "name": "Contexture",
       "category": "Agent Memory",
@@ -1801,6 +1822,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/byteyu2436/tidytalk",
       "description": "macOS local speech-to-text input with optional local language-model text editing."
+    },
+    {
+      "id": "github:cairn-workspace/cairn",
+      "name": "cairn",
+      "category": "AI Coding",
+      "description": "Coding-agent workspace for coordinating task threads on user-controlled machines; external account, desktop and execution permissions not audited.",
+      "url": "https://github.com/cairn-workspace/cairn"
     },
     {
       "id": "github:canner/wrenai",
@@ -2671,6 +2699,13 @@
       "url": "https://github.com/dboeckli/mcp-server-docker"
     },
     {
+      "id": "github:dbpprt/dieter",
+      "name": "dieter",
+      "category": "AI Coding",
+      "description": "Self-hosted workspace for supervising coding agents on remote machines; connection security and platform support not independently tested.",
+      "url": "https://github.com/dbpprt/dieter"
+    },
+    {
       "id": "github:dcz66614/warmupmap",
       "name": "WarmupMap",
       "category": "Trading Research & Backtesting",
@@ -2732,6 +2767,13 @@
       "category": "RAG & Search",
       "description": "Framework for composing retrieval and generation pipelines from configurable components.",
       "url": "https://github.com/deepset-ai/haystack"
+    },
+    {
+      "id": "github:deepset-ai/haystack-core-integrations",
+      "name": "haystack-core-integrations",
+      "category": "RAG & Search",
+      "description": "Collection of connectors and components for Haystack pipelines; provider access not tested.",
+      "url": "https://github.com/deepset-ai/haystack-core-integrations"
     },
     {
       "id": "github:deepspeedai/deepspeed",
@@ -3182,6 +3224,13 @@
       "description": "Korean public-data API discovery CLI and MCP reference; separate provider dataset terms apply."
     },
     {
+      "id": "github:ellivien/ellivien-memfrags",
+      "name": "ellivien-memfrags",
+      "category": "Agent Memory",
+      "description": "Trigger-based memory-fragment component for companion portal context management.",
+      "url": "https://github.com/ellivien/ellivien-memfrags"
+    },
+    {
       "id": "github:ellivien/ellivien-three-tier-context",
       "name": "Ellivien Three-Tier Context",
       "category": "Agent Memory",
@@ -3497,6 +3546,13 @@
       "description": "Official MCP integration for search and document extraction from authorized web sources. No crawler or account was activated."
     },
     {
+      "id": "github:firefly1office/whale-memory",
+      "name": "whale-memory",
+      "category": "Agent Memory",
+      "description": "Memory tools for agent context; desktop component has separate AGPL terms. Privacy, security, and runtime not tested.",
+      "url": "https://github.com/firefly1office/whale-memory"
+    },
+    {
       "id": "github:fista2252/origin",
       "name": "Origin",
       "category": "Model Training",
@@ -3789,6 +3845,13 @@
       "category": "MCP, Skills & Plugins",
       "description": "MCP walking-tour service reference; location and provider content not accessed, coverage unverified.",
       "url": "https://github.com/gingerguide/gingerguide"
+    },
+    {
+      "id": "github:giskard-ai/giskard-oss",
+      "name": "giskard-oss",
+      "category": "Evaluation & Observability",
+      "description": "Evaluation and quality-testing library for agent applications; red-team operations excluded.",
+      "url": "https://github.com/Giskard-AI/giskard-oss"
     },
     {
       "id": "github:gitdeeper17/q-epistemic",
@@ -4141,6 +4204,13 @@
       "url": "https://github.com/harunalakel/building-mini-local-ai-model"
     },
     {
+      "id": "github:hash-7777/hashgentic-cli",
+      "name": "HashGentic-CLI",
+      "category": "AI Coding",
+      "description": "Terminal coding assistant for patch review, tests and local or cloud models; sandbox and command permissions not independently audited.",
+      "url": "https://github.com/Hash-7777/HashGentic-CLI"
+    },
+    {
       "id": "github:hashgraph-online/awesome-codex-plugins",
       "name": "Awesome Codex & ChatGPT Plugins",
       "category": "MCP, Skills & Plugins",
@@ -4463,6 +4533,13 @@
       "description": "Citation-oriented tutoring architecture for authorized scanned documents; book rights separate and no corpus ingested."
     },
     {
+      "id": "github:idanlevi1/rtlify",
+      "name": "rtlify",
+      "category": "AI Coding",
+      "description": "Editor configuration for RTL hardware-description-language coding workflows; generated hardware correctness and production claims not verified.",
+      "url": "https://github.com/idanlevi1/rtlify"
+    },
+    {
       "id": "github:idrisimo/backtestkit",
       "name": "Backtestkit",
       "category": "Trading Research & Backtesting",
@@ -4743,6 +4820,13 @@
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
+      "id": "github:jakubtomsu/ravn",
+      "name": "ravn",
+      "category": "Developer Tooling",
+      "description": "Early-alpha Odin libraries for game-engine development; engine features and runtime not evaluated.",
+      "url": "https://github.com/jakubtomsu/ravn"
+    },
+    {
       "id": "github:jan-bogaerts/md2",
       "name": "md2",
       "category": "AI Coding",
@@ -4853,6 +4937,13 @@
       "category": "Data Engineering",
       "url": "https://github.com/jmmana/AskYourData",
       "description": "Database question clarification and SQL-assistance design; database and credential access not tested."
+    },
+    {
+      "id": "github:jmmana/sqlguardllm",
+      "name": "sqlguardllm",
+      "category": "Data Engineering",
+      "description": "Policy validation layer for generated SQL; no runtime security assurance or live data access.",
+      "url": "https://github.com/jmmana/sqlguardllm"
     },
     {
       "id": "github:jmylchreest/aide",
@@ -5352,6 +5443,13 @@
       "description": "GPU explicit-state model checking project for TLA+ specifications; correctness and performance untested."
     },
     {
+      "id": "github:kirodotdev/kirocrew",
+      "name": "KiroCrew",
+      "category": "Agent Frameworks",
+      "description": "Persistent development workspace for coordinating agent tasks across sessions; autonomous execution, privacy and approval controls not tested.",
+      "url": "https://github.com/kirodotdev/KiroCrew"
+    },
+    {
       "id": "github:kirti-purkayastha/insightpilot",
       "name": "InsightPilot",
       "category": "Data Engineering",
@@ -5436,6 +5534,13 @@
       "description": "ComfyUI nodes for loading video, working with image sequences, and assembling output video."
     },
     {
+      "id": "github:kr4ckhe4d/local-llm-benchmarks",
+      "name": "local-llm-benchmarks",
+      "category": "Evaluation & Observability",
+      "description": "Hardware-specific local language-model benchmark writeups and measurement logs; results not independently reproduced.",
+      "url": "https://github.com/kr4ckhe4d/local-llm-benchmarks"
+    },
+    {
       "id": "github:krapcys1-maker/adaptive-agent-memory-research",
       "name": "Adaptive Agent Memory Research",
       "category": "Evaluation & Observability",
@@ -5462,6 +5567,13 @@
       "category": "Video & Content",
       "description": "Research communication workflow skill for storyboard and source-linked production checks; third-party film/media rights separate.",
       "url": "https://github.com/KTommy-star/research-explainer-video"
+    },
+    {
+      "id": "github:ktwu01/benchmark-radar",
+      "name": "benchmark-radar",
+      "category": "Evaluation & Observability",
+      "description": "Benchmark information dashboard. Site AGPL and noncommercial data/content terms remain separate; no benchmark independently run.",
+      "url": "https://github.com/ktwu01/benchmark-radar"
     },
     {
       "id": "github:kubeflow/pipelines",
@@ -5793,6 +5905,13 @@
       "url": "https://github.com/liranmoyal/ai-infra-dashboard"
     },
     {
+      "id": "github:lisresearchgroup/math-rsi",
+      "name": "math-rsi",
+      "category": "Learning & Education",
+      "description": "Research workflow for mathematical conjectures and verifiable proofs; claimed results not independently reproduced.",
+      "url": "https://github.com/lisresearchgroup/math-rsi"
+    },
+    {
       "id": "github:listener-ai-macau/listener-type",
       "name": "Listener-Type",
       "category": "Speech & Audio",
@@ -5847,6 +5966,20 @@
       "category": "AI Coding",
       "url": "https://github.com/lllle1yh/dsh-Uat",
       "description": "Unified terminal interface intended to manage local coding-agent sessions within a harness; no agent access or execution verified."
+    },
+    {
+      "id": "github:llm-jp/awesome-japanese-llm",
+      "name": "awesome-japanese-llm",
+      "category": "Foundation Models",
+      "description": "Community index of Japanese language models and evaluation resources; linked model terms vary, including noncommercial terms.",
+      "url": "https://github.com/llm-jp/awesome-japanese-llm"
+    },
+    {
+      "id": "github:llm4s/llm4s",
+      "name": "llm4s",
+      "category": "Agent Frameworks",
+      "description": "Scala/JVM toolkit for building LLM applications, connectors and retrieval workflows.",
+      "url": "https://github.com/llm4s/llm4s"
     },
     {
       "id": "github:llmquant/awesome-trading-agents",
@@ -7130,6 +7263,13 @@
       "description": "Module for document indexing, tenant-scoped retrieval and revision-aware source citations in NestJS."
     },
     {
+      "id": "github:neul-labs/ormai",
+      "name": "ormai",
+      "category": "Data Engineering",
+      "description": "ORM-based data access policy interface for agents; no live data/write authorization implied.",
+      "url": "https://github.com/neul-labs/ormai"
+    },
+    {
       "id": "github:neuml/txtai",
       "name": "txtai",
       "category": "RAG & Search",
@@ -7163,6 +7303,13 @@
       "name": "OpenDesign",
       "category": "Interfaces",
       "description": "Design workspace; separate hosted service terms and no activation."
+    },
+    {
+      "id": "github:nexu-io/opengame",
+      "name": "opengame",
+      "category": "Agent Frameworks",
+      "description": "Local game-development agent workspace and playable templates; hosted services, third-party asset rights and revenue claims are not verified.",
+      "url": "https://github.com/nexu-io/opengame"
     },
     {
       "id": "github:nexusfox88/iso-topology",
@@ -7786,6 +7933,13 @@
       "category": "AI Infrastructure",
       "url": "https://github.com/pacocartones/free-llm-api-hub",
       "description": "Directory of provider-reported free-tier and trial-credit model APIs; availability, limits and provider terms require independent checks."
+    },
+    {
+      "id": "github:padraigobrien08/stepwise",
+      "name": "Stepwise",
+      "category": "Multimodal AI",
+      "description": "Search and reference authorized tutorial content by timestamped visual steps; no rights to third-party media.",
+      "url": "https://github.com/Padraigobrien08/Stepwise"
     },
     {
       "id": "github:panhh0804/folio-zotero",
@@ -8985,6 +9139,13 @@
       "url": "https://github.com/setpat-labs/orbitpat"
     },
     {
+      "id": "github:sfrangulov/minirag-mcp",
+      "name": "minirag-mcp",
+      "category": "RAG & Search",
+      "description": "Local document retrieval and search through an MCP interface; upstream default README describes a prerelease.",
+      "url": "https://github.com/sfrangulov/minirag-mcp"
+    },
+    {
       "id": "github:sgd-lab/council",
       "name": "council",
       "category": "RAG & Search",
@@ -9720,6 +9881,13 @@
       "description": "Research framework for reinforcement-learning experiments in simulated trading environments."
     },
     {
+      "id": "github:tenstorrent/tt-metal",
+      "name": "tt-metal",
+      "category": "AI Infrastructure",
+      "description": "Tenstorrent neural-network operators and accelerator programming libraries; hardware and component IP terms separate.",
+      "url": "https://github.com/tenstorrent/tt-metal"
+    },
+    {
       "id": "github:terezakohutova/ai-marketing-playbook",
       "name": "AI Marketing Playbook",
       "category": "SEO & AI Visibility",
@@ -10098,6 +10266,13 @@
       "description": "Document question-answering example with a retrieval evaluation harness."
     },
     {
+      "id": "github:uncoil-dev/uncoil",
+      "name": "Uncoil",
+      "category": "Evaluation & Observability",
+      "description": "Agent tracing and observability tools; telemetry handling and integration behavior not audited.",
+      "url": "https://github.com/Uncoil-dev/Uncoil"
+    },
+    {
       "id": "github:unionai-oss/pandera",
       "name": "Pandera",
       "category": "Data Engineering",
@@ -10327,6 +10502,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/Victoroide/quarry-rag",
       "description": "Go reference service for document ingestion, vector retrieval and grounded answers; cloud service terms separate."
+    },
+    {
+      "id": "github:vincenzo-afk/intelis-agent",
+      "name": "Intelis-Agent",
+      "category": "Agent Frameworks",
+      "description": "Scheduled research and report organization; external communications not authorized or tested.",
+      "url": "https://github.com/vincenzo-afk/Intelis-Agent"
     },
     {
       "id": "github:vinix24/vnx-orchestration",
@@ -10719,6 +10901,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/xLongLink/longlink",
       "description": "Python/FastAPI platform source for configurable business applications."
+    },
+    {
+      "id": "github:xnhyacinth/awesome-llm-long-context-modeling",
+      "name": "Awesome-LLM-Long-Context-Modeling",
+      "category": "Learning & Education",
+      "description": "Curated reading list about long-context language-model techniques and research; linked works have separate terms.",
+      "url": "https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling"
     },
     {
       "id": "github:xnl233/litvault",
