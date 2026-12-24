@@ -4,6 +4,13 @@
   "review_status": "SOURCE_LINK_VERIFIED_ONLY",
   "items": [
     {
+      "id": "github:01men/ybkkasi",
+      "name": "ybkkasi",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/01men/ybkkasi",
+      "description": "AI asset governance workspace for lifecycle records, permissions, budget tracking and reviewable agent activity."
+    },
+    {
       "id": "github:0xshug0/audio.cpp",
       "name": "audio.cpp",
       "category": "Speech & Audio",
@@ -205,6 +212,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/Agenxy/dibs",
       "description": "Coordination board for concurrent coding agents, showing overlapping work and pending human decisions."
+    },
+    {
+      "id": "github:aggib/stroq",
+      "name": "Stroq",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/AGGIB/Stroq",
+      "description": "Local defensive audit tooling for detecting accidental secret exposure and reviewing agent command provenance."
     },
     {
       "id": "github:aglyn/aglyn",
@@ -543,6 +557,13 @@
       "description": "Static site generator and publication pipeline for skill, mod and workflow catalogue pages."
     },
     {
+      "id": "github:arpanpathak/thor-thunder-tigress-platform",
+      "name": "thor-thunder-tigress-platform",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/arpanpathak/thor-thunder-tigress-platform",
+      "description": "Edge-oriented language-model engineering workspace for training, quantization, serving and evaluation; model and hardware compatibility not independently verified."
+    },
+    {
       "id": "github:aruintelligence/aml-core",
       "name": "ĀML Core",
       "category": "Evaluation & Observability",
@@ -653,6 +674,13 @@
       "category": "AI Coding",
       "description": "Visual review and annotations for coding-agent plans.",
       "url": "https://github.com/backnotprop/plannotator"
+    },
+    {
+      "id": "github:baitouwuya/dsh-mcp-server",
+      "name": "dsh-mcp-server",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/baitouwuya/dsh-mcp-server",
+      "description": "MCP integration for exposing selected DeepSeek Harness session features to other agents; authorization boundaries require independent review."
     },
     {
       "id": "github:benseverndev-oss/goldenmatch",
@@ -795,6 +823,13 @@
       "url": "https://github.com/BrickerP/commercial-grab"
     },
     {
+      "id": "github:brokkai/mjolnir",
+      "name": "mjolnir",
+      "category": "AI Coding",
+      "url": "https://github.com/BrokkAi/mjolnir",
+      "description": "Terminal and web dashboard for managing concurrent coding sessions and isolated environments; provider entitlement and quotas remain separate."
+    },
+    {
       "id": "github:browser-use/browser-use",
       "name": "browser-use",
       "category": "Agent Frameworks",
@@ -863,6 +898,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/ccusage/ccusage",
       "description": "گزارش مصرف و هزینه از لاگ نشست"
+    },
+    {
+      "id": "github:cfal/garcon",
+      "name": "garcon",
+      "category": "AI Coding",
+      "url": "https://github.com/cfal/garcon",
+      "description": "Self-hosted coding-agent workspace for switching agents, reviewing changes and coordinating development sessions."
     },
     {
       "id": "github:chainner-org/chainner",
@@ -1080,6 +1122,13 @@
       "category": "Agent Frameworks",
       "url": "https://github.com/crmne/ruby_llm",
       "description": "Ruby framework providing a common API for model interactions, tools, agents and evaluation."
+    },
+    {
+      "id": "github:crocodile-labs/openmoat",
+      "name": "openmoat",
+      "category": "AI Infrastructure",
+      "url": "https://github.com/crocodile-labs/openmoat",
+      "description": "Local policy and audit framework for controlling agent tool access; security functionality not independently evaluated."
     },
     {
       "id": "github:czlonkowski/n8n-mcp",
@@ -1542,6 +1591,13 @@
       "category": "MCP, Skills & Plugins",
       "description": "Community resources for GitHub Copilot agents and workflows.",
       "url": "https://github.com/github/awesome-copilot"
+    },
+    {
+      "id": "github:github/codeql",
+      "name": "codeql",
+      "category": "Developer Tooling",
+      "url": "https://github.com/github/codeql",
+      "description": "Source libraries and queries for CodeQL application security analysis; CodeQL engine and CLI terms are separate."
     },
     {
       "id": "github:github/spec-kit",
@@ -2153,6 +2209,13 @@
       "description": "Educational end-to-end language-model training and chat implementation; illustrative compute cost not validated."
     },
     {
+      "id": "github:kazimbalti/intelligent-vision-systems",
+      "name": "intelligent-vision-systems",
+      "category": "Learning & Education",
+      "url": "https://github.com/Kazimbalti/intelligent-vision-systems",
+      "description": "Project-driven computer-vision course repository with Raspberry Pi examples; third-party educational materials and datasets retain separate rights."
+    },
+    {
       "id": "github:kestra-io/kestra",
       "name": "Kestra",
       "category": "Automation & Integration",
@@ -2193,6 +2256,13 @@
       "category": "RAG & Search",
       "description": "Explores structures in codebases and documents; no private data submitted.",
       "url": "https://github.com/KnowifyLab/Understand-Anything"
+    },
+    {
+      "id": "github:koda-ai-studio/agent-bom",
+      "name": "agent-bom",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/koda-ai-studio/agent-bom",
+      "description": "AI dependency inventory and supply-chain review reference for agent packages and MCP services; no independent security rating."
     },
     {
       "id": "github:koimsurai/arke",
@@ -2776,6 +2846,13 @@
       "url": "https://github.com/modelscope/mcore-bridge"
     },
     {
+      "id": "github:molloilab/vasculature.jl",
+      "name": "Vasculature.jl",
+      "category": "Learning & Education",
+      "url": "https://github.com/MolloiLab/Vasculature.jl",
+      "description": "Julia research simulation library for vascular geometry and computational phantoms; not a clinical tool."
+    },
+    {
       "id": "github:moooossee/moose",
       "name": "moose",
       "category": "Interfaces",
@@ -3294,6 +3371,13 @@
       "description": "Official MCP interface for Perplexity APIs; service plan and data handling not verified."
     },
     {
+      "id": "github:perrylink/dsh-industry-research",
+      "name": "dsh-industry-research",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/PerryLink/dsh-industry-research",
+      "description": "Industry research methodology pack for public-source review and evidence-linked reports; no investment recommendations."
+    },
+    {
       "id": "github:perrylink/dsh-research-report",
       "name": "dsh-research-report",
       "category": "Evaluation & Observability",
@@ -3362,6 +3446,13 @@
       "category": "Trading Research & Backtesting",
       "description": "Python framework for composing and backtesting portfolio strategies.",
       "url": "https://github.com/pmorissette/bt"
+    },
+    {
+      "id": "github:professor3333/protocolledger",
+      "name": "ProtocolLedger",
+      "category": "Document Processing",
+      "url": "https://github.com/professor3333/ProtocolLedger",
+      "description": "Evidence-linked information extraction and human review for structured research documents; underlying corpora have separate terms."
     },
     {
       "id": "github:punkpeye/awesome-mcp-servers",
@@ -3560,6 +3651,13 @@
       "url": "https://github.com/runboubou/boubou"
     },
     {
+      "id": "github:rxmna8502/vybe-intelligence-vault",
+      "name": "vybe-intelligence-vault",
+      "category": "RAG & Search",
+      "url": "https://github.com/rxmna8502/vybe-intelligence-vault",
+      "description": "Source index and knowledge graph reference for AI engineering, agents and retrieval tools; linked projects retain separate terms."
+    },
+    {
       "id": "github:ryze-ai-adgent/open-seo-mcp-claude-skills",
       "name": "open-seo-mcp-claude-skills",
       "category": "SEO & AI Visibility",
@@ -3572,6 +3670,13 @@
       "category": "Multimodal AI",
       "url": "https://github.com/samuraigpt/generative-media-skills",
       "description": "Collection of documented agent skills for image, video and audio workflows. No provider or account was connected."
+    },
+    {
+      "id": "github:sanhuang520-ship-it/awesome-chinese-ai-tools",
+      "name": "awesome-chinese-ai-tools",
+      "category": "MCP, Skills & Plugins",
+      "url": "https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools",
+      "description": "Chinese-language skill discovery collection with original workflow references and links to external tools; no linked skill tested or installed."
     },
     {
       "id": "github:sawyerhood/dev-browser",
@@ -4048,6 +4153,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/upstash/context7",
       "description": "مستندات نسخه‌دار کتابخانه برای ایجنت"
+    },
+    {
+      "id": "github:urelkdubdqwr/signalshield",
+      "name": "signalshield",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/urelkdubdqwr/signalshield",
+      "description": "Reference project for documenting evidence gaps and reviewing claims; reported trust assessments are not independently validated."
     },
     {
       "id": "github:v3sr/chonk.cpp",
