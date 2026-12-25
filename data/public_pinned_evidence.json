@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1677,
-    "pinned_records": 1643,
-    "pinned_documentation": 1569,
-    "pinned_root_terms": 1642,
-    "single_reported_root_label": 1558,
+    "public_catalogue": 1686,
+    "pinned_records": 1652,
+    "pinned_documentation": 1578,
+    "pinned_root_terms": 1651,
+    "single_reported_root_label": 1567,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1721,
+    "accepted_receipt_rows": 1730,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2489,
-    "receipts": 79,
+    "receipt_rows": 2498,
+    "receipts": 80,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -6801,6 +6801,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:artheras/aria-code",
+      "source_pin": "8fac6ae7df79a07834b948ecb93122d873a1c8e3",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/artheras/aria-code/blob/8fac6ae7df79a07834b948ecb93122d873a1c8e3/README.md",
+          "blob_sha": "487f008dc5fef6acfa3255b35cde2417e7cf8cba"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/artheras/aria-code/blob/8fac6ae7df79a07834b948ecb93122d873a1c8e3/LICENSE",
+            "blob_sha": "e364ec72de5a91e0896a48e54690c30e5db3bc97"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:artheras/evals",
       "source_pin": "a4407dba1c435d831652a3cc8227890ac5dbb006",
       "receipt_date": "2026-12-24",
@@ -11155,6 +11193,44 @@
             "path": "LICENSE",
             "url": "https://github.com/chaiNNer-org/chaiNNer/blob/f223edb6abaef9ba0343e025270c92bca7a5ffdf/LICENSE",
             "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:chang-xinhai/awesome-dexterous-manipulation",
+      "source_pin": "d458c6a128a0b71c5215b5aa53d36d04fdf9ec8d",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation/blob/d458c6a128a0b71c5215b5aa53d36d04fdf9ec8d/README.md",
+          "blob_sha": "097b2915d890a35a1f18ae1ce51182097f9a2695"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation/blob/d458c6a128a0b71c5215b5aa53d36d04fdf9ec8d/LICENSE",
+            "blob_sha": "9c6c35a5f2873354d0faac58a1820a5688fe0067"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -27125,6 +27201,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:jayadevrana/tradingview-pine-agent",
+      "source_pin": "95c5d7f1da2c0d03b167d744900cfef407ecd547",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/jayadevrana/tradingview-pine-agent/blob/95c5d7f1da2c0d03b167d744900cfef407ecd547/README.md",
+          "blob_sha": "7322f0c54b8a3f69402b2973de149ea143be577d"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/jayadevrana/tradingview-pine-agent/blob/95c5d7f1da2c0d03b167d744900cfef407ecd547/LICENSE",
+            "blob_sha": "b0d1f5905b1d03b666119995d493d2084244ff12"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:jbknick/codeplumb",
       "source_pin": "a17e807b1e31affada549b1d5350a116efb1047a",
       "receipt_date": "2026-12-24",
@@ -34549,6 +34663,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:mahmoud20138/orderflow-analysis-pro",
+      "source_pin": "b2ff4ee9dcdf5adff8d7f73e875d23558f136611",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/mahmoud20138/OrderFlow-Analysis-Pro/blob/b2ff4ee9dcdf5adff8d7f73e875d23558f136611/README.md",
+          "blob_sha": "10a39bbc2622d1b8a85dddfe73d1a2c7d0bc286e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/mahmoud20138/OrderFlow-Analysis-Pro/blob/b2ff4ee9dcdf5adff8d7f73e875d23558f136611/LICENSE",
+            "blob_sha": "2486026022d043287e0ea0219c6ba782c714860e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:mahmoudrabie/agentic-ai",
       "source_pin": "8a7bb7c8282062ce42fdeb02aad0058f78110db5",
       "receipt_date": "2026-12-24",
@@ -38355,6 +38507,44 @@
             "path": "NOTICE",
             "url": "https://github.com/mojtaba-arvin/open-ielts-strategy/blob/5e7c6010c05aec43be1cb945eb9e2eb04dc1edb7/NOTICE",
             "blob_sha": "3b609b3bc43fd33f7370c08b55bee160b6f1657b"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:mokshyaprotocol/signalview",
+      "source_pin": "3f55dcb465f8d29c70696b59dc9e3b77c87e0d46",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/mokshyaprotocol/signalview/blob/3f55dcb465f8d29c70696b59dc9e3b77c87e0d46/README.md",
+          "blob_sha": "ecf082a4625242fb1b410795a53542feb5869bd3"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/mokshyaprotocol/signalview/blob/3f55dcb465f8d29c70696b59dc9e3b77c87e0d46/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -51403,6 +51593,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:silenccy/orderflow-station",
+      "source_pin": "39f4410ea0702bb5209f7a765e6b8e1f5e490173",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/silenccy/orderflow-station/blob/39f4410ea0702bb5209f7a765e6b8e1f5e490173/README.md",
+          "blob_sha": "8531a0c7e98943a772a32cbcf978c99480da584a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/silenccy/orderflow-station/blob/39f4410ea0702bb5209f7a765e6b8e1f5e490173/LICENSE",
+            "blob_sha": "34222b14c83094f9e5a08ea525a083d63a0b0a03"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:simtlix/simfinity.js",
       "source_pin": "6e5864229b2385ef03a54ca120dc229f5c052ef7",
       "receipt_date": "2026-12-25",
@@ -55161,6 +55389,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:theonetrade/pynecore-strategies",
+      "source_pin": "13f6388d7d95144bb828f8881bede77cf2008ea7",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/theonetrade/pynecore-strategies/blob/13f6388d7d95144bb828f8881bede77cf2008ea7/README.md",
+          "blob_sha": "fe22372c69d2d45e8fd5f09e1ff9035f4622f506"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/theonetrade/pynecore-strategies/blob/13f6388d7d95144bb828f8881bede77cf2008ea7/LICENSE",
+            "blob_sha": "3e6ada6db5862f0aae8129eb305918f80a1863ae"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:thequantum-dev/journedge",
       "source_pin": "bfd12e2b659f127ed8b7eaf2d7cea62176c1da8b",
       "receipt_date": "2026-12-24",
@@ -56061,6 +56327,44 @@
             "path": "LICENSE.txt",
             "url": "https://github.com/tradesdontlie/pine-script-v6-extension/blob/053ebf7d338b4b2b1cd301cb1211d64743f8c7cd/LICENSE.txt",
             "blob_sha": "dbb1f3024383326b971dfb8928595df3286dd1f7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:tradingsignalbot/tradingview-strategies",
+      "source_pin": "431040f88dd5f42aca041a64ab49ef06bfc3324b",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/TradingSignalBot/tradingview-strategies/blob/431040f88dd5f42aca041a64ab49ef06bfc3324b/README.md",
+          "blob_sha": "65871cfdb5d8740f3776feab624887526c6bc7fb"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/TradingSignalBot/tradingview-strategies/blob/431040f88dd5f42aca041a64ab49ef06bfc3324b/LICENSE",
+            "blob_sha": "a85a81da24d43dd3cad5102dddfaae3376b886d2"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -58442,6 +58746,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Viprasol-Tech/backtest-vs-live/blob/79782e0e63139d97a4b44604f9a008e3923ce872/LICENSE",
             "blob_sha": "3d000e97630c087c65544873101e50171a1a05b5"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:virattt/ai-hedge-fund",
+      "source_pin": "4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE50_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/README.md",
+          "blob_sha": "9140bf2f9ec942650f6c0da92f9222813c56a8fd"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/LICENSE",
+            "blob_sha": "6ed5ed19cfc0ec1448fca7e6b6be72abaa2b8b85"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

@@ -354,3 +354,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave49 — eight independently pinned Persian-language/RTL/calendar/tooling public upstream source-only references; public count1677. Prior gate and alias dispositions preserved. No installation, runtime, content rights, service authorization, security or commercial approval. Exact CI required.
+
+
+2026-12-25 Wave50 — nine independently pinned documentary public upstream source-only references; public count1686. Prior gate and alias dispositions preserved. No installation, runtime, financial advice or trading operations, content rights, service authorization, security or commercial approval. Exact CI required.
