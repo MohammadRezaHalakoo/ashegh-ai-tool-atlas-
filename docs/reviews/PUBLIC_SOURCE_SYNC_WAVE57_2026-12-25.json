@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:nvidia/megatron-lm",
+      "canonical_repository": "NVIDIA/Megatron-LM",
+      "source_pin": "30968f9bbd225ba6d1aeeeb0ee060de394b23083",
+      "root_license": "BSD-root-text",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b5bf8389fd2966133831b2f2a0f940e576a1b9b1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1f1ee0241bd19498200861f96279f7cf30cb864a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:rockenzo/ml-object-detection-project",
+      "canonical_repository": "RockENZO/ML-object-detection-project",
+      "source_pin": "6080d001cc2a9d4aa30ecdfb60a1ad46356d929a",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "245099ad2b0da71d25529d878609a030a7e32b1e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
