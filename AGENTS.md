@@ -351,3 +351,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave 48 — 12 additional independently documented public repository source-only references; public count1669. Prior public gate and rename dispositions preserved. No installation, runtime, dependency, commercial or security acceptance. Exact CI required.
+
+
+2026-12-25 Wave49 — eight independently pinned Persian-language/RTL/calendar/tooling public upstream source-only references; public count1677. Prior gate and alias dispositions preserved. No installation, runtime, content rights, service authorization, security or commercial approval. Exact CI required.
