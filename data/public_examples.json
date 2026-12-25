@@ -11930,6 +11930,69 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/gepa-ai/gepa",
       "description": "Research toolkit for reflection-guided optimization of text parameters and configurations; no model-service use or optimization results independently verified."
+    },
+    {
+      "id": "github:dequelabs/axe-core",
+      "name": "axe-core",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/dequelabs/axe-core",
+      "description": "Accessibility testing engine documentation for web development; source reference only, no accessibility certification or runtime audit."
+    },
+    {
+      "id": "github:schemathesis/schemathesis",
+      "name": "schemathesis",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/schemathesis/schemathesis",
+      "description": "Schema-based API testing documentation for authorized test environments; no live target testing or runtime verification."
+    },
+    {
+      "id": "github:rhysd/actionlint",
+      "name": "actionlint",
+      "category": "Developer Tooling",
+      "url": "https://github.com/rhysd/actionlint",
+      "description": "Static checker documentation for GitHub Actions workflow syntax and expressions; no pipeline execution or security approval."
+    },
+    {
+      "id": "github:promptfoo/promptfoo",
+      "name": "promptfoo",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "description": "LLM evaluation and test configuration documentation; red-team operations, credentials, live endpoints and paid model calls excluded."
+    },
+    {
+      "id": "github:godotengine/godot",
+      "name": "godot",
+      "category": "Developer Tooling",
+      "url": "https://github.com/godotengine/godot",
+      "description": "Cross-platform game engine development reference; no engine installation, build, assets or third-party component rights confirmed."
+    },
+    {
+      "id": "github:openai/tiktoken",
+      "name": "tiktoken",
+      "category": "Model Optimization",
+      "url": "https://github.com/openai/tiktoken",
+      "description": "Tokenizer source documentation for model-specific text token counts; no inference calls or account token-savings guarantee."
+    },
+    {
+      "id": "github:ast-grep/ast-grep",
+      "name": "ast-grep",
+      "category": "Developer Tooling",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "description": "Structural code search and transformation tooling documentation; no installation or source modification authorized."
+    },
+    {
+      "id": "github:blackwell-systems/gcf-python",
+      "name": "gcf-python",
+      "category": "Model Optimization",
+      "url": "https://github.com/blackwell-systems/gcf-python",
+      "description": "Python SDK documentation for the GCF context format, separate from the existing GCF specification; no runtime or token savings independently validated."
+    },
+    {
+      "id": "github:choyugyeong/memdex",
+      "name": "memdex",
+      "category": "Agent Memory",
+      "url": "https://github.com/ChoYugyeong/memdex",
+      "description": "Task ledger, handoff and agent memory documentation; current source reference only, no MCP connection, host access, installation or runtime approval."
     }
   ]
 }

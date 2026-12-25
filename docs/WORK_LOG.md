@@ -340,3 +340,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave54 new intake — eight independent Harness research documentary source references, including Google Harness2. Public count1704. Existing public discovery queue and gate, HOLD, alias dispositions preserved. No installation, runtime, paid calls, credentials, provider access, benchmark acceptance, unrestricted execution, model/data/component terms or commercial approval. Exact CI required.
+
+
+2026-12-25 Wave55 new intake — nine independently pinned engineering and token/context tooling documentary source references. Public count1713. Existing UI, discovery queue and gate, HOLD, alias dispositions preserved. No installation, runtime, paid calls, credentials, live-target testing, red-team execution, model/data/component terms or commercial/security approval. Exact CI required.
