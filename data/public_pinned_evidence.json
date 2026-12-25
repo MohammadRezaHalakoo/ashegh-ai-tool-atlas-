@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1696,
-    "pinned_records": 1662,
-    "pinned_documentation": 1588,
-    "pinned_root_terms": 1661,
-    "single_reported_root_label": 1577,
+    "public_catalogue": 1704,
+    "pinned_records": 1670,
+    "pinned_documentation": 1595,
+    "pinned_root_terms": 1669,
+    "single_reported_root_label": 1585,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1740,
+    "accepted_receipt_rows": 1748,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2508,
-    "receipts": 83,
+    "receipt_rows": 2516,
+    "receipts": 84,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -2957,6 +2957,44 @@
             "path": "LICENSE",
             "url": "https://github.com/aipoch/open-science/blob/6b9206d69b0e74d2e3bb077e78ab1e4d68cbc844/LICENSE",
             "blob_sha": "4d4a00e54a4a255d906f371d9990e367b7e32add"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:airbnb/agent-harness-optimizer",
+      "source_pin": "0d7652b42296c8df07532fa3787fc956250741e7",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/airbnb/agent-harness-optimizer/blob/0d7652b42296c8df07532fa3787fc956250741e7/README.md",
+          "blob_sha": "d613e3f711dd2cf6770dd44b6fbdee56aaaff452"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/airbnb/agent-harness-optimizer/blob/0d7652b42296c8df07532fa3787fc956250741e7/LICENSE",
+            "blob_sha": "18dbf84c3dd740166970cbfba9b83dbe437ab3bf"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -11725,6 +11763,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Chestnuts-Sisyphus/gittok/blob/6a1ea44684060c577a97f314ac7d2e7641de359c/LICENSE",
             "blob_sha": "0b487208b8e60af9f122d3e7636793858e7c1db7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:china-qijizhifeng/agentic-harness-engineering",
+      "source_pin": "182ea06e578df7b1d503eca537503c1e4c5a8a58",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/china-qijizhifeng/agentic-harness-engineering/blob/182ea06e578df7b1d503eca537503c1e4c5a8a58/README.md",
+          "blob_sha": "191987173d23030e0f8f6f945151ce8ee4e20891"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/china-qijizhifeng/agentic-harness-engineering/blob/182ea06e578df7b1d503eca537503c1e4c5a8a58/LICENSE",
+            "blob_sha": "03d36b24f250b653c37f310d87e14fe04b44c340"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -21436,6 +21512,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:gepa-ai/gepa",
+      "source_pin": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/README.md",
+          "blob_sha": "554b6d58a45b727feaa5d2c81b7077ee8ca73479"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/LICENSE",
+            "blob_sha": "a2d71aed19ccc43d94b9c3afe6430da9b2277f32"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:gerrymanoim/exchange_calendars",
       "source_pin": "eb6e13dbd430ab3dfc9770d19a419defa99b626f",
       "receipt_date": "2026-12-24",
@@ -22649,6 +22763,44 @@
             "path": "LICENSE",
             "url": "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/LICENSE",
             "blob_sha": "b31ddffd7a087dcdf4d780019f9b6b8c6db7f7b1"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:google-research/harness2",
+      "source_pin": "6868817518876de8fd170c6a8354daca273b6191",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/README.md",
+          "blob_sha": "a5e91206948cd3d5bbed30c2a951923020e780d2"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -28733,6 +28885,44 @@
             "path": "LICENSE",
             "url": "https://github.com/jungjaehoon-lifegamez/MAMA/blob/9078f08282bf045e0ac1e82e484488ccdb909624/LICENSE",
             "blob_sha": "bca5a34fb79c7e38799dd9da290d2966601a0131"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:junnie00/tthe",
+      "source_pin": "2dc50d0dde9bad0780935e70b0c0faacc1424b31",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/junnie00/TTHE/blob/2dc50d0dde9bad0780935e70b0c0faacc1424b31/README.md",
+          "blob_sha": "6a038aaa7def409f7ea12eb876e079c5192d75e6"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/junnie00/TTHE/blob/2dc50d0dde9bad0780935e70b0c0faacc1424b31/LICENSE",
+            "blob_sha": "d222b9b3a5e6c440e0427503c340b1369faa602b"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -42043,6 +42233,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:nvidia/nemoclaw-community",
+      "source_pin": "20a2dbe8db0adbe4f0aee3cde260532f2ca49391",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/NVIDIA/nemoclaw-community/blob/20a2dbe8db0adbe4f0aee3cde260532f2ca49391/LICENSE",
+            "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [
+        {
+          "kind": "component_document",
+          "path": "examples/tools/harness-engineering-playground/README.md",
+          "url": "https://github.com/NVIDIA/nemoclaw-community/blob/20a2dbe8db0adbe4f0aee3cde260532f2ca49391/examples/tools/harness-engineering-playground/README.md",
+          "blob_sha": "a3222722d0107335b37709d9e2c1a9ff932de4ba"
+        }
+      ],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:nvidia/noca",
       "source_pin": "0807956d52a0da2664259973ceb5d1e9122dd00f",
       "receipt_date": "2026-12-23",
@@ -50309,6 +50537,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:scaleapi/vero",
+      "source_pin": "d1400011917ff66b7c122e7a787d547372f43e97",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/scaleapi/vero/blob/d1400011917ff66b7c122e7a787d547372f43e97/README.md",
+          "blob_sha": "82725129becc0c4b19d422a92f6359a0a8e0652a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/scaleapi/vero/blob/d1400011917ff66b7c122e7a787d547372f43e97/LICENSE",
+            "blob_sha": "39970726e74f5765eac9b898b5c26096d27cd346"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:scandium-labs/assai-agent-skills",
       "source_pin": "49c2f397c03875a6b779ae893f76b16adb5d6bca",
       "receipt_date": "2026-12-24",
@@ -53336,6 +53602,44 @@
             "path": "NOTICE.md",
             "url": "https://github.com/stancsz/amp/blob/01086b78576d32d4d1727c94f80a532bf12bd64b/NOTICE.md",
             "blob_sha": "b399d7e68d3587cb9e94c523786bc6c7d308b488"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:stanford-iris-lab/meta-harness",
+      "source_pin": "58628b7db8421af94e1cb1b23bb743e8451b200b",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE54_HARNESS_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/stanford-iris-lab/meta-harness/blob/58628b7db8421af94e1cb1b23bb743e8451b200b/README.md",
+          "blob_sha": "c404de53be67345d08fdf38b3bac03ac8f624c3c"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/stanford-iris-lab/meta-harness/blob/58628b7db8421af94e1cb1b23bb743e8451b200b/LICENSE",
+            "blob_sha": "12b35beb9e86564ba2ed763ac4606932205b9d3b"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
