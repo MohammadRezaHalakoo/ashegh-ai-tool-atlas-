@@ -11804,6 +11804,27 @@
       "category": "Data Engineering",
       "description": "Natural language query example using a read-only sample database and offline fallbacks.",
       "url": "https://github.com/ZXL-13/fishlantern-text2sql"
+    },
+    {
+      "id": "github:hpe/torch-hammer",
+      "name": "torch-hammer",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/HPE/torch-hammer",
+      "description": "PyTorch CPU and GPU benchmark and stress-test documentation; reported hardware results not independently validated and no runtime test performed."
+    },
+    {
+      "id": "github:rrrrrredy/research-toolkit",
+      "name": "research-toolkit",
+      "category": "RAG & Search",
+      "url": "https://github.com/rrrrrredy/research-toolkit",
+      "description": "Research evidence organization and independent review workflow documentation; upstream excludes Anthropic and Claude services, and no agent integration has been validated."
+    },
+    {
+      "id": "github:ai-dashboad/ai-panel",
+      "name": "ai-panel",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/ai-dashboad/ai-panel",
+      "description": "Documentation of a self-hosted AI API gateway and usage-metering interface; provider access, billing, keys and runtime are not authorized or verified."
     }
   ]
 }

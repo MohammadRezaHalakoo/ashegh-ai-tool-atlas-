@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:hpe/torch-hammer",
+      "canonical_repository": "HPE/torch-hammer",
+      "source_pin": "8636757c7102dbe9212ff92dc66d9431f94e5824",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "78a68c3a8bf88141adea84b63b9d7085606e4cd9"
+        },
+        {
+          "path": "LICENSE.md",
+          "blob": "0374f22768aec56f97d88b7ecf46f1585dae861f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:rrrrrredy/research-toolkit",
+      "canonical_repository": "rrrrrredy/research-toolkit",
+      "source_pin": "5735b1afa5c72d1d08cce08268c308d07b27e181",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "898fc6e1292b0d3a977c7a1f0d994ee37b41cb3d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e936eacb405669ea181f937f39354f70aad5dcfb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ai-dashboad/ai-panel",
+      "canonical_repository": "ai-dashboad/ai-panel",
+      "source_pin": "9542bad909bb3ffe5eab2221b3b0ddde77905a28",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "96543d862c24dff3982d16e77beca84acaa21398"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "62728268d71b33e48c9547fcdb226da1c9285a7c"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 3,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
