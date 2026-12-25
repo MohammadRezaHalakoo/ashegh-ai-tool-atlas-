@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1725,
-    "pinned_records": 1691,
-    "pinned_documentation": 1616,
-    "pinned_root_terms": 1690,
-    "single_reported_root_label": 1606,
+    "public_catalogue": 1727,
+    "pinned_records": 1693,
+    "pinned_documentation": 1618,
+    "pinned_root_terms": 1692,
+    "single_reported_root_label": 1608,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1769,
+    "accepted_receipt_rows": 1771,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2537,
-    "receipts": 91,
+    "receipt_rows": 2539,
+    "receipts": 92,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -402,6 +402,44 @@
             "path": "LICENSE",
             "url": "https://github.com/1samyak/signal-timing-audit/blob/5a9055ecb006f4200adb6397aef3b3a303a96451/LICENSE",
             "blob_sha": "0f285bb50a80b8742f394481fba3fe3187118f7f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:2182977liu-bit/awesome-ai-agent-learning",
+      "source_pin": "bfa2380258678426be40b44ada1bc38edf780541",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE62_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/2182977liu-bit/awesome-ai-agent-learning/blob/bfa2380258678426be40b44ada1bc38edf780541/README.md",
+          "blob_sha": "98928955dc308efdeaa68fd2f6c8ac01a7c0c8a8"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/2182977liu-bit/awesome-ai-agent-learning/blob/bfa2380258678426be40b44ada1bc38edf780541/LICENSE",
+            "blob_sha": "22172dfae0f4100d8c15b06c27ac58e55ce86e57"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -896,6 +934,44 @@
             "path": "LICENSE",
             "url": "https://github.com/abhiTronix/deffcode/blob/f7f8ac1fd8873418e7da9c64b4763a80e6219bee/LICENSE",
             "blob_sha": "3982717f1fe55654a34b0988f6127fe9d293088f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:abordage/awesome-selfhosted",
+      "source_pin": "9d3d300553d04b27a9d2d951fe0db26eb0a6f547",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE62_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/abordage/awesome-selfhosted/blob/9d3d300553d04b27a9d2d951fe0db26eb0a6f547/README.md",
+          "blob_sha": "08da86a26f47336531ecd863a70655602666e555"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/abordage/awesome-selfhosted/blob/9d3d300553d04b27a9d2d951fe0db26eb0a6f547/LICENSE",
+            "blob_sha": "873638d9190590c057d525d2ef957f78f9f7a266"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
