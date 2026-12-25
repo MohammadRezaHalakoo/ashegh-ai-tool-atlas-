@@ -18,8 +18,15 @@ def main():
  threading.Thread(target=server.serve_forever,daemon=True).start()
  base=f'http://127.0.0.1:{server.server_port}/{ROOT.name}/';failures=[];observations=[]
  def exhaust(page):
-  while page.locator('#atlas-load-more').is_visible():page.locator('#atlas-load-more').click()
-  return page.locator('#cards h3 a').evaluate_all("(xs)=>xs.map(x=>new URL(x.href).pathname.split('/').pop())")
+  collected=[]
+  while True:
+   current=page.locator('#cards h3 a').evaluate_all("(xs)=>xs.map(x=>new URL(x.href).pathname.split('/').pop())")
+   assert len(current)<=24 and not set(collected).intersection(current)
+   collected.extend(current)
+   n=page.locator('#atlas-next')
+   if not n.is_visible() or not n.is_enabled():break
+   n.click()
+  return collected
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
@@ -27,10 +34,33 @@ def main():
     for route in ('','tools/index.html'):
      for lang in ('en','fa'):
       page=browser.new_page(viewport={'width':width,'height':920})
-      page.goto(base+route+'?lang='+lang,wait_until='networkidle')
+      if route=='':
+       requests=[]
+       page.on('request',lambda request:requests.append(request.url))
+       page.goto(base+'?lang='+lang,wait_until='networkidle')
+       expect(page.locator('#home-guide')).to_be_visible()
+       expect(page.locator('.home-task')).to_have_count(6)
+       expect(page.locator('#listing-panel')).to_be_hidden()
+       assert not any('public_examples.json' in x for x in requests)
+       page.add_script_tag(path=os.environ['ATLAS_AXE_PATH'])
+       home_axe=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})")
+       assert not home_axe['violations'],[(v['id'],v['nodes'][0]['target']) for v in home_axe['violations']]
+       assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+       page.locator('#home-query').fill('whisper');page.locator('#home-search-form button').click()
+       expect(page.locator('#listing-panel')).to_be_visible()
+       expect(page.locator('#filters input[name=q]')).to_have_value('whisper')
+       assert '/tools/' in page.url
+       observations.append({'route':'home','lang':lang,'width':width,'task_first':'PASS'})
+       if width==390:
+        page.goto(base+'?q=whisper&lang='+lang,wait_until='networkidle')
+        expect(page.locator('#listing-panel')).to_be_visible()
+        expect(page.locator('#filters input[name=q]')).to_have_value('whisper')
+        page.locator('#reset').click();assert '#catalogue' in page.url
+        page.reload();expect(page.locator('#listing-panel')).to_be_visible()
+      page.goto(base+route+'?lang='+lang+('#catalogue' if route=='' else ''),wait_until='networkidle')
       expect(page.locator('html')).to_have_attribute('lang',lang)
       expect(page.locator('html')).to_have_attribute('dir','rtl' if lang=='fa' else 'ltr')
-      expect(page.locator('#cards article')).to_have_count(min(36,len(rows)))
+      expect(page.locator('#cards article')).to_have_count(min(24,len(rows)))
       expect(page.locator('#footer-topics')).to_have_text('راهنماهای موضوعی مهندسی هوش مصنوعی' if lang=='fa' else 'AI engineering topic guides')
       expect(page.locator('#footer-freshness')).to_have_text('تازگی منابع' if lang=='fa' else 'Source freshness')
       assert page.locator('#footer-topics').get_attribute('href').endswith('ecosystem/topics/index.html')
@@ -41,8 +71,31 @@ def main():
       overflow=page.evaluate('document.documentElement.scrollWidth>innerWidth')
       if axe['violations'] or overflow:failures.append({'route':route,'lang':lang,'width':width,'overflow':overflow,'axe':[(v['id'],[n['target'] for n in v['nodes']][:6]) for v in axe['violations']]})
       observations.append({'route':route,'lang':lang,'width':width,'overflow':overflow,'violations':len(axe['violations'])})
+      if width==390 and route=='tools/index.html':
+       assert not page.locator('#advanced-filters').evaluate('(el)=>el.open')
+       page.locator('#advanced-filters summary').focus();page.keyboard.press('Enter')
+       assert page.locator('#advanced-filters').evaluate('(el)=>el.open')
+       page.locator('#advanced-filters summary').click()
+       first=page.locator('#cards h3 a').evaluate_all('(xs)=>xs.map(x=>x.href)')
+       page.locator('#atlas-next').focus();page.keyboard.press('Enter')
+       expect(page.locator('#count')).to_be_focused()
+       assert 'page=2' in page.url
+       second=page.locator('#cards h3 a').evaluate_all('(xs)=>xs.map(x=>x.href)')
+       assert len(first)==len(second)==24 and not set(first).intersection(second)
+       page.go_back();expect(page.locator('#atlas-prev')).to_be_disabled()
+       assert page.locator('#cards h3 a').evaluate_all('(xs)=>xs.map(x=>x.href)')==first
+       page.go_forward();expect(page.locator('#atlas-prev')).to_be_enabled();assert page.locator('#cards h3 a').evaluate_all('(xs)=>xs.map(x=>x.href)')==second
+       page.locator('#category').select_option('RAG & Search')
+       expect(page.locator('#atlas-prev')).to_be_disabled();assert 'page=' not in page.url
+       page.goto(base+route+'?lang='+lang+'&page=999999',wait_until='networkidle')
+       expect(page.locator('#atlas-next')).to_be_disabled()
+       assert page.locator('#cards article').count()==((len(rows)-1)%24+1)
+       page.locator('#filters input[name=q]').fill('not-an-atlas-tool-987')
+       expect(page.locator('#cards article')).to_have_count(0);expect(page.locator('#atlas-pagination')).to_be_hidden()
+       observations.append({'route':route,'lang':lang,'width':width,'bounded_page_history':'PASS'})
       if width==1440:
        assert exhaust(page)==[slug(x) for x in baseline]
+       if not page.locator('#advanced-filters').evaluate('(el)=>el.open'):page.locator('#advanced-filters summary').click()
        for value,predicate in [('documented',lambda x:x['documented']),('unknown',lambda x:not x['pinned'])]:
         page.locator('#basis').select_option(value)
         expected=[slug(x) for x in baseline if predicate(source[x])]
@@ -50,6 +103,19 @@ def main():
         page.reload();expect(page.locator('#basis')).to_have_value(value)
        page.locator('#basis').select_option('')
       page.close()
+   page=browser.new_page(java_script_enabled=False,viewport={'width':390,'height':844})
+   page.goto(base,wait_until='domcontentloaded')
+   expect(page.locator('#home-guide')).to_be_visible()
+   expect(page.locator('.home-task')).to_have_count(6)
+   expect(page.locator('#listing-panel')).to_be_hidden()
+   assert page.locator('#home-search-form').get_attribute('action')=='tools/index.html'
+   page.goto(base+'tools/index.html',wait_until='domcontentloaded')
+   expect(page.get_by_text('Interactive catalogue search requires JavaScript.',exact=False)).to_be_visible()
+   expect(page.locator('#listing-panel')).to_be_hidden()
+   expect(page.locator('#static-catalogue-fallback a')).to_have_count(2)
+   expect(page.locator('#static-catalogue-fallback a').first).to_be_visible()
+   page.close()
+   observations.append({'route':'home/directory','no_javascript_fallback':'PASS'})
    # Hold actual source metadata and facet responses independently; verify
    # the precise focused action is retained across each card replacement.
    metadata_body=(ROOT/'data/source_metadata.json').read_text()
@@ -60,8 +126,8 @@ def main():
      pending={}
      page.route('**/source_metadata.json',lambda route:pending.update(metadata=route))
      page.route('**/public_facet_index.json',lambda route:pending.update(facets=route))
-     page.goto(base+route_name+'?lang='+lang,wait_until='domcontentloaded')
-     expect(page.locator('#cards article')).to_have_count(min(36,len(rows)))
+     page.goto(base+route_name+'?lang='+lang+('#catalogue' if route_name=='' else ''),wait_until='domcontentloaded')
+     expect(page.locator('#cards article')).to_have_count(min(24,len(rows)))
      for _ in range(100):
       if len(pending)==2:break
       page.wait_for_timeout(50)
@@ -87,7 +153,7 @@ def main():
    page.route('**/source_metadata.json',lambda route:pending.update(metadata=route))
    page.route('**/public_facet_index.json',lambda route:route.fulfill(status=200,content_type='application/json',body=facet_body))
    page.goto(base+'?license=unknown',wait_until='domcontentloaded')
-   expect(page.locator('#cards article')).to_have_count(min(36,len(rows)))
+   expect(page.locator('#cards article')).to_have_count(min(24,len(rows)))
    for _ in range(100):
     if 'metadata' in pending:break
     page.wait_for_timeout(50)
@@ -105,8 +171,9 @@ def main():
    page.goto(base+'?basis=unknown',wait_until='networkidle')
    expect(page.locator('#cards article')).to_have_count(0)
    expect(page.locator('#evidence-facet-status')).to_be_visible()
+   assert page.locator('#advanced-filters').evaluate('(el)=>el.open')
    page.locator('#basis').select_option('')
-   expect(page.locator('#cards article')).to_have_count(36)
+   expect(page.locator('#cards article')).to_have_count(24)
    page.close()
    browser.close()
  finally:server.shutdown()
