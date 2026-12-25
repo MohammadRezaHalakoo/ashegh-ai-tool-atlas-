@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:artheras/aria-code",
+      "canonical_repository": "artheras/aria-code",
+      "source_pin": "8fac6ae7df79a07834b948ecb93122d873a1c8e3",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "487f008dc5fef6acfa3255b35cde2417e7cf8cba"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e364ec72de5a91e0896a48e54690c30e5db3bc97"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:chang-xinhai/awesome-dexterous-manipulation",
+      "canonical_repository": "chang-xinhai/Awesome-Dexterous-Manipulation",
+      "source_pin": "d458c6a128a0b71c5215b5aa53d36d04fdf9ec8d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "097b2915d890a35a1f18ae1ce51182097f9a2695"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9c6c35a5f2873354d0faac58a1820a5688fe0067"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:jayadevrana/tradingview-pine-agent",
+      "canonical_repository": "jayadevrana/tradingview-pine-agent",
+      "source_pin": "95c5d7f1da2c0d03b167d744900cfef407ecd547",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7322f0c54b8a3f69402b2973de149ea143be577d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b0d1f5905b1d03b666119995d493d2084244ff12"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mokshyaprotocol/signalview",
+      "canonical_repository": "mokshyaprotocol/signalview",
+      "source_pin": "3f55dcb465f8d29c70696b59dc9e3b77c87e0d46",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ecf082a4625242fb1b410795a53542feb5869bd3"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:theonetrade/pynecore-strategies",
+      "canonical_repository": "theonetrade/pynecore-strategies",
+      "source_pin": "13f6388d7d95144bb828f8881bede77cf2008ea7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fe22372c69d2d45e8fd5f09e1ff9035f4622f506"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3e6ada6db5862f0aae8129eb305918f80a1863ae"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tradingsignalbot/tradingview-strategies",
+      "canonical_repository": "TradingSignalBot/tradingview-strategies",
+      "source_pin": "431040f88dd5f42aca041a64ab49ef06bfc3324b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "65871cfdb5d8740f3776feab624887526c6bc7fb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a85a81da24d43dd3cad5102dddfaae3376b886d2"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:virattt/ai-hedge-fund",
+      "canonical_repository": "virattt/ai-hedge-fund",
+      "source_pin": "4b9a91e472baa05fe7c6fed0804fee8370b2fdb0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9140bf2f9ec942650f6c0da92f9222813c56a8fd"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6ed5ed19cfc0ec1448fca7e6b6be72abaa2b8b85"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:silenccy/orderflow-station",
+      "canonical_repository": "silenccy/orderflow-station",
+      "source_pin": "39f4410ea0702bb5209f7a765e6b8e1f5e490173",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8531a0c7e98943a772a32cbcf978c99480da584a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "34222b14c83094f9e5a08ea525a083d63a0b0a03"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mahmoud20138/orderflow-analysis-pro",
+      "canonical_repository": "mahmoud20138/OrderFlow-Analysis-Pro",
+      "source_pin": "b2ff4ee9dcdf5adff8d7f73e875d23558f136611",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "10a39bbc2622d1b8a85dddfe73d1a2c7d0bc286e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2486026022d043287e0ea0219c6ba782c714860e"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 9,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
