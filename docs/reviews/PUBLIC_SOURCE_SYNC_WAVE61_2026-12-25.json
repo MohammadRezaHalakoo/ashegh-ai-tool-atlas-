@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:artemiopadilla/watchboard",
+      "canonical_repository": "ArtemioPadilla/watchboard",
+      "source_pin": "3b51a0e9bfc3d0384ae39b9ae23068f485474c5e",
+      "root_license": "MIT-code-only",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2701e68f8eed1939211476d1fe8d08f3fdf5e8d1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "243e45a3fedc1d7d433a9367a76f08496b1bb57f"
+        },
+        {
+          "path": "LICENSE-DATA.md",
+          "blob": "e89b4dffdd90cc2ce24aaac217812dcf7df93e7b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 1,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
