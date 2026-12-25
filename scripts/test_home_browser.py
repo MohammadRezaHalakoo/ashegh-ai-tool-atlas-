@@ -103,7 +103,9 @@ def main():
                 expect(page.locator('#count')).to_contain_text(matches('', 'Trading Research & Backtesting'))
                 expect(page.get_by_role('heading',name='Backtrader',exact=True)).to_be_visible()
                 target=page.get_by_role('heading',name='mplfinance',exact=True)
-                for _ in range((matches('', 'Trading Research & Backtesting')+23)//24):
+                trading_count=sum(x['category']=='Trading Research & Backtesting' for x in items)
+                assert trading_count>0
+                for _ in range((trading_count+23)//24):
                     if target.is_visible():break
                     next_page=page.locator('#atlas-next')
                     if not next_page.is_enabled():break
