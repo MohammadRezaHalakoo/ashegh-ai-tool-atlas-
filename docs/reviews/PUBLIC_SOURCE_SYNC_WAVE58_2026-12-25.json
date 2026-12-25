@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:vidiko/vmafx",
+      "canonical_repository": "vidiko/vmafx",
+      "source_pin": "b42b211c4267f84136f38c2f037c65ee3c89195e",
+      "root_license": "EUPL-1.2",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2c040903f1a4c1dcbc902e6f199d2999706646fc"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6d8cea430e21d06532225018850da91a3f44abf5"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:vast-ai-research/edenlive",
+      "canonical_repository": "VAST-AI-Research/EdenLive",
+      "source_pin": "ee21c6c58b7ad9ffcca963bf6a9d963affc546fd",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "93a1dc83241285edb55b390374eb2a0a2900dea2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
