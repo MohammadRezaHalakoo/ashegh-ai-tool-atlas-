@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1693,
-    "pinned_records": 1659,
-    "pinned_documentation": 1585,
-    "pinned_root_terms": 1658,
-    "single_reported_root_label": 1574,
+    "public_catalogue": 1696,
+    "pinned_records": 1662,
+    "pinned_documentation": 1588,
+    "pinned_root_terms": 1661,
+    "single_reported_root_label": 1577,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1737,
+    "accepted_receipt_rows": 1740,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2505,
-    "receipts": 82,
+    "receipt_rows": 2508,
+    "receipts": 83,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -53462,6 +53462,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:stavroskav/skroutz-data-pipeline",
+      "source_pin": "55786dc1921a07e55f6c2b718248e004482b710b",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE53_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/StavrosKav/skroutz-data-pipeline/blob/55786dc1921a07e55f6c2b718248e004482b710b/README.md",
+          "blob_sha": "10061538d4aff25a627b889ad6c46eb2e4287e27"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/StavrosKav/skroutz-data-pipeline/blob/55786dc1921a07e55f6c2b718248e004482b710b/LICENSE",
+            "blob_sha": "a89bd05c2d81e8e0bf743543ca498adf4ff375a1"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:steampunkphysics/matrix-efficiency-zero-mul-engines",
       "source_pin": "bb9b98d8df62a3153a6e4bfd87e0e33c6399ff64",
       "receipt_date": "2026-12-24",
@@ -58063,6 +58101,44 @@
             "path": "LICENSE",
             "url": "https://github.com/ustapdf/ustapdf/blob/0fc0efe691e0703f70d6e8671863f60c219f4a35/LICENSE",
             "blob_sha": "94098ce7c412971cac3def2814b76f4e315dcd1d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:utkukose/final-say-workshop",
+      "source_pin": "c722fb8c32a5aa91cb298cda9fa7b6b8c06d1f2e",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE53_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/utkukose/final-say-workshop/blob/c722fb8c32a5aa91cb298cda9fa7b6b8c06d1f2e/README.md",
+          "blob_sha": "eb4cf1ad1741a325a7431e6d55e45b335dc5eec8"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/utkukose/final-say-workshop/blob/c722fb8c32a5aa91cb298cda9fa7b6b8c06d1f2e/LICENSE",
+            "blob_sha": "a193c10ea07812a7bf69a8e4dfc8aabe59805ff6"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -64017,6 +64093,44 @@
             "path": "LICENSE",
             "url": "https://github.com/ZXL-13/fishlantern-text2sql/blob/76cf0bb88f7a9dbcf51c527654692b001cf82146/LICENSE",
             "blob_sha": "52198f2b9ea0a197a6a3ea6169196c489471da25"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:zzhhub6/awesome-verified-free-ai",
+      "source_pin": "fa60ecfd4e145f8459b7703708bbdcab85ccc4d7",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE53_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/zzhhub6/awesome-verified-free-ai/blob/fa60ecfd4e145f8459b7703708bbdcab85ccc4d7/README.md",
+          "blob_sha": "72cb68577d2c1993b10a4253b90a510b0c05b0c4"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/zzhhub6/awesome-verified-free-ai/blob/fa60ecfd4e145f8459b7703708bbdcab85ccc4d7/LICENSE",
+            "blob_sha": "16e989b5ab4a2875e0f947a583d5b56f4b468ec0"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

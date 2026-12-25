@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:utkukose/final-say-workshop",
+      "canonical_repository": "utkukose/final-say-workshop",
+      "source_pin": "c722fb8c32a5aa91cb298cda9fa7b6b8c06d1f2e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "eb4cf1ad1741a325a7431e6d55e45b335dc5eec8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a193c10ea07812a7bf69a8e4dfc8aabe59805ff6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:zzhhub6/awesome-verified-free-ai",
+      "canonical_repository": "zzhhub6/awesome-verified-free-ai",
+      "source_pin": "fa60ecfd4e145f8459b7703708bbdcab85ccc4d7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "72cb68577d2c1993b10a4253b90a510b0c05b0c4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "16e989b5ab4a2875e0f947a583d5b56f4b468ec0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:stavroskav/skroutz-data-pipeline",
+      "canonical_repository": "StavrosKav/skroutz-data-pipeline",
+      "source_pin": "55786dc1921a07e55f6c2b718248e004482b710b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "10061538d4aff25a627b889ad6c46eb2e4287e27"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a89bd05c2d81e8e0bf743543ca498adf4ff375a1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 3,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
