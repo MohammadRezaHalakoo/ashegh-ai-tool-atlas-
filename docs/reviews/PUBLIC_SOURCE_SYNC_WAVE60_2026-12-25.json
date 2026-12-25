@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:stewardmem/stewardmem",
+      "canonical_repository": "stewardmem/stewardmem",
+      "source_pin": "6d369be378404ea4f93fe259637b82113837a1cc",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ead1e4b30a0fc37850e4c9156641c76f5d410884"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "dadc0f92cd233e7f8aa6ce952295685c84d090ec"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:timoncool/yue2-studio",
+      "canonical_repository": "timoncool/YuE2-Studio",
+      "source_pin": "448e6c35542ae97ac5b1e11d87b258068d35e0b5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "52320b3dae268e58637ae1062b2009a855812b4b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "cb2c2349d8a25099ad269c3595a0479c11a778f3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

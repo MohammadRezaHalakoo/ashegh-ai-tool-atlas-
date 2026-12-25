@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1722,
-    "pinned_records": 1688,
-    "pinned_documentation": 1613,
-    "pinned_root_terms": 1687,
-    "single_reported_root_label": 1603,
+    "public_catalogue": 1724,
+    "pinned_records": 1690,
+    "pinned_documentation": 1615,
+    "pinned_root_terms": 1689,
+    "single_reported_root_label": 1605,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1766,
+    "accepted_receipt_rows": 1768,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2534,
-    "receipts": 89,
+    "receipt_rows": 2536,
+    "receipts": 90,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -54658,6 +54658,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:stewardmem/stewardmem",
+      "source_pin": "6d369be378404ea4f93fe259637b82113837a1cc",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE60_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/stewardmem/stewardmem/blob/6d369be378404ea4f93fe259637b82113837a1cc/README.md",
+          "blob_sha": "ead1e4b30a0fc37850e4c9156641c76f5d410884"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/stewardmem/stewardmem/blob/6d369be378404ea4f93fe259637b82113837a1cc/LICENSE",
+            "blob_sha": "dadc0f92cd233e7f8aa6ce952295685c84d090ec"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:stifler7/cairn",
       "source_pin": "2b74aa9def968e70abe20882f8ee10d103a4c122",
       "receipt_date": "2026-12-23",
@@ -57029,6 +57067,44 @@
             "path": "LICENSE",
             "url": "https://github.com/timescale/pg-aiguide/blob/973ba41773a676669857252c3d84e650e66fcf4b/LICENSE",
             "blob_sha": "3e8ba72f69be5744b50a6347ec62253112c066b8"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:timoncool/yue2-studio",
+      "source_pin": "448e6c35542ae97ac5b1e11d87b258068d35e0b5",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE60_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/timoncool/YuE2-Studio/blob/448e6c35542ae97ac5b1e11d87b258068d35e0b5/README.md",
+          "blob_sha": "52320b3dae268e58637ae1062b2009a855812b4b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/timoncool/YuE2-Studio/blob/448e6c35542ae97ac5b1e11d87b258068d35e0b5/LICENSE",
+            "blob_sha": "cb2c2349d8a25099ad269c3595a0479c11a778f3"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
