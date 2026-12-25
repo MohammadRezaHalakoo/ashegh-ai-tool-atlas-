@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1686,
-    "pinned_records": 1652,
-    "pinned_documentation": 1578,
-    "pinned_root_terms": 1651,
-    "single_reported_root_label": 1567,
+    "public_catalogue": 1689,
+    "pinned_records": 1655,
+    "pinned_documentation": 1581,
+    "pinned_root_terms": 1654,
+    "single_reported_root_label": 1570,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1730,
+    "accepted_receipt_rows": 1733,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2498,
-    "receipts": 80,
+    "receipt_rows": 2501,
+    "receipts": 81,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -2487,6 +2487,44 @@
             "path": "NOTICE",
             "url": "https://github.com/ahtx/kindi/blob/22c143f18692761a409537b49a717ee1715aa46b/NOTICE",
             "blob_sha": "0e7377d3258329fc73fbd13ecfa036444b368444"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:ai-dashboad/ai-panel",
+      "source_pin": "9542bad909bb3ffe5eab2221b3b0ddde77905a28",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE51_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/ai-dashboad/ai-panel/blob/9542bad909bb3ffe5eab2221b3b0ddde77905a28/README.md",
+          "blob_sha": "96543d862c24dff3982d16e77beca84acaa21398"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/ai-dashboad/ai-panel/blob/9542bad909bb3ffe5eab2221b3b0ddde77905a28/LICENSE",
+            "blob_sha": "62728268d71b33e48c9547fcdb226da1c9285a7c"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -24633,6 +24671,44 @@
             "path": "LICENSE",
             "url": "https://github.com/hotskillsdev/awesome-agent-skills/blob/302fd4b8407cbd1e4aad4f7d10c70c0f5c67531f/LICENSE",
             "blob_sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:hpe/torch-hammer",
+      "source_pin": "8636757c7102dbe9212ff92dc66d9431f94e5824",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE51_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/HPE/torch-hammer/blob/8636757c7102dbe9212ff92dc66d9431f94e5824/README.md",
+          "blob_sha": "78a68c3a8bf88141adea84b63b9d7085606e4cd9"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE.md",
+            "url": "https://github.com/HPE/torch-hammer/blob/8636757c7102dbe9212ff92dc66d9431f94e5824/LICENSE.md",
+            "blob_sha": "0374f22768aec56f97d88b7ecf46f1585dae861f"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -48837,6 +48913,44 @@
             "path": "LICENSE",
             "url": "https://github.com/royosherove/superglass/blob/1dfe02d6a2c35ccd88e5309cb2d571db36f82347/LICENSE",
             "blob_sha": "ef361ea3b0bb0a954951d663daf6c00a57399e58"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:rrrrrredy/research-toolkit",
+      "source_pin": "5735b1afa5c72d1d08cce08268c308d07b27e181",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE51_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/rrrrrredy/research-toolkit/blob/5735b1afa5c72d1d08cce08268c308d07b27e181/README.md",
+          "blob_sha": "898fc6e1292b0d3a977c7a1f0d994ee37b41cb3d"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/rrrrrredy/research-toolkit/blob/5735b1afa5c72d1d08cce08268c308d07b27e181/LICENSE",
+            "blob_sha": "e936eacb405669ea181f937f39354f70aad5dcfb"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
