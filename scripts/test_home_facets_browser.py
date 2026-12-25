@@ -77,7 +77,7 @@ def main():
       assert page.evaluate("document.activeElement?.dataset.focusAction")=='compare'
       assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
      # When focus is outside the card list, normal refresh must not steal it.
-     page.locator('#q').focus();page.evaluate('render()');expect(page.locator('#q')).to_be_focused()
+     page.locator('#filters input[name=q]').focus();page.evaluate('render()');expect(page.locator('#filters input[name=q]')).to_be_focused()
      observations.append({'route':route_name,'lang':lang,'width':390,'async_card_focus':'PASS'})
      page.close()
    # If an active unknown-license result disappears when metadata arrives,
@@ -97,7 +97,7 @@ def main():
    synthetic={'items':[{'id':x['id'],'license_spdx':'MIT','archived':False,'checked_at':'2026-12-25T00:00:00Z'} for x in rows]}
    pending['metadata'].fulfill(status=200,content_type='application/json',body=json.dumps(synthetic))
    expect(page.locator('#cards article')).to_have_count(0)
-   expect(page.locator('#q')).to_be_focused()
+   expect(page.locator('#filters input[name=q]')).to_be_focused()
    observations.append({'route':'','lang':'en','width':390,'removed_result_focus':'PASS'})
    page.close()
    page=browser.new_page()
