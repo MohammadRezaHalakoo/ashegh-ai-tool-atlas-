@@ -387,3 +387,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave51 — three independently pinned documentary public upstream source-only references; public count1689. Prior gate, HOLD and alias dispositions preserved; vendor restrictions remain. No installation, runtime, financial or billing operation, provider access, security or commercial approval. Exact CI required.
+
+
+2026-12-25 Wave52 — four independently pinned educational/offline research public upstream source-only references; public count1693. Prior scope, gate, HOLD and alias dispositions preserved. No installation, runtime, financial advice, live feed or broker execution, paid trade copier, content rights, service authorization, security or commercial approval. Exact CI required.

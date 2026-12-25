@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1689,
-    "pinned_records": 1655,
-    "pinned_documentation": 1581,
-    "pinned_root_terms": 1654,
-    "single_reported_root_label": 1570,
+    "public_catalogue": 1693,
+    "pinned_records": 1659,
+    "pinned_documentation": 1585,
+    "pinned_root_terms": 1658,
+    "single_reported_root_label": 1574,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1733,
+    "accepted_receipt_rows": 1737,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2501,
-    "receipts": 81,
+    "receipt_rows": 2505,
+    "receipts": 82,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -8153,6 +8153,44 @@
             "path": "NOTICE",
             "url": "https://github.com/azerozero/saragossa/blob/150608a86f119414aea8fdd56139add1f532f460/NOTICE",
             "blob_sha": "0530ea3ae99c57bfcd6c9803f1794e3893c484f6"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:azhagesan-dev/orderflowmap",
+      "source_pin": "69adb15c7028ea98330ebd0b2298a88e650161b2",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE52_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Azhagesan-dev/OrderFlowMap/blob/69adb15c7028ea98330ebd0b2298a88e650161b2/README.md",
+          "blob_sha": "da1633f04a7333f17f4a86a570a32c7812fde9f9"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Azhagesan-dev/OrderFlowMap/blob/69adb15c7028ea98330ebd0b2298a88e650161b2/LICENSE",
+            "blob_sha": "dd82044b92ab906f17a88216f0e282a450c87401"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -25089,6 +25127,44 @@
             "path": "LICENSE",
             "url": "https://github.com/humanlayer/humanlayer/blob/08f6748f390ce95281da36eb2e568ae04f55b09f/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:hwth2020/free-ninjatrader-8-strategies",
+      "source_pin": "de9dc422ac8c578bbbd7fc35d4e908dd8ce654c0",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE52_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/hwth2020/free-ninjatrader-8-strategies/blob/de9dc422ac8c578bbbd7fc35d4e908dd8ce654c0/README.md",
+          "blob_sha": "a2ad1513421848837c196d222aa5fa387986387a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/hwth2020/free-ninjatrader-8-strategies/blob/de9dc422ac8c578bbbd7fc35d4e908dd8ce654c0/LICENSE",
+            "blob_sha": "60c9f6e54ee3a6038de2849c452847f6af865140"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -46925,6 +47001,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:quantumalgo-official/smart-money-concepts-indicator",
+      "source_pin": "ed668eacb851fc882bcc9a998e60335aaf477d2c",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE52_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/quantumalgo-official/smart-money-concepts-indicator/blob/ed668eacb851fc882bcc9a998e60335aaf477d2c/README.md",
+          "blob_sha": "d27fc30d53b78b11c00018afa15ba4381034bc09"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/quantumalgo-official/smart-money-concepts-indicator/blob/ed668eacb851fc882bcc9a998e60335aaf477d2c/LICENSE",
+            "blob_sha": "8473cc488a0675a1928450271788c8e9d2a165a1"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:qwed-ai/qwed-verification",
       "source_pin": "6055f2f05728991c4ff80b56ce18d118b13f8436",
       "receipt_date": "2026-12-23",
@@ -51387,6 +51501,50 @@
             "path": "LICENSE",
             "url": "https://github.com/shiweijiezero/fore-rsi/blob/3b503e641bff1f24f06eefd1f3fd7bd5e46b3013/LICENSE",
             "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:shixi216/aiquant-lite",
+      "source_pin": "1905bbb704b662415dd6a1459d57a7c7e6cb79aa",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE52_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.en.md",
+          "url": "https://github.com/Shixi216/aiquant-lite/blob/1905bbb704b662415dd6a1459d57a7c7e6cb79aa/README.en.md",
+          "blob_sha": "fa380e473e8844c9bf4096ad3bc39d1423f42aa7"
+        },
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Shixi216/aiquant-lite/blob/1905bbb704b662415dd6a1459d57a7c7e6cb79aa/README.md",
+          "blob_sha": "778f0f02becfe0c07eb8f65a4079a931f4dc130e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Shixi216/aiquant-lite/blob/1905bbb704b662415dd6a1459d57a7c7e6cb79aa/LICENSE",
+            "blob_sha": "247fa409fc391e13e1e050d761f7b5c2025469df"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

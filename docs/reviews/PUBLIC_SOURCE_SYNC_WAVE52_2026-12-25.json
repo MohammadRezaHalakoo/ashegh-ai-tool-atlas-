@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:azhagesan-dev/orderflowmap",
+      "canonical_repository": "Azhagesan-dev/OrderFlowMap",
+      "source_pin": "69adb15c7028ea98330ebd0b2298a88e650161b2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "da1633f04a7333f17f4a86a570a32c7812fde9f9"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "dd82044b92ab906f17a88216f0e282a450c87401"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:hwth2020/free-ninjatrader-8-strategies",
+      "canonical_repository": "hwth2020/free-ninjatrader-8-strategies",
+      "source_pin": "de9dc422ac8c578bbbd7fc35d4e908dd8ce654c0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a2ad1513421848837c196d222aa5fa387986387a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "60c9f6e54ee3a6038de2849c452847f6af865140"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:quantumalgo-official/smart-money-concepts-indicator",
+      "canonical_repository": "quantumalgo-official/smart-money-concepts-indicator",
+      "source_pin": "ed668eacb851fc882bcc9a998e60335aaf477d2c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d27fc30d53b78b11c00018afa15ba4381034bc09"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8473cc488a0675a1928450271788c8e9d2a165a1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:shixi216/aiquant-lite",
+      "canonical_repository": "Shixi216/aiquant-lite",
+      "source_pin": "1905bbb704b662415dd6a1459d57a7c7e6cb79aa",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "778f0f02becfe0c07eb8f65a4079a931f4dc130e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "247fa409fc391e13e1e050d761f7b5c2025469df"
+        },
+        {
+          "path": "README.en.md",
+          "blob": "fa380e473e8844c9bf4096ad3bc39d1423f42aa7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 4,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
