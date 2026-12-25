@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:thedavidweng/openloop",
+      "canonical_repository": "thedavidweng/openloop",
+      "source_pin": "2e5b05133915a8f3994802a9f50141ea197c795c",
+      "root_license": "AGPL-3.0-only",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "489af207c5b941dea681cc27769a499bc1a92b1b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0c97efd25b5974b974ed9a8a18207bc4f55bb338"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:igrbible/ruach_studio",
+      "canonical_repository": "igrbible/Ruach_Studio",
+      "source_pin": "45fc59ef1faeff35702200974644e720c544b544",
+      "root_license": "AGPL-3.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f97056be9a118d7cd6037c973b9883ecf4a392dd"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "dba13ed2ddf783ee8118c6a581dbf75305f816a3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

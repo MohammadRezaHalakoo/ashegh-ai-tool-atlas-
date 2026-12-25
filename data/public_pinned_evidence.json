@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1720,
-    "pinned_records": 1686,
-    "pinned_documentation": 1611,
-    "pinned_root_terms": 1685,
-    "single_reported_root_label": 1601,
+    "public_catalogue": 1722,
+    "pinned_records": 1688,
+    "pinned_documentation": 1613,
+    "pinned_root_terms": 1687,
+    "single_reported_root_label": 1603,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1764,
+    "accepted_receipt_rows": 1766,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2532,
-    "receipts": 88,
+    "receipt_rows": 2534,
+    "receipts": 89,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -26036,6 +26036,44 @@
             "path": "LICENSE",
             "url": "https://github.com/igor-markin/tirgum-live/blob/d3a94a0fadec3f22307fcbfe53908ca7e8b45ebe/LICENSE",
             "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:igrbible/ruach_studio",
+      "source_pin": "45fc59ef1faeff35702200974644e720c544b544",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE59_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/igrbible/Ruach_Studio/blob/45fc59ef1faeff35702200974644e720c544b544/README.md",
+          "blob_sha": "f97056be9a118d7cd6037c973b9883ecf4a392dd"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "AGPL-3.0",
+        "reported_labels": [
+          "AGPL-3.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/igrbible/Ruach_Studio/blob/45fc59ef1faeff35702200974644e720c544b544/LICENSE",
+            "blob_sha": "dba13ed2ddf783ee8118c6a581dbf75305f816a3"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -56365,6 +56403,44 @@
             "path": "LICENSE",
             "url": "https://github.com/The-PR-Agent/pr-agent/blob/b35091629675088037e0f8ee1b89d9761ef47162/LICENSE",
             "blob_sha": "43fff0c98b18eba319298a18dae01a57ba0eac97"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:thedavidweng/openloop",
+      "source_pin": "2e5b05133915a8f3994802a9f50141ea197c795c",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE59_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/thedavidweng/openloop/blob/2e5b05133915a8f3994802a9f50141ea197c795c/README.md",
+          "blob_sha": "489af207c5b941dea681cc27769a499bc1a92b1b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "AGPL-3.0-only",
+        "reported_labels": [
+          "AGPL-3.0-only"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/thedavidweng/openloop/blob/2e5b05133915a8f3994802a9f50141ea197c795c/LICENSE",
+            "blob_sha": "0c97efd25b5974b974ed9a8a18207bc4f55bb338"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
