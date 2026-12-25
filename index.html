@@ -190,16 +190,17 @@ function profileURL(id){return 'tools/'+id.slice(7).replace('/','--').toLowerCas
 function matchURL(value){try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='github.com'&&!u.username&&!u.password&&!u.port?u.href:null}catch{return null}}
 function makeCard(x){
  const box=elem('article',null,'card'), heading=elem('h3'), title=elem('a',x.name);
+ box.dataset.cardId=x.id;title.dataset.focusAction='title';
  const profile=profileURL(x.id);title.href=profile;heading.append(title);
  box.append(elem('span',x.category,'pill'),heading,elem('p',x.description));
  const status=elem('div',AtlasSearch.evidence(snapshots.get(x.id)),'meta');status.dataset.tool=x.id;box.append(status);
  const foot=elem('div',null,'card-foot'),more=elem('a','View profile →');
- more.href=profile;
+ more.href=profile;more.dataset.focusAction='profile';
  more.setAttribute('aria-label','View profile: '+x.name);
  foot.append(more);
- const compare=elem('a','Compare →');compare.href='compare/index.html?tool='+encodeURIComponent(x.id);compare.setAttribute('aria-label','Compare: '+x.name);foot.append(compare);
+ const compare=elem('a','Compare →');compare.href='compare/index.html?tool='+encodeURIComponent(x.id);compare.dataset.focusAction='compare';compare.setAttribute('aria-label','Compare: '+x.name);foot.append(compare);
  const source=matchURL(x.url);
- if(source){const g=elem('a','GitHub ↗');g.href=source;g.target='_blank';g.rel='noopener noreferrer';g.setAttribute('aria-label',x.name+' on GitHub (opens in a new tab)');foot.append(g)}
+ if(source){const g=elem('a','GitHub ↗');g.href=source;g.dataset.focusAction='source';g.target='_blank';g.rel='noopener noreferrer';g.setAttribute('aria-label',x.name+' on GitHub (opens in a new tab)');foot.append(g)}
  box.append(foot);return AtlasUX.decorateCard(box,x);
 }
 function updateMetadata(){
@@ -207,6 +208,20 @@ function updateMetadata(){
   const m=snapshots.get(el.dataset.tool);
   el.textContent=AtlasUX.evidence(m,AtlasSearch);
  }
+}
+// A data refresh can replace every visible card while a keyboard user is on a link.
+function captureCardFocus(){
+ const active=document.activeElement;
+ if(!active||!cards.contains(active)||!active.dataset.focusAction)return null;
+ const card=active.closest('article[data-card-id]');
+ return card?{id:card.dataset.cardId,action:active.dataset.focusAction}:null;
+}
+function restoreCardFocus(previous){
+ if(!previous)return;
+ const card=Array.from(cards.querySelectorAll('article[data-card-id]')).find(el=>el.dataset.cardId===previous.id);
+ const link=card&&Array.from(card.querySelectorAll('[data-focus-action]')).find(el=>el.dataset.focusAction===previous.action);
+ if(link)link.focus({preventScroll:true});
+ else q.focus(); // The focused result disappeared under newly available evidence.
 }
 function render(sync=false){
  if(!ready)return;
@@ -222,8 +237,9 @@ function render(sync=false){
  count.textContent=AtlasUX.countLine(total,shown.length,entries.length);
  $('empty').hidden=total!==0;const evStatus=$('evidence-facet-status');evStatus.hidden=evidenceState==='ready'||!(basis.value||deployment.value||platform.value);evStatus.textContent=AtlasUX.text(evidenceState==='loading'?'Loading documented evidence; matches may change.':'Documented evidence unavailable; no positive platform or deployment claim can be established.',evidenceState==='loading'?'در حال بارگیری شواهد؛ نتایج ممکن است تغییر کنند.':'شواهد مستند در دسترس نیستند؛ هیچ وضعیت مثبت احراز نمی‌شود.');
  for(const btn of topics.querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn.dataset.category===cat.value));
+ const previous=captureCardFocus();
  const frag=document.createDocumentFragment();for(const x of shown)frag.append(makeCard(x));
- cards.replaceChildren(frag);updateMetadata();AtlasUX.dynamicControls();localizeAdditional();AtlasUX.refreshPagination();
+ cards.replaceChildren(frag);updateMetadata();AtlasUX.dynamicControls();localizeAdditional();AtlasUX.refreshPagination();restoreCardFocus(previous);
 }
 function reset(){q.value='';cat.value='';sort.value='name';license.value='';archive.value='';basis.value='';deployment.value='';platform.value='';render(true);q.focus()}
 async function start(){
