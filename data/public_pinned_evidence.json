@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1724,
-    "pinned_records": 1690,
-    "pinned_documentation": 1615,
-    "pinned_root_terms": 1689,
-    "single_reported_root_label": 1605,
+    "public_catalogue": 1725,
+    "pinned_records": 1691,
+    "pinned_documentation": 1616,
+    "pinned_root_terms": 1690,
+    "single_reported_root_label": 1606,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1768,
+    "accepted_receipt_rows": 1769,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2536,
-    "receipts": 90,
+    "receipt_rows": 2537,
+    "receipts": 91,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -6865,6 +6865,50 @@
             "path": "LICENSE",
             "url": "https://github.com/arsalanqasim/triageiq/blob/b4a89365f5724e14b910730f895e2363c3114a3e/LICENSE",
             "blob_sha": "a325c4abaeec6fb9c7c1dcea55dc49fcf3d8067d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:artemiopadilla/watchboard",
+      "source_pin": "3b51a0e9bfc3d0384ae39b9ae23068f485474c5e",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE61_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/ArtemioPadilla/watchboard/blob/3b51a0e9bfc3d0384ae39b9ae23068f485474c5e/README.md",
+          "blob_sha": "2701e68f8eed1939211476d1fe8d08f3fdf5e8d1"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT-code-only",
+        "reported_labels": [
+          "MIT-code-only"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/ArtemioPadilla/watchboard/blob/3b51a0e9bfc3d0384ae39b9ae23068f485474c5e/LICENSE",
+            "blob_sha": "243e45a3fedc1d7d433a9367a76f08496b1bb57f"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE-DATA.md",
+            "url": "https://github.com/ArtemioPadilla/watchboard/blob/3b51a0e9bfc3d0384ae39b9ae23068f485474c5e/LICENSE-DATA.md",
+            "blob_sha": "e89b4dffdd90cc2ce24aaac217812dcf7df93e7b"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

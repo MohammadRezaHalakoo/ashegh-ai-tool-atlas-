@@ -389,3 +389,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave60 reconciliation — two independently pinned documentary upstream source references. Public count1724. Canonical rename accounted for without duplicate; existing redesign, discovery gates, HOLD and aliases preserved. No installation, runtime, private-data access, deletion/privacy or security claims, music or audio generation/download, media/model rights, provider or commercial approval. Exact CI required.
+
+
+2026-12-25 Wave61 reconciliation — one independently pinned documentary upstream source reference. Public count1725. Existing redesign, discovery gates, HOLD and aliases preserved. Code-only terms do not cover data/text; no news payload, data ingestion, surveillance, content reproduction, installation/runtime, security or commercial approval. Exact CI required.
