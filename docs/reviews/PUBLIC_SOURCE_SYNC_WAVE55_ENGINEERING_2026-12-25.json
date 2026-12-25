@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:dequelabs/axe-core",
+      "canonical_repository": "dequelabs/axe-core",
+      "source_pin": "a2d21d2becd4d3c6fe391b5b54f48b71119e744d",
+      "root_license": "MPL-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6fcd5b28ecbfd57677a6fe331bf3b2a0f76f4f03"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "be2cc4dfb609fb6c38f6365ec345bded3350dd63"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:schemathesis/schemathesis",
+      "canonical_repository": "schemathesis/schemathesis",
+      "source_pin": "77c01850c1c317e0b6bcf289526941ed6d7b24a3",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "99dc4960d96e35d4b432d5aa5e98f314f142ca4c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "11d5fded1e5cadaa9c11c8ee965310c0c0caef04"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:rhysd/actionlint",
+      "canonical_repository": "rhysd/actionlint",
+      "source_pin": "011a6d15e749bb3f2d771eed9c7aa0e7e3e10ee7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "05c8718a5ad816741cfad65c493db7de34c7aedc"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "69292aedc9113498e83d72e48d38894f9a2a2eb6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:promptfoo/promptfoo",
+      "canonical_repository": "promptfoo/promptfoo",
+      "source_pin": "3a8279e4b05a25a8ce0ed51a277b8630e07a74fe",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2a56017c2609e3a92d7d5539147c9c7e620a3420"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "af3fa111d9303b3041d225fb851534e50a4bbec2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:godotengine/godot",
+      "canonical_repository": "godotengine/godot",
+      "source_pin": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "aa4bc5f484dbf486a2bd7f1773fdc7ec97f210e1"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:openai/tiktoken",
+      "canonical_repository": "openai/tiktoken",
+      "source_pin": "79dc2c0533685b893616c78160b5d9e40876e724",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4f36c53743fda5da28b593169dafb65e75cd669d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "83ed1036f70d4f419307e8a044a35e163cc35201"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ast-grep/ast-grep",
+      "canonical_repository": "ast-grep/ast-grep",
+      "source_pin": "73fbf3743ca8378da8ab2375f98693ac74c34b75",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f64b7e46b8429a1f46db6f7417ccc3d932487a88"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f15282f90a7158c2d9f1fedef55438bf9f5c37b0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:blackwell-systems/gcf-python",
+      "canonical_repository": "blackwell-systems/gcf-python",
+      "source_pin": "3a55a7546b2184ea0d2468e667b31536457e2e63",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f6ab3eb7b16863b632a31489c45abca2432fbc09"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:choyugyeong/memdex",
+      "canonical_repository": "ChoYugyeong/memdex",
+      "source_pin": "574ba792b2077f5e294f5c26c41070b0d2ad3966",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7cf180d1ca8aec39c8a0c48420538e5035f7f495"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d9a138644afba45583d7ee6c256b7c1a079cf251"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 9,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
