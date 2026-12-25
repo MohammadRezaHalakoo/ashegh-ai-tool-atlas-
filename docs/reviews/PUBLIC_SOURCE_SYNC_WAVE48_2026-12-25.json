@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:tradermonty/claude-trading-skills",
+      "canonical_repository": "tradermonty/claude-trading-skills",
+      "source_pin": "76d261f7cbceb9d1be19f1024ff1b51d6b2f0aa5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7c81fb9069210efd340a87b385f2b2e927a66bce"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f04a7bced8bb1f03ce92fbdc6912594b0c37d3c0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pineforge-4pass/pineforge-engine",
+      "canonical_repository": "pineforge-4pass/pineforge-engine",
+      "source_pin": "c73650fbdcef7d12eea3f5a6df66b305983743f7",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fb91a64f517ccf34c1181102ebb14bf4819187f3"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9b8644faefd7768fc240a8cbcff1f3a56a733e74"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:hongbo-miao/lab",
+      "canonical_repository": "hongbo-miao/lab",
+      "source_pin": "8ebf0e1b4f24d5253bd4346cbc7207409bc3a807",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f80a5b34b3213acf7c5b7ebffca699a7d2894b16"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "61f7bfc43808ea61332a24db075ee658fb3eecae"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "public_upstream_rename": {
+        "previous_public_repository": "hongbo-miao/hongbomiao.com",
+        "canonical_repository": "hongbo-miao/lab",
+        "github_repository_id": 172822195
+      }
+    },
+    {
+      "id": "github:shubhamnish1030/text-to-sql-agent",
+      "canonical_repository": "Shubhamnish1030/text-to-sql-agent",
+      "source_pin": "2cae4da8d7942e0236dc3ed7aeb4615e9e030829",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f2cd2aa6ad3a7ea7d5e819c1ec2ed3f61e5ca3bf"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "618e308bb8576c37d3d08757f4710a5cfbe05ceb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:samvardani/guardmeter",
+      "canonical_repository": "samvardani/guardmeter",
+      "source_pin": "1c64bf1d5e3d06fa188e84bb6d16548ed26ec2de",
+      "root_license": "MIT; separate CC BY 4.0 dataset",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8eea2f63c04a76dd892b6950fa2b27d1ef352357"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0d368b5802216473699713d41a06a89943d3e4ad"
+        },
+        {
+          "path": "dataset/agentic/v2/LICENSE",
+          "blob": "84586226f5b8c22ffe4ef968e81824be394a0510"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:apatheticmioz/glimmer-turbo-win",
+      "canonical_repository": "ApatheticMioz/glimmer-turbo-win",
+      "source_pin": "47b90dc5ae90deda6dfa0d9175d76ce39223c949",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "60870d54d3a1a59041ac74473e11c15762fcfb26"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e79ce1bc6f7cb95db9bd42f49ea192c3f94b1075"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:malkreide/notion-ai-papers",
+      "canonical_repository": "malkreide/notion-ai-papers",
+      "source_pin": "f610fe2bf259b49de5a90e335c68e0f8fec5c6d2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "73e8439730f83deb73ce82188dd942dce8058627"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f19c0e3d27045c61878aba8f4eb0adc5f0f63a14"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:simtlix/simfinity.js",
+      "canonical_repository": "simtlix/simfinity.js",
+      "source_pin": "6e5864229b2385ef03a54ca120dc229f5c052ef7",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "413de95c5a1d7afcf0f1f47b7f53e7b3234ae68e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:yutiansut/quantaxis",
+      "canonical_repository": "yutiansut/QUANTAXIS",
+      "source_pin": "232aa7ac9869966108f02a8fff85f1f7b09a9ce2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "976f69f0915a192fa2d8ecbc96d542a7a84549ab"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "91ca45828dec857ef531ea92925843a827c5a688"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "public_upstream_rename": {
+        "previous_public_repository": "quantaxis/quantaxis",
+        "canonical_repository": "yutiansut/QUANTAXIS",
+        "github_repository_id": 54972769
+      }
+    },
+    {
+      "id": "github:skloxo/tidetrading",
+      "canonical_repository": "skloxo/TideTrading",
+      "source_pin": "b1184c8a307ed1a4e779742de5a5a7084b03b3ad",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a7c358c0d528f1009f099285b3cebbfaf0fb80b0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "243d6205a1d5013c7d4c06b9a25297e92997f52d"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:yusufemreozden/strategy-toolbox-pine",
+      "canonical_repository": "yusufemreozden/strategy-toolbox-pine",
+      "source_pin": "d33248be9fb9380cb6a7ef781b77a8ca18d19828",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "55624348f8c4f8d1b08117b2b8884f64b540c413"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c805c89fdb12b04f6c244b3a9e9a00228b6f7758"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:lentrade/trading-awesome",
+      "canonical_repository": "lentrade/trading-awesome",
+      "source_pin": "0fc939f4354b463d624dcc321a5e07207dd419ec",
+      "root_license": "CC0-1.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "02385cbfb8fe4025589c490ff2f101156bbe27f1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        }
+      ],
+      "evidence_state": "PREVIOUS_PINNED_RECEIPT_CURRENT_HEAD_UNCHANGED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 12,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

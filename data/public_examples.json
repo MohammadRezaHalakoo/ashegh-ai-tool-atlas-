@@ -1068,6 +1068,13 @@
       "url": "https://github.com/apache/seatunnel"
     },
     {
+      "id": "github:apatheticmioz/glimmer-turbo-win",
+      "name": "glimmer-turbo-win",
+      "category": "Local Inference",
+      "description": "Windows-oriented local model inference documentation; successor noted upstream, hardware claims and benchmark results not reproduced.",
+      "url": "https://github.com/ApatheticMioz/glimmer-turbo-win"
+    },
+    {
       "id": "github:apertso/diktant",
       "name": "Diktant",
       "category": "Speech & Audio",
@@ -4456,6 +4463,13 @@
       "url": "https://github.com/hny287/vats"
     },
     {
+      "id": "github:hongbo-miao/lab",
+      "name": "lab",
+      "category": "Serving & MLOps",
+      "description": "Personal R&D lab source documentation and engineering examples; not a single deployable service. Dependencies and datasets have separate terms.",
+      "url": "https://github.com/hongbo-miao/lab"
+    },
+    {
       "id": "github:hongping-zh/ecocompute-mlcube",
       "name": "EcoCompute MLCube",
       "category": "Evaluation & Observability",
@@ -5870,6 +5884,13 @@
       "url": "https://github.com/leavesofgrass/textweaver"
     },
     {
+      "id": "github:lentrade/trading-awesome",
+      "name": "trading-awesome",
+      "category": "Learning & Education",
+      "description": "Reading index of trading research resources; linked datasets, providers and APIs have separate terms.",
+      "url": "https://github.com/lentrade/trading-awesome"
+    },
+    {
       "id": "github:leoawesome/ckanban",
       "name": "CKanban",
       "category": "Developer Tooling",
@@ -6365,6 +6386,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/makoydev/ai-transformation-simulator",
       "description": "Educational simulation of enterprise AI product prioritization, governance and adoption choices."
+    },
+    {
+      "id": "github:malkreide/notion-ai-papers",
+      "name": "notion-ai-papers",
+      "category": "Learning & Education",
+      "description": "Research-paper workflow skill for metadata and analysis; no Notion connection, paper redistribution or service operation.",
+      "url": "https://github.com/malkreide/notion-ai-papers"
     },
     {
       "id": "github:malloydata/publisher",
@@ -8292,6 +8320,13 @@
       "url": "https://github.com/pindash-io/jet.fish"
     },
     {
+      "id": "github:pineforge-4pass/pineforge-engine",
+      "name": "pineforge-engine",
+      "category": "Trading Research & Backtesting",
+      "description": "C++ kernel documentation for historical backtesting; compiler compatibility, fills and results not independently validated; no live execution.",
+      "url": "https://github.com/pineforge-4pass/pineforge-engine"
+    },
+    {
       "id": "github:pinguincharming/pichy-db",
       "name": "pichy-db",
       "category": "Data Engineering",
@@ -9097,6 +9132,13 @@
       "description": "Collection of documented agent skills for image, video and audio workflows. No provider or account was connected."
     },
     {
+      "id": "github:samvardani/guardmeter",
+      "name": "guardmeter",
+      "category": "Evaluation & Observability",
+      "description": "Agent release-check and trace-review tooling; dataset has separate CC BY terms, no evaluation or security claim independently tested.",
+      "url": "https://github.com/samvardani/guardmeter"
+    },
+    {
       "id": "github:sandraschi/stockcraft",
       "name": "StockCraft",
       "category": "Data Engineering",
@@ -9405,6 +9447,13 @@
       "url": "https://github.com/ShrutiPundir17/ragjury"
     },
     {
+      "id": "github:shubhamnish1030/text-to-sql-agent",
+      "name": "text-to-sql-agent",
+      "category": "Data Engineering",
+      "description": "Text-to-SQL demo for common database engines with query/result exposure; live data, credentials and read/write permissions not validated.",
+      "url": "https://github.com/Shubhamnish1030/text-to-sql-agent"
+    },
+    {
       "id": "github:shubhamsaboo/awesome-llm-apps",
       "name": "Awesome LLM Apps",
       "category": "Learning & Education",
@@ -9431,6 +9480,13 @@
       "category": "Agent Frameworks",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "description": "Source-only agent project reference. Platform license differs from classic MIT; no account, deployment or platform rights approved."
+    },
+    {
+      "id": "github:simtlix/simfinity.js",
+      "name": "simfinity.js",
+      "category": "Data Engineering",
+      "description": "Node.js schema framework for GraphQL and database-backed applications; no database, mutation, permissions or MCP runtime validation.",
+      "url": "https://github.com/simtlix/simfinity.js"
     },
     {
       "id": "github:sindresorhus/awesome",
@@ -9487,6 +9543,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/skillnest-dev/awesome-safe-claude-skills",
       "description": "Curated skill-safety reference list; no listed skill is validated or installed."
+    },
+    {
+      "id": "github:skloxo/tidetrading",
+      "name": "TideTrading",
+      "category": "Trading Research & Backtesting",
+      "description": "Historical factor-research source reference; no market transfer, strategy performance or trading actions validated.",
+      "url": "https://github.com/skloxo/TideTrading"
     },
     {
       "id": "github:sktime/sktime",
@@ -10264,6 +10327,13 @@
       "category": "Evaluation & Observability",
       "description": "Operational troubleshooting framework; no production access.",
       "url": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "id": "github:tradermonty/claude-trading-skills",
+      "name": "claude-trading-skills",
+      "category": "Trading Research & Backtesting",
+      "description": "Documentary catalogue of market research, historical strategy evaluation and journaling workflows; no trading recommendation, execution or results validated.",
+      "url": "https://github.com/tradermonty/claude-trading-skills"
     },
     {
       "id": "github:tradesdontlie/pine-script-v6-extension",
@@ -11344,11 +11414,25 @@
       "description": "Mac application for observing model-driven agents in a simulated environment."
     },
     {
+      "id": "github:yusufemreozden/strategy-toolbox-pine",
+      "name": "strategy-toolbox-pine",
+      "category": "Trading Research & Backtesting",
+      "description": "Static Pine strategy-toolbox documentation for historical research; no signal quality or operation independently verified.",
+      "url": "https://github.com/yusufemreozden/strategy-toolbox-pine"
+    },
+    {
       "id": "github:yusufkaraaslan/skill_seekers",
       "name": "Skill Seekers",
       "category": "MCP, Skills & Plugins",
       "description": "Drafts skill packages from authorized documentation and repositories.",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers"
+    },
+    {
+      "id": "github:yutiansut/quantaxis",
+      "name": "QUANTAXIS",
+      "category": "Trading Research & Backtesting",
+      "description": "Historical quantitative-data analysis tooling reference; external data rights, market coverage and runtime not reviewed.",
+      "url": "https://github.com/yutiansut/QUANTAXIS"
     },
     {
       "id": "github:yuvi-sharma07/ai-powered-business-insights",
