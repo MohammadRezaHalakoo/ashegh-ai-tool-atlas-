@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1718,
-    "pinned_records": 1684,
-    "pinned_documentation": 1609,
-    "pinned_root_terms": 1683,
-    "single_reported_root_label": 1599,
+    "public_catalogue": 1720,
+    "pinned_records": 1686,
+    "pinned_documentation": 1611,
+    "pinned_root_terms": 1685,
+    "single_reported_root_label": 1601,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1762,
+    "accepted_receipt_rows": 1764,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2530,
-    "receipts": 87,
+    "receipt_rows": 2532,
+    "receipts": 88,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -59291,6 +59291,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:vast-ai-research/edenlive",
+      "source_pin": "ee21c6c58b7ad9ffcca963bf6a9d963affc546fd",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE58_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/VAST-AI-Research/EdenLive/blob/ee21c6c58b7ad9ffcca963bf6a9d963affc546fd/README.md",
+          "blob_sha": "93a1dc83241285edb55b390374eb2a0a2900dea2"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/VAST-AI-Research/EdenLive/blob/ee21c6c58b7ad9ffcca963bf6a9d963affc546fd/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:vectifyai/pageindex",
       "source_pin": "d6edcddf39900033d955002a8afb56d9347b58a3",
       "receipt_date": "2026-12-21",
@@ -59816,6 +59854,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Victoroide/quarry-rag/blob/3b025e5297875827ff41c0b29b718519a61d249f/LICENSE",
             "blob_sha": "d4ab3cf8b8406569ca022443f63635869774127e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:vidiko/vmafx",
+      "source_pin": "b42b211c4267f84136f38c2f037c65ee3c89195e",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE58_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/vidiko/vmafx/blob/b42b211c4267f84136f38c2f037c65ee3c89195e/README.md",
+          "blob_sha": "2c040903f1a4c1dcbc902e6f199d2999706646fc"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "EUPL-1.2",
+        "reported_labels": [
+          "EUPL-1.2"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/vidiko/vmafx/blob/b42b211c4267f84136f38c2f037c65ee3c89195e/LICENSE",
+            "blob_sha": "6d8cea430e21d06532225018850da91a3f44abf5"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

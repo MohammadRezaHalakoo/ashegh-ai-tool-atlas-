@@ -407,3 +407,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave57 reconciliation — two independently pinned documentary upstream source references. Public count1718. Existing redesign, discovery gates, HOLD and aliases preserved. Root terms are not blanket rights or licensing clearance; no installation, runtime, broadcast/media reuse, model/data rights, security or commercial approval. Exact CI required.
+
+
+2026-12-25 Wave58 reconciliation — two independently pinned documentary upstream source references. Public count1720. Canonical rename accounted for without duplicating upstream identity; redesign, discovery gates, HOLD and aliases preserved. No installation, runtime, media/model use, rendering, hardware, security or commercial approval. Exact CI required.
