@@ -6,3 +6,6 @@
 #compare-lang{background:transparent;color:#f5fff3;border-color:#78998b;min-height:44px}#compare-lang:hover,#compare-lang:focus-visible{background:#244a3f;color:#f5fff3}#compare-lang:focus-visible{outline-color:var(--mint)}
 
 @media (min-width:671px) and (max-width:900px){.compare-picks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Keep the popup anchored outside document flow so blur/clear cannot move the submit button. */
+.compare-search-panel{position:absolute;z-index:4;inset-block-start:calc(100% + .35rem);inset-inline:0;background:#fff;border:1px solid #849b8e;border-radius:.5rem;box-shadow:0 .45rem 1rem #19362922;overflow:hidden}.compare-search-panel .compare-search-status{padding:.45rem .6rem;margin:0;min-height:0;background:#edf4e9;border-bottom:1px solid var(--line)}.compare-search-panel .compare-search-status:empty{padding:0;border-bottom:0}.compare-search-panel .compare-search-list{margin:0;border:0;border-radius:0;max-height:17rem}@media(max-width:670px){.compare-search-panel .compare-search-list{max-height:13rem}}
