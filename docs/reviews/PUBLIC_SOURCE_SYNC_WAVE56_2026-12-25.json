@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:torvexlabs/lynxtsr",
+      "canonical_repository": "torvexlabs/lynxtsr",
+      "source_pin": "d55643080e755d6d8cb5e5b5b317ca5f6b5dc272",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "92af369841a09cca20244c620391731e9f711b2a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:u-n-b-r-a-n-d-e-d/comfyui-helm",
+      "canonical_repository": "U-N-B-R-A-N-D-E-D/comfyui-helm",
+      "source_pin": "d0418e028fe1369609765c12fbf23990344e59ab",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7b9d473f729fb3034a59cf2aefe1cd45f1ad0fd6"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "88b27441873968e67ee21aba50e3616632eaf581"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:naruki-ichihara/feax",
+      "canonical_repository": "Naruki-Ichihara/feax",
+      "source_pin": "1875f391ef94aa8062834f30ba66e4607fd92731",
+      "root_license": "GPL-3.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8e9b5f73d32780fdfe4f0733154d227869d603a8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 3,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1713,
-    "pinned_records": 1679,
-    "pinned_documentation": 1604,
-    "pinned_root_terms": 1678,
-    "single_reported_root_label": 1594,
+    "public_catalogue": 1716,
+    "pinned_records": 1682,
+    "pinned_documentation": 1607,
+    "pinned_root_terms": 1681,
+    "single_reported_root_label": 1597,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1757,
+    "accepted_receipt_rows": 1760,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2525,
-    "receipts": 85,
+    "receipt_rows": 2528,
+    "receipts": 86,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -40431,6 +40431,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:naruki-ichihara/feax",
+      "source_pin": "1875f391ef94aa8062834f30ba66e4607fd92731",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE56_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Naruki-Ichihara/feax/blob/1875f391ef94aa8062834f30ba66e4607fd92731/README.md",
+          "blob_sha": "8e9b5f73d32780fdfe4f0733154d227869d603a8"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "GPL-3.0",
+        "reported_labels": [
+          "GPL-3.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Naruki-Ichihara/feax/blob/1875f391ef94aa8062834f30ba66e4607fd92731/LICENSE",
+            "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:narwhal-inference/narwhal",
       "source_pin": "eae3ffabc79edcf55fc8193f4f097c9793031514",
       "receipt_date": "2026-12-24",
@@ -57114,6 +57152,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:torvexlabs/lynxtsr",
+      "source_pin": "d55643080e755d6d8cb5e5b5b317ca5f6b5dc272",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE56_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/torvexlabs/lynxtsr/blob/d55643080e755d6d8cb5e5b5b317ca5f6b5dc272/README.md",
+          "blob_sha": "92af369841a09cca20244c620391731e9f711b2a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/torvexlabs/lynxtsr/blob/d55643080e755d6d8cb5e5b5b317ca5f6b5dc272/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:tovrleaf/openkata",
       "source_pin": "978b099a931079b4871fd01b9e95562e03fd45bc",
       "receipt_date": "2026-12-24",
@@ -58058,6 +58134,44 @@
             "path": "LICENSE",
             "url": "https://github.com/tyroruyk/orbit/blob/2e3348eca2a1cb3639fd09ccb7039af124c9d98e/LICENSE",
             "blob_sha": "3d81ef6835a54edd83fcc75d2875014ea2497d40"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:u-n-b-r-a-n-d-e-d/comfyui-helm",
+      "source_pin": "d0418e028fe1369609765c12fbf23990344e59ab",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE56_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/U-N-B-R-A-N-D-E-D/comfyui-helm/blob/d0418e028fe1369609765c12fbf23990344e59ab/README.md",
+          "blob_sha": "7b9d473f729fb3034a59cf2aefe1cd45f1ad0fd6"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/U-N-B-R-A-N-D-E-D/comfyui-helm/blob/d0418e028fe1369609765c12fbf23990344e59ab/LICENSE",
+            "blob_sha": "88b27441873968e67ee21aba50e3616632eaf581"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
