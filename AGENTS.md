@@ -345,3 +345,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 
 2026-12-25 Wave 46 — 12 additional independently documented public repository source-only references; public count1643. Prior public gate and rename dispositions preserved. No installation, runtime, dependency, commercial or security acceptance. Exact CI required.
+
+
+2026-12-25 Wave 47 — 14 additional independently documented public repository source-only references; public count1657. Prior public gate and rename dispositions preserved. No installation, runtime, dependency, commercial or security acceptance. Exact CI required.
