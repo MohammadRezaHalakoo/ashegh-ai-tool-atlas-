@@ -42,11 +42,11 @@ def main():
                 page=browser.new_page(viewport={'width':width,'height':1000 if width>540 else 920},device_scale_factor=1)
                 errors=[]
                 page.on('pageerror', lambda e: errors.append(str(e)))
-                page.goto(url)
+                page.goto(url+"#catalogue")
                 count=page.locator('#count')
                 expect(count).to_contain_text(matches(''))
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
-                assert page.locator('#cards article').count()==min(36,size)
+                assert page.locator('#cards article').count()==min(24,size)
                 page.locator('#atlas-lang').focus(); page.keyboard.press('Enter')
                 expect(page.locator('html')).to_have_attribute('lang','fa'); expect(page.locator('html')).to_have_attribute('dir','rtl')
                 expect(count).to_contain_text(f'{size} ابزار منطبق')
@@ -81,9 +81,16 @@ def main():
                 cats=page.locator('.card .pill').all_text_contents()
                 assert cats==page.evaluate("(names)=>names.slice().sort((a,b)=>a.localeCompare(b))",cats),cats
                 if width==1440:
-                    while page.locator('#atlas-load-more').is_visible(): page.locator('#atlas-load-more').click()
-                    assert page.locator('#cards article').count()==size
-                    for href in page.locator('#cards h3 a').evaluate_all('(links)=>links.map(a=>a.href)'):
+                    links=[]
+                    while True:
+                        page_links=page.locator('#cards h3 a').evaluate_all('(links)=>links.map(a=>a.href)')
+                        assert len(page_links)<=24
+                        links.extend(page_links)
+                        next_page=page.locator('#atlas-next')
+                        if not next_page.is_visible() or not next_page.is_enabled():break
+                        next_page.click()
+                    assert len(links)==len(set(links))==size
+                    for href in links:
                         res=page.request.get(href);assert res.ok,href
                     for a in page.locator('.card-foot a[target=_blank]').all():
                         assert 'noopener' in a.get_attribute('rel')
@@ -102,12 +109,12 @@ def main():
                 print(f'PASS {width}px responsive, search, reset, keyboard, filters, URL restoration, sort')
             page=browser.new_page()
             page.route('**/source_metadata.json',lambda route:route.fulfill(status=503,body='Unavailable'))
-            page.goto(url)
+            page.goto(url+"#catalogue")
             expect(page.locator('#count')).to_contain_text(matches(''))
             page.close()
             page=browser.new_page()
             page.route('**/public_examples.json',lambda route:route.fulfill(status=503,body='Unavailable'),times=1)
-            page.goto(url)
+            page.goto(url+"#catalogue")
             expect(page.get_by_role('alert')).to_contain_text('couldn’t load')
             page.get_by_role('button',name='Try again').click()
             expect(page.locator('#count')).to_contain_text(matches(''))

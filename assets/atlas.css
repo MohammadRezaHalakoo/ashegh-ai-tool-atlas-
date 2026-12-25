@@ -58,3 +58,26 @@ html[data-atlas-ui] .atlas-pagination{display:flex;justify-content:center;margin
 html[data-atlas-ui][dir=rtl] .hero h1,html[data-atlas-ui][dir=rtl] .headrow h2{font-family:system-ui,sans-serif;letter-spacing:normal;line-height:1.25;max-width:22ch}html[data-atlas-ui][dir=rtl] .eyebrow{letter-spacing:normal}html[data-atlas-ui][dir=rtl] input[type=search]{direction:rtl;text-align:start}
 @media(max-width:850px){html[data-atlas-ui] .filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){html[data-atlas-ui] .filters{grid-template-columns:minmax(0,1fr)}html[data-atlas-ui] .hero-inner{padding-block:1.6rem 2.3rem}html[data-atlas-ui] .navlinks a{font-size:.85rem}html[data-atlas-ui] .atlas-language-row{margin-block:0 .4rem}}
+
+/* Task-first landing, bounded directory navigation; shared design tokens. */
+.home-guide{display:grid;gap:1.15rem}.home-intro{display:grid;gap:.45rem}.home-intro h2{font:500 clamp(1.7rem,4vw,2.4rem)/1.15 Georgia,serif}.home-intro p{max-width:70ch;color:var(--muted)}
+.home-search{background:var(--surface);border:1px solid var(--line);border-radius:.85rem;padding:1rem;display:grid;gap:.45rem}.home-search label{font-weight:750}.home-search>div{display:flex;flex-wrap:wrap;gap:.6rem}.home-search input[type=search]{flex:1;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:.55rem;padding:.6rem;color:var(--ink);background:var(--cream)}
+.home-task-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}.home-task{background:var(--surface);border:1px solid var(--line);border-radius:.85rem;padding:1.1rem;display:grid;gap:.5rem;text-decoration:none;min-width:0;color:var(--ink);overflow-wrap:anywhere}.home-task h3{font-size:1.15rem;text-decoration:underline;text-underline-offset:.2em}.home-task p{font-size:.92rem;color:var(--muted)}.home-task:hover{border-color:var(--link)}
+.home-all{justify-self:start}.home-next{margin:0}.home-next h2{margin-bottom:.55rem;color:var(--ink)}.home-shortcuts{display:flex;flex-wrap:wrap;gap:.4rem 1rem}.home-shortcuts a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}.home-next ol{margin:.5rem 0 0;padding-inline-start:1.4rem}.home-next li+li{margin-top:.4rem}
+html[data-atlas-ui] .atlas-pagination{align-items:center;gap:.65rem;flex-wrap:wrap}#atlas-page-status{font-weight:700}#count:focus{outline:2px solid var(--focus);outline-offset:.25rem}html[dir=rtl] .home-intro h2{font-family:system-ui,sans-serif}
+@media(max-width:850px){.home-task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.home-task-grid{grid-template-columns:minmax(0,1fr)}.home-search>div{display:grid;grid-template-columns:minmax(0,1fr)}.home-search input[type=search]{width:100%}.home-search button{justify-self:stretch}}
+/* Quiet default entrance: concise hero and three main utilities. Legacy queries retain the directory. */
+body.home-mode .hero-inner{padding-block:clamp(1.7rem,4.5vw,3rem)}
+body.home-mode .hero h1{font-size:clamp(2.2rem,4.7vw,3.8rem);max-width:18ch;line-height:1.04}
+body.home-mode .hero .actions{display:none}
+body.home-mode .map{max-height:12rem}
+.home-shortcut-secondary{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:.35rem;border-top:1px solid var(--line);padding-top:.35rem}
+.home-shortcut-secondary a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
+#advanced-filters{grid-column:1/-1;border:1px solid var(--line);border-radius:.7rem;background:var(--surface);min-width:0}
+#advanced-filters summary{min-height:44px;padding:.65rem .85rem;font-weight:740;cursor:pointer;line-height:1.4}
+#advanced-filters summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+#advanced-count{font-size:.83rem;color:var(--muted);font-weight:600;margin-inline-start:.55rem}
+.advanced-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;padding:.1rem .85rem .85rem}
+@media(max-width:850px){.advanced-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.advanced-grid{grid-template-columns:minmax(0,1fr)}body.home-mode .hero h1{line-height:1.15}}
