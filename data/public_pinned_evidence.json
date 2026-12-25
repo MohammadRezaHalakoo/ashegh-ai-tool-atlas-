@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1716,
-    "pinned_records": 1682,
-    "pinned_documentation": 1607,
-    "pinned_root_terms": 1681,
-    "single_reported_root_label": 1597,
+    "public_catalogue": 1718,
+    "pinned_records": 1684,
+    "pinned_documentation": 1609,
+    "pinned_root_terms": 1683,
+    "single_reported_root_label": 1599,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1760,
+    "accepted_receipt_rows": 1762,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2528,
-    "receipts": 86,
+    "receipt_rows": 2530,
+    "receipts": 87,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -42461,6 +42461,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:nvidia/megatron-lm",
+      "source_pin": "30968f9bbd225ba6d1aeeeb0ee060de394b23083",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE57_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/Megatron-LM/blob/30968f9bbd225ba6d1aeeeb0ee060de394b23083/README.md",
+          "blob_sha": "b5bf8389fd2966133831b2f2a0f940e576a1b9b1"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "BSD-root-text",
+        "reported_labels": [
+          "BSD-root-text"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/NVIDIA/Megatron-LM/blob/30968f9bbd225ba6d1aeeeb0ee060de394b23083/LICENSE",
+            "blob_sha": "1f1ee0241bd19498200861f96279f7cf30cb864a"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:nvidia/nemoclaw-community",
       "source_pin": "20a2dbe8db0adbe4f0aee3cde260532f2ca49391",
       "receipt_date": "2026-12-25",
@@ -49363,6 +49401,44 @@
             "path": "LICENSE",
             "url": "https://github.com/RobThePCGuy/rag-vault/blob/765e5cd537de5f88714cf54e1cc0c1a013bc61b5/LICENSE",
             "blob_sha": "9665508c77cab45e525b8cf8f39ab2f0a5de4095"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:rockenzo/ml-object-detection-project",
+      "source_pin": "6080d001cc2a9d4aa30ecdfb60a1ad46356d929a",
+      "receipt_date": "2026-12-25",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE57_2026-12-25.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/RockENZO/ML-object-detection-project/blob/6080d001cc2a9d4aa30ecdfb60a1ad46356d929a/README.md",
+          "blob_sha": "245099ad2b0da71d25529d878609a030a7e32b1e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "AGPL-3.0",
+        "reported_labels": [
+          "AGPL-3.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/RockENZO/ML-object-detection-project/blob/6080d001cc2a9d4aa30ecdfb60a1ad46356d929a/LICENSE",
+            "blob_sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
