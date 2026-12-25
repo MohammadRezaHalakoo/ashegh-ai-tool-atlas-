@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-25",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:google-research/harness2",
+      "canonical_repository": "google-research/harness2",
+      "source_pin": "6868817518876de8fd170c6a8354daca273b6191",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a5e91206948cd3d5bbed30c2a951923020e780d2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:airbnb/agent-harness-optimizer",
+      "canonical_repository": "airbnb/agent-harness-optimizer",
+      "source_pin": "0d7652b42296c8df07532fa3787fc956250741e7",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d613e3f711dd2cf6770dd44b6fbdee56aaaff452"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "18dbf84c3dd740166970cbfba9b83dbe437ab3bf"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:stanford-iris-lab/meta-harness",
+      "canonical_repository": "stanford-iris-lab/meta-harness",
+      "source_pin": "58628b7db8421af94e1cb1b23bb743e8451b200b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c404de53be67345d08fdf38b3bac03ac8f624c3c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "12b35beb9e86564ba2ed763ac4606932205b9d3b"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:nvidia/nemoclaw-community",
+      "canonical_repository": "NVIDIA/nemoclaw-community",
+      "source_pin": "20a2dbe8db0adbe4f0aee3cde260532f2ca49391",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "examples/tools/harness-engineering-playground/README.md",
+          "blob": "a3222722d0107335b37709d9e2c1a9ff932de4ba"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:china-qijizhifeng/agentic-harness-engineering",
+      "canonical_repository": "china-qijizhifeng/agentic-harness-engineering",
+      "source_pin": "182ea06e578df7b1d503eca537503c1e4c5a8a58",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "191987173d23030e0f8f6f945151ce8ee4e20891"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "03d36b24f250b653c37f310d87e14fe04b44c340"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:scaleapi/vero",
+      "canonical_repository": "scaleapi/vero",
+      "source_pin": "d1400011917ff66b7c122e7a787d547372f43e97",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "82725129becc0c4b19d422a92f6359a0a8e0652a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "39970726e74f5765eac9b898b5c26096d27cd346"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:junnie00/tthe",
+      "canonical_repository": "junnie00/TTHE",
+      "source_pin": "2dc50d0dde9bad0780935e70b0c0faacc1424b31",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6a038aaa7def409f7ea12eb876e079c5192d75e6"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d222b9b3a5e6c440e0427503c340b1369faa602b"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:gepa-ai/gepa",
+      "canonical_repository": "gepa-ai/gepa",
+      "source_pin": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "554b6d58a45b727feaa5d2c81b7077ee8ca73479"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a2d71aed19ccc43d94b9c3afe6430da9b2277f32"
+        }
+      ],
+      "evidence_state": "PINNED_SOURCE_REVIEWED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 8,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

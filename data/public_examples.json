@@ -11874,6 +11874,62 @@
       "category": "Data Engineering",
       "url": "https://github.com/StavrosKav/skroutz-data-pipeline",
       "description": "Documentation of a retail price-data pipeline and Text-to-SQL evaluation; no third-party data ingestion, source rights, scraping or runtime approval."
+    },
+    {
+      "id": "github:google-research/harness2",
+      "name": "harness2",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/google-research/harness2",
+      "description": "Research framework for evaluating and improving the agent harness under resource budgets; paper arXiv:2610.14224. Deterministic demo source reference only; unrestricted benchmark executor and WorkBuddy licensing are excluded from operational acceptance."
+    },
+    {
+      "id": "github:airbnb/agent-harness-optimizer",
+      "name": "agent-harness-optimizer",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/airbnb/agent-harness-optimizer",
+      "description": "Research framework for benchmark-guided optimization of agent prompts and tool middleware; results and model-service costs not independently tested."
+    },
+    {
+      "id": "github:stanford-iris-lab/meta-harness",
+      "name": "meta-harness",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/stanford-iris-lab/meta-harness",
+      "description": "Research framework for searching task-specific agent harnesses around a fixed model, including memory and retrieval configurations; source-only."
+    },
+    {
+      "id": "github:nvidia/nemoclaw-community",
+      "name": "nemoclaw-community",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/NVIDIA/nemoclaw-community",
+      "description": "Community repository containing experimental Harness Engineering Playground example for tuning DeepAgents profiles with evaluations; example only, no API credentials or runtime approved."
+    },
+    {
+      "id": "github:china-qijizhifeng/agentic-harness-engineering",
+      "name": "agentic-harness-engineering",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/china-qijizhifeng/agentic-harness-engineering",
+      "description": "Research documentation of observability-driven evolution of coding-agent harnesses; no optimization, deployment, external tools or benchmark acceptance."
+    },
+    {
+      "id": "github:scaleapi/vero",
+      "name": "vero",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/scaleapi/vero",
+      "description": "Research harness for iterative optimization of programs, text and agents; paper and implementation source reference, no benchmark or runtime independently verified."
+    },
+    {
+      "id": "github:junnie00/tthe",
+      "name": "TTHE",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/junnie00/TTHE",
+      "description": "Test-time harness evolution research using execution-trace feedback with frozen model weights; no code execution or evaluation accuracy independently verified."
+    },
+    {
+      "id": "github:gepa-ai/gepa",
+      "name": "gepa",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/gepa-ai/gepa",
+      "description": "Research toolkit for reflection-guided optimization of text parameters and configurations; no model-service use or optimization results independently verified."
     }
   ]
 }
