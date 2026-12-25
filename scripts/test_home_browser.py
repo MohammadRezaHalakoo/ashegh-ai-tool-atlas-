@@ -102,7 +102,13 @@ def main():
                 expect(page.locator('#category')).to_have_value('Trading Research & Backtesting')
                 expect(page.locator('#count')).to_contain_text(matches('', 'Trading Research & Backtesting'))
                 expect(page.get_by_role('heading',name='Backtrader',exact=True)).to_be_visible()
-                expect(page.get_by_role('heading',name='mplfinance',exact=True)).to_be_visible()
+                target=page.get_by_role('heading',name='mplfinance',exact=True)
+                for _ in range((matches('', 'Trading Research & Backtesting')+23)//24):
+                    if target.is_visible():break
+                    next_page=page.locator('#atlas-next')
+                    if not next_page.is_enabled():break
+                    next_page.click()
+                expect(target).to_be_visible()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
                 assert not errors,errors
                 page.close()

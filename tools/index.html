@@ -49,7 +49,7 @@
  </div></section>
  <section class="notice home-next" aria-labelledby="home-choose-title"><h2 id="home-choose-title" data-en="How to choose a tool" data-fa="چطور ابزار انتخاب کنیم؟">How to choose a tool</h2><ol><li data-en="Start with your task and narrow the category." data-fa="از نیاز شروع کنید و دسته را محدود کنید.">Start with your task and narrow the category.</li><li data-en="Check source documents and pinned evidence." data-fa="مدارک منبع و شواهد پین‌شده را بررسی کنید.">Check source documents and pinned evidence.</li><li data-en="Compare candidates; validate rights, security and runtime independently." data-fa="گزینه‌ها را مقایسه و حقوق، امنیت و اجرا را جداگانه بررسی کنید.">Compare candidates; validate rights, security and runtime independently.</li></ol></section>
 </section>
-<section id="listing-panel" aria-label="Tool catalogue">
+<section id="listing-panel" aria-label="Tool catalogue" hidden>
 <div class="notice"><h2><a href="../free-ai-api/index.html">Free AI Model &amp; API Atlas</a></h2><p>Browse documented free model endpoints, provider quotas separately from software tools.</p></div>
 <div class="notice"><h2><a href="../project-bootstrap/index.html">Atlas Universal Project Bootstrap &amp; Native Skills</a></h2><p>Choose project capabilities, generate Linux/Codex commands and prompts in English or Persian, and learn how to verify skill use.</p></div>
 <div class="notice" id="semantic-guide"><h2><a href="../semantic/index.html">Optional local semantic search</a></h2><p>Explore by meaning with an opt-in browser model. First download is roughly 135 MB plus runtime assets; the ordinary catalogue stays unchanged.</p></div>
@@ -79,7 +79,7 @@
 
 <aside class="notice"><strong>What’s checked:</strong> source links are verified. Security, license compliance, and performance are not audited. Listings are informational, not endorsements.</aside>
 </section>
-<noscript><p class="notice">Interactive catalogue search requires JavaScript. You can still <a href="../compare/index.html">read comparison guides</a> or <a href="../ecosystem/topics/index.html">browse topic guides</a>.</p></noscript>
+<p id="static-catalogue-fallback" class="notice">Interactive catalogue search requires JavaScript. You can still <a href="../compare/index.html">read comparison guides</a> or <a href="../ecosystem/topics/index.html">browse topic guides</a>. <span lang="fa" dir="rtl">جست‌وجوی تعاملی نیاز به جاوااسکریپت دارد؛ راهنماها در دسترس هستند.</span></p>
 </main>
 <footer class="wrap foot"><a id="footer-topics" href="../ecosystem/topics/index.html">AI engineering topic guides / راهنماهای موضوعی</a> · <a id="footer-freshness" href="../ecosystem/freshness/index.html">Source freshness / تازگی منابع</a> · <span id="footer-suggest-label">Know a useful tool?</span> <a id="footer-suggest" href="https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/issues">Suggest it on GitHub</a>.</footer>
 <script id="atlas-ui-i18n">
@@ -280,7 +280,7 @@ function render(sync=false){
 function changePage(delta){const info=AtlasUX.pageInfo(),next=Math.max(1,Math.min(info.pages||1,info.page+delta));if(next===info.page)return;pageNumber=next;keepURL(true);render();count.focus();}
 function reset(){q.value='';cat.value='';sort.value='name';license.value='';archive.value='';basis.value='';deployment.value='';platform.value='';$('advanced-filters').open=false;render(true);q.focus()}
 function catalogueView(){const p=new URLSearchParams(location.search);return document.body.classList.contains('browse-only')||location.hash==='#catalogue'||['q','category','sort','license','archive','basis','deployment','platform','page'].some(k=>p.has(k));}
-function syncView(){const browse=catalogueView();document.body.classList.toggle('home-mode',!browse);document.body.classList.toggle('catalogue-mode',browse);$('home-guide').hidden=browse;$('listing-panel').hidden=!browse;document.querySelector('.skip').href=browse?'#catalogue':'#home-guide';if(browse&&!ready&&!loading)start();return browse;}
+function syncView(){const browse=catalogueView();$('static-catalogue-fallback').hidden=true;document.body.classList.toggle('home-mode',!browse);document.body.classList.toggle('catalogue-mode',browse);$('home-guide').hidden=browse;$('listing-panel').hidden=!browse;document.querySelector('.skip').href=browse?'#catalogue':'#home-guide';if(browse&&!ready&&!loading)start();return browse;}
 async function start(){
  if(loading)return;loading=true;
  count.textContent=AtlasUX.text('Loading public tools…','در حال بارگیری ابزارهای عمومی…');$('error').hidden=true;$('retry').disabled=true;

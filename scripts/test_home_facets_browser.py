@@ -111,6 +111,9 @@ def main():
    assert page.locator('#home-search-form').get_attribute('action')=='tools/index.html'
    page.goto(base+'tools/index.html',wait_until='domcontentloaded')
    expect(page.get_by_text('Interactive catalogue search requires JavaScript.',exact=False)).to_be_visible()
+   expect(page.locator('#listing-panel')).to_be_hidden()
+   expect(page.locator('#static-catalogue-fallback a')).to_have_count(2)
+   expect(page.locator('#static-catalogue-fallback a').first).to_be_visible()
    page.close()
    observations.append({'route':'home/directory','no_javascript_fallback':'PASS'})
    # Hold actual source metadata and facet responses independently; verify

@@ -34,7 +34,6 @@ def directory(home):
         .replace('action="tools/index.html"', 'action="index.html"')
         .replace('href="ecosystem/ai-build-guide/index.html"', 'href="../ecosystem/ai-build-guide/index.html"')
         .replace('<section id="home-guide"', '<section hidden id="home-guide"')
-        .replace('<section id="listing-panel" aria-label="Tool catalogue" hidden>', '<section id="listing-panel" aria-label="Tool catalogue">')
         .replace('<body>', '<body class="browse-only">')
         .replace('class="skip" href="#home-guide"', 'class="skip" href="#catalogue"')
         .replace('A field guide to open AI tooling', 'Public tool profiles')
