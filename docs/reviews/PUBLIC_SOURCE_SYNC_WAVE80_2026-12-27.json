@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "scope": "Two independently pinned documentary sources for inference serving and synthetic data-analysis architecture. No deployment, hardware, cloud credentials, live database, model or data rights, runtime or commercial approval.",
+  "records": [
+    {
+      "id": "github:superlinked/sie",
+      "canonical_repository": "superlinked/sie",
+      "repository_id": 715536935,
+      "source_pin": "dc16c51da00ac0babed694e203d602ad56c605c2",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "README.md",
+          "blob": "71717b0cac2942ba199fa32ca4b231bdac850663",
+          "bytes": 24504,
+          "sha256": "afb31518b5125e28ecaef28d3e675d9b3f11b000d0258c0019eba076df8b2fb8"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:zafer-liu/data-analysis-agent",
+      "canonical_repository": "Zafer-Liu/Data-Analysis-Agent",
+      "repository_id": 1216672009,
+      "source_pin": "821736bcb48f92597061a13148690424e6171906",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "0d3cfdc59f0dc7ef27a793ea134277ddfceebc0e",
+          "bytes": 1066,
+          "sha256": "a5660aa41e47be39a494aa088a5b02412613907daeab3655b7b7c7dd43667056"
+        },
+        {
+          "path": "README.md",
+          "blob": "38a6dcc1044fb6f6f646cee85c5eb28e82c41027",
+          "bytes": 27080,
+          "sha256": "61c9063622d263cf37672df1f87ff93778423d6b7f690091bbbc699674afa196"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
