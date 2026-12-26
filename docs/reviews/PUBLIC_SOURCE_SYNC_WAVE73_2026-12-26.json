@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:aevumworks/sheetrelink",
+      "canonical_repository": "aevumworks/sheetrelink",
+      "repository_id": 1493247995,
+      "source_pin": "5e5af2491909aaa57e9f79464909a28e26b03bc0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "134fe1f78662b299c4def62a3b68e5bb03e82e75",
+          "sha256": "7248655c0e871bd6fb995dfe287c796b043c93ac0e286968cc0b4551b394c0ac",
+          "bytes": 1080
+        },
+        {
+          "path": "README.md",
+          "blob": "0f3424beb1556654938e668dfda8be4a54d74cdc",
+          "sha256": "87f09aec3f80dbae6f114e9fb8d402333c7ecc7da8fc0ec4f72e4073cd3630b6",
+          "bytes": 20571
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:jjlmoya/runledger",
+      "canonical_repository": "jjlmoya/runledger",
+      "repository_id": 1509170427,
+      "source_pin": "5f2d90c805bc6d321052fdead5aa0aaccd2222b2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4901445dea3dc409b9c4a3e765f980670b09aecd",
+          "sha256": "99c26d6fccee8d4c496251e20652d4d4f024b925938546ff6c1fcf8959c11ddf",
+          "bytes": 1064
+        },
+        {
+          "path": "README.md",
+          "blob": "670ca32a682d76ea48e8c0e5ad224c75969e763b",
+          "sha256": "ba9609b3d15e4ddece614818d14a3792345f66c72ec4ce7faa0e37f8fae522cf",
+          "bytes": 10453
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ofri-peretz/eslint",
+      "canonical_repository": "ofri-peretz/eslint",
+      "repository_id": 1083987889,
+      "source_pin": "40ec640071caaf7fefaab6f6562e66623ccb5d71",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "bc19d8494b4b672c7b5de3099b9436a44c5928c5",
+          "sha256": "8b9bdae15a2b2844c63cc06ebfb4c840706909d46d6442eb0de8af07086abff1",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "blob": "0d93503b6ef5e5fb5a780a6c628106c40259b2c7",
+          "sha256": "1b9b8b0cc68dbdd03b117dd5f6dcd4a698649e4a84ff42e4d1c9355ec0e803d7",
+          "bytes": 49242
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:tjamescouch/sel2metal",
+      "canonical_repository": "tjamescouch/sel2metal",
+      "repository_id": 1504990186,
+      "source_pin": "2150f300c0d7daa6c3c824cdd3e260a28a7b513c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5d56750c04d6126157387496b52f6b861edabdf3",
+          "sha256": "07a478d2c12deded001965f713a2074d145c39f126bbfafdfafeb28e63426e1f",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "blob": "416a3e9ee2c536145bcbc4d2a117147033de90dd",
+          "sha256": "e13dfa4c8859c11498951a6b6b760829a43b50bc97fafe4fdaeaafd7b3f6339b",
+          "bytes": 29658
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:yazgx97/mlsecops-devsecops-awesome",
+      "canonical_repository": "yazgx97/MLSecOps-DevSecOps-Awesome",
+      "repository_id": 816871300,
+      "source_pin": "917651db2fe66e6eaf19d855dd031a2035c02684",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "8b7e9f2c489996853226c03bcc2791a1ba96cad5",
+          "sha256": "48d836ebcea15a6564e8f2960e9e969887c6e4f10737bf9b499164bb33e4fa40",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "blob": "25be0fc9868091172abe3cacf10080c819c87abd",
+          "sha256": "a44207cd9687a3cb4b4e9216f1b73f89679e779300761bddeaa01530d91d39a4",
+          "bytes": 26100
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:hsice-ki/ferrix",
+      "canonical_repository": "hsice-ki/ferrix",
+      "repository_id": 1501107082,
+      "source_pin": "7b7f197ebd7dbf22dc730b65e03ddbb05e12d067",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "cb48d5270b541ba2f743330d57f93c189b515316",
+          "sha256": "f7260e270daa5595f125f16bee3d4a189aeed7e13af40c4498f782717cd00b7c",
+          "bytes": 1065
+        },
+        {
+          "path": "README.md",
+          "blob": "39dfc9940e83638a458824273e43741c5edfe775",
+          "sha256": "9abf9facaa86b1220ba91dbbfd7bf717239eef0ca13587b67b0fa6b8034264ac",
+          "bytes": 12867
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:keita321/openairflowstudio",
+      "canonical_repository": "keita321/OpenAirflowStudio",
+      "repository_id": 1509935343,
+      "source_pin": "b9d052d0fd6eb80c40d846899195a4e62598f666",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b506b5828e0719d1f9870630f5a89eec68de54d5",
+          "sha256": "66b2a3eb6a525a48413555bc8a6ecba12f3b29eff76688d84fea1c34de547756",
+          "bytes": 1079
+        },
+        {
+          "path": "README.md",
+          "blob": "a1d7acbf5df22b0abd41b663d079c968ceb5832e",
+          "sha256": "24ad013205c7e295195b246817223ef9b2dfb78070588c849cb9c51677bed197",
+          "bytes": 7383
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:reliagent/reliagent",
+      "canonical_repository": "reliagent/reliagent",
+      "repository_id": 1504436542,
+      "source_pin": "34526c205fd62cadc9b702a26a323996f7dafbde",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "README.md",
+          "blob": "6020171c91e9a1520acc9319a8efbebfdd11445c",
+          "sha256": "1cd9822258a3fa5845fc8fa19963a3c6b36dc0573d006d01318f4db0d21b405a",
+          "bytes": 5326
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:raulmermans/applied-ai-operations",
+      "canonical_repository": "RaulMermans/applied-ai-operations",
+      "repository_id": 1378066502,
+      "source_pin": "4620303c007bcd8835df57040bb993744b9c9067",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "93ebaa144336769bc4871fc9cecb7c6d2931e43b",
+          "sha256": "f7ffac3fc2050f40881b4a59c9e9a7279087cd9f39e167a45fff36bfe24ee890",
+          "bytes": 1069
+        },
+        {
+          "path": "README.md",
+          "blob": "ab943ea9cd08b69a37086c9e9baada0173006c3b",
+          "sha256": "843d84b0d6b1cf8ce1305c268266868fbcefa8b08efc6127f656ffd2d38704a8",
+          "bytes": 5726
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:mogong-ai-native/mogent",
+      "canonical_repository": "mogong-ai-native/mogent",
+      "repository_id": 1511018504,
+      "source_pin": "64541aba7c8e76925a00a6b15488d0b5c58a9b18",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "README.md",
+          "blob": "3966c3ead0cd5bd1c7bc1f467d06e3588a026c4c",
+          "sha256": "32208cf605ce66c48b89af4c81727d98a45755d316920e8d935567f7406cf8d7",
+          "bytes": 2195
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ],
+  "added_count": 10,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
