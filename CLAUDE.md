@@ -443,3 +443,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 - W72 (2026-12-26): 15 independently pinned public upstream source references; memory, harness, data retrieval and inference priorities; metadata only, runtime NOT_RUN. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE72_2026-12-26.json.
 
 - W73 (2026-12-26): 10 independently pinned public upstream source references; reference-only metadata, runtime NOT_RUN, no security or legal acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE73_2026-12-26.json.
+
+- W74 (2026-12-26): five independently pinned public upstream source-only references; no runtime, license compliance, security acceptance or operational approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE74_2026-12-26.json.

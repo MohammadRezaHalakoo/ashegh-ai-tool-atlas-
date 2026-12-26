@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-26",
+  "scope": "Independent public upstream root documentation and license file references only; no private registry metadata or operational acceptance.",
+  "records": [
+    {
+      "id": "github:alepot55/ttsem",
+      "canonical_repository": "alepot55/ttsem",
+      "repository_id": 1367032368,
+      "source_pin": "1c1006c7565d95daeef31505bec4f7b46e78e75a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "abc4dec59e44feb2e614791625e69281fa3bd78e",
+          "bytes": 12587,
+          "sha256": "8b7fbd7587d8c30c0e34be73fa5781e2dc41389e9b3b883153d3c9c9b1c7a791"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "970868bbf5bce7aacceb16bc368521f73309c288",
+          "bytes": 1075,
+          "sha256": "f75f550458ead96fbfe1c4a8506b843a595748b5ce4d5f3c506590278c46363a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:cfgaudit/cfgaudit",
+      "canonical_repository": "cfgaudit/cfgaudit",
+      "repository_id": 1244663220,
+      "source_pin": "407dc893cbeaeb81b444b1b8d296794e5172a945",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5bbcdb70488bd682514089c62d9574fd5c64b2a8",
+          "bytes": 11440,
+          "sha256": "c66604ffb379d0f6c4f5989c843a7a149fb36754a539f4a7937c90254afb5460"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "fd3170c2968aa1007880aaab883862805cae63b8",
+          "bytes": 11293,
+          "sha256": "07ece090d649f1349bfbe9d4092585f8e58303dab0623dd7c679bb1b41a27724"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:pc-style/ichor",
+      "canonical_repository": "pc-style/ichor",
+      "repository_id": 1510099327,
+      "source_pin": "9efb932d4f88be216b8a9cb5e2cda08fb62915f7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "97aa1b7dfd8fd7c1f2332b0a5d844ac85a3fd9e4",
+          "bytes": 1865,
+          "sha256": "2c4e613987edd2265aa845d7cf65ee51a9902c8a49aa0fda747ae2eae4cb8482"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b85d792e1510c92fb884bbaa258f17c7e27e85c0",
+          "bytes": 1064,
+          "sha256": "fefd7f09af6cc636377b40ea3743c3bdf78e9971e3180b1554bf2e31ce6a1c7f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:wallisoftlabs/chatlint",
+      "canonical_repository": "WallisoftLabs/ChatLint",
+      "repository_id": 1313358461,
+      "source_pin": "61d730a4c97c3f51c8527eb0ab71b8fbf5fe77f7",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5db8ea936abf13ed820cee4a7b24855c484faabe",
+          "bytes": 73757,
+          "sha256": "f93fe0695f9a5034b452e84994e4a2281c3c6afdb5c2007a1005028fe43230cd"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:wjddidi-1/bag-gap-doctor",
+      "canonical_repository": "WJDdidi-1/bag-gap-doctor",
+      "repository_id": 1505976032,
+      "source_pin": "5f92704a179ceb55dc72b511fbaed7e92680505b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "163354deb1a917ca2c58293498f8de8a742fb9e3",
+          "bytes": 24518,
+          "sha256": "3bbde37dab52aa2898a1ed9f1235148349fbb18cf068a23f6cc5fb378694dcc8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e95f1089405b81773efb0231be2a99fd25fce519",
+          "bytes": 1066,
+          "sha256": "b14ae80bf0a87fccb9f52ada9e68903cd34d1cb9154bc72010425e092bbd4e88"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ],
+  "added_count": 5,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
