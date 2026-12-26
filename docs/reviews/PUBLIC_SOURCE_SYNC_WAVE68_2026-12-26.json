@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:alexnodeland/lattice",
+      "canonical_repository": "alexnodeland/lattice",
+      "repository_id": 1398334638,
+      "source_pin": "6b1c567e44522f42ab344fedcaa0a7b1c42755b2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "38135585ee89304ab374ce36d2c0cb2d98ebe3f6",
+          "sha256": "124428f3ea1e82080ebe201e8b0eceaf323b7fa10d0c54ce4ff774ede9f1db17",
+          "bytes": 1070
+        },
+        {
+          "path": "README.md",
+          "blob": "bc3b203960a72a8ec4d047d0a6958201cba51ec8",
+          "sha256": "ccbf889e11c32ef29a13b2fbd2497361665f52d6a5046d9b6a39ac410b4b35c5",
+          "bytes": 20471
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:eisoptric/workbench",
+      "canonical_repository": "Eisoptric/Workbench",
+      "repository_id": 1408995408,
+      "source_pin": "ffe6a34fdf4583ab0735ab18e800e31bbea1717a",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "README.md",
+          "blob": "024df61c501d9ecaccc31ae17ac2bd21eeac9960",
+          "sha256": "d6f94b3b26388d261e2547461b153b258cc97defc07a7c1ff7b691a0111619b7",
+          "bytes": 76400
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:karamage/disprove",
+      "canonical_repository": "karamage/disprove",
+      "repository_id": 1510049259,
+      "source_pin": "a6ac3512fa0bd0fb80d556431818c57f6b011ebb",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "7c0c7f41a6f385359da987215cdbb345352bf0c2",
+          "sha256": "e343dc7741fb4a8900281d74a96ebb9cd3a247e4f8fbce58aa2e28bbee96fabc",
+          "bytes": 1065
+        },
+        {
+          "path": "README.md",
+          "blob": "4083411dc74b5e2627374bf6ef0a7d79c9320e87",
+          "sha256": "fe3818749ca9a7a82d6f896c5b2cb3b2de68a296b27eab9589bead2f2f75cd3b",
+          "bytes": 18213
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:curedbylethe/engentic",
+      "canonical_repository": "curedbylethe/Engentic",
+      "repository_id": 1483332012,
+      "source_pin": "9e9e37ac764a46e68e9474cf5af902afdaf5178d",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        {
+          "path": "README.md",
+          "blob": "62f329fc084c905bac8e8374d9be4c316d9c42c0",
+          "sha256": "7e1de0e3a6b754312a60cecff4553a60804cab04a466bda5ec300b1a09c98f00",
+          "bytes": 4518
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:whaaaley/canon",
+      "canonical_repository": "whaaaley/canon",
+      "repository_id": 1488869966,
+      "source_pin": "c465a1f1ab6978fa2c073ea3170d7fe65a8fb4f2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c0d45d14f7ee47a4dad3af6250d9b61449b06661",
+          "sha256": "b07fbdf6afde4a5be56d05fe75be5da84faddb457f0817553531dcb7f940206c",
+          "bytes": 1070
+        },
+        {
+          "path": "README.md",
+          "blob": "87b47ee556e357221e6def29e28cd12e3646ab05",
+          "sha256": "03163c9d5c85e76a2bc10842c66b5c77a93e51576e44226eafa4d9c9791e9a33",
+          "bytes": 21613
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ecloudtechnology/turkmorfbench",
+      "canonical_repository": "ecloudtechnology/turkmorfbench",
+      "repository_id": 1361000673,
+      "source_pin": "d51ed105b28260c90c7022193aa4017ff8bc94b0",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d4738f64cb7563173281dac624247c722d21614f",
+          "sha256": "d9a340227d66e33c2305809010c0a4318cf707b029e9ecd0ea98dec8bced0893",
+          "bytes": 11376
+        },
+        {
+          "path": "README.md",
+          "blob": "a14e0932c16d3b2832be4d4c48b35ddc6481185b",
+          "sha256": "486d6201c714b2b0ef7447dbb2fcee6d406bf5056e07be5cf9126554de2a4eb9",
+          "bytes": 28927
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:wangyufengsky/agent-workflow",
+      "canonical_repository": "wangyufengsky/agent-workflow",
+      "repository_id": 1425079001,
+      "source_pin": "2934cc69af379f1737198dba7a18ca7e74546b53",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        {
+          "path": "README.md",
+          "blob": "2aba756608a1c4774d3203a43b6788ed5050540c",
+          "sha256": "f5f117b01f953b31a0555fe7e424d95c42a6466094c9b2236284315e4e3a4297",
+          "bytes": 48119
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tejapriyan/gpt2-circuit-lab",
+      "canonical_repository": "TejaPriyan/gpt2-circuit-lab",
+      "repository_id": 1511238383,
+      "source_pin": "531434e9de19ec6faa6e9d65db1f238d5058b49a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b71efad8cb833d79439fabbccb5f6f5286ebb5a8",
+          "sha256": "d02f0a983e5f5c9a212e7372d90edc0037ede2c8cb965552b78d73b3d193a0ba",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "blob": "c50ac1b8a548a6353e8fa3283d601bb6cab9161b",
+          "sha256": "91fb3e4a7c7781dcc8286a1bdbaea34f098eb3859661f2d7da4533f305ea1545",
+          "bytes": 1575
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 8,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
