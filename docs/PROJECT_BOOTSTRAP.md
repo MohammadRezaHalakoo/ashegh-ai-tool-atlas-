@@ -23,3 +23,7 @@ Live browser smoke revealed a stale shared CSS cache after Pages deploy. Bootstr
 ## 2026-12-20 — Public acceptance guidance
 
 The bilingual Bootstrap adds a scope-only acceptance card in the existing design. It separates locked installation, native discovery, demonstrated invocation and production acceptance. The three exercise types are illustrative; no internal paths, inputs, receipts, token results, or installer bundle are published. Rebuild the public page deterministically.
+
+## Architecture blueprints and SEO overlay (2026-12-26)
+Four source-pinned reference patterns cover React/Vite, FastAPI, full-stack and AI agent/RAG, with MVP/Production folder responsibilities, contracts and evidence gates. They are editorial starting points, not installed or deployed repositories. GraphRAG is a maintenance-mode research reference. The eight existing profile selectors are unchanged; standalone domain-specific patterns remain on the roadmap.
+Technical SEO is a separate non-executable overlay for WordPress/CMS, static/SSG, Next.js/SSR and ecommerce, grounded in official Google Search Central, WordPress developer and Next.js documentation and web.dev. It separates indexability, robots, canonical, sitemap, hreflang, schema, field CWV, accessibility and platform-specific checks. No plugin purchase, indexing, ranking or sales guarantee. Both sections export local JSON review drafts; nothing is executed.

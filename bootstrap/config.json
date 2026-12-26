@@ -473,5 +473,840 @@
         "root_terms_scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
       }
     }
-  ]
+  ],
+  "projectBlueprints": [
+    {
+      "id": "frontend-react-ts",
+      "profiles": [
+        "frontend",
+        "fullstack"
+      ],
+      "title": {
+        "en": "React / TypeScript frontend",
+        "fa": "رابط React و TypeScript"
+      },
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "source_references": [
+        {
+          "repo": "vitejs/vite",
+          "pin": "744c1c3c6a98234674b51a081467c4c17e16337f",
+          "readme_blob": "069c468a98123f873f4626f6fb5a666389cdfb45",
+          "license_blob": "b7e97ecb6aa4dd70b3e3a637afa2ae16feb7cd12",
+          "reference_path": "packages/create-vite/template-react-ts",
+          "url": "https://github.com/vitejs/vite/tree/744c1c3c6a98234674b51a081467c4c17e16337f",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "src/main.tsx",
+            "en": "App entry",
+            "fa": "ورودی برنامه"
+          },
+          {
+            "path": "src/features/",
+            "en": "Feature slices",
+            "fa": "ماژول قابلیت"
+          },
+          {
+            "path": "src/components/",
+            "en": "Shared UI",
+            "fa": "رابط مشترک"
+          },
+          {
+            "path": "src/lib/api.ts",
+            "en": "Typed API boundary",
+            "fa": "مرز API نوع‌دار"
+          },
+          {
+            "path": "tests/",
+            "en": "Behavior tests",
+            "fa": "تست رفتار"
+          }
+        ],
+        "contracts": {
+          "en": "Typed DTO; loading/error/empty states; keyboard and RTL",
+          "fa": "قرارداد نوع‌دار؛ بارگذاری، خطا، تهی، صفحه‌کلید و RTL"
+        },
+        "acceptance": [
+          {
+            "en": "Typecheck, lint, unit",
+            "fa": "بررسی نوع، lint، تست واحد"
+          },
+          {
+            "en": "Mobile and keyboard",
+            "fa": "موبایل و صفحه‌کلید"
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "src/app/",
+            "en": "Routing and providers",
+            "fa": "مسیریابی و Provider"
+          },
+          {
+            "path": "src/design-system/",
+            "en": "Accessible components",
+            "fa": "اجزای دسترس‌پذیر"
+          },
+          {
+            "path": "e2e/",
+            "en": "Critical journeys",
+            "fa": "مسیرهای بحرانی"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "CI",
+            "fa": "یکپارچه‌سازی"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Dependency locks",
+            "fa": "قفل وابستگی‌ها"
+          },
+          {
+            "en": "CI and rollback",
+            "fa": "آزمون CI و بازگشت"
+          },
+          {
+            "en": "Secrets outside source",
+            "fa": "اسرار خارج از سورس"
+          },
+          {
+            "en": "Responsive a11y, performance and CSP",
+            "fa": "دسترس‌پذیری، کارایی و CSP"
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Use Next.js if SSR, SEO or routing needs justify it",
+        "fa": "Next.js اگر SSR یا سئو یا مسیریابی نیاز واقعی دارد"
+      },
+      "limits": {
+        "en": "No browser secrets; validate in target host",
+        "fa": "بدون اسرار مرورگر؛ آزمون روی میزبان هدف"
+      }
+    },
+    {
+      "id": "backend-fastapi",
+      "profiles": [
+        "backend",
+        "database",
+        "security",
+        "core"
+      ],
+      "title": {
+        "en": "Modular FastAPI backend",
+        "fa": "بک‌اند ماژولار FastAPI"
+      },
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL optional"
+      ],
+      "source_references": [
+        {
+          "repo": "fastapi/fastapi",
+          "pin": "a2041abbd9a840b67d3e0567852ac548303bbdde",
+          "readme_blob": "c069d738ac1d0ca39cc9b3db70ccdc1024008cc0",
+          "license_blob": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d",
+          "reference_path": "docs_src/bigger_applications",
+          "url": "https://github.com/fastapi/fastapi/tree/a2041abbd9a840b67d3e0567852ac548303bbdde",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        },
+        {
+          "repo": "fastapi/full-stack-fastapi-template",
+          "pin": "7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+          "readme_blob": "ff783583f7c758ba67b25cef7d828379951b8cce",
+          "license_blob": "f11987b50cfa15ae4f99d4c559137458c87d7a69",
+          "reference_path": "README.md",
+          "url": "https://github.com/fastapi/full-stack-fastapi-template/tree/7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "app/main.py",
+            "en": "API composition",
+            "fa": "ترکیب API"
+          },
+          {
+            "path": "app/routers/",
+            "en": "Route boundary",
+            "fa": "مرز مسیر"
+          },
+          {
+            "path": "app/schemas/",
+            "en": "Validated I/O",
+            "fa": "ورودی و خروجی اعتبارسنجی"
+          },
+          {
+            "path": "app/services/",
+            "en": "Business behavior",
+            "fa": "منطق کسب‌وکار"
+          },
+          {
+            "path": "tests/",
+            "en": "Auth/API tests",
+            "fa": "تست API و احراز هویت"
+          }
+        ],
+        "contracts": {
+          "en": "OpenAPI, validated input, consistent errors and dependency injection",
+          "fa": "OpenAPI، اعتبارسنجی، خطاهای یکسان و تزریق وابستگی"
+        },
+        "acceptance": [
+          {
+            "en": "Unit and API contract tests; auth denial",
+            "fa": "تست واحد و قرارداد API؛ رد دسترسی نامجاز"
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "app/repositories/",
+            "en": "Persistence boundary",
+            "fa": "مرز ذخیره"
+          },
+          {
+            "path": "alembic/",
+            "en": "Versioned migrations",
+            "fa": "مهاجرت نسخه‌دار"
+          },
+          {
+            "path": "tests/integration/",
+            "en": "Database/API integration",
+            "fa": "آزمون یکپارچه"
+          },
+          {
+            "path": "ops/",
+            "en": "Health, observability and deployment",
+            "fa": "سلامت و استقرار"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "CI",
+            "fa": "یکپارچه‌سازی"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Dependency locks",
+            "fa": "قفل وابستگی‌ها"
+          },
+          {
+            "en": "CI and rollback",
+            "fa": "آزمون CI و بازگشت"
+          },
+          {
+            "en": "Secrets outside source",
+            "fa": "اسرار خارج از سورس"
+          },
+          {
+            "en": "Isolated migration, RBAC, backup/restore and structured logging",
+            "fa": "مهاجرت ایزوله، RBAC، بکاپ و بازیابی، ثبت ساخت‌یافته"
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Django when admin, ORM and auth are central; preserve existing stack",
+        "fa": "Django برای مدیریت و ORM و احراز هویت؛ حفظ پشته موجود"
+      },
+      "limits": {
+        "en": "No production migrations without backup and authorization",
+        "fa": "مهاجرت واقعی فقط با بکاپ و مجوز"
+      }
+    },
+    {
+      "id": "fullstack-fastapi-react",
+      "profiles": [
+        "fullstack",
+        "frontend",
+        "backend",
+        "database",
+        "devops",
+        "security"
+      ],
+      "title": {
+        "en": "Full stack React + FastAPI",
+        "fa": "فول‌استک React و FastAPI"
+      },
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "FastAPI",
+        "SQLModel",
+        "PostgreSQL"
+      ],
+      "source_references": [
+        {
+          "repo": "fastapi/full-stack-fastapi-template",
+          "pin": "7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+          "readme_blob": "ff783583f7c758ba67b25cef7d828379951b8cce",
+          "license_blob": "f11987b50cfa15ae4f99d4c559137458c87d7a69",
+          "reference_path": "README.md",
+          "url": "https://github.com/fastapi/full-stack-fastapi-template/tree/7578e890e346fad139e34ce8900fd6b72ef7ccb1",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        },
+        {
+          "repo": "vitejs/vite",
+          "pin": "744c1c3c6a98234674b51a081467c4c17e16337f",
+          "readme_blob": "069c468a98123f873f4626f6fb5a666389cdfb45",
+          "license_blob": "b7e97ecb6aa4dd70b3e3a637afa2ae16feb7cd12",
+          "reference_path": "packages/create-vite/template-react-ts",
+          "url": "https://github.com/vitejs/vite/tree/744c1c3c6a98234674b51a081467c4c17e16337f",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        },
+        {
+          "repo": "fastapi/fastapi",
+          "pin": "a2041abbd9a840b67d3e0567852ac548303bbdde",
+          "readme_blob": "c069d738ac1d0ca39cc9b3db70ccdc1024008cc0",
+          "license_blob": "3e92463e6bd522a2a21e5f0a80d8089d6c4be20d",
+          "reference_path": "docs_src/bigger_applications",
+          "url": "https://github.com/fastapi/fastapi/tree/a2041abbd9a840b67d3e0567852ac548303bbdde",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "frontend/src/",
+            "en": "Typed UI",
+            "fa": "رابط نوع‌دار"
+          },
+          {
+            "path": "backend/app/",
+            "en": "API/domain boundary",
+            "fa": "مرز API و دامنه"
+          },
+          {
+            "path": "backend/tests/",
+            "en": "API/auth tests",
+            "fa": "تست API و احراز هویت"
+          },
+          {
+            "path": "docs/contracts/",
+            "en": "OpenAPI/data contracts",
+            "fa": "قرارداد API و داده"
+          },
+          {
+            "path": "compose.yaml",
+            "en": "Disposable local environment",
+            "fa": "محیط محلی یک‌بارمصرف"
+          }
+        ],
+        "contracts": {
+          "en": "Generated OpenAPI client, versions, migration, error and session contracts",
+          "fa": "کلاینت OpenAPI، نسخه API، مهاجرت و قرارداد خطا و نشست"
+        },
+        "acceptance": [
+          {
+            "en": "Frontend build; API contract and disposable integration",
+            "fa": "ساخت فرانت؛ قرارداد API و یکپارچگی آزمایشی"
+          },
+          {
+            "en": "Keyboard, mobile core journey",
+            "fa": "صفحه‌کلید، مسیر اصلی موبایل"
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "frontend/e2e/",
+            "en": "Browser journey tests",
+            "fa": "آزمون سفر کاربر"
+          },
+          {
+            "path": "backend/alembic/",
+            "en": "Migration evidence",
+            "fa": "مهاجرت دیتابیس"
+          },
+          {
+            "path": "ops/",
+            "en": "Deployment/health/rollback",
+            "fa": "استقرار/سلامت/بازگشت"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "CI",
+            "fa": "یکپارچه‌سازی"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Dependency locks",
+            "fa": "قفل وابستگی‌ها"
+          },
+          {
+            "en": "CI and rollback",
+            "fa": "آزمون CI و بازگشت"
+          },
+          {
+            "en": "Secrets outside source",
+            "fa": "اسرار خارج از سورس"
+          },
+          {
+            "en": "Auth/RBAC/CSRF, restoration, e2e, metrics",
+            "fa": "احراز هویت، RBAC/CSRF، بازیابی، e2e و سنجه"
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Single deployment for MVP; split only for independent scale",
+        "fa": "استقرار واحد در MVP؛ تفکیک فقط با نیاز مقیاس"
+      },
+      "limits": {
+        "en": "No real fixture data or unconditional microservices",
+        "fa": "بدون داده واقعی در Fixture؛ مایکروسرویس الزامی نیست"
+      }
+    },
+    {
+      "id": "ai-agent-rag",
+      "profiles": [
+        "ai",
+        "core",
+        "database",
+        "security"
+      ],
+      "title": {
+        "en": "AI agent / RAG and evidence harness",
+        "fa": "ایجنت هوش مصنوعی، RAG و هارنس شواهد"
+      },
+      "stack": [
+        "Python",
+        "OpenAI Agents SDK",
+        "provider adapter",
+        "optional retrieval",
+        "GraphRAG research reference"
+      ],
+      "source_references": [
+        {
+          "repo": "openai/openai-agents-python",
+          "pin": "9df823344a055f074ff9758cf97e3887b0f0c586",
+          "readme_blob": "0037aed516fe231d6098a1ee1abf454e587431b9",
+          "license_blob": "e5ad2c5aa30343f143a5c418004ca1a8d2cfaff4",
+          "reference_path": "examples",
+          "url": "https://github.com/openai/openai-agents-python/tree/9df823344a055f074ff9758cf97e3887b0f0c586",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        },
+        {
+          "repo": "microsoft/graphrag",
+          "pin": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+          "readme_blob": "eb7d564ece1b898600feec8261a96e7d9e1d1d88",
+          "license_blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5",
+          "reference_path": "README.md",
+          "url": "https://github.com/microsoft/graphrag/tree/9f837908c0cac04e3673f52db5f64800ac1cadb9",
+          "license": "MIT",
+          "status": "RESEARCH_MAINTENANCE_ONLY"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "src/agents/",
+            "en": "Instructions/task contracts",
+            "fa": "دستورها و قرارداد وظیفه"
+          },
+          {
+            "path": "src/tools/",
+            "en": "Allowlisted tools",
+            "fa": "ابزارهای مجاز"
+          },
+          {
+            "path": "src/retrieval/",
+            "en": "Scoped retrieval; graph optional",
+            "fa": "بازیابی محدود؛ گراف اختیاری"
+          },
+          {
+            "path": "evals/fixtures/",
+            "en": "Synthetic fixed inputs",
+            "fa": "ورودی ثابت مصنوعی"
+          },
+          {
+            "path": "tests/",
+            "en": "Offline deterministic checks",
+            "fa": "تست آفلاین"
+          }
+        ],
+        "contracts": {
+          "en": "Typed input/output, explicit permission, bounded retries and minimal context",
+          "fa": "ورودی و خروجی نوع‌دار، مجوز صریح، تلاش محدود و زمینه کمینه"
+        },
+        "acceptance": [
+          {
+            "en": "Mocked provider, tool denial, schema and fixed quality baseline",
+            "fa": "ارائه‌دهنده شبیه‌سازی، رد ابزار نامجاز، قرارداد و پایه کیفیت"
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "src/harness/",
+            "en": "Routing/budget/checkpoints",
+            "fa": "مسیریابی، بودجه و Checkpoint"
+          },
+          {
+            "path": "src/memory/",
+            "en": "Scoped read-only context",
+            "fa": "حافظه کمینه و خواندنی"
+          },
+          {
+            "path": "observability/",
+            "en": "Trace and telemetry",
+            "fa": "ردیابی و تله‌متری"
+          },
+          {
+            "path": "evals/baseline/",
+            "en": "Comparable measured tasks",
+            "fa": "وظایف اندازه‌گیری همسان"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "Offline and approved host gates",
+            "fa": "گیت آفلاین و میزبان مجاز"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Dependency locks",
+            "fa": "قفل وابستگی‌ها"
+          },
+          {
+            "en": "CI and rollback",
+            "fa": "آزمون CI و بازگشت"
+          },
+          {
+            "en": "Secrets outside source",
+            "fa": "اسرار خارج از سورس"
+          },
+          {
+            "en": "Matched real token, latency, quality and invocation evidence",
+            "fa": "شواهد واقعی و همسان توکن، تأخیر، کیفیت و فراخوانی"
+          },
+          {
+            "en": "No disclosure, bounded failure recovery",
+            "fa": "عدم افشا، بازیابی محدود"
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Single structured call for simple tasks; graph after evidence of need",
+        "fa": "وظیفه ساده یک فراخوانی ساختاری؛ گراف بعد از اثبات نیاز"
+      },
+      "limits": {
+        "en": "GraphRAG remains research-maintenance reference; no deployed or savings claim",
+        "fa": "GraphRAG مرجع پژوهشی است؛ نه ادعای نصب یا صرفه‌جویی"
+      }
+    }
+  ],
+  "seoOverlay": {
+    "source_status": "OFFICIAL_DOCS_VERIFIED_2026-12-26",
+    "runtime_status": "NOT_RUN",
+    "installation_authorized": false,
+    "common": [
+      {
+        "id": "HTTP_STATUS",
+        "en": "200 intended indexable pages; 301 permanent migration; genuine 404/410",
+        "fa": "۲۰۰ صفحات هدف، ۳۰۱ مهاجرت دائم، ۴۰۴/۴۱۰ حذف"
+      },
+      {
+        "id": "ROBOTS",
+        "en": "Check robots.txt, meta robots, X-Robots-Tag and auth. robots.txt is not privacy.",
+        "fa": "robots.txt، meta robots، X-Robots-Tag و احراز هویت؛ robots.txt ابزار حریم خصوصی نیست."
+      },
+      {
+        "id": "SITEMAP",
+        "en": "Valid XML with only preferred 200 indexable URLs",
+        "fa": "XML معتبر فقط URL‌های اصلی ۲۰۰ و قابل نمایه‌سازی"
+      },
+      {
+        "id": "CANONICAL",
+        "en": "Unique absolute canonical aligned with redirects and sitemap",
+        "fa": "Canonical مطلق و یکتا همسو با redirect و sitemap"
+      },
+      {
+        "id": "HEAD",
+        "en": "Useful unique titles, descriptions, semantic headings, crawlable links, lang and alt",
+        "fa": "عنوان و توضیح یکتا، هدینگ معنایی، لینک قابل خزش، lang و alt"
+      },
+      {
+        "id": "STRUCTURED_DATA",
+        "en": "JSON-LD must match visible content; no invented ratings",
+        "fa": "JSON-LD همخوان با محتوای واقعی؛ بدون امتیاز جعلی"
+      },
+      {
+        "id": "HREFLANG",
+        "en": "If multilingual, reciprocal self-linked alternates with real same-language canonical",
+        "fa": "برای چندزبان، hreflang دوسویه و Canonical زبان درست"
+      },
+      {
+        "id": "VITALS",
+        "en": "Separate lab/field; field p75 LCP ≤2.5s, INP ≤200ms, CLS ≤0.1; missing field data is unknown",
+        "fa": "آزمایشگاه و میدان جدا؛ هدف p75: LCP ≤۲.۵s، INP ≤۲۰۰ms، CLS ≤۰.۱؛ نبود داده نامعلوم"
+      },
+      {
+        "id": "ACCESSIBILITY",
+        "en": "Keyboard, labels, contrast, focus and heading hierarchy; automated plus manual",
+        "fa": "صفحه‌کلید، برچسب، کنتراست، فوکوس و هدینگ؛ آزمون خودکار و دستی"
+      },
+      {
+        "id": "SEARCH_CONSOLE",
+        "en": "Authorized property only; indexing unknown until verified",
+        "fa": "فقط ملک مجاز؛ نمایه‌سازی بدون شاهد نامعلوم"
+      },
+      {
+        "id": "REGRESSION",
+        "en": "Before/after crawl sample and rollback map",
+        "fa": "نمونه خزش قبل و بعد، نقشه بازگشت"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google SEO",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "name": "Google indexability",
+        "url": "https://developers.google.com/search/docs/fundamentals/get-started-developers"
+      },
+      {
+        "name": "Google sitemap",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      },
+      {
+        "name": "Google canonical",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+      },
+      {
+        "name": "Google hreflang",
+        "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+      },
+      {
+        "name": "Google ecommerce",
+        "url": "https://developers.google.com/search/docs/specialty/ecommerce/"
+      },
+      {
+        "name": "Product structured data",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/product"
+      },
+      {
+        "name": "Web Vitals",
+        "url": "https://web.dev/articles/vitals"
+      },
+      {
+        "name": "WordPress wp_robots",
+        "url": "https://developer.wordpress.org/reference/functions/wp_robots/"
+      },
+      {
+        "name": "WordPress rel_canonical",
+        "url": "https://developer.wordpress.org/reference/functions/rel_canonical/"
+      },
+      {
+        "name": "WordPress Sitemap",
+        "url": "https://developer.wordpress.org/reference/classes/wp_sitemaps_index/get_index_url/"
+      },
+      {
+        "name": "Next.js metadata",
+        "url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata"
+      },
+      {
+        "name": "Next.js robots",
+        "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/robots"
+      },
+      {
+        "name": "Next.js sitemap",
+        "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap"
+      }
+    ],
+    "platforms": [
+      {
+        "id": "wordpress",
+        "title": {
+          "en": "WordPress / CMS",
+          "fa": "وردپرس و CMS"
+        },
+        "paths": [
+          "wp-content/themes/<child-theme>/",
+          "wp-content/plugins/<reviewed-plugin>/",
+          "wp-sitemap.xml"
+        ],
+        "checks": [
+          {
+            "en": "Inventory core/plugin output and avoid duplicate canonicals or schema",
+            "fa": "خروجی هسته و افزونه را بررسی و از canonical/schema تکراری جلوگیری کن"
+          },
+          {
+            "en": "Inspect wp_robots, rel_canonical, wp_head, actual sitemap; preserve core",
+            "fa": "wp_robots، rel_canonical، wp_head و sitemap واقعی؛ بدون ویرایش هسته"
+          },
+          {
+            "en": "Stage backup, test cache/permalink redirects and updates",
+            "fa": "بکاپ تست؛ کش، پیوند یکتا و به‌روزرسانی را بیازمای"
+          }
+        ],
+        "sources": [
+          {
+            "name": "WordPress wp_robots",
+            "url": "https://developer.wordpress.org/reference/functions/wp_robots/"
+          },
+          {
+            "name": "WordPress rel_canonical",
+            "url": "https://developer.wordpress.org/reference/functions/rel_canonical/"
+          },
+          {
+            "name": "WordPress Sitemap",
+            "url": "https://developer.wordpress.org/reference/classes/wp_sitemaps_index/get_index_url/"
+          }
+        ]
+      },
+      {
+        "id": "static",
+        "title": {
+          "en": "Static / SSG",
+          "fa": "استاتیک/SSG"
+        },
+        "paths": [
+          "public/robots.txt",
+          "public/sitemap.xml",
+          "src/seo/",
+          "dist/"
+        ],
+        "checks": [
+          {
+            "en": "Validate actual built HTML and route-derived sitemap; exclude redirects/noindex",
+            "fa": "HTML خروجی و sitemap هم‌منبع؛ حذف redirect و noindex"
+          },
+          {
+            "en": "Fingerprint assets, optimize images, genuine 404",
+            "fa": "دارایی نسخه‌دار، تصویر بهینه، ۴۰۴ واقعی"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Google sitemap",
+            "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+          },
+          {
+            "name": "Google canonical",
+            "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+          },
+          {
+            "name": "Web Vitals",
+            "url": "https://web.dev/articles/vitals"
+          }
+        ]
+      },
+      {
+        "id": "next-ssr",
+        "title": {
+          "en": "Next.js / SSR",
+          "fa": "Next.js و SSR"
+        },
+        "paths": [
+          "app/layout.tsx",
+          "app/<route>/page.tsx",
+          "app/robots.ts",
+          "app/sitemap.ts"
+        ],
+        "checks": [
+          {
+            "en": "Use Metadata API per route; canonical and real locale alternates",
+            "fa": "Metadata API برای هر مسیر؛ canonical و زبان واقعی"
+          },
+          {
+            "en": "Check initial and rendered HTML, statuses and cache; auth for private routes",
+            "fa": "HTML اولیه و رندر، وضعیت و کش، احراز هویت مسیر خصوصی"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Next.js metadata",
+            "url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata"
+          },
+          {
+            "name": "Next.js robots",
+            "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/robots"
+          },
+          {
+            "name": "Next.js sitemap",
+            "url": "https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap"
+          },
+          {
+            "name": "Google indexability",
+            "url": "https://developers.google.com/search/docs/fundamentals/get-started-developers"
+          }
+        ]
+      },
+      {
+        "id": "ecommerce",
+        "title": {
+          "en": "Ecommerce",
+          "fa": "فروشگاه اینترنتی"
+        },
+        "paths": [
+          "catalog/products/",
+          "catalog/categories/",
+          "seo/product-schema/",
+          "tests/seo/"
+        ],
+        "checks": [
+          {
+            "en": "Product schema from actual price/stock; no fake reviews",
+            "fa": "schema محصول مطابق قیمت و موجودی؛ بدون نظر جعلی"
+          },
+          {
+            "en": "Variant/filter canonicals, category/product crawlable links, pagination",
+            "fa": "canonical گونه و فیلتر، لینک دسته/محصول، صفحه‌بندی"
+          },
+          {
+            "en": "Exclude cart, checkout and private orders from sitemap; authenticate private data",
+            "fa": "سبد، پرداخت و سفارش خصوصی خارج از sitemap؛ احراز هویت"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Google ecommerce",
+            "url": "https://developers.google.com/search/docs/specialty/ecommerce/"
+          },
+          {
+            "name": "Product structured data",
+            "url": "https://developers.google.com/search/docs/appearance/structured-data/product"
+          },
+          {
+            "name": "Google canonical",
+            "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+          },
+          {
+            "name": "Web Vitals",
+            "url": "https://web.dev/articles/vitals"
+          }
+        ]
+      }
+    ],
+    "limits": {
+      "en": "No rankings, indexing, rich snippets or sales guaranteed. Proposed checks only; no paid plugin or account action.",
+      "fa": "رتبه، نمایه، نمایش ویژه یا فروش تضمین نمی‌شود. آزمون پیشنهادی؛ بدون افزونه پولی یا اقدام حساب."
+    }
+  }
 }
