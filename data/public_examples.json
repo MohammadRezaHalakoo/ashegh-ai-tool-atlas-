@@ -130,6 +130,13 @@
       "description": "Work-in-progress feature freshness monitoring reference; completeness and tests unverified."
     },
     {
+      "id": "github:a2872666297-collab/ai-audit",
+      "name": "ai-audit",
+      "category": "Evaluation & Observability",
+      "description": "Evidence-driven software engineering audit and regression-review workflow; no code execution or security certification.",
+      "url": "https://github.com/a2872666297-collab/ai-audit"
+    },
+    {
       "id": "github:abdalhmanalfoly/forge",
       "name": "FORGE",
       "category": "Agent Frameworks",
@@ -1642,6 +1649,13 @@
       "url": "https://github.com/bdwithganesh/loki"
     },
     {
+      "id": "github:bdwithganesh/loki-big-moe",
+      "name": "Loki Big MoE",
+      "category": "Model Optimization",
+      "description": "Local large-mixture-of-experts inference research; hardware fit, model rights and performance not verified.",
+      "url": "https://github.com/bdwithganesh/loki-big-moe"
+    },
+    {
       "id": "github:becjit/procedural-memory-lab",
       "name": "Procedural Memory Lab",
       "category": "Agent Memory",
@@ -1913,6 +1927,13 @@
       "category": "Developer Tooling",
       "description": "Cross-platform GPU-rendered terminal interface with command-output organization.",
       "url": "https://github.com/botjaeger/rift"
+    },
+    {
+      "id": "github:boutsoniya/agi-field-lab",
+      "name": "AGI Field Lab",
+      "category": "Learning & Education",
+      "description": "Research and learning workspace for AI methods and evaluation; experiments and third-party material not independently verified.",
+      "url": "https://github.com/boutsoniya/agi-field-lab"
     },
     {
       "id": "github:bowen-stack/agentflow",
@@ -2881,6 +2902,13 @@
       "url": "https://github.com/Dankosik/grounded-agents"
     },
     {
+      "id": "github:danlika/flutterflow-ai-skill",
+      "name": "FlutterFlow AI Skill",
+      "category": "MCP, Skills & Plugins",
+      "description": "Unofficial workflow reference for reviewing coding-agent app changes; account access and writes not approved.",
+      "url": "https://github.com/DanLika/flutterflow-ai-skill"
+    },
+    {
       "id": "github:danlil240/spectra",
       "name": "Spectra",
       "category": "Developer Tooling",
@@ -3222,6 +3250,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/diku-dk/futhark",
       "description": "Functional data-parallel programming language targeting efficient CPU and GPU computation."
+    },
+    {
+      "id": "github:dipakjad1993/sovra",
+      "name": "SOVRA",
+      "category": "SEO & AI Visibility",
+      "description": "Local AI-search visibility audit concept including token-density analysis; corpus rights, cost and results not verified.",
+      "url": "https://github.com/dipakjad1993/SOVRA"
     },
     {
       "id": "github:djarvur/cc-mplace",
@@ -3616,6 +3651,13 @@
       "description": "Code architecture analysis and dependency mapping reference; vendored dependencies have separate license notices."
     },
     {
+      "id": "github:enscanipek/anka-guard",
+      "name": "ANKA Guard",
+      "category": "Model Training",
+      "description": "Research library for comparing recursive synthetic-training regularization methods; experiments and training-data rights not verified.",
+      "url": "https://github.com/enscanipek/anka-guard"
+    },
+    {
       "id": "github:entangld/use_my_llm",
       "name": "Use My LLM",
       "category": "AI Infrastructure",
@@ -3635,6 +3677,13 @@
       "category": "Serving & MLOps",
       "description": "Language-model training and serving toolkit.",
       "url": "https://github.com/eole-nlp/eole"
+    },
+    {
+      "id": "github:eonity-org/tykerf",
+      "name": "TYKERF Community Edition",
+      "category": "Developer Tooling",
+      "description": "Source reference for block-oriented website editing and review; site writes, permissions, and runtime not approved.",
+      "url": "https://github.com/eonity-org/tykerf"
     },
     {
       "id": "github:eosc-data-commons/data-commons-search",
@@ -3803,6 +3852,13 @@
       "category": "Speech & Audio",
       "url": "https://github.com/facebookresearch/demucs",
       "description": "Archived historical music source separation research for hybrid spectrogram and waveform models; the upstream repository is no longer maintained."
+    },
+    {
+      "id": "github:fahranalam04-cmd/querypilot",
+      "name": "QueryPilot",
+      "category": "Data Engineering",
+      "description": "Text-to-SQL schema retrieval and correction experiment; claimed guardrails and benchmark results not independently tested.",
+      "url": "https://github.com/fahranalam04-cmd/querypilot"
     },
     {
       "id": "github:faircat-gd/session-workflow-kit",
@@ -5016,6 +5072,13 @@
       "description": "Repository-specific retrieval service for Markdown project notes, contracts and decisions."
     },
     {
+      "id": "github:ilkimaydar/eskir",
+      "name": "Eskir",
+      "category": "Agent Memory",
+      "description": "Research comparison of memory supersession and query-time selection; code and original text have distinct terms, data rights and results not validated.",
+      "url": "https://github.com/ilkimaydar/Eskir"
+    },
+    {
       "id": "github:ilucasoliveira/trace-verdict",
       "name": "TraceVerdict",
       "category": "Evaluation & Observability",
@@ -5322,6 +5385,13 @@
       "category": "MCP, Skills & Plugins",
       "description": "Source collection of standalone agent skills; no bulk loading.",
       "url": "https://github.com/janestreet/agent_skills"
+    },
+    {
+      "id": "github:jaroslawherod/micold-ai-ide",
+      "name": "Micold AI IDE",
+      "category": "AI Coding",
+      "description": "Coding-agent workspace with isolated Git worktrees; agent permissions and execution not tested.",
+      "url": "https://github.com/jaroslawherod/micold-ai-ide"
     },
     {
       "id": "github:jarrodwatts/claude-hud",
@@ -7445,6 +7515,20 @@
       "description": "Context system producing task-specific source-linked context packs from versioned documents and memory."
     },
     {
+      "id": "github:miraksalama/phoenix-ai",
+      "name": "Phoenix AI",
+      "category": "Local Inference",
+      "description": "Local AMD XDNA chat and speech architecture; model rights, hardware and performance not verified.",
+      "url": "https://github.com/MirakSalama/Phoenix-AI"
+    },
+    {
+      "id": "github:miraksalama/phoenix-xdna1-runtime",
+      "name": "Phoenix XDNA 1 Runtime",
+      "category": "Model Optimization",
+      "description": "Experimental AMD NPU inference reference; compatibility and runtime results not independently tested.",
+      "url": "https://github.com/MirakSalama/phoenix-xdna1-runtime"
+    },
+    {
       "id": "github:mkots/specknit",
       "name": "specknit",
       "category": "AI Coding",
@@ -9447,6 +9531,20 @@
       "description": "Embedded Rust property-graph database with Cypher querying and local storage."
     },
     {
+      "id": "github:renatbogdanov/emo-ai-research",
+      "name": "Natural Digital Personality",
+      "category": "Learning & Education",
+      "description": "Research notes on context-appropriate human–AI interactions; methods and findings not independently validated.",
+      "url": "https://github.com/RenatBogdanov/emo-ai-research"
+    },
+    {
+      "id": "github:restact/restactd",
+      "name": "restactd",
+      "category": "Developer Tooling",
+      "description": "Reference server architecture for sandboxed WebAssembly actions; isolation and runtime not independently verified.",
+      "url": "https://github.com/restact/restactd"
+    },
+    {
       "id": "github:restic/restic",
       "name": "restic",
       "category": "Developer Tooling",
@@ -10152,6 +10250,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/shuxiachai/academic-commercialization-agent",
       "description": "Multi-agent research assessment prototype with cited technology-readiness and market evidence; estimates unvalidated."
+    },
+    {
+      "id": "github:siegried81/railpulse-genai",
+      "name": "RailPulse AI",
+      "category": "Data Engineering",
+      "description": "Educational Text-to-SQL and guardrail example over rail-delay data; data rights, provider calls and measured results not independently validated.",
+      "url": "https://github.com/Siegried81/railpulse-genai"
     },
     {
       "id": "github:signal-slot/yakogl",

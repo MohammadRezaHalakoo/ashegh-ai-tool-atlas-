@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:enscanipek/anka-guard",
+      "canonical_repository": "enscanipek/anka-guard",
+      "repository_id": 1503789375,
+      "source_pin": "9410c65d36687331bb8a322ae12d3fbc16446973",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "README.md",
+          "blob": "094d004c83da90ba98c5d2a0537dc4bd3a9d8347",
+          "sha256": "7d19a547d4693acb864996928c484b04f566527592b90c056db7f3d834569e13",
+          "bytes": 17102
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:eonity-org/tykerf",
+      "canonical_repository": "eonity-org/tykerf",
+      "repository_id": 1470607871,
+      "source_pin": "96fdffaf80e50b9f26f935fabf2b96303710510d",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "1ff3d9e89d86fbe88f5aa25c177d9f30f256409c",
+          "sha256": "54bd253e4bc293fd128cb77d40c16a955f91b04c3465518da7d26c1087cd9379",
+          "bytes": 11352
+        },
+        {
+          "path": "README.md",
+          "blob": "1a80bc191ce398b2a0464b54f5344708153fd5e2",
+          "sha256": "ca155588010268dc109047e60e9fa5055071627fcc23d2fe09c54a00153d9f8a",
+          "bytes": 10077
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:jaroslawherod/micold-ai-ide",
+      "canonical_repository": "jaroslawherod/micold-ai-ide",
+      "repository_id": 1298937354,
+      "source_pin": "afcfe0da19bbb54d7d36a3c4d3fe098dcfd5f315",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d12f4a9f14c7762c6bba5cc3fbbf30a1d80860f8",
+          "sha256": "0f3436eb18a65182352f804fc1c553dd813a416ae5c214f3b33381a64b1bd8dd",
+          "bytes": 11356
+        },
+        {
+          "path": "README.md",
+          "blob": "593f3a87ec6916af781301479d798bf7c15b4700",
+          "sha256": "216d1387a08f00443117d273a3d85bc49b77dccaf926005e092d0d039b882042",
+          "bytes": 4832
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:siegried81/railpulse-genai",
+      "canonical_repository": "Siegried81/railpulse-genai",
+      "repository_id": 1334021403,
+      "source_pin": "3ae8ca088242651b5ef70e0c4723b0881402d3f9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "81ea8ad9065d18fe5197c9674889943c8e7b579c",
+          "sha256": "b8a640bc4017326128231114e7808755afbd80842d62b22058fe1a77addcdf8d",
+          "bytes": 1071
+        },
+        {
+          "path": "README.md",
+          "blob": "b1c2abf0dff1c8bcae73ef265762428274e0ede4",
+          "sha256": "225fb36c1982d652201ebc3d79c86b2957285a127af312347c9a8cb4c0b55cfe",
+          "bytes": 11011
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:renatbogdanov/emo-ai-research",
+      "canonical_repository": "RenatBogdanov/emo-ai-research",
+      "repository_id": 1510719182,
+      "source_pin": "3c704fe5ac4bdd745c7b8600fdfdac1bf52caead",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "14a52626a1389d33b11f8c4489819ba38c70a1aa",
+          "sha256": "8b28e2c15b2d71a8345371d9b11fd675eeef4ab5f23164df1d458714b1266929",
+          "bytes": 1071
+        },
+        {
+          "path": "README.md",
+          "blob": "e0badb5ba5f6c4b378d89e2447f2799fac086cd4",
+          "sha256": "c42ba295d7cd9dd1541340c830bd8118921ac356bd1c09dddea96a72e63fb8e0",
+          "bytes": 12929
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ilkimaydar/eskir",
+      "canonical_repository": "ilkimaydar/Eskir",
+      "repository_id": 1510123009,
+      "source_pin": "0a726872cb8a77bae445eb32b77f0c0c93956e4e",
+      "root_license": "MIT (programs); CC-BY-4.0 (original texts)",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "1283b7eab377b20f95a9210c817b7a9288671db2",
+          "sha256": "d41ef6544442ef7d00a003bcf02d9898232637497a0ceea1ba69cf940108042b",
+          "bytes": 1085
+        },
+        {
+          "path": "LICENSE-TEXTS.md",
+          "blob": "cbd502a9cd1e00588555990637303578c744ef2f",
+          "sha256": "2acef9111cf23e0f0c1d9aa1adbdd01aeff74ee47928c3a37146e4fd4cc4a7eb",
+          "bytes": 533
+        },
+        {
+          "path": "README.md",
+          "blob": "e42554549b7891e42cd22e5f645253086173d48d",
+          "sha256": "4b70cce28d27bae5965e2edfd239c4192e49e96821c0b664edc780b1f5f27384",
+          "bytes": 18000
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:danlika/flutterflow-ai-skill",
+      "canonical_repository": "DanLika/flutterflow-ai-skill",
+      "repository_id": 1507860643,
+      "source_pin": "11464b42eef4b1fa432c6d0813e1fa3c1fb80cf9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5b3f859a3cbb2f6b2fb53c6967d16bd6c4000a42",
+          "sha256": "f4a6517cbf75eef1663c71ba54a1c546c371d081c6d5df89d0d7b72271e4f01f",
+          "bytes": 1070
+        },
+        {
+          "path": "README.md",
+          "blob": "043cc88e3a7665e50940321655bfabd1717e90ba",
+          "sha256": "76a2ff46ab7607fc7bd1b1ea9e17a913135a13cab2a3967f22749a2a2b563c6e",
+          "bytes": 17750
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:restact/restactd",
+      "canonical_repository": "restact/restactd",
+      "repository_id": 1255628624,
+      "source_pin": "73a19d5aae0a35562fe32238fbda801d46a0b20e",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "README.md",
+          "blob": "18b0430dbe2444c333bb166ab1bf10f96d73c856",
+          "sha256": "a07daea5c2e39e9e2fcb6721522d6969f509119095db56d6678b56127d8299e4",
+          "bytes": 7738
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:dipakjad1993/sovra",
+      "canonical_repository": "dipakjad1993/SOVRA",
+      "repository_id": 1351287632,
+      "source_pin": "2e467ef5e91db83bd7dcd383b3f729511648f940",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5ec324e1812e838eab38deb41a44bc56d94dbff2",
+          "sha256": "efe6829aff9c1c1a08cc37b9ee8dfdc877322161dc02ae02bcb45e9ac3d3e0a9",
+          "bytes": 1069
+        },
+        {
+          "path": "README.md",
+          "blob": "eb8468204c5473a5e9eedc95b6f4a9f0b1ca44ab",
+          "sha256": "3f3a692470ae55971f60581edc0acd26fcc153700ab2cc757eac5a86295b9e2a",
+          "bytes": 33236
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:a2872666297-collab/ai-audit",
+      "canonical_repository": "a2872666297-collab/ai-audit",
+      "repository_id": 1511528351,
+      "source_pin": "2026bb66e842a26e826534794b2835f6820670f7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5c0c74eb6f6b1ee2560342138d4c41b483a0a919",
+          "sha256": "6dfd2c957209d8e43a32fab149f476ab68da8f6f7b7619ff1316cffaf52833fd",
+          "bytes": 1063
+        },
+        {
+          "path": "README.md",
+          "blob": "eda489e96dc6fadbd8d0dcbdf872d416341e9c82",
+          "sha256": "b52e73fa86e75c04725fde649201ef3aa1fd8996bfb7b7ddf7d485992f9f776d",
+          "bytes": 15837
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:bdwithganesh/loki-big-moe",
+      "canonical_repository": "bdwithganesh/loki-big-moe",
+      "repository_id": 1511345375,
+      "source_pin": "37a3c8a4738e47250e0b4d8935d32d8dd0b25ca5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "a1597da2aa511701df6ae21e2340538a11a915c1",
+          "sha256": "41f64c8f706554a7ba1e2d591678574d468b953e68deff2ef228f065e4c72538",
+          "bytes": 1074
+        },
+        {
+          "path": "README.md",
+          "blob": "c06b004ed954ff85283239e2696e580331436194",
+          "sha256": "51ba9f8456c52cff43ca23a9c4a869e5fd90115ba8b53a67f4e8ab127f5b1726",
+          "bytes": 11247
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:miraksalama/phoenix-xdna1-runtime",
+      "canonical_repository": "MirakSalama/phoenix-xdna1-runtime",
+      "repository_id": 1468897852,
+      "source_pin": "7f5ea5f32b026f3e6110c8ed89474dbe588efc23",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b34b85e1d87f524718b391b7841b9ee2eb4ea9bd",
+          "sha256": "d5b579eb4d738726e15c2c9e4a4ac3b78d64609cae092e322b0a2fb83cf05bd2",
+          "bytes": 1069
+        },
+        {
+          "path": "README.md",
+          "blob": "91724361d5a9596536856e3b89a2d7646f5c07e2",
+          "sha256": "c344573f70c9014d33fd3641d9a6f9d95360032d30479e8dbcce173cd14a16ff",
+          "bytes": 12097
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:miraksalama/phoenix-ai",
+      "canonical_repository": "MirakSalama/Phoenix-AI",
+      "repository_id": 1459447489,
+      "source_pin": "eb2273b4bb39eb28b54af2bd32e82116e119602d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b34b85e1d87f524718b391b7841b9ee2eb4ea9bd",
+          "sha256": "d5b579eb4d738726e15c2c9e4a4ac3b78d64609cae092e322b0a2fb83cf05bd2",
+          "bytes": 1069
+        },
+        {
+          "path": "README.md",
+          "blob": "0aaae835a5d667be342a7c1e9386a913d34d6338",
+          "sha256": "a01dc6717ace4a8a06a6104fa4061ff21ce832a4fe41e01ea1890d40fea6340e",
+          "bytes": 8444
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:fahranalam04-cmd/querypilot",
+      "canonical_repository": "fahranalam04-cmd/querypilot",
+      "repository_id": 1488291555,
+      "source_pin": "34367b7bf6be1ab07735aaf172061639207ba437",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "223f55d8f6f8057b1f78f9e4c464e86865c71461",
+          "sha256": "e8ff2053f3aeb01f6b678f3222c27cd209d78afa54b03acdcd21820d7536bdfd",
+          "bytes": 1068
+        },
+        {
+          "path": "README.md",
+          "blob": "d29afc5b4639565021c0ef1f0a592c9fbf6b97e0",
+          "sha256": "9fc9ffb3a6904fb0c2a796ba19c7931644d9e5a38aa0e38c55a48baea5a07bce",
+          "bytes": 21555
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:boutsoniya/agi-field-lab",
+      "canonical_repository": "boutsoniya/agi-field-lab",
+      "repository_id": 1403250930,
+      "source_pin": "9422ec56678e878b2a0ca8e02aad7ed571a90bc0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "964a41cb9b1ce4a8b3a867122c08bc58968d8cfb",
+          "sha256": "dcffda5d81b231cfeadf65cfd9be38d03d915bb7ed0a74ab1ea439b09f174abd",
+          "bytes": 1074
+        },
+        {
+          "path": "README.md",
+          "blob": "321818c6ecfcaca4621d752aa213fbe8f0c9f9a1",
+          "sha256": "d01328abadd5e21d4cacf924bea2753f192f829aee8a4dec8ca32939448b1f6a",
+          "bytes": 6291
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ],
+  "added_count": 15,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
