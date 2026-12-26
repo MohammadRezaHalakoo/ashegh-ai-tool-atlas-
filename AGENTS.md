@@ -410,3 +410,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 - W69 (2026-12-26): 21 distinct independently pinned public upstream source references; metadata only, runtime NOT_RUN. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE69_2026-12-26.json.
 
 - W70 (2026-12-26): one owner-requested Ralph independently pinned public upstream source reference; metadata only, operational HOLD, runtime NOT_RUN. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE70_2026-12-26.json.
+
+- W71 (2026-12-26): 16 distinct independently pinned public upstream source references; context, memory, agent harness and inference priorities; metadata only, runtime NOT_RUN. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE71_2026-12-26.json.
