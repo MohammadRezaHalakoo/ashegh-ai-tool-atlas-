@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:wenyuchiou/ai-research-skills",
+      "canonical_repository": "WenyuChiou/ai-research-skills",
+      "source_pin": "aef8e4c3140709ba587a3806ec971b29f5144fc3",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "39973eb4a5339dddd6d05988de0237fbb57e68c0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c71119323e8397ed3307004e4ecce4f0dca92908"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:glenzli/math-gauge",
+      "canonical_repository": "glenzli/math-gauge",
+      "source_pin": "4a23ba8f3e48210d2acc9855442d2cf874ba8d93",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1b8950e8be869b26475acb13afeea2c8fef96e00"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e704796694d2a1105c74d228c18efb1f8c8dfc4e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:shuangyan123/tutorbench",
+      "canonical_repository": "shuangyan123/tutorbench",
+      "source_pin": "0e49b253b469f434a35d5f02a2401f2637bdacd9",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ce5c88292ca1cd75a73f1a6222f69d46b25e981d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mertkayacs/jevoss",
+      "canonical_repository": "mertkayacs/jevoss",
+      "source_pin": "2a91bf9928ce251350e015ae72c828c9507413e3",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "819d14cff0d13933abdc5b33bf6c2c8bdaa16c99"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:mkots/specknit",
+      "canonical_repository": "Mkots/specknit",
+      "source_pin": "a295cd8916e915bfe5d69a5181727c8baaa9be54",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c0b9df7b16c20180d172dcf10aeb32be6f675604"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "29912d21f8e6d3cd2a903462c04a2f5411af4287"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:xqnode/ai-agent-atlas",
+      "canonical_repository": "xqnode/ai-agent-atlas",
+      "source_pin": "4cb9ca55c4c0799b3e1495941ce2e9060490ca20",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "cb0cd2592d627956f6c916b6edda423bc2605f4b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d93483c92d25aa7a2455d080ccb180db775354fa"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 6,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}

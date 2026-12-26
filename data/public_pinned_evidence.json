@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1739,
-    "pinned_records": 1705,
-    "pinned_documentation": 1630,
-    "pinned_root_terms": 1704,
-    "single_reported_root_label": 1620,
+    "public_catalogue": 1745,
+    "pinned_records": 1711,
+    "pinned_documentation": 1636,
+    "pinned_root_terms": 1710,
+    "single_reported_root_label": 1626,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1783,
+    "accepted_receipt_rows": 1789,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2551,
-    "receipts": 94,
+    "receipt_rows": 2557,
+    "receipts": 95,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -22530,6 +22530,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:glenzli/math-gauge",
+      "source_pin": "4a23ba8f3e48210d2acc9855442d2cf874ba8d93",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE65_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/glenzli/math-gauge/blob/4a23ba8f3e48210d2acc9855442d2cf874ba8d93/README.md",
+          "blob_sha": "1b8950e8be869b26475acb13afeea2c8fef96e00"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/glenzli/math-gauge/blob/4a23ba8f3e48210d2acc9855442d2cf874ba8d93/LICENSE",
+            "blob_sha": "e704796694d2a1105c74d228c18efb1f8c8dfc4e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:glips/figma-context-mcp",
       "source_pin": "7591d31afb610c013b070a799fc82eb777bdf9bb",
       "receipt_date": "2026-12-21",
@@ -37828,6 +37866,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:mertkayacs/jevoss",
+      "source_pin": "2a91bf9928ce251350e015ae72c828c9507413e3",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE65_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/mertkayacs/jevoss/blob/2a91bf9928ce251350e015ae72c828c9507413e3/README.md",
+          "blob_sha": "819d14cff0d13933abdc5b33bf6c2c8bdaa16c99"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/mertkayacs/jevoss/blob/2a91bf9928ce251350e015ae72c828c9507413e3/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:meta/astryx",
       "source_pin": "c21de88bfe464be33b9237e89b4d96bd1703257a",
       "receipt_date": "2026-12-20",
@@ -38875,6 +38951,44 @@
             "path": "NOTICE",
             "url": "https://github.com/mirabase/mirabase/blob/81960ffab1ccd4da52d463aadd13f6a0a06cff8e/NOTICE",
             "blob_sha": "c0593b81086831ac30d611ed43e4504d85d13c54"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:mkots/specknit",
+      "source_pin": "a295cd8916e915bfe5d69a5181727c8baaa9be54",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE65_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Mkots/specknit/blob/a295cd8916e915bfe5d69a5181727c8baaa9be54/README.md",
+          "blob_sha": "c0b9df7b16c20180d172dcf10aeb32be6f675604"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Mkots/specknit/blob/a295cd8916e915bfe5d69a5181727c8baaa9be54/LICENSE",
+            "blob_sha": "29912d21f8e6d3cd2a903462c04a2f5411af4287"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -52891,6 +53005,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:shuangyan123/tutorbench",
+      "source_pin": "0e49b253b469f434a35d5f02a2401f2637bdacd9",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE65_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/shuangyan123/tutorbench/blob/0e49b253b469f434a35d5f02a2401f2637bdacd9/README.md",
+          "blob_sha": "ce5c88292ca1cd75a73f1a6222f69d46b25e981d"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/shuangyan123/tutorbench/blob/0e49b253b469f434a35d5f02a2401f2637bdacd9/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:shubhamnish1030/text-to-sql-agent",
       "source_pin": "2cae4da8d7942e0236dc3ed7aeb4615e9e030829",
       "receipt_date": "2026-12-25",
@@ -61720,6 +61872,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:wenyuchiou/ai-research-skills",
+      "source_pin": "aef8e4c3140709ba587a3806ec971b29f5144fc3",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE65_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/WenyuChiou/ai-research-skills/blob/aef8e4c3140709ba587a3806ec971b29f5144fc3/README.md",
+          "blob_sha": "39973eb4a5339dddd6d05988de0237fbb57e68c0"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/WenyuChiou/ai-research-skills/blob/aef8e4c3140709ba587a3806ec971b29f5144fc3/LICENSE",
+            "blob_sha": "c71119323e8397ed3307004e4ecce4f0dca92908"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:wheresryan22/anatomy",
       "source_pin": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
       "receipt_date": "2026-12-17",
@@ -62787,6 +62977,44 @@
             "path": "LICENSE",
             "url": "https://github.com/XNL233/LitVault/blob/240e356328a94f941694938db74d4770e6380fd1/LICENSE",
             "blob_sha": "58f04cffc698a0226d22bdab44a415769abde7e3"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:xqnode/ai-agent-atlas",
+      "source_pin": "4cb9ca55c4c0799b3e1495941ce2e9060490ca20",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE65_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/xqnode/ai-agent-atlas/blob/4cb9ca55c4c0799b3e1495941ce2e9060490ca20/README.md",
+          "blob_sha": "cb0cd2592d627956f6c916b6edda423bc2605f4b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/xqnode/ai-agent-atlas/blob/4cb9ca55c4c0799b3e1495941ce2e9060490ca20/LICENSE",
+            "blob_sha": "d93483c92d25aa7a2455d080ccb180db775354fa"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
