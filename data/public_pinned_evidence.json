@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1848,
-    "pinned_records": 1814,
-    "pinned_documentation": 1739,
-    "pinned_root_terms": 1813,
-    "single_reported_root_label": 1729,
+    "public_catalogue": 1850,
+    "pinned_records": 1816,
+    "pinned_documentation": 1741,
+    "pinned_root_terms": 1815,
+    "single_reported_root_label": 1731,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1892,
+    "accepted_receipt_rows": 1894,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2660,
-    "receipts": 108,
+    "receipt_rows": 2662,
+    "receipts": 109,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -29999,6 +29999,50 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:jeremiahm37/robowright",
+      "source_pin": "f19aaf69c64b0f4d3ae4d36e97ab144025d3b8cb",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE79_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/JeremiahM37/robowright/blob/f19aaf69c64b0f4d3ae4d36e97ab144025d3b8cb/README.md",
+          "blob_sha": "9906dfdcbef4de05c8b68c8e154e695b7922e2d4"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/JeremiahM37/robowright/blob/f19aaf69c64b0f4d3ae4d36e97ab144025d3b8cb/LICENSE",
+            "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "NOTICE",
+            "url": "https://github.com/JeremiahM37/robowright/blob/f19aaf69c64b0f4d3ae4d36e97ab144025d3b8cb/NOTICE",
+            "blob_sha": "c50e615f00e870eeff7acef2e2be8bf444608b23"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:jesdga95/basalt",
       "source_pin": "c65088338e25a5448d5ffef9cd8116410db32498",
       "receipt_date": "2026-12-24",
@@ -54533,6 +54577,50 @@
             "path": "LICENSE",
             "url": "https://github.com/sayomiyori/qwen4-35b-a3b-lab/blob/9cedaa9b403b353530e467d9985d6b4af7248499/LICENSE",
             "blob_sha": "eadff08873625c018acf471b42040ed80e045a68"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:sborxyz/sbor",
+      "source_pin": "225aa81cb8bb6f59aa8f82d5b532c06885bd27d8",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE79_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/sborxyz/sbor/blob/225aa81cb8bb6f59aa8f82d5b532c06885bd27d8/README.md",
+          "blob_sha": "9db1a568e2be1d909d12cdb12f7812021c55c3cf"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/sborxyz/sbor/blob/225aa81cb8bb6f59aa8f82d5b532c06885bd27d8/LICENSE",
+            "blob_sha": "94af1053a28470c6917d3dc03a84c8a015fd405b"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE-DATA.md",
+            "url": "https://github.com/sborxyz/sbor/blob/225aa81cb8bb6f59aa8f82d5b532c06885bd27d8/LICENSE-DATA.md",
+            "blob_sha": "ac3d43be441e61d2ed5ecf6e953e2052bd75c790"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
