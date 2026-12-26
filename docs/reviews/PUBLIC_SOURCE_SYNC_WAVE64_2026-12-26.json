@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:buttercannfly/awesome-mcp-servers",
+      "canonical_repository": "buttercannfly/awesome-mcp-servers",
+      "source_pin": "fde01708ac2fa2dcc9ce898a8e845be3a8812040",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0301fa6f905dc6e5d1a15a4f312c674a79b4c0d2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e31d4f31a4ed3b610700de8c1c4ff7e256188db0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:gunjanjaswal/awesome-public-free-apis",
+      "canonical_repository": "gunjanjaswal/Awesome-Public-Free-Apis",
+      "source_pin": "984f69b2bcbe240dcc185bff1f7a28b864aeefb5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fdb7ccca7e18af59568a685328f93b94f159e0f1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1b416e1fd5dda42101a7d82b2ecd3b8e63d34086"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:imsai-sh/awesome-deepseek-harness-plugins",
+      "canonical_repository": "imsai-sh/awesome-deepseek-harness-plugins",
+      "source_pin": "94abda207fc0758111dc40ff90b4ff2ec406cbe7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "dd11036327008ac419518e00ce8e6c9e7b9c97f3"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e10ef9ed3d1a7bd9d406d386f09a253be44a1a7c"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:jsonbored/awesome-claude",
+      "canonical_repository": "JSONbored/awesome-claude",
+      "source_pin": "23525e8909a97735fd92fabb731553b674560f19",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6274f69ec72b52c4e07e184a93f7a3bf70c284b2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "420d444d51acc5271ed4a613808551ee855c1b8d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:yuan-manx/ai-game-devtools",
+      "canonical_repository": "Yuan-ManX/ai-game-devtools",
+      "source_pin": "26b47008b03806d4ec89815f43b4971234aaa546",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e9fceb30ce959012fc030fe8fedf3f47b7565a3b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8ed3d431303ddb0c7e5e604b6ce72ba4aa4aed2b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:tunassahin/engineering-ai-evals",
+      "canonical_repository": "tunassahin/engineering-ai-evals",
+      "source_pin": "3be6d6b22be260b80d1368fadad044109474f5b3",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0005caf5e2335b88dbd18e367a29a12b61762ef0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0a6b627e9ce425bbb86e2a4e79eb0b029e6979e3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 6,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
