@@ -74,6 +74,20 @@ def main():
                 page.locator('#profiles').select_option(['security'])
                 expect(page.locator('#stack-sdd')).to_be_hidden()
                 assert not json.loads(page.locator('#stack-draft').input_value())['candidates']
+                page.locator('#profiles').select_option(['mobile'])
+                expect(page.locator('#blueprint-select')).to_have_value('mobile-expo-react-native')
+                assert page.locator('#blueprint-select option').count()==1
+                page.locator('#blueprint-tier').select_option('mvp')
+                mobile0=json.loads(page.locator('#blueprint-draft').input_value())
+                assert mobile0['tier']=='mvp' and mobile0['token_minimal']['fa'] and mobile0['installation_authorized'] is False
+                expect(page.locator('#blueprint-token-minimal')).to_contain_text('یک صفحه')
+                page.locator('#blueprint-tier').select_option('production')
+                mobile1=json.loads(page.locator('#blueprint-draft').input_value())
+                assert mobile1['tree'][:len(mobile0['tree'])]==mobile0['tree'] and len(mobile1['tree'])>len(mobile0['tree'])
+                page.locator('#language').click()
+                expect(page.locator('#blueprint-token-minimal')).to_contain_text('One screen')
+                assert json.loads(page.locator('#blueprint-draft').input_value())==mobile1
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
                 assert not errors,errors
                 assert not outside,outside
                 samples.append({'width':width,'checks':'PASS','axe_violations':violations,'page_errors':errors,'off_origin_requests':outside})
