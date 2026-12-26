@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1847,
-    "pinned_records": 1813,
-    "pinned_documentation": 1738,
-    "pinned_root_terms": 1812,
-    "single_reported_root_label": 1728,
+    "public_catalogue": 1848,
+    "pinned_records": 1814,
+    "pinned_documentation": 1739,
+    "pinned_root_terms": 1813,
+    "single_reported_root_label": 1729,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1891,
+    "accepted_receipt_rows": 1892,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2659,
-    "receipts": 107,
+    "receipt_rows": 2660,
+    "receipts": 108,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -61752,6 +61752,57 @@
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
       },
       "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:trebuchetdynamics/fractal-forge",
+      "source_pin": "6a468220e3c823555ddd6b0907797ad688933105",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE78_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/TrebuchetDynamics/fractal-forge/blob/6a468220e3c823555ddd6b0907797ad688933105/README.md",
+          "blob_sha": "5bfd2afb976eee55ce57c85219d2446a5a15039b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/TrebuchetDynamics/fractal-forge/blob/6a468220e3c823555ddd6b0907797ad688933105/LICENSE",
+            "blob_sha": "b09cd7856d58590578ee1a4f3ad45d1310a97f87"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "NOTICE",
+            "url": "https://github.com/TrebuchetDynamics/fractal-forge/blob/6a468220e3c823555ddd6b0907797ad688933105/NOTICE",
+            "blob_sha": "63818d05c31bdf149d38b5694a12a83ccef27e9f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [
+        {
+          "kind": "other_root_document",
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/TrebuchetDynamics/fractal-forge/blob/6a468220e3c823555ddd6b0907797ad688933105/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "3ecd9ae9e9e8c832423a50cc87d92c39f75bd9fe"
+        }
+      ],
       "other_valid_pins": [],
       "model_dependency_license_scope": "NOT_REVIEWED",
       "runtime": "NOT_RUN",
