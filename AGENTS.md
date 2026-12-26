@@ -422,3 +422,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 - W75 (2026-12-26): five independently pinned YouTube source-only references; no account authorization, external data collection, installation, runtime, content rights or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json.
 
 - W76 (2026-12-26): three independently pinned multimedia and 3D source references; seven Git-blob and SHA256 matches. Historical owner alias normalized, no asset rights, installation, runtime, license compliance or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE76_2026-12-26.json.
+
+- W77 (2026-12-26): seven independently pinned editorial references for clip editing and original animation, 14 Git-blob SHA1 and SHA256 matches. No installation, runtime, media/brand/voice/model rights, license compliance or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json.

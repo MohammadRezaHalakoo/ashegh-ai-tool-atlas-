@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-26",
+  "scope": "Owner-requested source-only references for editing, original animation, and visual QA, including a separate explainer source. No media execution, downloads, asset redistribution, runtime, privacy or security approval.",
+  "records": [
+    {
+      "id": "github:wyattblue/auto-editor",
+      "canonical_repository": "WyattBlue/auto-editor",
+      "repository_id": 260117248,
+      "source_pin": "5473abee04c3531df751cb6b9c37820baf803171",
+      "root_license": "Unlicense",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "00d2e135a7ee7b81c27fed80ddf6ee341c8d6752",
+          "bytes": 1210,
+          "sha256": "ca2abdf695884c77ea4b4a5b64ca7b732d9d9dbade4eebc1c2e76c53e9e3bc83"
+        },
+        {
+          "path": "README.md",
+          "blob": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f",
+          "bytes": 4503,
+          "sha256": "16d6e54f564302f0177522cadd5b43ce4f42d106b969f3a72b5ee1df6a114387"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:mifi/editly",
+      "canonical_repository": "mifi/editly",
+      "repository_id": 255940939,
+      "source_pin": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "1abed255ada97fc94bb18f3fc81aecfa2f524683",
+          "bytes": 1071,
+          "sha256": "c7b1aac19b0d6a4b66fce2db663cd51026082ec0c091cb17eca9ffe7c27fe2f9"
+        },
+        {
+          "path": "README.md",
+          "blob": "b133c8050e45cdf5339f1852966bbfa6a5398c21",
+          "bytes": 29472,
+          "sha256": "6221eb2ba4914a46b70ffd1220e69ba9367e93327453d8f016a68064462da61e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:breakthrough/pyscenedetect",
+      "canonical_repository": "Breakthrough/PySceneDetect",
+      "repository_id": 20470449,
+      "source_pin": "889a6e7e1128b263186bad2ca2a0b78c7d6c672e",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c03985e60181f431b181735b4d06ada21272322a",
+          "bytes": 1505,
+          "sha256": "e855ca89e457a7d0b6b7c92ad475d1120a9a5b5bf4e5048c706b1b3889fbc349"
+        },
+        {
+          "path": "README.md",
+          "blob": "496afba8e5fa8113e688030742e825bd711b13b1",
+          "bytes": 7881,
+          "sha256": "94302fc308711a45bae73f6663dd95b35bd5cc89c43e5cf7cc6e2fd84aa79f1b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:motion-canvas/motion-canvas",
+      "canonical_repository": "motion-canvas/motion-canvas",
+      "repository_id": 520955562,
+      "source_pin": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b30f04e173f68773714b7d9e2652caecbeec53f9",
+          "bytes": 1070,
+          "sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e"
+        },
+        {
+          "path": "README.md",
+          "blob": "446c8db1aa77f01ddea44d0ff89ed42aa03cd54b",
+          "bytes": 5266,
+          "sha256": "9895daa20be79849a312b5cb5b9ed36db2d1a6dfe9731b5e53a67b222abe9cd9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:midrender/revideo",
+      "canonical_repository": "midrender/revideo",
+      "repository_id": 770297271,
+      "source_pin": "b5de67a009a55aa2768a1e178b0446b2479a0b4e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b30f04e173f68773714b7d9e2652caecbeec53f9",
+          "bytes": 1070,
+          "sha256": "b3f12201916c5d478263cd210cf17f3d0c007d03bd574e0b77cac6307953068e"
+        },
+        {
+          "path": "README.md",
+          "blob": "3f5d9cee1158dbd50e66f71f974a875428166943",
+          "bytes": 3685,
+          "sha256": "583e1dcb418fd2cd5d13b5d90dcde1be52f3ba86e32220d07bfeac8852b0a0b8"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:danielgatis/rembg",
+      "canonical_repository": "danielgatis/rembg",
+      "repository_id": 286500101,
+      "source_pin": "03326059fbcbf2348bd475413cc66a4619477ec6",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "efe94fb589c9801994f763754fad5c978fd39a14",
+          "bytes": 1069,
+          "sha256": "90a3215072968fd304669c5389f04f1274a587abdd0507d99dead0f5511f8999"
+        },
+        {
+          "path": "README.md",
+          "blob": "2249d52972f88547a3d878fa5ce25d3f3de3a0a9",
+          "bytes": 29726,
+          "sha256": "6deb1b63eca6f90d46bbbdd8f54c537f6056d7862fa040a4653b7b9054cc6a34"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:doorlessai/explainer-video",
+      "canonical_repository": "doorlessai/explainer-video",
+      "repository_id": 1485695793,
+      "source_pin": "59c67820c7d50dedc981f2fb9fe688d1c129d707",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "9f31015804175604dcb05ac00c39d6dc7d450854",
+          "bytes": 1101,
+          "sha256": "9bfd90cd031a80c5f09dc32ca79f8a8c94061fcbc88900d48763f2de8f020ca2"
+        },
+        {
+          "path": "README.md",
+          "blob": "2ee994ff80b20ccebfb6f5295f6fd82316840044",
+          "bytes": 95990,
+          "sha256": "b620fe3e6a80cf538c81cbd1b128c8844355ff6c44415ce5671821074554aeb9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
