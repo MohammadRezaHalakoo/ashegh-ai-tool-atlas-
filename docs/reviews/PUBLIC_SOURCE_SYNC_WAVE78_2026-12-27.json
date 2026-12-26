@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-27",
+  "scope": "One independently pinned documentary source for mathematical graphics research, canonical historical rename. No third-party media, asset transfer, provider calls, runtime or commercial acceptance. Public source descriptions are original.",
+  "records": [
+    {
+      "id": "github:trebuchetdynamics/fractal-forge",
+      "canonical_repository": "TrebuchetDynamics/fractal-forge",
+      "repository_id": 1152251368,
+      "source_pin": "6a468220e3c823555ddd6b0907797ad688933105",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b09cd7856d58590578ee1a4f3ad45d1310a97f87",
+          "bytes": 11324,
+          "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "63818d05c31bdf149d38b5694a12a83ccef27e9f",
+          "bytes": 309,
+          "sha256": "715d77e1324f4a9f2c7ba55d6bb93b54a6fd6612480ee4e4fd5fb9d863c4f07d"
+        },
+        {
+          "path": "README.md",
+          "blob": "5bfd2afb976eee55ce57c85219d2446a5a15039b",
+          "bytes": 16124,
+          "sha256": "53d17aefa817a29d68fdebab1e862b3cfbcbcd4e584d87b5bc34b392913df37a"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob": "3ecd9ae9e9e8c832423a50cc87d92c39f75bd9fe",
+          "bytes": 148358,
+          "sha256": "cc648390772d901b9b2cb863afb9dd3a527dc52ece59ebd66a390e0e60f76f0e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
