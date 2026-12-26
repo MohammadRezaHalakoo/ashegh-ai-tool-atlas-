@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-27",
+  "scope": "Two independently pinned documentary sources for general software testing and statistical benchmark research. No hardware, data feeds, market operation, service account, runtime, license compliance or commercial approval.",
+  "records": [
+    {
+      "id": "github:jeremiahm37/robowright",
+      "canonical_repository": "JeremiahM37/robowright",
+      "repository_id": 1402429268,
+      "source_pin": "f19aaf69c64b0f4d3ae4d36e97ab144025d3b8cb",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "c50e615f00e870eeff7acef2e2be8bf444608b23",
+          "bytes": 554,
+          "sha256": "f40ddc3311fc25493e08e97f9426621cc58f5c4f4202bfb766df6dec99618bfe"
+        },
+        {
+          "path": "README.md",
+          "blob": "9906dfdcbef4de05c8b68c8e154e695b7922e2d4",
+          "bytes": 144148,
+          "sha256": "4da12e7e04f943ccf2ef7603392ee86348f8adfa3a1a78dafc3113158fa6efcb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:sborxyz/sbor",
+      "canonical_repository": "sborxyz/sbor",
+      "repository_id": 1354079976,
+      "source_pin": "225aa81cb8bb6f59aa8f82d5b532c06885bd27d8",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "94af1053a28470c6917d3dc03a84c8a015fd405b",
+          "bytes": 1061,
+          "sha256": "d36c36a6adcf32bc6c8faf13e2dedb76da5c9c0310da09afac9e979ca29b7904"
+        },
+        {
+          "path": "LICENSE-DATA.md",
+          "blob": "ac3d43be441e61d2ed5ecf6e953e2052bd75c790",
+          "bytes": 4216,
+          "sha256": "cc6c93e1d3e0bc36d71b456965603b7ee23cfd5b4078b174ea8740506400bc58"
+        },
+        {
+          "path": "README.md",
+          "blob": "9db1a568e2be1d909d12cdb12f7812021c55c3cf",
+          "bytes": 16447,
+          "sha256": "1179e8752abf6f635c9854e96f8331033bcda9e03b17443b2482005227bcbc51"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
