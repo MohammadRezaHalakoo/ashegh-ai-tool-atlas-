@@ -739,6 +739,13 @@
       "description": "Metal inference runtime for model deployment on Apple Silicon; reported throughput and model terms untested."
     },
     {
+      "id": "github:algibran18/jakarta-pm25-forecasting-mlops",
+      "name": "Jakarta PM2.5 Forecasting MLOps",
+      "category": "Serving & MLOps",
+      "description": "Air-quality forecasting and MLOps demonstration; station data, forecasts and metrics not independently tested.",
+      "url": "https://github.com/AlGibran18/jakarta-pm25-forecasting-mlops"
+    },
+    {
       "id": "github:ali2000hos/persian-writing",
       "name": "persian-writing",
       "category": "MCP, Skills & Plugins",
@@ -1621,6 +1628,13 @@
       "url": "https://github.com/beehive-lab/tornado-insight"
     },
     {
+      "id": "github:begovicy/meridian-lab",
+      "name": "Meridian Lab",
+      "category": "Evaluation & Observability",
+      "description": "Local experiment orchestration and artifact-hash tracking prototype; execution and verification behavior not tested.",
+      "url": "https://github.com/begovicy/meridian-lab"
+    },
+    {
       "id": "github:benbotsch/predictivemaintenancemlops",
       "name": "Predictive Maintenance MLOps",
       "category": "Serving & MLOps",
@@ -2223,6 +2237,13 @@
       "description": "GitHub project discovery and browsing interface with generated summaries and categorization."
     },
     {
+      "id": "github:chhavi-gg/rag-with-sources",
+      "name": "RAG With Sources",
+      "category": "Learning & Education",
+      "description": "Educational retrieval and citation example; optional provider calls and execution not tested.",
+      "url": "https://github.com/chhavi-gg/rag-with-sources"
+    },
+    {
       "id": "github:china-qijizhifeng/agentic-harness-engineering",
       "name": "agentic-harness-engineering",
       "category": "Evaluation & Observability",
@@ -2706,6 +2727,13 @@
       "url": "https://github.com/cxingyue/adaptive-rag-commerce"
     },
     {
+      "id": "github:cy-hyun/rag-golden-serve",
+      "name": "RAG Golden Serve",
+      "category": "Serving & MLOps",
+      "description": "Documented RAG service with pinned evaluation pipeline and measurable deployment stages; runtime and reports not validated.",
+      "url": "https://github.com/CY-HYUN/rag-golden-serve"
+    },
+    {
       "id": "github:cyanseek/awesome-ai-in-the-wild",
       "name": "Awesome AI in the Wild",
       "category": "Evaluation & Observability",
@@ -2914,6 +2942,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/davila7/claude-code-templates",
       "description": "An open registry of Claude Code agents, commands, skills, hooks and MCP configurations; reference only, with individual components and permissions unreviewed."
+    },
+    {
+      "id": "github:dawnlang-org/dawn-lang",
+      "name": "Dawn",
+      "category": "Developer Tooling",
+      "description": "Functional programming language and compiler for multiple targets; compiler correctness and GPU runtime not tested.",
+      "url": "https://github.com/dawnlang-org/dawn-lang"
     },
     {
       "id": "github:dboeckli/mcp-server-docker",
@@ -3714,6 +3749,13 @@
       "url": "https://github.com/ezrabrilliant/oxmotion"
     },
     {
+      "id": "github:faberlang/faber",
+      "name": "Faber",
+      "category": "Developer Tooling",
+      "description": "Experimental programming language and compiler; claimed portability and runtime not tested.",
+      "url": "https://github.com/faberlang/faber"
+    },
+    {
       "id": "github:fabwaseem/prowess",
       "name": "Prowess",
       "category": "MCP, Skills & Plugins",
@@ -3978,6 +4020,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/frontiercc/command-centre",
       "description": "Organizational AI adoption measurement and management dashboard reference."
+    },
+    {
+      "id": "github:funame11/densil",
+      "name": "Densil",
+      "category": "Local Inference",
+      "description": "Local language-model inference across CPU and graphics hardware; model rights and performance not validated.",
+      "url": "https://github.com/funame11/Densil"
     },
     {
       "id": "github:g-eskayo/marvin",
@@ -4391,6 +4440,13 @@
       "category": "Evaluation & Observability",
       "description": "Paired model-evaluation and cost-per-task methodology; provider billing and reported performance not verified.",
       "url": "https://github.com/grain64-labs/clearbar"
+    },
+    {
+      "id": "github:granzular/plottwist",
+      "name": "plottwist",
+      "category": "Learning & Education",
+      "description": "MATLAB-to-Python translation and visualization prototype for DSP coursework; code execution security and output not tested.",
+      "url": "https://github.com/Granzular/plottwist"
     },
     {
       "id": "github:graphify-labs/graphify",
@@ -6241,6 +6297,27 @@
       "description": "Software engineering workflow framework for structuring AI-assisted code development."
     },
     {
+      "id": "github:lhrlab/chatkbqa",
+      "name": "ChatKBQA",
+      "category": "RAG & Search",
+      "description": "Research repository for generated-then-retrieved knowledge-base question answering; models, data rights and results not validated.",
+      "url": "https://github.com/LHRLAB/ChatKBQA"
+    },
+    {
+      "id": "github:lhrlab/hypergraphrag",
+      "name": "HyperGraphRAG",
+      "category": "RAG & Search",
+      "description": "Research repository for hypergraph-based knowledge retrieval; corpus rights and runtime not validated.",
+      "url": "https://github.com/LHRLAB/HyperGraphRAG"
+    },
+    {
+      "id": "github:lhrlab/kbqa-o1",
+      "name": "KBQA-o1",
+      "category": "RAG & Search",
+      "description": "Research repository for agentic knowledge-base question answering with tree search; datasets and reported results not verified.",
+      "url": "https://github.com/LHRLAB/KBQA-o1"
+    },
+    {
       "id": "github:li-tao-yao/context-anchor",
       "name": "Context Anchor",
       "category": "Agent Memory",
@@ -7053,6 +7130,13 @@
       "description": "Agent skill collection for web interface design, games, animations and visual scene workflows; assets subject to separate rights."
     },
     {
+      "id": "github:mensfeld/llm-docs-builder",
+      "name": "LLM Docs Builder",
+      "category": "Developer Tooling",
+      "description": "Markdown transformation and llms.txt generation for model context; claimed token reductions not measured.",
+      "url": "https://github.com/mensfeld/llm-docs-builder"
+    },
+    {
       "id": "github:meodai/skill.color-expert",
       "name": "Color Expert Skill",
       "category": "MCP, Skills & Plugins",
@@ -7527,6 +7611,13 @@
       "category": "Serving & MLOps",
       "url": "https://github.com/mstar-project/mstar",
       "description": "Multimodal model serving framework; individual model weights and provider requirements are separate."
+    },
+    {
+      "id": "github:mta-tech/seeknal",
+      "name": "Seeknal",
+      "category": "Data Engineering",
+      "description": "Data transformation and ML feature engineering toolkit; deployment, access and data handling not tested.",
+      "url": "https://github.com/mta-tech/seeknal"
     },
     {
       "id": "github:mubin-attar-007/dbwhisper",
@@ -8208,6 +8299,13 @@
       "url": "https://github.com/onlymaj/simplified-technical-persian"
     },
     {
+      "id": "github:open-compass/vlmevalkit",
+      "name": "VLMEvalKit",
+      "category": "Evaluation & Observability",
+      "description": "Vision-language model evaluation toolkit; benchmark rights, external calls and reported scores not verified.",
+      "url": "https://github.com/open-compass/VLMEvalKit"
+    },
+    {
       "id": "github:open-data-agent-platform/awesome-odap",
       "name": "awesome-odap",
       "category": "Learning & Education",
@@ -8542,6 +8640,13 @@
       "category": "Local Inference",
       "description": "AMD GPU local inference research notes, scripts and kernel experiments; model weights and benchmark claims separately reviewed.",
       "url": "https://github.com/parth-thakre/exl3-rdna4-recipes"
+    },
+    {
+      "id": "github:paul-cch/which-gguf",
+      "name": "Which GGUF?",
+      "category": "Model Optimization",
+      "description": "GGUF hardware-fit calculator and model metadata comparison; hardware estimates and model terms not validated.",
+      "url": "https://github.com/paul-cch/which-gguf"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -9461,6 +9566,13 @@
       "url": "https://github.com/runboubou/boubou"
     },
     {
+      "id": "github:ruslanpylypiuk/llm-warmer",
+      "name": "ModelWarm",
+      "category": "Serving & MLOps",
+      "description": "Kubernetes model-weight prefetch and cold-start tracing; cluster permissions and performance not tested.",
+      "url": "https://github.com/ruslanpylypiuk/LLM-Warmer"
+    },
+    {
       "id": "github:rust-motion/rust-motion",
       "name": "Rust Motion",
       "category": "Video & Content",
@@ -10126,6 +10238,13 @@
       "url": "https://github.com/Sohaib-Khattak/UniShield-MultiAgent-Forgery-Detection-FYP"
     },
     {
+      "id": "github:somsom786/inference-audit",
+      "name": "Inference Audit",
+      "category": "Evaluation & Observability",
+      "description": "Bounded AI-server workload reporting; performance and accuracy claims not tested.",
+      "url": "https://github.com/somsom786/inference-audit"
+    },
+    {
       "id": "github:songkye/baton",
       "name": "Baton",
       "category": "AI Coding",
@@ -10383,6 +10502,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/Sudharsanselvaraj/Token-Print",
       "description": "Interactive transformer architecture and tensor visualization for learning about model inference."
+    },
+    {
+      "id": "github:sumant22/local-rag-kit",
+      "name": "Local RAG Kit",
+      "category": "RAG & Search",
+      "description": "Local document retrieval and evaluation starter kit; input handling, model rights and runtime not validated.",
+      "url": "https://github.com/sumant22/local-rag-kit"
     },
     {
       "id": "github:sun-sh/atlas-bi-nl2sql",
@@ -11092,6 +11218,13 @@
       "description": "Document question-answering example with a retrieval evaluation harness."
     },
     {
+      "id": "github:umutsahin0/do-you-need-an-ontology",
+      "name": "Do You Need an Ontology?",
+      "category": "Evaluation & Observability",
+      "description": "Comparative ontology, graph, vector retrieval and SQL evaluation study; API costs and measured findings not reproduced.",
+      "url": "https://github.com/UmutSahin0/do-you-need-an-ontology"
+    },
+    {
       "id": "github:uncoil-dev/uncoil",
       "name": "Uncoil",
       "category": "Evaluation & Observability",
@@ -11244,6 +11377,20 @@
       "category": "Video & Content",
       "url": "https://github.com/VAST-AI-Research/EdenLive",
       "description": "Research on generative visual rendering from authorized reference video for interactive scenes. No generation, model weights, media rights, GPU capability, throughput or runtime approval."
+    },
+    {
+      "id": "github:vbcherepanov/silica",
+      "name": "Silica",
+      "category": "Local Inference",
+      "description": "Apple Silicon local inference server with batching and memory limits; deployment and performance not validated.",
+      "url": "https://github.com/vbcherepanov/silica"
+    },
+    {
+      "id": "github:vdtry-06/origin-trace",
+      "name": "Origin Trace",
+      "category": "Data Engineering",
+      "description": "AI and ML lineage documentation joining attestation and data-lineage events; verification behavior not tested.",
+      "url": "https://github.com/Vdtry-06/origin-trace"
     },
     {
       "id": "github:vectifyai/pageindex",
