@@ -49,6 +49,11 @@
     "core": [
       "orchestration",
       "testing evidence"
+    ],
+    "mobile": [
+      "frontend",
+      "security",
+      "testing evidence"
     ]
   },
   "profileLabels": {
@@ -83,6 +88,10 @@
     "core": {
       "en": "Core",
       "fa": "پایه"
+    },
+    "mobile": {
+      "en": "Mobile",
+      "fa": "موبایل"
     }
   },
   "registry": [
@@ -1017,6 +1026,697 @@
       "limits": {
         "en": "GraphRAG remains research-maintenance reference; no deployed or savings claim",
         "fa": "GraphRAG مرجع پژوهشی است؛ نه ادعای نصب یا صرفه‌جویی"
+      }
+    },
+    {
+      "id": "devops-iac-opentofu",
+      "profiles": [
+        "devops",
+        "security"
+      ],
+      "title": {
+        "en": "Infrastructure as Code / OpenTofu",
+        "fa": "زیرساخت به‌صورت کد / OpenTofu"
+      },
+      "stack": [
+        "OpenTofu",
+        "HCL",
+        "GitHub Actions (optional)"
+      ],
+      "source_references": [
+        {
+          "repo": "opentofu/opentofu",
+          "pin": "4a6a490e3ab964a68823cbfe683bc022bf2fbaeb",
+          "readme_blob": "67c0a8093e64cc36a7d096c9fdb7a1027d0f4d96",
+          "license_blob": "c8a8176e88741baf4f5dedd73e6bef0f6c7a003b",
+          "readme_path": "README.md",
+          "license_path": "LICENSE",
+          "reference_path": "website/docs/cli/commands/test/examples/mock_provider",
+          "url": "https://github.com/opentofu/opentofu/tree/4a6a490e3ab964a68823cbfe683bc022bf2fbaeb",
+          "license": "MPL-2.0",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "infra/main.tf",
+            "en": "Root module",
+            "fa": "ماژول ریشه"
+          },
+          {
+            "path": "infra/variables.tf",
+            "en": "Typed inputs",
+            "fa": "ورودی نوع‌دار"
+          },
+          {
+            "path": "infra/outputs.tf",
+            "en": "Output contract",
+            "fa": "قرارداد خروجی"
+          },
+          {
+            "path": "infra/versions.tf",
+            "en": "Version/provider constraints",
+            "fa": "محدودیت نسخه و Provider"
+          },
+          {
+            "path": "infra/tests/",
+            "en": "Mocked plan-only tests",
+            "fa": "تست mock فقط طرح"
+          },
+          {
+            "path": "infra/README.md",
+            "en": "Scope and prerequisites",
+            "fa": "دامنه و پیش‌نیازها"
+          }
+        ],
+        "contracts": {
+          "en": "Declarative desired state; explicit provider/module constraints; no committed state or credentials.",
+          "fa": "وضعیت مطلوب اعلانی؛ قیود دقیق Provider و ماژول؛ بدون ثبت state یا اعتبارنامه."
+        },
+        "acceptance": [
+          {
+            "en": "Format/validate against reviewed dependency lock; mock/plan-only tests without live service.",
+            "fa": "فرمت و اعتبارسنجی با قفل بازبینی‌شده؛ تست mock/plan بدون سرویس واقعی."
+          },
+          {
+            "en": "No apply, destroy, cloud changes or paid resources; redacted plan output.",
+            "fa": "بدون apply، destroy، تغییر ابر یا منابع پولی؛ خروجی طرح پاکسازی شود."
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "infra/.terraform.lock.hcl",
+            "en": "Selected provider lock",
+            "fa": "قفل Provider انتخاب‌شده"
+          },
+          {
+            "path": "infra/modules/",
+            "en": "Reusable reviewed modules",
+            "fa": "ماژول‌های بازبینی‌شده"
+          },
+          {
+            "path": "infra/environments/",
+            "en": "Isolated environment roots",
+            "fa": "ریشه‌های محیط ایزوله"
+          },
+          {
+            "path": "infra/policies/",
+            "en": "Policy and approval rules",
+            "fa": "قواعد‌ کنترل و مجوز"
+          },
+          {
+            "path": "ops/runbooks/",
+            "en": "Drift, incident and recovery",
+            "fa": "دریفت، رخداد و بازیابی"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "Reviewed CI plan pipeline",
+            "fa": "CI طرح بازبینی‌شده"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Separate state and roles per environment; encrypted sensitive state and backup restore rehearsal.",
+            "fa": "state و نقش مجزا؛ state رمزگذاری شده و تمرین بازیابی."
+          },
+          {
+            "en": "Pinned versions/module refs, approved plan evidence, least privilege and drift audit.",
+            "fa": "نسخه و منبع پین؛ شاهد طرح مجاز، کمترین دسترسی و ممیزی دریفت."
+          },
+          {
+            "en": "Explicit owner approval for apply; rollback/restore strategy tested in sandbox.",
+            "fa": "تأیید مالک برای apply؛ راهبرد بازگشت و بازیابی در sandbox تست شود."
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Existing Terraform HCL if policy requires; shell/Compose for small local services.",
+        "fa": "Terraform موجود اگر سیاست لازم بداند؛ shell/Compose برای سرویس محلی کوچک."
+      },
+      "limits": {
+        "en": "No execution approval; plan/state can be sensitive; do not copy MPL code.",
+        "fa": "بدون مجوز اجرا؛ طرح و state حساس‌اند؛ کد MPL کپی نشود."
+      },
+      "token_minimal": {
+        "en": "One target module + changed vars + lock/version + redacted plan summary; exclude state, whole infrastructure tree and provider internals.",
+        "fa": "یک ماژول هدف، متغیر تغییرکرده، قفل/نسخه و خلاصه پاکسازی‌شده؛ state، کل زیرساخت و Provider داخلی حذف."
+      }
+    },
+    {
+      "id": "database-postgres-migrations",
+      "profiles": [
+        "database",
+        "backend",
+        "security"
+      ],
+      "title": {
+        "en": "Database migration and reliability / PostgreSQL",
+        "fa": "مهاجرت و پایداری دیتابیس / PostgreSQL"
+      },
+      "stack": [
+        "PostgreSQL",
+        "SQLAlchemy/Alembic (if Python ORM)",
+        "SQL migrations"
+      ],
+      "source_references": [
+        {
+          "repo": "sqlalchemy/alembic",
+          "pin": "a7db0e4b328590b50bc468658600470561c512a7",
+          "readme_blob": "478a7ba0e8e6f473450138d41ce231d0b9127a84",
+          "license_blob": "b03e235f9a94f5893b5d33eb8756eee57a26853f",
+          "readme_path": "README.rst",
+          "license_path": "LICENSE",
+          "reference_path": "alembic/templates/generic",
+          "url": "https://github.com/sqlalchemy/alembic/tree/a7db0e4b328590b50bc468658600470561c512a7",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        },
+        {
+          "repo": "postgres/postgres",
+          "pin": "124a4093ef742f9017ba3e5958757573e8989c80",
+          "readme_blob": "f6104c038b3d5c69e7dc058aa4518c3cbcf56731",
+          "license_blob": "0a397648dcd3c2177acc58bd7daecd11ad64be62",
+          "readme_path": "README.md",
+          "license_path": "COPYRIGHT",
+          "reference_path": "doc/src/sgml/backup.sgml",
+          "url": "https://github.com/postgres/postgres/tree/124a4093ef742f9017ba3e5958757573e8989c80",
+          "license": "PostgreSQL",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "db/schema/",
+            "en": "Schema ownership",
+            "fa": "مالکیت اسکیما"
+          },
+          {
+            "path": "alembic.ini",
+            "en": "Reviewed configuration without secrets",
+            "fa": "پیکربندی بدون اسرار"
+          },
+          {
+            "path": "alembic/env.py",
+            "en": "Migration connection boundary",
+            "fa": "مرز اتصال مهاجرت"
+          },
+          {
+            "path": "alembic/versions/",
+            "en": "Ordered revisions",
+            "fa": "نسخه‌های مرتب"
+          },
+          {
+            "path": "db/fixtures/",
+            "en": "Synthetic seed data",
+            "fa": "داده مصنوعی"
+          },
+          {
+            "path": "tests/db/",
+            "en": "Migration and contract tests",
+            "fa": "تست مهاجرت و قرارداد"
+          }
+        ],
+        "contracts": {
+          "en": "Schema constraints, transaction semantics, revision chain and parameterized application access.",
+          "fa": "قیود اسکیما، تراکنش، زنجیره نسخه و دسترسی پارامتری."
+        },
+        "acceptance": [
+          {
+            "en": "Disposable DB only; upgrade from clean and prior version; verify constraints and expected schema.",
+            "fa": "فقط DB موقت؛ ارتقا از نسخه پاک و قبلی؛ قیود و اسکیما بررسی شوند."
+          },
+          {
+            "en": "Representative query plans on synthetic data; deny unauthorized roles.",
+            "fa": "طرح کوئری نماینده روی داده مصنوعی؛ رد نقش غیرمجاز."
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "db/roles/",
+            "en": "Least privilege policies",
+            "fa": "سیاست کمترین دسترسی"
+          },
+          {
+            "path": "db/data_migrations/",
+            "en": "Reviewed data transforms separated from schema",
+            "fa": "تبدیل داده مجزا از اسکیما"
+          },
+          {
+            "path": "ops/backup/",
+            "en": "Dump and restore runbooks",
+            "fa": "راهنمای بکاپ و بازیابی"
+          },
+          {
+            "path": "ops/monitoring/",
+            "en": "Locks, replication and query latency",
+            "fa": "قفل، تکثیر و تأخیر کوئری"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "Isolated migration CI",
+            "fa": "CI مهاجرت ایزوله"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Backup plus actual restore drill; forward-fix or reversible downgrade validated where safe.",
+            "fa": "بکاپ و تمرین بازیابی واقعی؛ اصلاح رو به جلو یا downgrade امن."
+          },
+          {
+            "en": "Compatibility and lock-duration review, staged migrations, no production data in fixtures.",
+            "fa": "بررسی سازگاری و مدت قفل، مهاجرت مرحله‌ای، بدون داده واقعی در Fixture."
+          },
+          {
+            "en": "Monitor query latency, replication and role-denial regression; owner approval before target DB writes.",
+            "fa": "پایش تأخیر، تکثیر و رد نقش؛ مجوز مالک پیش از نوشتن DB هدف."
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Raw reviewed SQL or Flyway for non-Python stacks; SQLite for genuinely local single-user MVP only.",
+        "fa": "SQL بازبینی‌شده یا Flyway برای پشته غیر Python؛ SQLite فقط MVP محلی تک‌کاربره."
+      },
+      "limits": {
+        "en": "No live connection, migration or backup access implied; PostgreSQL COPY/restore trust boundary.",
+        "fa": "اتصال، مهاجرت یا دسترسی بکاپ واقعی ادعا نشده؛ مرز اعتماد COPY/restore رعایت شود."
+      },
+      "token_minimal": {
+        "en": "Relevant schema objects + migration diff + synthetic fixture summary + EXPLAIN summary. Never full dumps, secrets or unrelated tables.",
+        "fa": "فقط اشیای اسکیما مرتبط، diff مهاجرت، خلاصه Fixture و EXPLAIN؛ بدون Dump کامل، اسرار یا جدول نامرتبط."
+      }
+    },
+    {
+      "id": "security-assurance-asvs",
+      "profiles": [
+        "security",
+        "backend",
+        "fullstack",
+        "devops"
+      ],
+      "title": {
+        "en": "Application security assurance / ASVS",
+        "fa": "تضمین امنیت برنامه / ASVS"
+      },
+      "stack": [
+        "OWASP ASVS 5.0.0 (reference)",
+        "Threat model",
+        "Versioned control evidence"
+      ],
+      "source_references": [
+        {
+          "repo": "OWASP/ASVS",
+          "pin": "55c2dab2cbfc9b80c8e838c114febf3b9dea733d",
+          "readme_blob": "6806d5b08bb01c3d9eb6faf1acd18ce658777054",
+          "license_blob": "2d58298e6eda10e7204abb52722efbc840db2390",
+          "readme_path": "README.md",
+          "license_path": "LICENSE.md",
+          "reference_path": "5.0",
+          "url": "https://github.com/OWASP/ASVS/tree/55c2dab2cbfc9b80c8e838c114febf3b9dea733d",
+          "license": "CC-BY-SA-4.0",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "security/threat-model.md",
+            "en": "Assets and trust boundaries",
+            "fa": "دارایی و مرز اعتماد"
+          },
+          {
+            "path": "security/control-map.json",
+            "en": "Versioned scoped control references",
+            "fa": "ارجاع کنترل نسخه‌دار و دامنه‌دار"
+          },
+          {
+            "path": "security/data-flow.md",
+            "en": "Sensitive data map",
+            "fa": "نقشه داده حساس"
+          },
+          {
+            "path": "security/reporting.md",
+            "en": "Responsible issue route",
+            "fa": "مسیر گزارش مسئولانه"
+          },
+          {
+            "path": "tests/security/",
+            "en": "Local defensive tests",
+            "fa": "تست دفاعی محلی"
+          }
+        ],
+        "contracts": {
+          "en": "Scope assets, roles and trust boundaries; link each applicable versioned control to evidence or NOT_RUN; no blanket compliance claim.",
+          "fa": "دارایی، نقش و مرز اعتماد؛ کنترل نسخه‌دار با شاهد یا NOT_RUN؛ بدون ادعای انطباق کلی."
+        },
+        "acceptance": [
+          {
+            "en": "Deny unauthorized roles and invalid input; test session/auth error handling locally.",
+            "fa": "رد نقش و ورودی نامعتبر؛ تست محلی احراز هویت و خطای نشست."
+          },
+          {
+            "en": "Secrets handled outside source; synthetic security fixtures only; document residual risk.",
+            "fa": "اسرار خارج از سورس؛ فقط Fixture مصنوعی؛ ثبت ریسک باقی."
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "security/approved-scope.md",
+            "en": "Boundaries and explicit target authorization",
+            "fa": "دامنه و مجوز صریح هدف"
+          },
+          {
+            "path": "security/evidence/",
+            "en": "Redacted pass/fail receipts",
+            "fa": "رسید پاکسازی‌شده"
+          },
+          {
+            "path": "security/dependency-policy.md",
+            "en": "Dependency/license/CVE review",
+            "fa": "بررسی وابستگی، مجوز و CVE"
+          },
+          {
+            "path": "ops/incident-response/",
+            "en": "Detection, response and recovery",
+            "fa": "تشخیص، پاسخ و بازیابی"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "Review-gated defensive CI",
+            "fa": "CI دفاعی بازبینی‌شده"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Versioned ASVS applicability matrix with evidence, reviewed exceptions and unknowns.",
+            "fa": "ماتریس کاربرد ASVS نسخه‌دار با شاهد، استثنا و موارد نامعلوم."
+          },
+          {
+            "en": "Dependency and secret scanning in authorized repo only, authenticated security tests on fixtures, rollback rehearsal.",
+            "fa": "اسکن وابستگی و اسرار فقط مخزن مجاز؛ تست روی Fixture و تمرین بازگشت."
+          },
+          {
+            "en": "Production testing requires independent authorization and qualified review; explicit residual risk approval.",
+            "fa": "تست تولید با مجوز مستقل و بررسی تخصصی؛ تأیید ریسک باقی."
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Use smaller explicit threat/control checklist for low-risk non-web CLI; select OWASP MASVS separately for mobile when required.",
+        "fa": "برای CLI کم‌ریسک چک‌لیست محدود؛ برای موبایل MASVS جدا در صورت نیاز."
+      },
+      "limits": {
+        "en": "ASVS reference content CC-BY-SA; link only, no copied requirements or compliance/certification claim. No scanning external targets.",
+        "fa": "مرجع ASVS مجوز CC-BY-SA؛ فقط لینک، بدون کپی الزام یا ادعای گواهی؛ اسکن هدف خارجی ممنوع."
+      },
+      "token_minimal": {
+        "en": "Selected threat/role + specific versioned control IDs + relevant test receipts; no full standard, secret values or unrelated findings.",
+        "fa": "تهدید/نقش انتخابی، شناسه کنترل نسخه‌دار و رسید مرتبط؛ بدون بارگذاری کل استاندارد، اسرار یا یافته نامرتبط."
+      }
+    },
+    {
+      "id": "python-cli-core",
+      "profiles": [
+        "core"
+      ],
+      "title": {
+        "en": "Python CLI and package core",
+        "fa": "CLI و هسته بسته Python"
+      },
+      "stack": [
+        "Python",
+        "PyPA src layout",
+        "Click optional"
+      ],
+      "source_references": [
+        {
+          "repo": "pallets/click",
+          "pin": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+          "readme_blob": "bb688b25745d24bc7ada2373d5a3ba687bcd6a10",
+          "license_blob": "d12a849186982399c537c5b9a8fd77bf2edd5eab",
+          "readme_path": "README.md",
+          "license_path": "LICENSE.txt",
+          "reference_path": "examples/complex",
+          "url": "https://github.com/pallets/click/tree/fb0a8e1a6283e5267478120a6cc0a01909fff3b0",
+          "license": "BSD-3-Clause",
+          "status": "PINNED_SOURCE_REFERENCE"
+        },
+        {
+          "repo": "pypa/sampleproject",
+          "pin": "621e4974ca25ce531773def586ba3ed8e736b3fc",
+          "readme_blob": "d6c10ebb3006b55da0222d37658dba0788a34b76",
+          "license_blob": "c74aceda037b84c08858a7d653a956e65355fa6a",
+          "readme_path": "README.md",
+          "license_path": "LICENSE.txt",
+          "reference_path": "pyproject.toml",
+          "url": "https://github.com/pypa/sampleproject/tree/621e4974ca25ce531773def586ba3ed8e736b3fc",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "pyproject.toml",
+            "en": "Build metadata and entrypoint",
+            "fa": "متادیتا ساخت و نقطه ورود"
+          },
+          {
+            "path": "src/project_cli/__init__.py",
+            "en": "Package boundary",
+            "fa": "مرز بسته"
+          },
+          {
+            "path": "src/project_cli/cli.py",
+            "en": "Argument parsing and exit codes",
+            "fa": "تحلیل آرگومان و کد خروج"
+          },
+          {
+            "path": "src/project_cli/core.py",
+            "en": "Pure business logic",
+            "fa": "منطق خالص"
+          },
+          {
+            "path": "tests/",
+            "en": "Isolated CLI/unit tests",
+            "fa": "تست ایزوله CLI/واحد"
+          },
+          {
+            "path": "README.md",
+            "en": "Help and usage contract",
+            "fa": "راهنمای استفاده"
+          }
+        ],
+        "contracts": {
+          "en": "Predictable stdout/stderr and exit codes; side effects explicit, paths and parameters validated; core independent of CLI.",
+          "fa": "stdout/stderr و کد خروج قابل پیش‌بینی؛ اثر جانبی صریح، مسیر و پارامتر اعتبارسنجی؛ هسته مستقل از CLI."
+        },
+        "acceptance": [
+          {
+            "en": "Unit and CLI help/error tests in temporary directories; no touching user files by default.",
+            "fa": "تست واحد و راهنما/خطا در پوشه موقت؛ پیش‌فرض بدون تغییر فایل کاربر."
+          },
+          {
+            "en": "Build locally and install into disposable environment; verify entrypoint and package contents.",
+            "fa": "ساخت محلی و نصب در محیط موقت؛ بررسی نقطه ورود و محتوای بسته."
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "src/project_cli/commands/",
+            "en": "Command boundaries if needed",
+            "fa": "مرز فرمان در صورت نیاز"
+          },
+          {
+            "path": "tests/integration/",
+            "en": "File/CLI integration fixtures",
+            "fa": "Fixture یکپارچگی فایل و CLI"
+          },
+          {
+            "path": "docs/",
+            "en": "Public contracts and changelog",
+            "fa": "قرارداد عمومی و تاریخچه"
+          },
+          {
+            "path": "constraints/",
+            "en": "Reviewed environment locks",
+            "fa": "قفل محیط بازبینی‌شده"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "Build/test artifact CI",
+            "fa": "CI ساخت/تست Artifact"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Reproducible wheel/sdist checks, cross-platform input behavior, versioned schema and backward compatibility.",
+            "fa": "بررسی wheel/sdist، ورودی چندسکویی، اسکیمای نسخه‌دار و سازگاری."
+          },
+          {
+            "en": "Bounded logs and machine-readable output, destructive flags explicit, rollback and dry-run.",
+            "fa": "لاگ محدود و خروجی ماشین‌خوان، پرچم مخرب صریح، بازگشت و dry-run."
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Use stdlib argparse for small command sets; Click only when nested command ergonomics justify dependency.",
+        "fa": "argparse استاندارد برای فرمان‌های کم؛ Click فقط با نیاز ارگونومی فرمان‌های تو در تو."
+      },
+      "limits": {
+        "en": "No publishing to package registry or installing into real user environment by default; PyPA sample is packaging illustration, not complete best practices.",
+        "fa": "بدون انتشار رجیستری یا نصب در محیط واقعی به‌صورت پیش‌فرض؛ نمونه PyPA فقط بسته‌بندی را توضیح می‌دهد."
+      },
+      "token_minimal": {
+        "en": "One command handler + public signature + test fixture + exit receipt; cap logs to error summaries, no repository-wide prompt.",
+        "fa": "یک فرمان، امضای عمومی، Fixture و رسید خروج؛ خلاصه خطا، بدون پرامپت کل ریپو."
+      }
+    },
+    {
+      "id": "mobile-expo-react-native",
+      "profiles": [
+        "mobile"
+      ],
+      "title": {
+        "en": "Mobile app / Expo React Native",
+        "fa": "اپلیکیشن موبایل / Expo React Native"
+      },
+      "stack": [
+        "TypeScript",
+        "React Native",
+        "Expo Router"
+      ],
+      "source_references": [
+        {
+          "repo": "expo/expo",
+          "pin": "ae118081480b974fbb9c0e8fab950496b00e95a4",
+          "readme_blob": "fe33b0961a1cf87bc3c2ad15bae375d251153db6",
+          "license_blob": "30b20e3b5f0f470947ba9480d90587ba07c137b4",
+          "readme_path": "README.md",
+          "license_path": "LICENSE",
+          "reference_path": "templates/expo-template-default",
+          "url": "https://github.com/expo/expo/tree/ae118081480b974fbb9c0e8fab950496b00e95a4",
+          "license": "MIT",
+          "status": "PINNED_SOURCE_REFERENCE"
+        }
+      ],
+      "mvp": {
+        "tree": [
+          {
+            "path": "src/app/",
+            "en": "File-based screens and routing",
+            "fa": "صفحه و مسیریابی فایل‌محور"
+          },
+          {
+            "path": "src/components/",
+            "en": "Accessible shared UI",
+            "fa": "رابط مشترک دسترس‌پذیر"
+          },
+          {
+            "path": "src/lib/api.ts",
+            "en": "Typed API boundary",
+            "fa": "مرز API نوع‌دار"
+          },
+          {
+            "path": "assets/",
+            "en": "Licensed app assets",
+            "fa": "دارایی دارای مجوز"
+          },
+          {
+            "path": "app.json",
+            "en": "Reviewed permissions and app metadata",
+            "fa": "مجوز و متادیتا بازبینی‌شده"
+          },
+          {
+            "path": "tests/",
+            "en": "Component and offline behavior",
+            "fa": "تست کامپوننت و آفلاین"
+          }
+        ],
+        "contracts": {
+          "en": "Navigation/deep links, typed API, permission denial states, offline/cache policy and platform behavior.",
+          "fa": "مسیریابی و Deep Link، API نوع‌دار، وضعیت رد مجوز، سیاست آفلاین و رفتار پلتفرم."
+        },
+        "acceptance": [
+          {
+            "en": "Local typecheck/component tests; mock network; handle denied permission, offline and loading/error states.",
+            "fa": "تست محلی نوع/کامپوننت، شبکه mock؛ رد مجوز و حالت آفلاین/خطا."
+          },
+          {
+            "en": "Emulator/device smoke for target platforms, not just web preview.",
+            "fa": "Smoke روی شبیه‌ساز/دستگاه هدف، نه صرفاً پیش‌نمایش وب."
+          }
+        ]
+      },
+      "production": {
+        "extend": [
+          {
+            "path": "src/features/",
+            "en": "Feature slices when scale requires",
+            "fa": "ماژول قابلیت هنگام نیاز"
+          },
+          {
+            "path": "src/storage/",
+            "en": "Minimal protected storage",
+            "fa": "ذخیره کمینه و محافظت‌شده"
+          },
+          {
+            "path": "e2e/",
+            "en": "Native journey tests",
+            "fa": "آزمون سفر Native"
+          },
+          {
+            "path": "docs/privacy.md",
+            "en": "Permission and privacy contracts",
+            "fa": "قرارداد مجوز و حریم خصوصی"
+          },
+          {
+            "path": "ops/release/",
+            "en": "Build/signing and rollback runbook",
+            "fa": "راهنمای ساخت/امضا/بازگشت"
+          },
+          {
+            "path": ".github/workflows/",
+            "en": "Platform-specific CI",
+            "fa": "CI مخصوص پلتفرم"
+          }
+        ],
+        "acceptance": [
+          {
+            "en": "Dependency lock and reviewed native permissions; secrets/signing keys outside client/source.",
+            "fa": "قفل وابستگی و مجوز Native؛ اسرار و کلید امضا خارج از کلاینت/سورس."
+          },
+          {
+            "en": "Android and iOS device matrix, navigation and accessibility, offline data handling and rollback evidence.",
+            "fa": "ماتریس Android/iOS، مسیریابی، دسترس‌پذیری، داده آفلاین و شاهد بازگشت."
+          },
+          {
+            "en": "No paid cloud build, app store upload or device permission changes without separate approval.",
+            "fa": "بدون ساخت ابری پولی، بارگذاری فروشگاه یا تغییر مجوز دستگاه بی‌تأیید جدا."
+          }
+        ]
+      },
+      "alternative": {
+        "en": "Native Kotlin/Swift when platform-specific requirements justify it; responsive web when app install is not necessary.",
+        "fa": "Kotlin/Swift برای نیاز خاص پلتفرم؛ وب واکنش‌گرا وقتی نصب اپ ضروری نیست."
+      },
+      "limits": {
+        "en": "No emulator/build/store acceptance claimed; actual native APIs and supported versions require target-host validation.",
+        "fa": "پذیرش شبیه‌ساز، ساخت یا فروشگاه ادعا نشده؛ API و نسخه با میزبان هدف احراز شود."
+      },
+      "token_minimal": {
+        "en": "One screen/route + typed endpoint + device fixture/test; exclude node_modules, generated native folders, binary assets and verbose logs.",
+        "fa": "یک صفحه/مسیر، قرارداد endpoint و Fixture دستگاه؛ حذف node_modules، پوشه تولیدی Native، دارایی باینری و لاگ زیاد."
       }
     }
   ],

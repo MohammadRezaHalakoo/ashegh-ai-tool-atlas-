@@ -390,3 +390,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 ### 2026-12-26 — Bootstrap blueprint and technical SEO candidate
 Four source-backed MVP/Production designs; four platform-specific SEO overlays; no new catalogue rows/routes, no installer or runtime claims. Existing stack selector and public/private boundaries retained. New pure JS and four-viewport browser gate.
+
+### 2026-12-26 — Bootstrap domain expansion candidate
+Preserve original four public architecture references and SEO overlay; add five distinct MVP/production blueprints and Mobile profile. Seven pinned upstream repository references and 14 README/root-license receipts; source-only, runtime NOT_RUN. New per-blueprint minimal context field is informational and exportable, not an installer or automatic prompt. Actual Node tests and deterministic builder passed in memory, amended browser test compiled; browser CI pending. No new catalogue entries or routes. Isolated draft, no merge or publication.

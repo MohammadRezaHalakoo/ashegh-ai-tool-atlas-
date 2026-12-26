@@ -58,8 +58,13 @@ assert.equal(makeStackDraft(config,['ai'],[],{host:'<script>'}).environment.host
 assert.equal(makeStackDraft(config,['security'],['github:github/spec-kit']).sdd,null);
 console.log('Phase 5 environment + source pin + optional SDD boundaries passed');
 const {eligibleBlueprints,makeBlueprintDraft,makeSeoDraft}=require('./ui.js');
-assert.equal(config.projectBlueprints.length,4);
-assert.equal(new Set(config.projectBlueprints.map(b=>b.id)).size,4);
+assert.equal(config.projectBlueprints.length,9);
+assert.equal(new Set(config.projectBlueprints.map(b=>b.id)).size,9);
+const addedBlueprintIds=['devops-iac-opentofu','database-postgres-migrations','security-assurance-asvs','python-cli-core','mobile-expo-react-native'];
+assert.deepEqual(config.projectBlueprints.slice(4).map(b=>b.id),addedBlueprintIds);
+assert.deepEqual(eligibleBlueprints(config,['mobile']).map(b=>b.id),['mobile-expo-react-native']);
+assert.equal(makeBlueprintDraft(config,['mobile'],'frontend-react-ts','mvp'),null);
+assert.deepEqual(config.profiles.mobile,['frontend','security','testing evidence']);
 assert.deepEqual(eligibleBlueprints(config,['bad']),[]);
 assert.equal(makeBlueprintDraft(config,['frontend'],'ai-agent-rag','mvp'),null);
 for(const b of config.projectBlueprints){
@@ -71,6 +76,7 @@ for(const b of config.projectBlueprints){
  assert(z.tree.every(t=>!t.path.startsWith('/')&&t.en&&t.fa));
  assert(z.source_references.every(r=>/^[a-f0-9]{40}$/.test(r.pin)&&/^[a-f0-9]{40}$/.test(r.readme_blob)&&/^[a-f0-9]{40}$/.test(r.license_blob)&&r.url.endsWith(r.pin)));
  assert.equal(z.runtime_status,'NOT_RUN');assert.equal(z.installation_authorized,false);
+ if(addedBlueprintIds.includes(b.id)){assert(z.token_minimal.en&&z.token_minimal.fa);assert(z.source_references.every(r=>r.readme_path&&r.license_path))}else assert.equal(z.token_minimal,null);
 }
 assert.equal(makeSeoDraft(config,'bad'),null);
 assert.equal(config.seoOverlay.platforms.length,4);
