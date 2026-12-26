@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1727,
-    "pinned_records": 1693,
-    "pinned_documentation": 1618,
-    "pinned_root_terms": 1692,
-    "single_reported_root_label": 1608,
+    "public_catalogue": 1733,
+    "pinned_records": 1699,
+    "pinned_documentation": 1624,
+    "pinned_root_terms": 1698,
+    "single_reported_root_label": 1614,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1771,
+    "accepted_receipt_rows": 1777,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2539,
-    "receipts": 92,
+    "receipt_rows": 2545,
+    "receipts": 93,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -934,6 +934,44 @@
             "path": "LICENSE",
             "url": "https://github.com/abhiTronix/deffcode/blob/f7f8ac1fd8873418e7da9c64b4763a80e6219bee/LICENSE",
             "blob_sha": "3982717f1fe55654a34b0988f6127fe9d293088f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:abordage/awesome-mcp",
+      "source_pin": "eb8262cb5de4b0677a5d5ccb512dda4a0dffd6fc",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE63_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/abordage/awesome-mcp/blob/eb8262cb5de4b0677a5d5ccb512dda4a0dffd6fc/README.md",
+          "blob_sha": "c9add6ec0ab7fe62fbb54dc4d918bb4fc7742139"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/abordage/awesome-mcp/blob/eb8262cb5de4b0677a5d5ccb512dda4a0dffd6fc/LICENSE",
+            "blob_sha": "03570405d202aa608525339c88f66370b9814b4a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -7807,6 +7845,44 @@
             "path": "LICENSE",
             "url": "https://github.com/automators-com/flowproof/blob/3573c4a62a0f7a20982d687f416bc439d5fce14e/LICENSE",
             "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:avelino/awesome-go",
+      "source_pin": "7c5e292384d7233201bef1d7cf19f3b9fd54fb2c",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE63_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/avelino/awesome-go/blob/7c5e292384d7233201bef1d7cf19f3b9fd54fb2c/README.md",
+          "blob_sha": "ba5711b5a65d5a83165b53f3e7032d59dad62219"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/avelino/awesome-go/blob/7c5e292384d7233201bef1d7cf19f3b9fd54fb2c/LICENSE",
+            "blob_sha": "35eab442fffee55b945fc09dbc2105fb717594a4"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -36011,6 +36087,82 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:marcelscruz/dev-resources",
+      "source_pin": "cebbf3a48a0c85778b44e7a55111269d08a0f113",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE63_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/marcelscruz/dev-resources/blob/cebbf3a48a0c85778b44e7a55111269d08a0f113/README.md",
+          "blob_sha": "15a1b0fbc2358b5fd1aa301e112f21f0de249a8a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/marcelscruz/dev-resources/blob/cebbf3a48a0c85778b44e7a55111269d08a0f113/LICENSE",
+            "blob_sha": "a0abde89e7a1c606762ce749273b6a1b75ce8cad"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:marcelscruz/public-apis",
+      "source_pin": "ba104ef1cf3a7a38a05d2f8d32e42e6c037c67ef",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE63_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/marcelscruz/public-apis/blob/ba104ef1cf3a7a38a05d2f8d32e42e6c037c67ef/README.md",
+          "blob_sha": "f84a618fe4f08c4c45a47e4460f07f34da006c1f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/marcelscruz/public-apis/blob/ba104ef1cf3a7a38a05d2f8d32e42e6c037c67ef/LICENSE",
+            "blob_sha": "8b3c4adc821d4e19cc6ffd538599d56c1b9d625b"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:marchematics/qcc-transformer",
       "source_pin": "310cc753d7844a721fc9bd89d8dcd6b8fab1321f",
       "receipt_date": "2026-12-24",
@@ -45243,6 +45395,44 @@
             "path": "LICENSE",
             "url": "https://github.com/pbakaus/impeccable/blob/ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f/LICENSE",
             "blob_sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:pedro-cf/ai-benchmarks",
+      "source_pin": "b9d085144b64f9c3e5db7bb26b968a9234f62485",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE63_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/pedro-cf/ai-benchmarks/blob/b9d085144b64f9c3e5db7bb26b968a9234f62485/README.md",
+          "blob_sha": "bbd60830aa026e68d659c06f615372c0b2ad47b4"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/pedro-cf/ai-benchmarks/blob/b9d085144b64f9c3e5db7bb26b968a9234f62485/LICENSE",
+            "blob_sha": "2b8533fb0875e79673a09945b18c7f550f7a38df"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -63417,6 +63607,44 @@
             "path": "LICENSE",
             "url": "https://github.com/YEAHMEL-INC-L-L-C/seeingsounds/blob/b0b55c3676345a68a09472c98f8b13de56dcd9b8/LICENSE",
             "blob_sha": "0c97efd25b5974b974ed9a8a18207bc4f55bb338"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:yeaight7/awesome-ai-devtools",
+      "source_pin": "43c00dec00a1d12964ad81619601ed8718b07672",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE63_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/yeaight7/awesome-ai-devtools/blob/43c00dec00a1d12964ad81619601ed8718b07672/README.md",
+          "blob_sha": "3807c57399fecd21bb3ad795968d8cfae93cbd17"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/yeaight7/awesome-ai-devtools/blob/43c00dec00a1d12964ad81619601ed8718b07672/LICENSE",
+            "blob_sha": "a02521d9314412b25c650180a493e60757a58552"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

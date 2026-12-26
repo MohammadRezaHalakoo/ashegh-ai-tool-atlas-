@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:avelino/awesome-go",
+      "canonical_repository": "avelino/awesome-go",
+      "source_pin": "7c5e292384d7233201bef1d7cf19f3b9fd54fb2c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ba5711b5a65d5a83165b53f3e7032d59dad62219"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "35eab442fffee55b945fc09dbc2105fb717594a4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:marcelscruz/dev-resources",
+      "canonical_repository": "marcelscruz/dev-resources",
+      "source_pin": "cebbf3a48a0c85778b44e7a55111269d08a0f113",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "15a1b0fbc2358b5fd1aa301e112f21f0de249a8a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a0abde89e7a1c606762ce749273b6a1b75ce8cad"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:marcelscruz/public-apis",
+      "canonical_repository": "marcelscruz/public-apis",
+      "source_pin": "ba104ef1cf3a7a38a05d2f8d32e42e6c037c67ef",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f84a618fe4f08c4c45a47e4460f07f34da006c1f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8b3c4adc821d4e19cc6ffd538599d56c1b9d625b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:abordage/awesome-mcp",
+      "canonical_repository": "abordage/awesome-mcp",
+      "source_pin": "eb8262cb5de4b0677a5d5ccb512dda4a0dffd6fc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c9add6ec0ab7fe62fbb54dc4d918bb4fc7742139"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "03570405d202aa608525339c88f66370b9814b4a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:yeaight7/awesome-ai-devtools",
+      "canonical_repository": "yeaight7/awesome-ai-devtools",
+      "source_pin": "43c00dec00a1d12964ad81619601ed8718b07672",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3807c57399fecd21bb3ad795968d8cfae93cbd17"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a02521d9314412b25c650180a493e60757a58552"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pedro-cf/ai-benchmarks",
+      "canonical_repository": "pedro-cf/ai-benchmarks",
+      "source_pin": "b9d085144b64f9c3e5db7bb26b968a9234f62485",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bbd60830aa026e68d659c06f615372c0b2ad47b4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2b8533fb0875e79673a09945b18c7f550f7a38df"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 6,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
