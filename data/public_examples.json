@@ -529,6 +529,20 @@
       "description": "Directory of coding-assistant products and pricing references; external prices are not verified here."
     },
     {
+      "id": "github:ai-university-aiu/artifact-boundary-map",
+      "name": "Artifact Boundary Map",
+      "category": "Serving & MLOps",
+      "description": "Source reference for static checks on training-to-serving artifact boundaries and feature transformations. Storage adapters, data access, runtime and correctness remain unverified.",
+      "url": "https://github.com/ai-university-aiu/artifact-boundary-map"
+    },
+    {
+      "id": "github:ai-university-aiu/model-import-bom-reconciler",
+      "name": "Model Import BOM Reconciler",
+      "category": "Serving & MLOps",
+      "description": "Source documentation for reconciling model import declarations against pinned dependency manifests. No model file import, deserialization, dependency audit or runtime acceptance.",
+      "url": "https://github.com/ai-university-aiu/model-import-bom-reconciler"
+    },
+    {
       "id": "github:ai4s-research/awesome-diffusion-llm",
       "name": "Awesome Diffusion LLM",
       "category": "Learning & Education",
@@ -800,6 +814,13 @@
       "category": "Automation & Integration",
       "url": "https://github.com/amardeeplakshkar/awesome-agent-browser-tools",
       "description": "Directory of browser automation frameworks and developer tooling; downstream services, permissions and claims remain separate."
+    },
+    {
+      "id": "github:amardeeplakshkar/awesome-claude-code-agent-skills",
+      "name": "Awesome Claude Code Agent Skills",
+      "category": "MCP, Skills & Plugins",
+      "description": "Directory of coding-agent skill sources organized by workflow. Listed skills, linked code, commands, media and security tools require individual review; no installation or endorsement.",
+      "url": "https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills"
     },
     {
       "id": "github:amardeeplakshkar/awesome-free-dev-tools",
@@ -1703,6 +1724,13 @@
       "category": "Agent Memory",
       "url": "https://github.com/blakestone-x/prebrief",
       "description": "Context orchestration reference for handing off ongoing work between agent sessions."
+    },
+    {
+      "id": "github:blashkar/evalwright",
+      "name": "EvalWright",
+      "category": "Evaluation & Observability",
+      "description": "Source reference for YAML-defined regression tests of language-model prompts, model comparisons and assertion reports. Model execution, downloads, provider connections and benchmark claims require separate checks.",
+      "url": "https://github.com/blashkar/evalwright"
     },
     {
       "id": "github:blazeshaper/scene-tone-match",
@@ -8894,6 +8922,13 @@
       "description": "Desktop speech-recognition and subtitle-translation reference for Korean and English; third-party media and models not redistributed."
     },
     {
+      "id": "github:pyramiding/awesome-data-agents",
+      "name": "Awesome Data Agents",
+      "category": "Data Engineering",
+      "description": "Public index of data-agent architectures, implementation references, evaluation and production practices. No linked papers, notes, data, benchmark results or runtime approval.",
+      "url": "https://github.com/Pyramiding/awesome-data-agents"
+    },
+    {
       "id": "github:python-pillow/pillow",
       "name": "Pillow",
       "category": "Developer Tooling",
@@ -9046,6 +9081,13 @@
       "category": "Data Engineering",
       "description": "Evidence-linked analytics agent demonstration using guarded read-only SQL over a fictional retailer database.",
       "url": "https://github.com/Ramizzx/querypilot-ai"
+    },
+    {
+      "id": "github:ramkg/ts-agent-eval-bench",
+      "name": "TypeScript Agent Eval Bench",
+      "category": "Evaluation & Observability",
+      "description": "Documentation for a TypeScript and PostgreSQL benchmark harness with separate grading. Container isolation, dataset rights, performance and runner behavior remain unverified.",
+      "url": "https://github.com/ramkg/ts-agent-eval-bench"
     },
     {
       "id": "github:ranajahanzaib/citizenship-oral-exam-simulator",
@@ -9746,6 +9788,13 @@
       "category": "Serving & MLOps",
       "description": "Multimodal serving project; component model licences reviewed separately.",
       "url": "https://github.com/sgl-project/sglang-omni"
+    },
+    {
+      "id": "github:shahriarkabir280/awesome-open-agents",
+      "name": "Awesome Open Agents",
+      "category": "Agent Frameworks",
+      "description": "Directory linking AI-agent implementations grouped by personal, service and organizational use. Linked agents, account access, integrations and provider permissions require separate review.",
+      "url": "https://github.com/shahriarkabir280/awesome-open-agents"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -10910,6 +10959,13 @@
       "description": "Visual backbone benchmarking framework spanning several vision task families; no benchmark independently run."
     },
     {
+      "id": "github:turva-dev/llms-txt-validator",
+      "name": "llms.txt Validator",
+      "category": "Developer Tooling",
+      "description": "Source for checking llms.txt structure and discovery links and reporting validation results. No website requests, search visibility results or runtime acceptance established.",
+      "url": "https://github.com/turva-dev/llms-txt-validator"
+    },
+    {
       "id": "github:twentyhq/twenty",
       "name": "Twenty",
       "category": "Automation & Integration",
@@ -11587,6 +11643,13 @@
       "category": "MCP, Skills & Plugins",
       "description": "Modular agents, plugins and skill patterns; individual components are not approved.",
       "url": "https://github.com/wshobson/agents"
+    },
+    {
+      "id": "github:wugl-cs/rankkv",
+      "name": "RankKV",
+      "category": "Model Optimization",
+      "description": "Research repository describing token reranking under a fixed key-value cache budget. Paper claims, model rights, datasets, benchmark results and acceleration remain independently unverified.",
+      "url": "https://github.com/WuGL-CS/RankKV"
     },
     {
       "id": "github:wxy-294/doclens",

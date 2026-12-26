@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:blashkar/evalwright",
+      "canonical_repository": "blashkar/evalwright",
+      "repository_id": 1429235319,
+      "source_pin": "dceede76277e3b9dd8b6f55712bc4de522c0fa1a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fc57920f7d65853fe10a4d64f600d4aae54a1933",
+          "sha256": "70b0e99035cd83544cae46dc2a3839ec71e81b07130ba230a3ce29bedec2cc4f",
+          "bytes": 63147
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ed22f4003c80a027ae04c83804068c1ef55f1039",
+          "sha256": "7420fd8d18273032a7c76b13ee633574d7d1874d320f8f030a006716fdce3899",
+          "bytes": 1072
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ramkg/ts-agent-eval-bench",
+      "canonical_repository": "ramkg/ts-agent-eval-bench",
+      "repository_id": 1493220214,
+      "source_pin": "7b197f6f4a07b29e1b6d10725b47a2db8e67a43a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ce547e93f96a3b4e91d983ad582fe330915428d9",
+          "sha256": "a77f098a3c87b2cda16b029d23dbd8d1759a22380f1f3081cfd9f6bf6b838b19",
+          "bytes": 14772
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7e57a5bf5a9960dc72a3aec8c23e739193eee6d8",
+          "sha256": "5a3c96bcb22a9933958490b29561b733f377db7974c6fed1c663086d7d604aea",
+          "bytes": 1089
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:turva-dev/llms-txt-validator",
+      "canonical_repository": "turva-dev/llms-txt-validator",
+      "repository_id": 1304884080,
+      "source_pin": "50350b1346b0c509910a9428d76895a6bede5292",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0ac6ce04bf448ccbe7131873e57233d8776ba6a8",
+          "sha256": "60dcd293dc2561d5672d548ae060c189f894429af22b901803571c3a406a1e78",
+          "bytes": 21735
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e7ff138368d06aa3ed086e1454ff552d56803842",
+          "sha256": "f4dda7d7a53a7f20eb76e11d313f9539e846f7d5e63046c104366ae4a201b88d",
+          "bytes": 1068
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ai-university-aiu/artifact-boundary-map",
+      "canonical_repository": "ai-university-aiu/artifact-boundary-map",
+      "repository_id": 1509106832,
+      "source_pin": "1a776952180dd5aedce84b536776255ac6a3e731",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "28f99b964779f93fd1cb4b79012a7a113d73b919",
+          "sha256": "bb682a4a3e9be4994ae171a6b2eb06f0cde1ba5e9ad3c05d06ab7c8ce8028d77",
+          "bytes": 15891
+        },
+        {
+          "path": "LICENSE",
+          "blob": "57bc88a15a0ee8266c259b2667e64608d3f7e292",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+          "bytes": 11358
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:ai-university-aiu/model-import-bom-reconciler",
+      "canonical_repository": "ai-university-aiu/model-import-bom-reconciler",
+      "repository_id": 1510484024,
+      "source_pin": "2f72efc56bc13291ef86d62ae5f6551c7bdbb171",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "07bba3965bf30fb3dc083c966336fdecca49e08b",
+          "sha256": "4acc553307c54be02ffed4f27264a99bf8a5f705a63c95906fb24ef860fce274",
+          "bytes": 6129
+        },
+        {
+          "path": "LICENSE",
+          "blob": "57bc88a15a0ee8266c259b2667e64608d3f7e292",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+          "bytes": 11358
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:shahriarkabir280/awesome-open-agents",
+      "canonical_repository": "shahriarkabir280/awesome-open-agents",
+      "repository_id": 1511297748,
+      "source_pin": "7c0fcfc41d764d7db70e808327c3d73c27289b0f",
+      "root_license": "CC0-1.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9e4db81903596199ff3b1046b7d9e8c4688e050c",
+          "sha256": "891c91e0157fecddd4d52f8566191d9cb04c781f75c27a1a4512f639469723f4",
+          "bytes": 33168
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6ca207ef004cb69d03041e7e5c288a2be4968045",
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309",
+          "bytes": 7049
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:pyramiding/awesome-data-agents",
+      "canonical_repository": "Pyramiding/awesome-data-agents",
+      "repository_id": 1429782883,
+      "source_pin": "b5fab5cb1c33fb46c0b3beda1f2d971fd0bed1ed",
+      "root_license": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a230fa22d8b4b6808eb4032ab4c0e056c3e49c25",
+          "sha256": "09ef1aae1c3cfcf198fbae1647065429aa03dad4c84cc8aab4e4a8e26c623a6d",
+          "bytes": 28999
+        },
+        {
+          "path": "LICENSE",
+          "blob": "13ca539f377dc705af32b8d2ce89262298ea2f06",
+          "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+          "bytes": 17023
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:wugl-cs/rankkv",
+      "canonical_repository": "WuGL-CS/RankKV",
+      "repository_id": 1384651300,
+      "source_pin": "63c353de421bae92526ce0d60cc40b8a91a5eab1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bf80afbfb93d605e1149ea58bb3524253c4d75eb",
+          "sha256": "ebcd3f4fe77469af9d008c1d992379167911227309b74cb01a25c09a90889a1e",
+          "bytes": 7674
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9016eea7bf532d00edebf97ccc7ca9e72507e43c",
+          "sha256": "c5daa1b49492775c88300ccef752047c3fc10e5f4afbb6dd6c1aea62b200d921",
+          "bytes": 1061
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:amardeeplakshkar/awesome-claude-code-agent-skills",
+      "canonical_repository": "amardeeplakshkar/awesome-claude-code-agent-skills",
+      "repository_id": 1471689825,
+      "source_pin": "2f9a65036fd0bd657422a48689dd10aa12be9129",
+      "root_license": "CC0-1.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "17b8375eef06183051651b7c659afa1e9572b6b4",
+          "sha256": "8884b899f84eee767643307daca8261e79528daa3ffc206c1ab6dc714404b861",
+          "bytes": 16566
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "bytes": 7048
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 9,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
