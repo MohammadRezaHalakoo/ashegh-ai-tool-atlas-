@@ -2272,6 +2272,13 @@
       "description": "Terminal workspace for coordinating coding agents and handoffs; no quota, credential, or execution operations tested."
     },
     {
+      "id": "github:cli/cli",
+      "name": "GitHub CLI (gh)",
+      "category": "Developer Tooling",
+      "url": "https://github.com/cli/cli",
+      "description": "Official GitHub CLI source for repository, issues, pull request and workflow operations from the terminal. Account authentication, writes, permissions, installation and release artifact acceptance remain separate."
+    },
+    {
       "id": "github:clickhouse/clickstack",
       "name": "ClickStack",
       "category": "Evaluation & Observability",
@@ -8192,6 +8199,13 @@
       "category": "AI Coding",
       "url": "https://github.com/openai/codex",
       "description": "Official source repository for the Codex coding agent and CLI; a catalogue reference, not an installation."
+    },
+    {
+      "id": "github:openai/openai-agents-python",
+      "name": "OpenAI Agents SDK (Python)",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "Official Python source for agent orchestration, handoffs, tool invocation, guardrail and tracing APIs. Source reference only; provider requests, credentials, installation and execution require separate checks."
     },
     {
       "id": "github:openai/openai-cookbook",

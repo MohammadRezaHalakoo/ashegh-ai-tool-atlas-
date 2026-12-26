@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:openai/openai-agents-python",
+      "canonical_repository": "openai/openai-agents-python",
+      "repository_id": 946380199,
+      "source_pin": "46167fb392dda864984e2097f4157a9cef588588",
+      "root_license": "MIT",
+      "release_reference": "0.30.0",
+      "release_source": "https://pypi.org/project/openai-agents/0.30.0/",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0037aed516fe231d6098a1ee1abf454e587431b9",
+          "sha256": "bb1644d9992ad980d1cedc2f3ff23c4e26f42640f5a56eb79b4faa57d5b15763"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e5ad2c5aa30343f143a5c418004ca1a8d2cfaff4",
+          "sha256": "13df7812ca53ecaae1cb4a868844bb598373047ae1d580e4debfbef1dd5b6915"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:cli/cli",
+      "canonical_repository": "cli/cli",
+      "repository_id": 212613049,
+      "source_pin": "2f28d66fec4786d7e0fe6e549407932b73435b81",
+      "root_license": "MIT",
+      "release_reference": "v2.108.0",
+      "release_source": "https://github.com/cli/cli/releases/tag/v2.108.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2672b4738152d61cc6a36f453df6a69df78f159e",
+          "sha256": "840224f6be5a70cae5bf32739de3e5995d8898e8d0ecd03ff53d281058493791"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b6a58a9572cbd7e4550f8205a9c4fd199cd442f2",
+          "sha256": "6da4adc42392c8485e40b4251c7e332fc3352df1947c9ffade71dd60b14a7a4f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
