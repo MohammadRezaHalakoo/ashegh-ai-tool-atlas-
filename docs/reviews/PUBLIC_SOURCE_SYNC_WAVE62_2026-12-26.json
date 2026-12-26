@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-26",
+  "scope": "INDEPENDENT_PUBLIC_UPSTREAM_SOURCE_REFERENCES_ONLY",
+  "records": [
+    {
+      "id": "github:2182977liu-bit/awesome-ai-agent-learning",
+      "canonical_repository": "2182977liu-bit/awesome-ai-agent-learning",
+      "source_pin": "bfa2380258678426be40b44ada1bc38edf780541",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "98928955dc308efdeaa68fd2f6c8ac01a7c0c8a8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "22172dfae0f4100d8c15b06c27ac58e55ce86e57"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "github:abordage/awesome-selfhosted",
+      "canonical_repository": "abordage/awesome-selfhosted",
+      "source_pin": "9d3d300553d04b27a9d2d951fe0db26eb0a6f547",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "08da86a26f47336531ecd863a70655602666e555"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "873638d9190590c057d525d2ef957f78f9f7a266"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "added_count": 2,
+  "historical_archive_count": 0,
+  "runtime": "NOT_RUN"
+}
