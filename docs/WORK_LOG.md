@@ -385,3 +385,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 - Catalogue P0: search-first, compact resource toolbar and grouped topics; baseline f6a5455b33acfbadd173c2714e3362d05ccff07a; see docs/reviews/CATALOGUE_PRIORITY_P0_2026-12-26.md.
 
 - W72 (2026-12-26): 15 independently pinned public upstream source references; memory, harness, data retrieval and inference priorities; metadata only, runtime NOT_RUN. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE72_2026-12-26.json.
+
+- W73 (2026-12-26): 10 independently pinned public upstream source references; reference-only metadata, runtime NOT_RUN, no security or legal acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE73_2026-12-26.json.

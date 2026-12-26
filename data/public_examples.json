@@ -333,6 +333,13 @@
       "description": "Local MoE-model inference engine reference for NVIDIA Hopper and Blackwell GPUs, unbenchmarked."
     },
     {
+      "id": "github:aevumworks/sheetrelink",
+      "name": "SheetRelink",
+      "category": "Document Processing",
+      "url": "https://github.com/aevumworks/sheetrelink",
+      "description": "CPU-oriented PDF sheet comparison and matching utilities with duplicate and rotation handling and an ambiguous-match review workflow. Source-reference only; runtime, security and license compliance not tested."
+    },
+    {
       "id": "github:affaan-m/ecc",
       "url": "https://github.com/affaan-m/ECC",
       "name": "ECC",
@@ -4876,6 +4883,13 @@
       "description": "PyTorch CPU and GPU benchmark and stress-test documentation; reported hardware results not independently validated and no runtime test performed."
     },
     {
+      "id": "github:hsice-ki/ferrix",
+      "name": "Ferrix",
+      "category": "Local Inference",
+      "url": "https://github.com/hsice-ki/ferrix",
+      "description": "Rust and CUDA LLM inference-engine source reference covering kernel selection and inference execution. Source-reference only; runtime, security and license compliance not tested."
+    },
+    {
       "id": "github:hsinpu/sketchweave",
       "name": "SketchWeave",
       "category": "Video & Content",
@@ -5485,6 +5499,13 @@
       "description": "Windows system-resource monitor with utilization graphs and thermal readings; source-only."
     },
     {
+      "id": "github:jjlmoya/runledger",
+      "name": "RunLedger",
+      "category": "Automation & Integration",
+      "url": "https://github.com/jjlmoya/runledger",
+      "description": "Local workflow dependency cache and execution-ledger reference with recorded outputs and traces. Source-reference only; runtime, security and license compliance not tested."
+    },
+    {
       "id": "github:jmmana/askyourdata",
       "name": "AskYourData",
       "category": "Data Engineering",
@@ -5882,6 +5903,13 @@
       "category": "Data Engineering",
       "description": "Database workbench combining schema exploration, SQL, dashboards and agent interfaces; permissions and query behavior untested.",
       "url": "https://github.com/keiskeies/ai-db"
+    },
+    {
+      "id": "github:keita321/openairflowstudio",
+      "name": "OpenAirflowStudio",
+      "category": "Developer Tooling",
+      "url": "https://github.com/keita321/OpenAirflowStudio",
+      "description": "Personal-computer enclosure airflow and temperature simulation and visualization software. Source-reference only; runtime, security and license compliance not tested."
     },
     {
       "id": "github:kenzz-devv/open-webui-talora-ai-workspace",
@@ -7634,6 +7662,13 @@
       "url": "https://github.com/modjolt/modjolt"
     },
     {
+      "id": "github:mogong-ai-native/mogent",
+      "name": "Mogent",
+      "category": "Agent Frameworks",
+      "url": "https://github.com/mogong-ai-native/mogent",
+      "description": "Enterprise-agent framework source reference with workflow, knowledge integration and evaluation examples. Source-reference only; runtime, security and license compliance not tested."
+    },
+    {
       "id": "github:mohd-km/research-desk",
       "name": "Research Desk",
       "category": "Interfaces",
@@ -8402,6 +8437,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/oeg-upm/cq4oe-benchmark",
       "description": "Research benchmark for ontology generation from competency questions; dataset rights and results not independently reviewed."
+    },
+    {
+      "id": "github:ofri-peretz/eslint",
+      "name": "Interlace ESLint",
+      "category": "Developer Tooling",
+      "url": "https://github.com/ofri-peretz/eslint",
+      "description": "Defensive ESLint rule collection with configurable lint checks and documentation. Source-reference only; runtime, security and license compliance not tested."
     },
     {
       "id": "github:oil-oil/oil-ui",
@@ -9454,6 +9496,13 @@
       "url": "https://github.com/raullenchai/Rapid-MLX"
     },
     {
+      "id": "github:raulmermans/applied-ai-operations",
+      "name": "Applied AI Operations",
+      "category": "Automation & Integration",
+      "url": "https://github.com/RaulMermans/applied-ai-operations",
+      "description": "TypeScript staged workflow examples with human review and approval gates. Source-reference only; runtime, security and license compliance not tested."
+    },
+    {
       "id": "github:ray-project/ray",
       "name": "Ray",
       "category": "AI Infrastructure",
@@ -9529,6 +9578,13 @@
       "category": "Data Engineering",
       "url": "https://github.com/relatedb/relate",
       "description": "Embedded Rust property-graph database with Cypher querying and local storage."
+    },
+    {
+      "id": "github:reliagent/reliagent",
+      "name": "ReliAgent",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/reliagent/reliagent",
+      "description": "Deterministic diagnostic rule and telemetry analysis reference for GPU and inference workloads. Source-reference only; runtime, security and license compliance not tested."
     },
     {
       "id": "github:renatbogdanov/emo-ai-research",
@@ -11134,6 +11190,13 @@
       "description": "Community job-listing reference for AI and data-engineering roles; listing accuracy, eligibility, and third-party application terms independently unverified."
     },
     {
+      "id": "github:tjamescouch/sel2metal",
+      "name": "sel2metal",
+      "category": "Developer Tooling",
+      "url": "https://github.com/tjamescouch/sel2metal",
+      "description": "Selection Calculus compiler and runtime targeting Metal compute shaders. Source-reference only; runtime, security and license compliance not tested."
+    },
+    {
       "id": "github:tjdskaqks/knowledge-mcp",
       "name": "knowledge-mcp",
       "category": "Agent Memory",
@@ -12315,6 +12378,13 @@
       "category": "Data Engineering",
       "description": "Governed database analytics interface with row-level access boundaries; no database or credential access.",
       "url": "https://github.com/yasinyaman/truejoin"
+    },
+    {
+      "id": "github:yazgx97/mlsecops-devsecops-awesome",
+      "name": "MLSecOps DevSecOps Awesome",
+      "category": "Learning & Education",
+      "url": "https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome",
+      "description": "Curated learning resources for machine-learning security and DevSecOps; linked resources are not independently reviewed. Source-reference only; runtime, security and license compliance not tested."
     },
     {
       "id": "github:yazinsai/tilawa-app",
