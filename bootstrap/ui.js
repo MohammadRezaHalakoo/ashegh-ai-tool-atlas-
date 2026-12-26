@@ -42,7 +42,21 @@ function makeStackDraft(config, profiles, chosen, input={}) {
  const sdd=candidates.some(c=>c.id==='github:github/spec-kit')?['CONSTITUTION','SPECIFICATION','PLAN','TASKS','REVIEW_AND_TEST']:null;
  return {schema_version:'1.1',environment,review_flags,sdd,draft_type:'NON_EXECUTABLE_RESEARCH_REFERENCE_DRAFT',profiles:valid,candidates,compatibility:'UNKNOWN',review_status:'NOT_RUN',runtime_status:'NOT_RUN',potential_overlap,unchecked_review_steps:stackReviewChecks.slice(),installation_authorized:false};
 }
-if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft};
+function eligibleBlueprints(config, profiles) {
+ const valid=new Set(profiles.filter(p=>Object.hasOwn(config.profiles,p)));
+ return (config.projectBlueprints||[]).filter(b=>b.profiles.some(p=>valid.has(p)));
+}
+function makeBlueprintDraft(config,profiles,id,tier){
+ const b=eligibleBlueprints(config,profiles).find(x=>x.id===id);if(!b)return null;
+ const t=tier==='production'?'production':'mvp';
+ return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_ARCHITECTURE_REFERENCE',blueprint_id:b.id,tier:t,stack:b.stack,tree:t==='production'?[...b.mvp.tree,...b.production.extend]:b.mvp.tree,contracts:b.mvp.contracts,acceptance:t==='production'?[...b.mvp.acceptance,...b.production.acceptance]:b.mvp.acceptance,alternative:b.alternative,limits:b.limits,source_references:b.source_references,runtime_status:'NOT_RUN',installation_authorized:false};
+}
+function makeSeoDraft(config,id){
+ const o=config.seoOverlay,p=o?.platforms.find(x=>x.id===id);
+ if(!p)return null;
+ return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_SEO_REVIEW',platform:p.id,paths:p.paths,checks:[...o.common,...p.checks],source_status:o.source_status,sources:[...p.sources,...o.sources],limits:o.limits,indexing_status:'UNKNOWN',runtime_status:'NOT_RUN',installation_authorized:false};
+}
+if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft,eligibleBlueprints,makeBlueprintDraft,makeSeoDraft};
 if(typeof document!=='undefined'){
  const config=JSON.parse(document.getElementById('bootstrap-data').textContent);
  const $=id=>document.getElementById(id);
@@ -90,6 +104,31 @@ if(typeof document!=='undefined'){
    updateStackDraft();
  }
 
+ function listItems(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li');el.textContent=v;return el}));}
+ function sourceLinks(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li'),a=document.createElement('a');a.textContent=v.name||v.repo;a.href=v.url;a.rel='noopener';el.append(a);return el}));}
+ function updateBlueprintDraft(){
+  const d=makeBlueprintDraft(config,selected(),$('blueprint-select').value,$('blueprint-tier').value);
+  if(!d){listItems('blueprint-tree',[]);listItems('blueprint-gates',[]);sourceLinks('blueprint-sources',[]);for(const id of ['blueprint-contract','blueprint-alternative'])$(id).textContent='';$('blueprint-draft').value='';return}
+  listItems('blueprint-tree',d.tree.map(t=>t.path+' — '+t[lang]));listItems('blueprint-gates',d.acceptance.map(t=>t[lang]));$('blueprint-contract').textContent=d.contracts[lang];$('blueprint-alternative').textContent=d.alternative[lang]+' · '+d.limits[lang];sourceLinks('blueprint-sources',d.source_references);$('blueprint-draft').value=JSON.stringify(d,null,2);
+ }
+ function renderBlueprints(){
+  const fa=lang==='fa', sel=$('blueprint-select'),prev=sel.value,opts=eligibleBlueprints(config,selected());
+  const labels=fa?{'blueprint-title':'ساختار مرجع پروژه','blueprint-note':'ساختارهای پیشنهادی مبتنی بر منبع، نه پروژه نصب یا اجراشده. MVP و Production را جدا بررسی کنید.','blueprint-label':'الگوی ساختار','blueprint-tier-label':'سطح پروژه','blueprint-tree-title':'فایل‌ها و نقش‌ها','blueprint-gates-title':'معیارهای پذیرش پیشنهادی','blueprint-draft-label':'پیش‌نویس ساختار JSON'}:{'blueprint-title':'Project structure blueprints','blueprint-note':'Source-backed reference designs, not deployed templates. Choose MVP or Production.','blueprint-label':'Structure pattern','blueprint-tier-label':'Project tier','blueprint-tree-title':'Files and responsibilities','blueprint-gates-title':'Proposed acceptance checks','blueprint-draft-label':'Copyable architecture JSON'};
+  for(const [id,t] of Object.entries(labels))$(id).textContent=t;
+  sel.replaceChildren(...opts.map(b=>{const o=document.createElement('option');o.value=b.id;o.textContent=b.title[lang];return o}));
+  if(opts.some(b=>b.id===prev))sel.value=prev;updateBlueprintDraft();
+ }
+ function updateSeoDraft(){
+  const d=makeSeoDraft(config,$('seo-platform').value),p=config.seoOverlay.platforms.find(x=>x.id===d?.platform);
+  if(!d||!p)return;
+  listItems('seo-paths',p.paths);listItems('seo-platform-checks',p.checks.map(x=>x[lang]));listItems('seo-common',config.seoOverlay.common.map(x=>x[lang]));sourceLinks('seo-sources',d.sources.filter((x,i,a)=>a.findIndex(y=>y.url===x.url)===i));$('seo-draft').value=JSON.stringify(d,null,2);
+ }
+ function renderSeo(){
+  const fa=lang==='fa',sel=$('seo-platform'),prev=sel.value;
+  const labels=fa?{'seo-title':'سئو فنی وب‌سایت','seo-note':config.seoOverlay.limits.fa,'seo-platform-label':'نوع وب‌سایت','seo-platform-title':'ساختار و آزمون‌های ویژه پلتفرم','seo-common-title':'چک‌لیست مشترک سئو، کارایی و دسترس‌پذیری','seo-draft-label':'پیش‌نویس آزمون سئو JSON'}:{'seo-title':'Technical SEO for websites','seo-note':config.seoOverlay.limits.en,'seo-platform-label':'Website platform','seo-platform-title':'Platform-specific structure and checks','seo-common-title':'Shared SEO, performance and accessibility checklist','seo-draft-label':'Copyable SEO review JSON'};
+  for(const [id,t] of Object.entries(labels))$(id).textContent=t;
+  sel.replaceChildren(...config.seoOverlay.platforms.map(p=>{const o=document.createElement('option');o.value=p.id;o.textContent=p.title[lang];return o}));if(config.seoOverlay.platforms.some(p=>p.id===prev))sel.value=prev;updateSeoDraft();
+ }
  function selected(){return Array.from($('profiles').selectedOptions).map(o=>o.value)}
  function render(){
   const p=makePlan(config,selected(),$('project').value,$('source').value,$('mode').value,$('task').value,lang);
@@ -105,11 +144,15 @@ if(typeof document!=='undefined'){
    $('profiles').replaceChildren(...Object.keys(config.profiles).map(p=>{const o=document.createElement('option');o.value=p;o.textContent=(config.profileLabels[p]?.[lang]||p)+' · '+p;o.selected=prev.length?prev.includes(p):p==='fullstack';return o}));
    $('registry').replaceChildren(...config.registry.map(v=>{const li=document.createElement('li');li.textContent=v;return li}));
    $('modules').replaceChildren(...config.modules.map(m=>{const sec=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');sec.className='card';h.textContent=m.title[lang];p.textContent=m.text[lang];sec.append(h,p);return sec}));
-   document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();renderEnvironment();renderStack();
+   document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();renderEnvironment();renderStack();renderBlueprints();renderSeo();
  }
  $('language').addEventListener('click',()=>{lang=lang==='en'?'fa':'en';localize()});
  for(const id of ['project','source','task','mode','profiles'])$(id).addEventListener('input',render);
  $('profiles').addEventListener('input',renderStack);
+ $('profiles').addEventListener('input',renderBlueprints);
+ $('blueprint-select').addEventListener('change',updateBlueprintDraft);
+ $('blueprint-tier').addEventListener('change',updateBlueprintDraft);
+ $('seo-platform').addEventListener('change',updateSeoDraft);
  for(const k of Object.keys(environmentOptions))$('stack-'+k).addEventListener('change',updateStackDraft);
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.value);$('copy-status').textContent=lang==='fa'?'کپی شد':'Copied'}catch{el.focus();el.select();$('copy-status').textContent=lang==='fa'?'متن را دستی کپی کنید':'Copy the selected text manually'}}));
  localize();

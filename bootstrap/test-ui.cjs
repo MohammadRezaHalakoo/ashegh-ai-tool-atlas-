@@ -57,3 +57,28 @@ assert.equal(sdd.installation_authorized,false);
 assert.equal(makeStackDraft(config,['ai'],[],{host:'<script>'}).environment.host,'unknown');
 assert.equal(makeStackDraft(config,['security'],['github:github/spec-kit']).sdd,null);
 console.log('Phase 5 environment + source pin + optional SDD boundaries passed');
+const {eligibleBlueprints,makeBlueprintDraft,makeSeoDraft}=require('./ui.js');
+assert.equal(config.projectBlueprints.length,4);
+assert.equal(new Set(config.projectBlueprints.map(b=>b.id)).size,4);
+assert.deepEqual(eligibleBlueprints(config,['bad']),[]);
+assert.equal(makeBlueprintDraft(config,['frontend'],'ai-agent-rag','mvp'),null);
+for(const b of config.projectBlueprints){
+ const a=makeBlueprintDraft(config,b.profiles,b.id,'mvp'),z=makeBlueprintDraft(config,b.profiles,b.id,'production');
+ assert.deepEqual(makeBlueprintDraft(config,b.profiles,b.id,'invalid'),a);
+ assert.deepEqual(z.tree.slice(0,a.tree.length),a.tree);
+ assert(z.tree.length>a.tree.length && z.acceptance.length>a.acceptance.length);
+ assert.equal(new Set(z.tree.map(t=>t.path)).size,z.tree.length);
+ assert(z.tree.every(t=>!t.path.startsWith('/')&&t.en&&t.fa));
+ assert(z.source_references.every(r=>/^[a-f0-9]{40}$/.test(r.pin)&&/^[a-f0-9]{40}$/.test(r.readme_blob)&&/^[a-f0-9]{40}$/.test(r.license_blob)&&r.url.endsWith(r.pin)));
+ assert.equal(z.runtime_status,'NOT_RUN');assert.equal(z.installation_authorized,false);
+}
+assert.equal(makeSeoDraft(config,'bad'),null);
+assert.equal(config.seoOverlay.platforms.length,4);
+for(const p of config.seoOverlay.platforms){
+ const d=makeSeoDraft(config,p.id);
+ assert.equal(d.indexing_status,'UNKNOWN');assert.equal(d.runtime_status,'NOT_RUN');assert.equal(d.installation_authorized,false);
+ assert(d.checks.some(c=>c.id==='CANONICAL') && d.checks.some(c=>c.id==='VITALS') && d.checks.some(c=>c.id==='ROBOTS'));
+ assert(d.sources.every(x=>x.url.startsWith('https://')));
+ assert(d.paths.length>=3&&d.checks.every(c=>c.en&&c.fa));
+}
+console.log('Reference blueprints and four SEO platform overlays: all checks PASS');

@@ -20,7 +20,26 @@ def main():
                 page.on('pageerror',lambda e: errors.append(str(e)))
                 page.on('request',lambda r:outside.append(r.url) if not r.url.startswith(base.split('/project-bootstrap/')[0]+'/') else None)
                 page.goto(base,wait_until='networkidle')
+                page.locator('#profiles').select_option(['fullstack'])
+                page.locator('#blueprint-select').select_option('fullstack-fastapi-react')
+                page.locator('#blueprint-tier').select_option('production')
+                d0=json.loads(page.locator('#blueprint-draft').input_value())
+                assert d0['tier']=='production' and d0['installation_authorized'] is False
+                page.locator('#seo-platform').select_option('wordpress')
+                expect(page.locator('#seo-platform-checks')).to_contain_text('wp_robots')
+                seo0=json.loads(page.locator('#seo-draft').input_value())
+                assert seo0['platform']=='wordpress' and seo0['indexing_status']=='UNKNOWN'
+                page.locator('#language').click()
+                expect(page.locator('#seo-platform')).to_have_value('wordpress')
+                expect(page.locator('#blueprint-select')).to_have_value('fullstack-fastapi-react')
+                assert json.loads(page.locator('#blueprint-draft').input_value())==d0
+                assert json.loads(page.locator('#seo-draft').input_value())==seo0
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+                page.locator('#language').click()
+                page.locator('#seo-platform').select_option('next-ssr')
+                expect(page.locator('#seo-platform-checks')).to_contain_text('Metadata API')
                 page.locator('#profiles').select_option(['ai'])
+                expect(page.locator('#blueprint-select')).to_have_value('ai-agent-rag')
                 page.locator('#stack-host').select_option('codex')
                 page.locator('#stack-compute').select_option('cpu_only')
                 page.locator('#stack-data').select_option('private')
