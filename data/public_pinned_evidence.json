@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1840,
-    "pinned_records": 1806,
-    "pinned_documentation": 1731,
-    "pinned_root_terms": 1805,
-    "single_reported_root_label": 1721,
+    "public_catalogue": 1847,
+    "pinned_records": 1813,
+    "pinned_documentation": 1738,
+    "pinned_root_terms": 1812,
+    "single_reported_root_label": 1728,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1884,
+    "accepted_receipt_rows": 1891,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2652,
-    "receipts": 106,
+    "receipt_rows": 2659,
+    "receipts": 107,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -10962,6 +10962,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:breakthrough/pyscenedetect",
+      "source_pin": "889a6e7e1128b263186bad2ca2a0b78c7d6c672e",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Breakthrough/PySceneDetect/blob/889a6e7e1128b263186bad2ca2a0b78c7d6c672e/README.md",
+          "blob_sha": "496afba8e5fa8113e688030742e825bd711b13b1"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "BSD-3-Clause",
+        "reported_labels": [
+          "BSD-3-Clause"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Breakthrough/PySceneDetect/blob/889a6e7e1128b263186bad2ca2a0b78c7d6c672e/LICENSE",
+            "blob_sha": "c03985e60181f431b181735b4d06ada21272322a"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:brickerp/commercial-grab",
       "source_pin": "e508965e7d17ce1dd89c63ef47cc95803ac7aa94",
       "receipt_date": "2026-12-21",
@@ -16001,6 +16039,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:danielgatis/rembg",
+      "source_pin": "03326059fbcbf2348bd475413cc66a4619477ec6",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/danielgatis/rembg/blob/03326059fbcbf2348bd475413cc66a4619477ec6/README.md",
+          "blob_sha": "2249d52972f88547a3d878fa5ce25d3f3de3a0a9"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE.txt",
+            "url": "https://github.com/danielgatis/rembg/blob/03326059fbcbf2348bd475413cc66a4619477ec6/LICENSE.txt",
+            "blob_sha": "efe94fb589c9801994f763754fad5c978fd39a14"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:dankosik/grounded-agents",
       "source_pin": "7daedbcb33ac562d40664370cae873bfae4e731e",
       "receipt_date": "2026-12-24",
@@ -18481,6 +18557,44 @@
             "path": "LICENSE",
             "url": "https://github.com/DOOMZDAY398398/sw2-multiplayer-ai-mlops/blob/9bf739e43e6ae77897302964114b8105d1048d47/LICENSE",
             "blob_sha": "03201365d5ef206102650d06bf74a29d6b4d551b"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:doorlessai/explainer-video",
+      "source_pin": "59c67820c7d50dedc981f2fb9fe688d1c129d707",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/doorlessai/explainer-video/blob/59c67820c7d50dedc981f2fb9fe688d1c129d707/README.md",
+          "blob_sha": "2ee994ff80b20ccebfb6f5295f6fd82316840044"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/doorlessai/explainer-video/blob/59c67820c7d50dedc981f2fb9fe688d1c129d707/LICENSE",
+            "blob_sha": "9f31015804175604dcb05ac00c39d6dc7d450854"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -40451,6 +40565,82 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:midrender/revideo",
+      "source_pin": "b5de67a009a55aa2768a1e178b0446b2479a0b4e",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/midrender/revideo/blob/b5de67a009a55aa2768a1e178b0446b2479a0b4e/README.md",
+          "blob_sha": "3f5d9cee1158dbd50e66f71f974a875428166943"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/midrender/revideo/blob/b5de67a009a55aa2768a1e178b0446b2479a0b4e/LICENSE",
+            "blob_sha": "b30f04e173f68773714b7d9e2652caecbeec53f9"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:mifi/editly",
+      "source_pin": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/mifi/editly/blob/dc46674052eacd15ef6e0f563a58eb378b3804ad/README.md",
+          "blob_sha": "b133c8050e45cdf5339f1852966bbfa6a5398c21"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/mifi/editly/blob/dc46674052eacd15ef6e0f563a58eb378b3804ad/LICENSE",
+            "blob_sha": "1abed255ada97fc94bb18f3fc81aecfa2f524683"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:mifi/lossless-cut",
       "source_pin": "89a3d70d40ef6deaae8b7e72c283917b2289374e",
       "receipt_date": "2026-12-21",
@@ -42021,6 +42211,44 @@
             "path": "LICENSE",
             "url": "https://github.com/moruku36/ai-governance-control/blob/6c035e33aa4256caf014cda50973292ec4ec9016/LICENSE",
             "blob_sha": "3b02ac4bc3419db8538ec94b7ebb20aeaf7ec428"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:motion-canvas/motion-canvas",
+      "source_pin": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/README.md",
+          "blob_sha": "446c8db1aa77f01ddea44d0ff89ed42aa03cd54b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/LICENSE",
+            "blob_sha": "b30f04e173f68773714b7d9e2652caecbeec53f9"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -65979,6 +66207,44 @@
             "path": "LICENSE",
             "url": "https://github.com/WXY-294/doclens/blob/911de5cde277afa614ce8f424c482860e338eee8/LICENSE",
             "blob_sha": "5a078fd7fcb78eba6c5d10017be2752dbbd96ba2"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:wyattblue/auto-editor",
+      "source_pin": "5473abee04c3531df751cb6b9c37820baf803171",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE77_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/WyattBlue/auto-editor/blob/5473abee04c3531df751cb6b9c37820baf803171/README.md",
+          "blob_sha": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Unlicense",
+        "reported_labels": [
+          "Unlicense"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/WyattBlue/auto-editor/blob/5473abee04c3531df751cb6b9c37820baf803171/LICENSE",
+            "blob_sha": "00d2e135a7ee7b81c27fed80ddf6ee341c8d6752"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
