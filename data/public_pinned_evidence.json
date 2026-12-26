@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1832,
-    "pinned_records": 1798,
-    "pinned_documentation": 1723,
-    "pinned_root_terms": 1797,
-    "single_reported_root_label": 1713,
+    "public_catalogue": 1837,
+    "pinned_records": 1803,
+    "pinned_documentation": 1728,
+    "pinned_root_terms": 1802,
+    "single_reported_root_label": 1718,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1876,
+    "accepted_receipt_rows": 1881,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2644,
-    "receipts": 104,
+    "receipt_rows": 2649,
+    "receipts": 105,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -16832,6 +16832,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:deeployco/youtube-seo-skills",
+      "source_pin": "779b0f130ad18c645730701d7884ef4ed0ec0d73",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/deeployCO/youtube-seo-skills/blob/779b0f130ad18c645730701d7884ef4ed0ec0d73/README.md",
+          "blob_sha": "95b37b85212f5406432738412378e036553f9ec3"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/deeployCO/youtube-seo-skills/blob/779b0f130ad18c645730701d7884ef4ed0ec0d73/LICENSE",
+            "blob_sha": "8aa347dd721a4c55452a9770cfbcef22d97d3012"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:deepnar/ice-research",
       "source_pin": "cf4b34d5900d94a050c1eb40a572f66a5aafaa61",
       "receipt_date": "2026-12-24",
@@ -31483,6 +31521,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:kajisho5/thumbnail-skill",
+      "source_pin": "f0d26d4cb037cb84a3c27f78607f62d7a06c0b75",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/kajisho5/thumbnail-skill/blob/f0d26d4cb037cb84a3c27f78607f62d7a06c0b75/README.md",
+          "blob_sha": "0c111543e0ae00d5d422888e9bb314b855b841f7"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/kajisho5/thumbnail-skill/blob/f0d26d4cb037cb84a3c27f78607f62d7a06c0b75/LICENSE",
+            "blob_sha": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:kaktus40/cesiumjs-gdal-gpu-tiler",
       "source_pin": "587230f048bbbbfd4b85faa8a80e9ee76bb2cd4a",
       "receipt_date": "2026-12-24",
@@ -41401,6 +41477,44 @@
             "path": "LICENSE",
             "url": "https://github.com/modjolt/modjolt/blob/b0115f0074acf3ded8d3d1434f01a18027bdec2c/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:moeinxyz/youtube-studio-mcp",
+      "source_pin": "a34b2c05c38f2fbecef115aea48c4841f41ac926",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/moeinxyz/youtube-studio-mcp/blob/a34b2c05c38f2fbecef115aea48c4841f41ac926/README.md",
+          "blob_sha": "f32a6d307df2b16ee3da8c1fe285c7c320b2be94"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/moeinxyz/youtube-studio-mcp/blob/a34b2c05c38f2fbecef115aea48c4841f41ac926/LICENSE",
+            "blob_sha": "580de12c3706ea32eee517069234471f042cc025"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -51413,6 +51527,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:ravsau/youtuber-skills",
+      "source_pin": "a28bda214dd1a40f7ed1a9bde8ba438f65d908b5",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/ravsau/youtuber-skills/blob/a28bda214dd1a40f7ed1a9bde8ba438f65d908b5/README.md",
+          "blob_sha": "8276050e0693fd78467f6ffbc53140bfde2f8d55"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/ravsau/youtuber-skills/blob/a28bda214dd1a40f7ed1a9bde8ba438f65d908b5/LICENSE",
+            "blob_sha": "b584b084109ac7b5b138aa3152d001bf8bced9ff"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:ray-project/ray",
       "source_pin": "97599f3237c52d19a10ea03962a2186ff6adb066",
       "receipt_date": "2026-12-21",
@@ -59841,6 +59993,44 @@
             "path": "LICENSE",
             "url": "https://github.com/The-PR-Agent/pr-agent/blob/b35091629675088037e0f8ee1b89d9761ef47162/LICENSE",
             "blob_sha": "43fff0c98b18eba319298a18dae01a57ba0eac97"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:thecraighewitt/skills",
+      "source_pin": "fdbf39b61fbc8cb7cea67949bfb5e8fc567bbc51",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/TheCraigHewitt/skills/blob/fdbf39b61fbc8cb7cea67949bfb5e8fc567bbc51/README.md",
+          "blob_sha": "2beafbddfd270742c700545a73c7a89781e15644"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/TheCraigHewitt/skills/blob/fdbf39b61fbc8cb7cea67949bfb5e8fc567bbc51/LICENSE",
+            "blob_sha": "a81c800fe1f7ae5f506d0d903a108117cfbf72f2"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
