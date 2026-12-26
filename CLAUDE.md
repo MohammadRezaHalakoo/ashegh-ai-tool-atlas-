@@ -427,3 +427,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 2026-12-26 Wave64 reconciliation — six independent pinned developer-resource, harness, game-development and evaluation directory references; public candidate count1739. No linked-project endorsement, benchmark, asset, music, account, provider, pricing, installation, runtime, security or commercial approval. Exact CI required.
 
 2026-12-26 Wave65 reconciliation — six independent pinned research, education, traceability and evaluation references; public candidate count1745. No linked-project endorsement, benchmark, learner data, academic content, account, provider, pricing, installation, runtime, security or commercial approval. Exact CI required.
+
+2026-12-26 Wave66 owner-requested source intake — official OpenAI Agents SDK (Python) and GitHub CLI source references, four independently verified pinned README/LICENSE Git-blob matches; public candidate count1747. No API/provider, billing, account, permission, installation, runtime, release-binary, dependency, security or commercial-use approval. Exact CI required.

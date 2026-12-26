@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1745,
-    "pinned_records": 1711,
-    "pinned_documentation": 1636,
-    "pinned_root_terms": 1710,
-    "single_reported_root_label": 1626,
+    "public_catalogue": 1747,
+    "pinned_records": 1713,
+    "pinned_documentation": 1638,
+    "pinned_root_terms": 1712,
+    "single_reported_root_label": 1628,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1789,
+    "accepted_receipt_rows": 1791,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2557,
-    "receipts": 95,
+    "receipt_rows": 2559,
+    "receipts": 96,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -12506,6 +12506,44 @@
             "path": "LICENSE",
             "url": "https://github.com/clemens33/ae/blob/e8cec8f76ce341ea04e60dc4cc01e79e45392d1e/LICENSE",
             "blob_sha": "226f31158d1d5cd59fb7893c3f84a53e864d7574"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:cli/cli",
+      "source_pin": "2f28d66fec4786d7e0fe6e549407932b73435b81",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE66_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/cli/cli/blob/2f28d66fec4786d7e0fe6e549407932b73435b81/README.md",
+          "blob_sha": "2672b4738152d61cc6a36f453df6a69df78f159e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/cli/cli/blob/2f28d66fec4786d7e0fe6e549407932b73435b81/LICENSE",
+            "blob_sha": "b6a58a9572cbd7e4550f8205a9c4fd199cd442f2"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -44164,6 +44202,44 @@
             "path": "LICENSE",
             "url": "https://github.com/openai/codex/blob/ad29dc197acc3e38c27f01969b6826214825e188/LICENSE",
             "blob_sha": "4606e72e042564097e8780d66c1d4dcb611869bd"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:openai/openai-agents-python",
+      "source_pin": "46167fb392dda864984e2097f4157a9cef588588",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE66_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/openai/openai-agents-python/blob/46167fb392dda864984e2097f4157a9cef588588/README.md",
+          "blob_sha": "0037aed516fe231d6098a1ee1abf454e587431b9"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/openai/openai-agents-python/blob/46167fb392dda864984e2097f4157a9cef588588/LICENSE",
+            "blob_sha": "e5ad2c5aa30343f143a5c418004ca1a8d2cfaff4"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
