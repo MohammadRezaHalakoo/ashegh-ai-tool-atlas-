@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-26",
+  "scope": "Owner-requested video editing infographic: three canonical public documentary sources and separately scoped root terms. No execution, asset transfer, voice/media rights, account or commercial approval.",
+  "records": [
+    {
+      "id": "github:ychoi-kr/claude-ffmpeg-skill",
+      "canonical_repository": "ychoi-kr/claude-ffmpeg-skill",
+      "repository_id": 1079047036,
+      "source_pin": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "e8c2eb136d6ef1fdc41136f8cbbe1a11b8af72e5",
+          "bytes": 1066,
+          "sha256": "51ab4825620bd69b26cad6a88b8a9d1af6f0014ca97c6945cdcc8fd5845ee9cd"
+        },
+        {
+          "path": "README.md",
+          "blob": "932f8da72aee3d7eccc4dbe7c303e2f873c3e860",
+          "bytes": 7872,
+          "sha256": "b72a88d559f9c0eeef70c64d451e84fee128d803256fc75426a23c1f180eb13b"
+        },
+        {
+          "path": "SKILL.md",
+          "blob": "d7161774834313d7ab65fa863da8ac3a5f39129b",
+          "bytes": 11177,
+          "sha256": "f233ed0381d4d95c2fff259b87e0402eb438afe601e6b2cc777392d1d3db9e6b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:barty-bart/motion-graphics",
+      "canonical_repository": "Barty-Bart/motion-graphics",
+      "repository_id": 1387418261,
+      "source_pin": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5088d7b73eda8bdf7acdefe02a5d31e82bbfe495",
+          "bytes": 1260,
+          "sha256": "40a5f89f85b8345b3af943b0e2d28dc7199ff83ddf9d905cded0abcc38431672"
+        },
+        {
+          "path": "README.md",
+          "blob": "7620a2f898b081204fe18b51bdef20c43562dc56",
+          "bytes": 3047,
+          "sha256": "86b6497e18d0098a371ce694e7029043d727e9d03a2d7fa895fa60ed6b7550df"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:freekheijting/three.js-claude-skill-package",
+      "canonical_repository": "FreekHeijting/Three.js-Claude-Skill-Package",
+      "repository_id": 1187305715,
+      "source_pin": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "4ade6f62c2a4a23dedb51983a1ee20fbd62f8095",
+          "bytes": 1075,
+          "sha256": "200f2d85a78cf27244dc1f0301a583336c3f39ed53bfe7c1691b283be0c48d83"
+        },
+        {
+          "path": "README.md",
+          "blob": "a9c86c1d31a217f2ef77ac1006fc7e2b225fd896",
+          "bytes": 7256,
+          "sha256": "095729f8963e221ed4df436baa21972b672c48c44fc61a460bd996748144c950"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}

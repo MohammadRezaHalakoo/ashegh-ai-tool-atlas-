@@ -397,3 +397,5 @@ Preserve original four public architecture references and SEO overlay; add five 
 - W74 (2026-12-26): five independently pinned public upstream source-only references; no runtime, license compliance, security acceptance or operational approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE74_2026-12-26.json.
 
 - W75 (2026-12-26): five independently pinned YouTube source-only references; no account authorization, external data collection, installation, runtime, content rights or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json.
+
+- W76 (2026-12-26): three independently pinned multimedia and 3D source references; seven Git-blob and SHA256 matches. Historical owner alias normalized, no asset rights, installation, runtime, license compliance or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE76_2026-12-26.json.
