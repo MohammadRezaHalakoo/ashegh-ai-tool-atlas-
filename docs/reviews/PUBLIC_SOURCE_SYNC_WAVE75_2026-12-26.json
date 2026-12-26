@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-26",
+  "scope": "Owner-requested YouTube-only source documentation and root license references, no runtime, private content, account grants or publication automation.",
+  "records": [
+    {
+      "id": "github:deeployco/youtube-seo-skills",
+      "canonical_repository": "deeployCO/youtube-seo-skills",
+      "repository_id": 1206300531,
+      "source_pin": "779b0f130ad18c645730701d7884ef4ed0ec0d73",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "8aa347dd721a4c55452a9770cfbcef22d97d3012",
+          "bytes": 1064,
+          "sha256": "18f4d0b10a58b95be8176b1f7073285cad136adc8df0a1cda45fde369bc25859"
+        },
+        {
+          "path": "README.md",
+          "blob": "95b37b85212f5406432738412378e036553f9ec3",
+          "bytes": 8294,
+          "sha256": "a38f0fa0cc9394d5dbf22848fa8a014a55d59c6e37a5090b4249ad053216962f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:thecraighewitt/skills",
+      "canonical_repository": "TheCraigHewitt/skills",
+      "repository_id": 1154479530,
+      "source_pin": "fdbf39b61fbc8cb7cea67949bfb5e8fc567bbc51",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "a81c800fe1f7ae5f506d0d903a108117cfbf72f2",
+          "bytes": 1069,
+          "sha256": "7a38bb6077558853f9f51c1b560faf76f15718c39cc95296db4c6b421d7eb23d"
+        },
+        {
+          "path": "README.md",
+          "blob": "2beafbddfd270742c700545a73c7a89781e15644",
+          "bytes": 13967,
+          "sha256": "772ee6ab6282b312fc939f9fa6291523757bd03eb399fbf66af698ced9f52064"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:ravsau/youtuber-skills",
+      "canonical_repository": "ravsau/youtuber-skills",
+      "repository_id": 1212681482,
+      "source_pin": "a28bda214dd1a40f7ed1a9bde8ba438f65d908b5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "b584b084109ac7b5b138aa3152d001bf8bced9ff",
+          "bytes": 1066,
+          "sha256": "f106332bf1b44729111216a0109baae612db068953117e66dd3531ae17a65820"
+        },
+        {
+          "path": "README.md",
+          "blob": "8276050e0693fd78467f6ffbc53140bfde2f8d55",
+          "bytes": 5404,
+          "sha256": "f52a2f489a347ffd25dd6913dbe9ae8e1131ec09807cbd72c4fa6dfc3abe879b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:moeinxyz/youtube-studio-mcp",
+      "canonical_repository": "moeinxyz/youtube-studio-mcp",
+      "repository_id": 1485062436,
+      "source_pin": "a34b2c05c38f2fbecef115aea48c4841f41ac926",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "580de12c3706ea32eee517069234471f042cc025",
+          "bytes": 1069,
+          "sha256": "698353b13b2b0c78bac944f74346c5b62044793c11d23a350b16bb54a47ed459"
+        },
+        {
+          "path": "README.md",
+          "blob": "f32a6d307df2b16ee3da8c1fe285c7c320b2be94",
+          "bytes": 5495,
+          "sha256": "2452ce6913d2290a5283fbdd16b43ed52bbd5ff5ef1be1411eb2534b918ffe6a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:kajisho5/thumbnail-skill",
+      "canonical_repository": "kajisho5/thumbnail-skill",
+      "repository_id": 1357287520,
+      "source_pin": "f0d26d4cb037cb84a3c27f78607f62d7a06c0b75",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe",
+          "bytes": 1065,
+          "sha256": "7522b29e4d6e90f2a8fab15f07d224b1064c70692a872be9996ac1a88cf474e9"
+        },
+        {
+          "path": "README.md",
+          "blob": "0c111543e0ae00d5d422888e9bb314b855b841f7",
+          "bytes": 33761,
+          "sha256": "545604cf3df7ca426f8d10fcc909b7923869bdcb430cfe3d86f0c7daca48b3e3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}

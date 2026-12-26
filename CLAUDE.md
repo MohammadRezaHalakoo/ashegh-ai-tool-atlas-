@@ -445,3 +445,5 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 - W73 (2026-12-26): 10 independently pinned public upstream source references; reference-only metadata, runtime NOT_RUN, no security or legal acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE73_2026-12-26.json.
 
 - W74 (2026-12-26): five independently pinned public upstream source-only references; no runtime, license compliance, security acceptance or operational approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE74_2026-12-26.json.
+
+- W75 (2026-12-26): five independently pinned YouTube source-only references; no account authorization, external data collection, installation, runtime, content rights or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE75_2026-12-26.json.
