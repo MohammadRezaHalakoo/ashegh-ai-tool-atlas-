@@ -29,9 +29,22 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_home_facets_browser.py
+      - name: Pinned before/after catalogue priority gate
+        if: always()
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: |
+          baseline=f6a5455b33acfbadd173c2714e3362d05ccff07a
+          git fetch --depth=1 origin "$baseline"
+          mkdir -p "$RUNNER_TEMP/atlas-p0-before"
+          git archive "$baseline" index.html tools/index.html assets/atlas.css | tar -x -C "$RUNNER_TEMP/atlas-p0-before"
+          cp -a data "$RUNNER_TEMP/atlas-p0-before/data"
+          python scripts/test_catalogue_priority_browser.py --baseline "$RUNNER_TEMP/atlas-p0-before"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ux-facet-browser-receipt
-          path: ux-facet-browser-receipt.json
+          path: |
+            ux-facet-browser-receipt.json
+            ui-priority-artifacts/
           if-no-files-found: ignore
