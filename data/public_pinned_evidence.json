@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1850,
-    "pinned_records": 1816,
-    "pinned_documentation": 1741,
-    "pinned_root_terms": 1815,
-    "single_reported_root_label": 1731,
+    "public_catalogue": 1852,
+    "pinned_records": 1818,
+    "pinned_documentation": 1743,
+    "pinned_root_terms": 1817,
+    "single_reported_root_label": 1733,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1894,
+    "accepted_receipt_rows": 1896,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2662,
-    "receipts": 109,
+    "receipt_rows": 2664,
+    "receipts": 110,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -59154,6 +59154,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:superlinked/sie",
+      "source_pin": "dc16c51da00ac0babed694e203d602ad56c605c2",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE80_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/superlinked/sie/blob/dc16c51da00ac0babed694e203d602ad56c605c2/README.md",
+          "blob_sha": "71717b0cac2942ba199fa32ca4b231bdac850663"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/superlinked/sie/blob/dc16c51da00ac0babed694e203d602ad56c605c2/LICENSE",
+            "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:surendranb/free-inference",
       "source_pin": "e0d74da449387011ae0e6540336e601937630885",
       "receipt_date": "2026-12-24",
@@ -68696,6 +68734,50 @@
             "path": "LICENSE.md",
             "url": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/LICENSE.md",
             "blob_sha": "40306607be9145bf7a40a395e73d92255e44f032"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:zafer-liu/data-analysis-agent",
+      "source_pin": "821736bcb48f92597061a13148690424e6171906",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE80_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/821736bcb48f92597061a13148690424e6171906/README.md",
+          "blob_sha": "38a6dcc1044fb6f6f646cee85c5eb28e82c41027"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/821736bcb48f92597061a13148690424e6171906/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "NOTICE",
+            "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent/blob/821736bcb48f92597061a13148690424e6171906/NOTICE",
+            "blob_sha": "0d3cfdc59f0dc7ef27a793ea134277ddfceebc0e"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
