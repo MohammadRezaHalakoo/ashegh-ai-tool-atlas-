@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1837,
-    "pinned_records": 1803,
-    "pinned_documentation": 1728,
-    "pinned_root_terms": 1802,
-    "single_reported_root_label": 1718,
+    "public_catalogue": 1840,
+    "pinned_records": 1806,
+    "pinned_documentation": 1731,
+    "pinned_root_terms": 1805,
+    "single_reported_root_label": 1721,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1881,
+    "accepted_receipt_rows": 1884,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2649,
-    "receipts": 105,
+    "receipt_rows": 2652,
+    "receipts": 106,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -9116,6 +9116,44 @@
             "path": "LICENSE",
             "url": "https://github.com/barocss/cad/blob/d4f3848ee02f0e46db9dd27ce742f06d7ca11c4f/LICENSE",
             "blob_sha": "324bc5340368cae497fdc671663ff79d6b64c3fa"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:barty-bart/motion-graphics",
+      "source_pin": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE76_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/README.md",
+          "blob_sha": "7620a2f898b081204fe18b51bdef20c43562dc56"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/LICENSE",
+            "blob_sha": "5088d7b73eda8bdf7acdefe02a5d31e82bbfe495"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -22539,6 +22577,44 @@
             "path": "LICENSE",
             "url": "https://github.com/FrankoFPM/RSL/blob/689c1abccd403cf4f3916ba74a5410d97317616e/LICENSE",
             "blob_sha": "8b89a2e076eb3d1b3948be4added2049fd03a743"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:freekheijting/three.js-claude-skill-package",
+      "source_pin": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE76_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/FreekHeijting/Three.js-Claude-Skill-Package/blob/6c190f0db95d6e4b77d7843d181c6d3325c09d0e/README.md",
+          "blob_sha": "a9c86c1d31a217f2ef77ac1006fc7e2b225fd896"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/FreekHeijting/Three.js-Claude-Skill-Package/blob/6c190f0db95d6e4b77d7843d181c6d3325c09d0e/LICENSE",
+            "blob_sha": "4ade6f62c2a4a23dedb51983a1ee20fbd62f8095"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -67386,6 +67462,51 @@
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
       },
       "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:ychoi-kr/claude-ffmpeg-skill",
+      "source_pin": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+      "receipt_date": "2026-12-26",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE76_2026-12-26.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/ychoi-kr/claude-ffmpeg-skill/blob/b88cb5ce08337ab55c66c67674100b8de29cf232/README.md",
+          "blob_sha": "932f8da72aee3d7eccc4dbe7c303e2f873c3e860"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/ychoi-kr/claude-ffmpeg-skill/blob/b88cb5ce08337ab55c66c67674100b8de29cf232/LICENSE",
+            "blob_sha": "e8c2eb136d6ef1fdc41136f8cbbe1a11b8af72e5"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [
+        {
+          "kind": "other_root_document",
+          "path": "SKILL.md",
+          "url": "https://github.com/ychoi-kr/claude-ffmpeg-skill/blob/b88cb5ce08337ab55c66c67674100b8de29cf232/SKILL.md",
+          "blob_sha": "d7161774834313d7ab65fa863da8ac3a5f39129b"
+        }
+      ],
       "other_valid_pins": [],
       "model_dependency_license_scope": "NOT_REVIEWED",
       "runtime": "NOT_RUN",
