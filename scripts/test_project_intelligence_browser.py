@@ -14,12 +14,31 @@ def main():
     try:
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
-            for width in (320,390,768,1440):
+            for width in (320,360,390,768,1280,1440):
                 page=browser.new_page(viewport={'width':width,'height':900})
                 errors=[];outside=[]
                 page.on('pageerror',lambda e: errors.append(str(e)))
                 page.on('request',lambda r:outside.append(r.url) if not r.url.startswith(base.split('/project-bootstrap/')[0]+'/') else None)
                 page.goto(base,wait_until='networkidle')
+                # The optional view is closed, expandable by keyboard, data-backed and localized.
+                overview=page.locator('#bootstrap-overview')
+                assert not overview.evaluate('el => el.open')
+                summary=page.locator('#overview-toggle')
+                summary.focus()
+                summary.press('Enter')
+                assert overview.evaluate('el => el.open')
+                cfg=page.locator('#bootstrap-data').evaluate('el => JSON.parse(el.textContent)')
+                for suffix,count in {'profiles':len(cfg['profiles']),'blueprints':len(cfg['projectBlueprints']),'security':len(cfg['securityOverlay']['common']),'seo':len(cfg['seoOverlay']['platforms'])}.items():
+                    expect(page.locator(f'#overview-{suffix}-count')).to_have_text(str(count))
+                expect(page.locator('#overview-security-hint')).to_contain_text('HOLD')
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+                page.locator('#language').click()
+                expect(page.locator('#overview-title')).to_have_text('برنامه‌ریزی پروژه در یک نگاه')
+                assert overview.evaluate('el => el.open')
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+                page.locator('#language').click()
+                expect(page.locator('#overview-title')).to_have_text('Plan your project at a glance')
+                # Keep the new view open for the existing bilingual axe check.
                 page.locator('#profiles').select_option(['fullstack'])
                 page.locator('#blueprint-select').select_option('fullstack-fastapi-react')
                 page.locator('#blueprint-tier').select_option('production')
@@ -130,5 +149,5 @@ def main():
             browser.close()
     finally:server.shutdown()
     Path('phase5-browser-receipt.json').write_text(json.dumps({'samples':samples,'scope':'local static form; not WCAG certification or actual tool compatibility'},indent=2)+'\n')
-    print('PASS four viewports; bilingual, scope, field state, evidence, data boundary, SDD')
+    print('PASS six viewports; bilingual, scope, field state, evidence, data boundary, SDD')
 if __name__=='__main__':main()

@@ -44,6 +44,18 @@ class BootstrapTests(unittest.TestCase):
                 self.assertIn('href="'+route+'"',page)
         for marker in ('--forest-2:#102e27','--cream:#f7f6ed','--mint:#c3efaa','@media(max-width:540px)','[dir=rtl] .bootstrap-main #prompt'):
             self.assertIn(marker,css)
+    def test_optional_overview_preserves_existing_contract(self):
+        template=(ROOT/'bootstrap/template.html').read_text()
+        if json.loads((ROOT/'bootstrap/config.json').read_text())['private']:
+            return
+        self.assertIn('<details class="bootstrap-overview" id="bootstrap-overview">',template)
+        self.assertNotIn('id="bootstrap-overview" open',template)
+        for anchor in ('config-title','blueprint-title','security-title','seo-title'):
+            self.assertIn('href="#'+anchor+'"',template)
+            self.assertIn('id="'+anchor+'"',template)
+        self.assertIn('not installed tools or completed tests',template)
+        self.assertIn('Required · release HOLD',template)
+        self.assertIn('prefers-reduced-motion:reduce',template)
     def test_real_js_runtime(self):
         subprocess.run(['node',str(ROOT/'bootstrap/test-ui.cjs')],check=True)
 if __name__=='__main__':unittest.main()
