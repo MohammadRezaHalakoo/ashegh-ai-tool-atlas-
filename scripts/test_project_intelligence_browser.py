@@ -43,6 +43,18 @@ def main():
                 page.locator('#blueprint-select').select_option('fullstack-fastapi-react')
                 page.locator('#blueprint-tier').select_option('production')
                 d0=json.loads(page.locator('#blueprint-draft').input_value())
+                team0=json.loads(page.locator('#team-draft').input_value())
+                assert team0['schema_version']=='atlas-team-ownership/v1'
+                assert team0['blueprint_id']=='fullstack-fastapi-react'
+                assert team0['primary_hat']=='product-stream'
+                assert team0['mode']=='solo' and len(team0['security_controls'])==25
+                assert team0['release_status']=='HOLD' and team0['installation_authorized'] is False
+                page.locator('#team-mode').select_option('enterprise')
+                page.locator('#team-customer').check()
+                team1=json.loads(page.locator('#team-draft').input_value())
+                assert team1['mode']=='enterprise' and team1['customer_delivery'] is True
+                assert any(x['id']=='customer-delivery-interface' for x in team1['deliverables'])
+                assert len(team1['hat_types'])==4
                 assert d0['tier']=='production' and d0['installation_authorized'] is False
                 page.locator('#seo-platform').select_option('wordpress')
                 expect(page.locator('#seo-platform-checks')).to_contain_text('wp_robots')
@@ -52,6 +64,8 @@ def main():
                 expect(page.locator('#seo-platform')).to_have_value('wordpress')
                 expect(page.locator('#blueprint-select')).to_have_value('fullstack-fastapi-react')
                 assert json.loads(page.locator('#blueprint-draft').input_value())==d0
+                assert json.loads(page.locator('#team-draft').input_value())==team1
+                expect(page.locator('#team-title')).to_have_text('تیم و مالکیت تحویل · پیش‌نویس آموزشی')
                 assert json.loads(page.locator('#seo-draft').input_value())==seo0
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
                 page.locator('#language').click()

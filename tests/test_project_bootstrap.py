@@ -56,6 +56,12 @@ class BootstrapTests(unittest.TestCase):
         self.assertIn('not installed tools or completed tests',template)
         self.assertIn('Required · release HOLD',template)
         self.assertIn('prefers-reduced-motion:reduce',template)
+    def test_team_contract_preserves_bootstrap(self):
+        c=json.loads((ROOT/'bootstrap/config.json').read_text())
+        self.assertEqual(c['teamOverlay']['schema_version'],'atlas-team-ownership/v1')
+        self.assertEqual(set(c['teamOverlay']['mapping']),{b['id'] for b in c['projectBlueprints']})
+        self.assertEqual(len(c['securityOverlay']['common'])+sum(len(layer['gates']) for layer in c['securityOverlay']['layers']),25)
+        self.assertIn('id="team-ownership"',(ROOT/'bootstrap/template.html').read_text())
     def test_real_js_runtime(self):
         subprocess.run(['node',str(ROOT/'bootstrap/test-ui.cjs')],check=True)
 if __name__=='__main__':unittest.main()
