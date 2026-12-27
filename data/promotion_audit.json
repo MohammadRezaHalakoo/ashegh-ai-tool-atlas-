@@ -3,22 +3,37 @@
   "policy": "HUMAN_REVIEW_REQUIRED_FOR_PUBLICATION",
   "decisions": [
     {
-      "id": "github:1Alcazer/opencode-rune-android",
+      "id": "github:06-aakash-06/lost-in-transcription",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:1bit-MONSTER/engine",
+      "id": "github:0xmsu/awesome-inference-engineering",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:1ens0r/contextmemory",
+      "id": "github:0xZKnw/trellis",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:92kareeem/citebound",
+      "id": "github:0xzr/freellmpool",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:1dao/codua",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:2005-DK/nutriscan",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:3IVIS/buildaharness",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -33,22 +48,22 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:a2o-labs/zipsr-mlx",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:aadershk/VoiceCtrl",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:AARenor/mf_u_quiet_pika_28_9142_my_housep_5_1148",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:aaryansolankii/Anumana",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:aaryapatel9/EdgeSift",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Abdullah-Rasheed-2005/rv-sparsemac",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Abdulrahman-khyry/saaluk",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -58,67 +73,47 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:abhatia1435/code-from-telegram",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:abhiunix/AgentHarbor",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:abomalek11-prog/veltrix",
+      "id": "github:Acorn2/devnook",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:AcID3r/AcID3r",
+      "id": "github:Adversitas/dpo-abstention-reader",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:adeelahmad/fusion.app",
+      "id": "github:afjcjsbx/picoclaw",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:adhamhaithameid/Classroom-Quick-Downloader",
+      "id": "github:agentes-chat/agentes-chat",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "missing-description"
+    },
+    {
+      "id": "github:ahmedarafat8011/MoonNet-C12",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:AdhamrEDA11/skills-gap-courses-vs-jobs",
+      "id": "github:Ahmedayyadw/dx300-sim",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:advikannad78-hash/cleanbench",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:aevumworks/sheetrelink",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:agentogami/agentogami",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Ahad-Khan25/Grocery-Order-Management",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Ahmed-Manai/docs-rag-mcp",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ahmedramibelghuith/pipeline-mobilite-urbaine",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ai-masataka/midgpu-benchmarks",
+      "id": "github:AhmedElghazzawy/ai-ticket-assistant",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -133,47 +128,7 @@
       "reason": "license-metadata-unavailable"
     },
     {
-      "id": "github:aifast-com/zh-ai-credits",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:AINEWS05/Velar",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:airbate/amebench",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:airiclenz/apogee",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:aivrar/rocko-gemini-dev-skills",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:aivrar/rocko-lora-studio",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:aivrar/rocko-train-studio",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ajayoneness/querydesk-ai-rag-college-helpdesk-chatbot-project",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:AKArrok/CISP-Pilot",
+      "id": "github:Akashsingh310/delta-vitals",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -183,22 +138,17 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:akshitsrivastava04/NeuroLens",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:ALANDVO/ALANDVO",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:AlDabbas908/jarvis-assistant",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:alefilippi2003/tesi-mev-sandwich-attacks",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:alefranz/AgenticAle",
+      "id": "github:alanslzrr/intelligent-systems-coursework",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -208,22 +158,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:alexanderlopezz26/Visionline-edge",
+      "id": "github:AliAlpOezer/sage",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:AlexandrLm/LamoMLX",
+      "id": "github:alinoor4/jet-tagging-latency",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ali6parmak/paperstruct",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:alinejad-a/target-dossier-demo",
+      "id": "github:AliSharjeell/BUADive",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -233,32 +178,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:alman002/DriftWatch",
+      "id": "github:allwinlucious/verified-trajectories",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:alman002/EdgeBench",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:alman002/FraudShield",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:alman002/PixelRepair",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:alphyriver/tealeaves",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:amadeu01/image-tracker",
+      "id": "github:alpinebuster/hypertor",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -268,17 +193,7 @@
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:Amaren-alt/chem-agent",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:AmDeep/AmDeep",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Amineharrabi/buzz",
+      "id": "github:Amaz1ngTom/virtual-teacher",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -288,12 +203,7 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:anasrashid369/n8n-enquiry-intake",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:AnbuMannan/sodhanai",
+      "id": "github:Anatomik5/codetovideo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -308,22 +218,22 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:AnhTuan2111/trat-ai",
+      "id": "github:Anil-matcha/open-skydive",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:Anime5hka/projectale",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Anoopshukla-AI/it-operations-assistant",
+      "id": "github:anishpandey595/expenseflow-slm-finetune",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:anq-no-one/still",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:anshal1/charforge-charlevel-gpt",
+      "id": "github:ansumanshah/localmodel.run",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -338,22 +248,27 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:antora-tracer/core",
+      "id": "github:appeler/graphic_names",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:apenugon/maraca",
+      "id": "github:Aquilo-Solution-S/Proxiima",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:aputongrena/roslander-jetson-nav",
+      "id": "github:aradyaacovi/ecommerce-sql-database",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ardiloot/meter-digits-recognizer",
+      "id": "github:Archally/narrative-schema",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Arid-G1FT/ceo-agent-public",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -363,37 +278,27 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:arshiaseyedjalili/arshiaseyedjalili",
+      "id": "github:arshadhuh/openchamber-kanban-board",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Ascaronus/RAG",
+      "id": "github:ArtinGhorbanian/aionex-reception",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ashenoydev/swiggy-annual-report-rag",
+      "id": "github:asadullahqb/asadullahqb.github.io",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:asheshgoplani/agent-deck",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:ashhart/TensorFold",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:ashubrothaaa007/karka",
+      "id": "github:Askwy/T3-Code-Bot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:astrosemantics/oake",
+      "id": "github:astitvagarhewal-star/seam-mcp",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -403,17 +308,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Atharv1414/daily-projects",
+      "id": "github:atinfinity/agentic-sim-world-gen",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:atrislabs/atris",
+      "id": "github:atul-vish/Musafir-AI---A-Multi-Agent-Travel-Planner-with-LangGraph",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:AUo959/aurora-cloudbank-symbolic",
+      "id": "github:aulafy/pizarra-app-linux",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -428,19 +333,19 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:awslabs/cli-agent-orchestrator",
+      "id": "github:AVIDS2/memorix",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:azmmy/azmy-ecosystem",
+      "id": "github:avinashgaurav/taintwall",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:bacarrdy/vpsnet-mcp",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
+      "id": "github:awslabs/cli-agent-orchestrator",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:badrafinds/siraj-senses",
@@ -448,17 +353,42 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:BAKROOT/leo-mlat-threat-atlas",
+      "id": "github:bahaozsahin/pe-data-platform",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:bbontrager1980/dairy-portal-demo",
+      "id": "github:Balde44-art/bambara-ai-ocr",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:berkeleyo/enterprise-integration-engine",
+      "id": "github:basher83/Zammad-MCP",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Basiliskin/agentic-data-ops",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:beingmartinbmc/jambavan",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:bennoomenfaker/Plateforme-de-veille-strat-gique-augment-e-par-l-IA",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Bhanubathini2002/enterprise-rag-suite",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:bharatsikka/hermeval",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -468,22 +398,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:bigthonk/exograph",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:bingming000/multi-agent-studio",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:birder-project/birder-clip",
+      "id": "github:biswal-prem-5677/indicvoicebench",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Bl4ckd09/nanochat-on-rtx4070",
+      "id": "github:Blackwood416/Aila",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:Bloodstride-Labs/framegate",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Bloodstride-Labs/maskstride",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:bluefold-ai/bluefold",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -493,32 +433,52 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:booknary/zaichat",
+      "id": "github:Boom-Vitt/panyaforge",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:bulsahkecici/end-to-end-mlops-fraud-detection",
+      "id": "github:boss477/NexusRAG",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ByCraftsman/Credit-Risk-Modeling-Validation-Framework",
+      "id": "github:boxdawn/guard",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:byshivam/ai-release-readiness",
+      "id": "github:bripin123/rag-memory-epf-mcp",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:c5xlabs/winter-fleet",
+      "id": "github:brutal-45/Brutal-ai",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Canela-san/wildmarch",
+      "id": "github:buraksenyurt/ai-based-development-lecture",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:ByteBanyan/pramanam-engine",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:cagdasinalaof/bibliographic-verification-lab",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Cairn-ink/cairn-memory",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:carolsimone/continuo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -528,47 +488,52 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:CategoricalData/hydra",
+      "id": "github:Cassiiopeia/ballpen-shot",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:CDACIndia/ExaAI",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:cdcc-jpg/leurn-ontology-viewer",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:chaitin/MonkeyAI",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:chaeminyoon/Parse-Everything",
+      "id": "github:ChaoyiHuang/sandswap",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:chipfighter/context-attachment-manager",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:chriswee168/malware-detection-app",
+      "id": "github:Charled1/blood-port",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:cicalooo/lostra",
+      "id": "github:chetanchet/bareweb",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Cloudy0309/local-share",
+      "id": "github:ChunkyTortoise/docextract",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:cnlangzi/nightme",
+      "id": "github:clyote/clyote-sources",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:codenotary/agentmon-live",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:CodeOfGodMaster/Folio-RAG-Document-Assistant",
+      "id": "github:cnbprd/WhaleGirlPet",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -578,17 +543,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:codeWithNitish01/OpenUltron",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
       "id": "github:codexofweight/codexofweights_agent",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Compasless/arati_ws",
+      "id": "github:coilyco/mcp-beaver",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -598,12 +558,12 @@
       "reason": "unexpected-status"
     },
     {
-      "id": "github:CrisLottz/vaultscapes",
+      "id": "github:CondorEdge/condoredge-mcp",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:CroixANI/dumb-factory",
+      "id": "github:CrisLottz/vaultscapes",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -613,12 +573,27 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Cycl0o0/rAInbow",
+      "id": "github:cyanxxy/whisperjot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dancxjo/conduit",
+      "id": "github:dahai80/fusion-mlx",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:dahanco/mantiq",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Daizhdd/findex",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:DamascoBruno/docaudit-ai",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -638,52 +613,47 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:darshmenon/percept_doctor",
+      "id": "github:darshi1337/apogee",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:datamatixpro/agent-sla",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:darshmenon/ros2-doctor-tools",
+      "id": "github:DattaDhebe/stocklab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:darshmenon/ros2_doctor_mcp",
+      "id": "github:Davionnic/OCR-AND-VISION-PROJECTS",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:darshmenon/vslam_preflight",
+      "id": "github:dbsada/sft-data-eng",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:datareaper247/brahmanda",
+      "id": "github:Deepakk-06/hexapod-6",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:davesheffer/hunch",
+      "id": "github:DeepNeuron/open-recursion",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "missing-description"
+    },
+    {
+      "id": "github:degerliutku77-jpg/Ivme",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:david-xinyuwei/david-share",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:davidsarikas/trustworthy-fintech-ai",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:decimal-labs/regression-check",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:delminio-dev/delminio-client",
+      "id": "github:denbon05/bank-chat-ai",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -693,17 +663,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:denisroystan01/analytics-and-ml",
+      "id": "github:Depechie/kangentic-ai-factory",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dennis-jansen-82/Lokale-LLM-Inference-Legacy-Hardware",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Denromvas/nigredo",
+      "id": "github:DevadathanBijunath/weak-devices-llm-training",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -713,12 +678,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:DevSpecOps/mlops-credit-scoring",
+      "id": "github:devsolux/beypilot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Deyrk-0306/ai-pm-portfolio",
+      "id": "github:devsolux/huda",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:dfch/biz.dfch.AsdSte100Mcp",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -728,27 +698,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:DhavalXHub/PersonalGPT",
+      "id": "github:Dicklesworthstone/franken_surveillance_system",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:dileepadev/verity-rag",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dj0109527-dev/makefun-grilled-cheese",
+      "id": "github:dimajubran/warehouse-storage-and-robot-fleet-optimization",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dmoliveira/ai-ml-atlas",
+      "id": "github:Dinesh210805/EcoBot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dmoliveira/pytorch-atlas",
+      "id": "github:ditto-assistant/ditto-app",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:doobidoo/mcp-memory-service",
+      "id": "github:DLYZZT/pi-desktop",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
     },
@@ -758,27 +733,32 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:drwolfen/ling-3.2-flash-r9700-radiance",
+      "id": "github:doronreiffman/il-grocery-prices",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dsjwong/hkia-delay-predictor",
+      "id": "github:downlevel/duo-agent",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dyphn1/Harness-everything",
+      "id": "github:dyno-lang/dyno",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:ecoreal/nexthop",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:dysprosium231/litloop-paper-agent",
+      "id": "github:Eikos-Lab/Lexis",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ekanatha-urivakili/eomaraai",
+      "id": "github:elsayedelmandoh/egyptian-dialect-asr",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -788,37 +768,27 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:emeraldcoastsystemsgroup/oswarm-apps",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:EmileBri/proyecto-tesis-maestria",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:EmilianoMJ11/transformers-training-recipes",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:emmyledger/noether-walk",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:empty-complete/amemo",
+      "id": "github:EncodexLabs/ZeroLattice",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ethanzaidev-collab/invoice-extraction-pipeline",
+      "id": "github:enkay-pixel/quantpulse",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ethanzaidev-collab/visual-inspection-station",
+      "id": "github:enpasos/skillpilot",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Evan-github-account/grasp-diffusion",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -828,17 +798,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:EvolvingLMMs-Lab/the-harness",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:f1974939505/tmuxes",
+      "id": "github:exha1078/agentic-workflow-orchestrator",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:faberlang/gradus",
+      "id": "github:eyelock/ynm",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -853,17 +818,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Fanwu-long/spatial-imc",
+      "id": "github:FB208/OpenBidKit_Yibiao",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:feiguang50-hub/rock-city-mcp",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Faraday-Cage-AI/faraday-compute",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:felipealfonsog/felipealfonsog",
+      "id": "github:FeixueCode/miaoclaw-releases",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -878,47 +843,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:fo9c/browser-recipewright",
+      "id": "github:FerventOrange/cutpoint",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:founden-bot/amsterdam-boats-open-data",
+      "id": "github:fifidayone/aileron-protocol",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:founden-bot/domain-registrar-5-year-tco-2027",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:founden-bot/fastgpu-cloud-gpu-prices",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:founden-bot/us-skilled-trades-pay-licensing-2027",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:foxsave1015/qq-bridge-toolkit",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:FranzuBaren/preference-circuit-pilot",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:fugasingh69-oss/hermes-musetalk-skill",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:fugasingh69-oss/nanobot-musetalk-bridge",
+      "id": "github:Furinaaa-Cancan/remlab-live2d-studio",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -928,42 +863,42 @@
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:garg-tejas/blood-report-parser",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:gemron/Termexo",
+      "id": "github:future-agi/trajectdb",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:GermaniU/mineru-mcp",
+      "id": "github:gabriellaclairine/credit-default-prediction",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:getstepdown/stepdown",
+      "id": "github:GauDenAQ/retail-decision-lab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:getwraith/wraith",
+      "id": "github:gauranshahuja/jarvis",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:gimjungwook/claude-code-codex-handoff",
+      "id": "github:genai-io/san",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:generalbots/generalbots",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "missing-description"
+    },
+    {
+      "id": "github:genfeedai/genfeed.ai",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:giovannifil-64/oxydllm",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Gitguy268/LvW-Handwriting",
+      "id": "github:geoffsmith82/Symposium2023",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -973,12 +908,12 @@
       "reason": "unexpected-status"
     },
     {
-      "id": "github:goedelsoup/yidam",
+      "id": "github:gok9746/ai-receipt-vat-automation",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:gonzalezpazmonica/Savia2",
+      "id": "github:Golden0Voyager/mimo-free-api-mcp-continued",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -988,22 +923,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:GooDAnDReaDY/VoiceDeck",
+      "id": "github:google-deepmind/gbench",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:GrinZero/super-looi",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:goozcena-gnl/devops-tools-catalog",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:graphvein/graphvein",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:griffin-it-consulting/aws-ai-business-automation",
+      "id": "github:Grolea-HQ/paperclip-blueprints",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1013,17 +943,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:guess-guess-who-i-am/task-evidence-lab",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:guihuashaoxiang/FreeLLM-API-KeyHub",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "license-metadata-unavailable"
     },
     {
-      "id": "github:h5box/Nihilo",
+      "id": "github:guilhermecamaratta/ai-partner-operations-resolution-lab",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:guilhermecamaratta/ai-payment-approval-operations-lab",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:guilhermecamaratta/ai-retail-growth-strategy-lab",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:GuiMiran/spectra",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:hagora30/JabartiLLM",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1033,22 +978,27 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:haoxuantang500-boop/QuoteRowCheck",
+      "id": "github:HAN102300/dsh-bot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Harsh22-06/ferrum-llm",
+      "id": "github:Harrypatria/ui-medic-skill",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:HarshDubey23/SELLABLE",
+      "id": "github:Harshcombo50548/OpenFovea",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:harshil-sorathiya/ai-engineering-compendium",
+      "id": "github:harumiWeb/exstruct",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:hatadong84-design/agent-eval-studio",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1056,6 +1006,11 @@
       "id": "github:hazelthepoetry/metaid-file-system",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:Hebbian-Robotics/rua",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:HeetHappysoul/SIH26100",
@@ -1068,7 +1023,22 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:Herbariaa/ai-prod-bench",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:hertjo/discrete-beckmann-transport",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:highbrow-228/zerofiction",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:HolobiomicsLab/Perspicacite-AI",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1083,12 +1053,32 @@
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:iairu/notepadex",
+      "id": "github:Htkym/sharpdeps",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:iaminyu/caption-tool-benchmarks",
+      "id": "github:huijoohwee/agentic-graph",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:human-in-command/odea",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:HuszarosMark/flintbox",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:HyperHCJ/freellmapi-android-rust",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Hyunnicolou/hyunnicolou.github.io",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1098,22 +1088,32 @@
       "reason": "archived-or-unknown"
     },
     {
+      "id": "github:igor-buzhinsky/ltl-shielded-agents",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:ilan4ever/Dflash-Console",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:imagine-art/OpenFal",
+      "id": "github:ilu-shaa/FireSpotter",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ImranMZ/safesafar-pk",
+      "id": "github:iMEDDOO/spec-driven-toolkit",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:IncognitoGK9/pv-telemetry-drift-digital-twin",
+      "id": "github:imehranasgari/nlp-studio",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:inclusionAI/Uni-merge",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1123,32 +1123,52 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:intigraph/quipu",
+      "id": "github:InfinityRiftMetaMultiverse/freight-dispatch-demo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:iohub/Yagent",
+      "id": "github:InfinityRiftMetaMultiverse/hvac-voice-demo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:isac322/agent-kwin",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:Ishaanrcks/VeriRag",
+      "id": "github:iNguyenQuocDoan/Trailnote",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:its-magdy/evalup",
+      "id": "github:intellinesia/snippet",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jaehyuck46-cyber/flight-delay-pipeline",
+      "id": "github:ionionascu/coding-agent-inspector",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:itsbsiddharth/Detecting-Deception-in-GPT-3.5-turbo--A-MetadataBasedApproach",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:itsbsiddharth/The-Colonoscopy-Test-Peak-End-Bias",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Ivan825/dabba",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:iworkforpurpose/voice-rag-bench",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:jaehyeon-kim/desflow",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1158,17 +1178,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jakbuczarnecki/intergrax",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:jakkarin-promsee/active-sensing-vis",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jan-rodson/open-tren",
+      "id": "github:Jamekriss/KoeSub",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1178,12 +1193,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Jatzo/Otis-AI-Security-Advisor",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Javi3Code/jai_rhizoma",
+      "id": "github:jasonli0226/jas-agent",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1198,17 +1208,22 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jcmaker/prd-maker",
+      "id": "github:jdziat/newt",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jeffma8888/ai-model-routing",
+      "id": "github:jedi-master-council/agentic-security-demos",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jeffthedeveloper/jeffthedeveloper",
+      "id": "github:jenreh/runic",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:JerryPlain/VerdictTree",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1218,27 +1233,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:jiujiudongdong/dispatch-agent",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:jiujiudongdong/drawing-review-agent",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:jjang-ai/jangq",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "license-metadata-unavailable"
-    },
-    {
-      "id": "github:Joel-Todd-Swarm-Mechanics/RustMesh",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:johnGreetme/kytin-harness",
+      "id": "github:JKHeadley/instar",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1248,17 +1243,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Jokejoker-designer/real2dsim",
+      "id": "github:jonaxliang/forge",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:josepjp31/Clothing-Labeling-Kmeans-Knn",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:joses2017smjh/isaac-sim-pruning-workflow",
+      "id": "github:joshuadefreitas/joshuadefreitas.github.io",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1268,27 +1258,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:judexlabs/assize",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:judexlabs/docket",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:judexlabs/inquest",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:judexlabs/miter",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:judexlabs/remand",
+      "id": "github:JSP-IT/ai-workflow-toolkit",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1298,42 +1268,42 @@
       "reason": "unexpected-status"
     },
     {
-      "id": "github:Juxi-Technology/wiki-documents",
+      "id": "github:junkerderprovinz/desktop-goose-unleashed",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:KageRyo/HalfRand",
+      "id": "github:jy-gi/FlowPilot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kai2055/berlin-transit",
+      "id": "github:Jyotsana-Sharma/nobody-noticed",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kanavgoyal898/CLAUDE",
+      "id": "github:kadjimonn-cell/open-ai-can-heal-open-ai-can-harm",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:karnaksp/investment-signals",
+      "id": "github:Kanggratis/hyperist",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kartikkumawat/tarkik",
+      "id": "github:karan3020raj/documind-ai",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Kchmouli/cricsheet-lakehouse",
+      "id": "github:kaushikharsh99/skemora",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kea9997/QALT",
+      "id": "github:Kei-naga/behavvy",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1343,17 +1313,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kentKH245/doc-forge",
+      "id": "github:KHERCHOUCHE-ANOUAR/mawid",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:khush-ahuja/LocalDesk",
+      "id": "github:khoacd78/microwave-rule-dec27",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:khushaljethava/freellm-apis",
+      "id": "github:khozakhulile27-netizen/xyfuss-god-mode",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1363,37 +1333,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kims6305-bjk/chatgpt-web-jjonku-writer",
+      "id": "github:KK4HFJ/lineman",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Kith-Precision-Services/annul",
+      "id": "github:kkm6744/rowvista",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Kith-Precision-Services/kith-incubator",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:kitty191/desk-pilot-mcp",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:kkaziruk/tuktuk-robot",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:kkjjkamal123/acuity",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:knbtz65v2c-pixel/guarded-auto-skills",
+      "id": "github:KlebersonDuarte/safetyvision",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1408,17 +1358,82 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kroqdotdev/webhooks-cc",
+      "id": "github:kornia/kornia",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:kratos0718/agentdesk",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:kryptobaseddev/akb-core",
+      "id": "github:krhrishabh14/INK-N-LENS-BY-SARVAM-AI",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Kylrix/kylrix",
+      "id": "github:kslive/strix-halo-tp",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:kstruzzieri/go-llm",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:ksy2728/toleranceqa-manufacturing-qa",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:kuotunyu/stock-cockpit",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:kzkz137806/aethmere",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/avro-typescript",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/iceberg-catalog",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/iceberg-typescript",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/lakehouse-ecosystem-docs",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/mlflow-typescript",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/ollama-typescript",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/openlineage-typescript",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lakehouse-Typescript/parquet-typescript",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1428,22 +1443,37 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:LAMDA-Tabular/TabKit",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:landedjobs/applied-scientist-and-research-engineer-jobs",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Leb947/modernbert-multi-task-studio",
+      "id": "github:lara-taan/hallucination-detection",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:LeeGyeongPil/hanparse-vl-2b",
+      "id": "github:laurelthejas/travel-guide-assistant",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Lazfiz/photonics-calculators",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:lce52147/lrc-timeline-aligner",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:leochen0423yz-source/adpulse-ads-transparency-mcp",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:leon1706-lol/Aether-Vault",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1453,22 +1483,22 @@
       "reason": "unexpected-status"
     },
     {
-      "id": "github:libscanner/datamatrix-benchmark",
+      "id": "github:liberation-data/drivine-python",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:lihuanshuai/tiny-coder",
+      "id": "github:lifeiteng/fitskills",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:linker-bot/linkerbot-hand-cpp-sdk",
+      "id": "github:lijy115/PaperFathom",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:linker-bot/linkerbot-transport-cpp",
+      "id": "github:Lin830326/alang",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1478,59 +1508,64 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:LinuxSuRen/awesome-ai",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:linxianchen/agent-video-reader",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:liuzhen2001/LlamaPulse-Studio",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:LlamaToaster/LlamaToaster",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:llxxtt2232/BridgeDualRAG",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:lmflow-ai/lmflow",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:localixai/flowdown",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:LocketKeyLLC/scaffold-engine",
+      "id": "github:logicencoder/second-brain-overview",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:logiover/logiover-mcp-server",
+      "id": "github:Longyuyeee/Long_Editor",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:logmem/logmem",
+      "id": "github:lovshikvinnu/WordWhisper",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:lordgrim-labs/tri-mind-agi",
+      "id": "github:LOWENDLAGANI/Openmi-Android",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:loribel-labs/tabalyst",
+      "id": "github:LucasSantana-Dev/lorekite",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:loupistai/loupist",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "missing-description"
-    },
-    {
-      "id": "github:lpaiu-cs/osk-system",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:lsdefine/ljqinfer",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:luandapipi91/Wa-PiAgent",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ludwig-ai/ludwig",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:lukifer23/Cahokia-98M-MLX",
@@ -1548,7 +1583,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:LuuckyLooka/hasaibeenpwned",
+      "id": "github:Lumonopolis/modellab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1558,7 +1593,27 @@
       "reason": "unexpected-status"
     },
     {
-      "id": "github:M0M0KO/doc-care-platform",
+      "id": "github:MadaraUchiha-tech/fumetti",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:MadaraUchiha-tech/twokey",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:madraset-elshamamsa/ask-zico",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Maffiay/outbound-armor-b2b-domain-kyb-mcp",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:mahamed7/retail-data-warehouse",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1568,52 +1623,17 @@
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:majidershadi/awesome-self-hosted-security-ai",
+      "id": "github:MaksimGalatin/padam-nocturne",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:MajidFathi088/python-lead-intelligence-engine",
+      "id": "github:ManaFryst/flo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:makephysical-netizen/sr18-studio",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:MaksimGalatin/aifa-memory-mcp",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:malikakshit24-web/claimextract",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:mangeshraut712/bolsalon",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Manikantakoushik-1/RetailIQ",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ManOfDiamond/adapt-ai",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:maralski/dory2-metal",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:MarcelRoozekrans/Rag.NET",
+      "id": "github:marcelgb-dev/element-picker",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1623,67 +1643,72 @@
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:MartinFournier/descan",
+      "id": "github:markprovenzano/paired-canary-bench",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:MashaUP/Computer_Vision_Project",
+      "id": "github:MarlenMM/mental-health-guardrail",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mathiha-amreen-mu-data/Enterprise-Payment-Data-Engineering-Fraud-Analytics-Platform",
+      "id": "github:MarlenMM/quantpulse",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Matlan1/localm",
+      "id": "github:massimiliano-caretti/CarlEgid_MCB",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:maxcat1208/InferenceLab",
+      "id": "github:massna-ijaz/Academic-Research-Assistant-Hybrid-RAG-Engine",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:maxgfr/webslm",
+      "id": "github:massna-ijaz/graph-rag-explorer",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mazi3012/Mr-Hydra",
+      "id": "github:Matdata-eu/tripletrail",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:MC5lan/WIN7Harness",
+      "id": "github:matlowai/KVDeck",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mchittineni/fde-from-scratch",
+      "id": "github:maximshilo/pdf-probe",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:melvinmathew9991/people-analytics-automation",
+      "id": "github:mayurajs/mayura",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:memtomem/memtomem-stm",
+      "id": "github:MDalamin5/End-to-End-Agentic-Ai-Automation-Lab",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "missing-description"
+    },
+    {
+      "id": "github:meat-daemon-404/agent-immune",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:meridian-network-33/meridian",
+      "id": "github:memolyn/memolyn-mcp",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:merteygi/photo-organizer",
+      "id": "github:MentX-MedAI/MentX-MedGround-9B",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1693,32 +1718,47 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Mhmd-Gamal/learner-records",
+      "id": "github:michaelkage/Life-Itself",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:miamiacat/solana-breakout-rotation-bot",
+      "id": "github:michidk/divetracx",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:miamiacat/solana-tidegate-bot",
+      "id": "github:micro4tricks-ai/learn-n8n-english",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Mihirbhati18/pactlens",
+      "id": "github:midhatn/harmony-hexagon-v81",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Mike666wq/orca-alma",
+      "id": "github:mihail-gribov/awesome-ai-document-processing",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:MikkoParkkola/nab",
+      "id": "github:MikeysMolecules/visionpsy-unsure-reader",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:mikwiseman/openramble",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Milomilo777/whisper-transcriber-suite",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:minhkoytech/Spark_Tuning_Lab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1728,24 +1768,9 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:MIT-RLX/rlx-models",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:mixpeek/amux",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "license-metadata-unavailable"
-    },
-    {
-      "id": "github:mixpeek/minipeek",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:MizuRyu/decision-router",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -1753,62 +1778,72 @@
       "reason": "unexpected-status"
     },
     {
-      "id": "github:mlhddd/master-stock-prediction",
+      "id": "github:mlihgenel/arm-lab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mobiumdev/mobium-evals",
+      "id": "github:mmogr/gglib",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:moble/quaternion",
+      "id": "github:modelpath-dev/Distill",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:modelscope/FunASR",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:Mocdew/rag-aware-routing",
+      "id": "github:ModernRelay/omnigraph",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:MODSetter/SurfSense",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:moeuu/RadInterAct",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:modelship-ai/modelship",
+      "id": "github:MohammedApsal/llm-logical-integrity-benchmark",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:MOHAMMED-GHANIM-SIDDIQUI/constitution-rag-chatbot",
+      "id": "github:MohammedApsal/rag-evaluation-framework",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mohan-n-swamy/grok-ea-bot-public",
+      "id": "github:MohammedApsal/rag-evaluation-with-ragas",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mojtaba-arvin/voxpipe",
+      "id": "github:MohiMozaffari/Sarcasm_Detection",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:moretea-labs/forge",
+      "id": "github:mokuyoaxis/dsh-iris",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:monoscope-tech/monoscope",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:mori-ikuri/legacy-lab",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:motom001/dms",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:mpegavi/hearclear-mods",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1818,12 +1853,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:mrlupien-ai/free-llm-apis",
+      "id": "github:MrLordCat/llama.cpp-rdna-lab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Mrpangyu1/XYPULSE",
+      "id": "github:mrlupien-ai/free-llm-apis",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1833,17 +1868,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:msoedov/agentic_security",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:MugheesHiader476/Fixflow-",
+      "id": "github:mrveiss/AutoBot-AI",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Muhammad-Rebaal/Research-Work",
+      "id": "github:Muminur/SkyNet",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1853,17 +1883,32 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:mustafasabahy/vetto",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:mvalentsev/awesome-free-ai-coding",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:myfjin/whypass",
+      "id": "github:mw00/project-maya",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:mxsm/rocketmq-rust",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:myon-bioinformatics/TaxOntOy",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:MyOpenFund/myopenfund-mcp",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:mzinga-io/helm-charts",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1873,7 +1918,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:nandanthakur/pqflow",
+      "id": "github:namansharmaaaae/StudyMate",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Nandan-k-s-27/warehouse-rag-evaluation",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1883,27 +1933,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:nano-ros-project/nano-ros",
+      "id": "github:nata2627/msk-rent-market",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:nassersostafa-svg/Ishara-app",
+      "id": "github:nbadino/tabularium",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Nathan3303/nao-fleet",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Navdeesh-Official/Nothing",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:nazeeh111/First-Weights",
+      "id": "github:ncut-d1z/Insect-Inspired",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1911,6 +1951,11 @@
       "id": "github:Ndarrr07/pro-llm-api-hub",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:NeerajKumarBhartiya/Twiggy-Genie",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:nejib1/Free-LLM",
@@ -1923,17 +1968,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:neomundi-io/neomundi-station-public",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:NeuroBrix/neurobrix",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:neurosymbolic-ai/open-medical-reasoning",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1943,32 +1978,62 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ngu-gif/genai-role-playbook",
+      "id": "github:nicedreamzapp/nemotron-omni-mlx",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Nhannguyenus24/jarvis",
+      "id": "github:nielsmadan/slimemold",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:NibrasD/agent-safety-evidence-engine",
+      "id": "github:nikethebike/ETHERION",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:nihatgaribli/AZ-Eval-benchmark",
+      "id": "github:NikitaMikhailov/tiny-llm-esp32",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Nikityyy/lille",
+      "id": "github:ningxialaofnag/knowledge",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:njgymb/diffusers-sculptor",
+      "id": "github:Ninnix/q36",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:nirkem/callscope",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:nithya-prakash/FinSight",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:nithya-prakash/GridCast_ElectricityForecasting",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:nithya-prakash/InferenceStack",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:nitishht/reconpilot",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Nitro-Builds-Yash/optisort",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1978,12 +2043,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:NOTBAD314/2ByteASR",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
+      "id": "github:nullsetlabs/vex-visualizer",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:nulljosh/turing",
+      "id": "github:nuphos/nuphos",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:NYCU-WinLab/strata-p100-deployment",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -1998,12 +2068,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:odysseykernelt/project-convergence",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Ogard-Labs/octant",
+      "id": "github:odeivdson/federated-ai-skills",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2013,7 +2078,22 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:oliveiratc/Grid402",
+      "id": "github:okamyuji/koenote",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:okostiuk1992/mem-construct",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:oktin-labs/oktin",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:omit2c/Synapse",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2021,11 +2101,6 @@
       "id": "github:on-panda/on-panda",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:OnlyTerp/TerpPilot",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:onyx-dot-app/onyx",
@@ -2038,19 +2113,9 @@
       "reason": "missing-description"
     },
     {
-      "id": "github:opena2a-org/opena2a",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:opendevin/opendevin",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "archived-or-unknown"
-    },
-    {
-      "id": "github:Opening-Science/twin-llm",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:openinterpreter/open-interpreter",
@@ -2058,24 +2123,19 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:openkannada/kannada-ocr",
+      "id": "github:opensingularityalliance/community",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:opensec-git/Pi-Bolt",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:Operivora/outfall",
+      "id": "github:orakzai-io/orakzai-io.github.io",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:orime-org/breatic",
+      "id": "github:Orihara-dev/us-congress-hearing-dialogue",
       "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "license-metadata-unavailable"
+      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:orkun-soylu/calivi",
@@ -2083,7 +2143,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:oscarbarberasaez/orbital-worlds",
+      "id": "github:oshtohryn/ragpipeline",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:otabekcoderr/alphabet-learning-app",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2093,17 +2158,17 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ozeripek84/Financial-Reports-Multimodal-RAG",
+      "id": "github:oysters76/lankatax",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pactender/shipment-ai",
+      "id": "github:pakdebejos/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Pankaj837/tinyserve",
+      "id": "github:pakdebejos/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2123,82 +2188,112 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:pardnchiu/Agenvoy",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:parksben/opensider-vscode",
+      "id": "github:parieses/quickdock",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:patchdrawer/handsoff",
+      "id": "github:paulhowever/minute-ten-inference",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pdxvoiceteacher/control-anchor-reviewer-demo",
+      "id": "github:PERSIMUNE/DAIMS",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:petkyletampu28-a11y/tasknet-multitask",
+      "id": "github:phlohouse/phlo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:physmat-lab/gpu-roofline-probe",
+      "id": "github:pietrolizziodev/agent-office-3d",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:physmat-lab/mirror-guardrail-action",
+      "id": "github:Pisit2019/cyroact-demo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:physmat-lab/physmat-4modality-50k-dataset",
+      "id": "github:playv56/research-intelligence-platform",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pilot1992/dsh-plane-annot",
+      "id": "github:popovantondev/LektienPlayer",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pipeshub-ai/pipeshub-ai",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "license-metadata-unavailable"
-    },
-    {
-      "id": "github:pirateface/pirateface_cli",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:plugmere/plugmere",
+      "id": "github:pouyapd/DocStress",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pmackowka/data-pipeline",
+      "id": "github:Pranav-Chaudhari07/AI-Document-Fraud-Detection",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pmackowka/shift-left-data-quality-pydantic",
+      "id": "github:pranaybathini/yapshelf",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ppigazzini/valgebra-planning",
+      "id": "github:Prateek-Pulastya/ai-redteam-workbench",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:PrathamRanka/InferenceLab",
+      "id": "github:PrathamDodhiwala/ALMORA_day_53",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/CAPITRA_day_54",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/CONTAGIX_day_59",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/DISTRESS_day_35",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/FISCAL_day_36",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/INSURIA_day_55",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/MERGEX_day_56",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/STRUCTURA_day_52",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:PrathamDodhiwala/TITAN_day_60",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Prathamesh2640/triage-lens-app",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2208,49 +2303,39 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:premierecopilot/sound-effects-library",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:premmannava/sayshape",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Priyanshu-Aggarwal8/EmbedRoute",
+      "id": "github:PromptPotter/prompt-potter-optimizer",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ProprietaryLegal/pli-volta-builder",
+      "id": "github:pungme/superagent-desktop",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pubbias/pubbias",
+      "id": "github:QivLabs/deepseek-harness-workflow-kit",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pxc1984/apool",
+      "id": "github:qua121/stackchan-simulator",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:pytorch/vision",
+      "id": "github:QwenAudio/Fun-ASR",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:qalarc/tulpa-studio-public",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Qianchangrui/EvoTerra",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:qingqiu-cmd/Keryx",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:R-Hruthvik/meridian-llmops",
@@ -2263,22 +2348,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:R4ULtv/vrammed",
+      "id": "github:Ramadhanpembe/invoice-intake",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ragabondhq/ragabond",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Rahulrc43/kaagaz",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:raitoxlol/teresis",
+      "id": "github:Raxorr/ragornot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2288,9 +2363,24 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:ReddySneha2626/pramaan-ai",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:rikkahub/rikkahub",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:rikkurea-boop/DataForge",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Ritik0835/shopsense-dl",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:RitikChawla197/garnet-ui",
@@ -2298,12 +2388,22 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:RK0297/routegate",
+      "id": "github:rknightion/synthkit",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:rmodi-dev/regional-pathology-data-warehouse",
+      "id": "github:rlNkoo/java-software-engineer-ai-toolkit",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:rmodi-dev/health-data-interoperability-etl-simulator",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:rnyqdz99yx-afk/gsd-turbo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2313,47 +2413,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:RohanS358/DingerBox",
+      "id": "github:RoboDIY-Exam/RoboDIY-Exam",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:rokartur/agent",
+      "id": "github:robotics-study/control_and_optimizatin_basic",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ruler96/akasha",
+      "id": "github:romiluz13/Memongo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:RulerCor/RCEasyControl",
+      "id": "github:roneemedhi/eval-guardrail-launch-gate",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:runtimenoteslabs/floating-tree-1x-dgx-spark",
+      "id": "github:rtrtarun/agent-evals",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:rupeshbharambe24/Gridalytics",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:RustamovAkrom/JARVIS",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:RX5950XT/AxonDeck",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:RxWhizz/Corpus",
+      "id": "github:RustCV/RustCV",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2363,17 +2448,32 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:SaadGameDesigner/GameGuard-AI",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:saadkamal/opensky",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "unexpected-status"
     },
     {
-      "id": "github:sabit-ekin/ml-to-genai",
+      "id": "github:sachncs/kvcompress",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:sachncs/scmle",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
       "id": "github:sagadileep/IronRein",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:sagadileep/night-confidence",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2388,17 +2488,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:sailab-ai/NablaEngine",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:saksham10arora-dotcom/ecx",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:Sam15b/TaxLens",
+      "id": "github:Salehmsa/noortrade-agent-core",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2408,82 +2498,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:sandeepbollavaram/beram",
+      "id": "github:samiarif02/framotion",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:sanidhyaagrawal17/patchsight",
+      "id": "github:Sanflow10/adversary-gate",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:sanjay7978/backbench-app",
+      "id": "github:satyamkumar68/Enterprise-Knowledge-Compliance-Copilot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:santosxxdev/agentic-rag-assistant",
+      "id": "github:sayandgo/game",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:SAOS-3624/dsh-video-storyboard",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:sarollahi/little-monkey",
+      "id": "github:SELER33/LocalGameTranslator",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:sattyamjjain/agent-audit-kit",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:sebastianmlz/docu-struct",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:sebelapetr/sebela.dev",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:seeyaSisyphus/cyberslots",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:SeongminJaden/daedalus-engineering-ai",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:SepehrGhanbari/Ario",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Serennity007/awesome-agent-evals",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Serennity007/awesome-agent-memory",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Serennity007/awesome-local-ai",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Serennity007/awesome-synthetic-data",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2493,14 +2533,9 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:shaeve/stock-summarizer",
+      "id": "github:sfumato-ai/seppia",
       "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ShashankS1011/advanced-hybrid-rag",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
+      "reason": "license-metadata-unavailable"
     },
     {
       "id": "github:shashwatgupta06/reactive-optimizers",
@@ -2508,42 +2543,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:shattradingle/geo-rails",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:shifulegend/claude-ready",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
       "id": "github:shihabshahrier/freelm",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:shijie617/duomika-mcp",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Shravani018/attention-ablation-reliability",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Shubham-Mohite7/IR2RGB-Net",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Shubham-Mohite7/Object-Tracking",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:shun2007/composition-pipeline",
+      "id": "github:ShreyasReddy77/tally",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2553,24 +2558,9 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:siddhant-kishore-28/logfire-transformers-bridge",
+      "id": "github:simplexai-labs/linger",
       "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:siddharthgaur1/openeval",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Sidtyagi001/evallens",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:silverprotocol/AgJSON",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
+      "reason": "license-metadata-unavailable"
     },
     {
       "id": "github:sinhsac/antigravity-web-portal",
@@ -2578,19 +2568,14 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:skyhook-io/radar",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
       "id": "github:skyzh/taskboard",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:sl1126497036/capitalist",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Sma1lboy/rove",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
     },
     {
       "id": "github:Smoffyy/open-quill",
@@ -2598,14 +2583,14 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:smuniharish/learnweave",
+      "id": "github:smolnikov-k/ameli",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:sno-ai/agent-skills",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
+      "id": "github:smy14r/rag-hallucination-bench",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:soentkeblindow/day-ahead-forecast-live-ops",
@@ -2613,27 +2598,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Soeren04/PillTracker",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:SolantisAIApp/solantis",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:song-nguyet/axiom-latentshark",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:song-nguyet/neuralese-stego-sspj",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:song-nguyet/quantum-fisher-neuralese",
+      "id": "github:sohomx/authority-evals",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2643,27 +2608,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Southpawlegend0/EchoSight-Gemplay",
+      "id": "github:Sparkz400/KinematicsSimulation",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Sovai-0/CodeAtlas",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:soyebmohammad03-dev/MEMORIA",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:speleoalex/myagent",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Srijan-t0d0/voice-agent",
+      "id": "github:sriram613/evalforge",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2673,22 +2623,57 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:St-Gonne/extractcheck",
+      "id": "github:sscu-budapest/datazimmer",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:staticbox-co/staticbox",
+      "id": "github:SSS-Sunshine/QwenDive",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:stablyai/orca",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:StarkChristian/StarkLLM",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:stevehetzl/agent-console",
+      "id": "github:stdlogits/core",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:stitaP/buildbanyan",
+      "id": "github:stdlogits/drowse",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:stdlogits/tga-retrofit-experiment",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:stighellemans/meddeid",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:stillcuriouscat/votype",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Streaik/streaik-catalog",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Streaik/streaik-gateway",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2698,37 +2683,22 @@
       "reason": "insufficient-source-signal"
     },
     {
+      "id": "github:study8677/repobrain",
+      "decision": "REVIEW_REQUIRED",
+      "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:SujalAdhikari-Hacker/QR-Stream",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:SunayHegde2006/certified-bias-controllers-for-load-balancing-in-mixture-of-experts",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:SuperagenticAI/superqode",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:superlinked/sie",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:supermeipork/ascend-operator-rag",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:supermeipork/image-description",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:surya-koritala/Glyd",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:Suryadimerantikab/Pennywise-Content-Curator",
+      "id": "github:surakiartsuksri-hub/thai-weather-lakehouse",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2738,12 +2708,27 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Suushian/vox",
+      "id": "github:svetlovtech/capsa",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:SwayamMandhani06/flyash-brick-ai",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:swombat/souls-house",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
       "id": "github:synthetic-sciences/FrontierML",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:SyueFa/H.E.R.A.",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2758,27 +2743,42 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:taichiia/ffr-mcp",
+      "id": "github:tamnd/learn3",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tatsuki-github/whyly",
+      "id": "github:taras-bel/onyxine",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tbrandenburg/agentilogue",
+      "id": "github:tatarsayyar/WinDive",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tejas0111/spanhound",
+      "id": "github:tavenguyen/childsafe-avt-classifier",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:teranos/QNTX",
+      "id": "github:Tech-Athletes/open-notebooks",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Tencent/LoopForge",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:terrificdm/gemma3-12b-sft-trainium",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:thanhphat2609/data-platform-flink",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2788,52 +2788,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:theaiagent/SynthEd",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
       "id": "github:thedotmack/claude-mem",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "unexpected-status"
     },
     {
-      "id": "github:TheFlatRateMovers/theflatratemovers-ai",
+      "id": "github:theexperiencecompany/gaia",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:thehvshah97/LogicAttack",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:therealacaii/codeberth",
+      "id": "github:TheVicky1/PRAMAAN",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ThereWasAYang/dsh-project-automemory",
+      "id": "github:thevilledev/blood-ontology",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:thientd05/serving-rag",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:thylacinehq/docent",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:timothyshen59/min_llm",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:timspam556-debug/Echo-Assistant",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:tjamescouch/bigbabytalk",
+      "id": "github:tjamescouch/hair-trigger",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2843,22 +2823,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tkachuk2222/agent-memory-os",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:Tnsor-Labs/brokoli",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:tokuiten3/otohane",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:tomastech/umpire",
+      "id": "github:tkhshtsh0917/torenia",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2868,52 +2833,42 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tranlynhathao/worldgauge",
+      "id": "github:Toukennn/edge-voice-intent",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tryAGI/Upstage",
+      "id": "github:treeleaves30760/all-code",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tryph0n/hybrid-tracker",
+      "id": "github:TulipFarm/tulipfarm",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Trysac/u938-wasm-image-filters",
+      "id": "github:tuminoid/llm-audit-bench",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Tsuki0102/heritage-food-platform",
+      "id": "github:twdnhfr/basalt-hkv-gx10",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:TTheuPP/NLP-LLM-Orchestrator-FineTuner",
+      "id": "github:ultrastable/ultrastable",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:tunedtensor/TT",
+      "id": "github:UMARMUKTHAR03/bot-assistant",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Tushar-exists/Anuman",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:tywangq/leasehound",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:UmutErayAltay/artemis",
+      "id": "github:unger-robotics/unger-robotics",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2923,27 +2878,67 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:vdaas/ArcFlare",
+      "id": "github:upmo-ai/upmo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Veyllo-Labs/VAF",
+      "id": "github:urakozz/intel-arc-inference-server",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:vicfei/awesome-agentic-ml",
+      "id": "github:usui-y/draft-first",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Victoroide/axiom-engine",
+      "id": "github:vandaimer/pi-threads",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:Viraj97-SL/100-days-of-mlops",
+      "id": "github:varnika211005/Major-Project-NurtureHer",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:vasilypht/anybatch",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:veizikhq/veizik-cuda",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Vernt-app/vernt-examples",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:vhrabar/vhrabar",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:VibeZoo-World/awesome-vibezoo",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:vikonix/Mimora",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:Vinay-Singh-Chauhan/walk_the_plot",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:VinRobotics/model-quantization-recipes",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2953,37 +2948,32 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:vishwanathmuthuraman/vishwanathmuthuraman",
+      "id": "github:visualcommons/ocelia",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:VivekVRobo/vivek-vala-portfolio",
+      "id": "github:voshch/Arena",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:vtavakkoli/ClusterGlyph",
+      "id": "github:wafvocal/ph-address-intelligence",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:vtavakkoli/DFlash-Mini-Lab",
+      "id": "github:wali-eva-cpu/erxiangpo",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:WadeHo/hk-open-data-pipelines",
+      "id": "github:wanderdev0/window-ml",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:waleedmandour/CorpusMind",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:WanX609/PhotoMind",
+      "id": "github:WangJinyangX/langchain-trip-planner",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -2993,17 +2983,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:WAYTECHG/SumProof",
+      "id": "github:watsonryan/Bindy",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:WDRSJ/stellaris-ai-player",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:webbertakken/studio-worker",
+      "id": "github:WayneJin0918/LatentLab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3013,17 +2998,12 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:weiyu199173/KouWen",
+      "id": "github:Wereyu-rus/Rizoma",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:weiyuech/does-the-why-survive",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:WellDunDun/distilldiff",
+      "id": "github:whyiyhw/seek",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3038,7 +3018,7 @@
       "reason": "metadata-gates-passed"
     },
     {
-      "id": "github:wjsghk7664/VoltaXceed-Dense",
+      "id": "github:wjsghk7664/nebius-rooflineops-agent",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3048,12 +3028,22 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:wojciech-bigosinski/transformers-deep-dive",
+      "id": "github:worldflux/worldflux-cli",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:wu-make/face_recognition",
+      "id": "github:wormation/plugin-magento-watch",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:wormation/plugin-n8n",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:wujing88/nuedc-control-research",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3061,6 +3051,21 @@
       "id": "github:wxyhgk/retain-pdf",
       "decision": "REVIEW_REQUIRED",
       "reason": "metadata-gates-passed"
+    },
+    {
+      "id": "github:xberg-io/sdks",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:xianyu-sheng/Xenon",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:XiaoFenglistens/k230-ship-detector",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
     },
     {
       "id": "github:xiaoosi/intelligent-ui",
@@ -3078,22 +3083,7 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:xidianlaoliu/RepoRelay",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:xinzixinzixinzi/robots-and-others",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:xixihhhh/muxgate",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:xmbxmbxmb/makefun-grilled-cheese-recipe",
+      "id": "github:xiu2809xiu-rgb/orderpilot",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3103,27 +3093,42 @@
       "reason": "missing-description"
     },
     {
+      "id": "github:xuediner-source/xueness",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
       "id": "github:XueNianOfficial/OpenSkydive",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:yanmyoaung2004/burmese-nlp-robust",
+      "id": "github:xupeigan/xSuperAgent",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:yagubbx/License-Plate-Detection-OCR",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:yairpatch/flyweight",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:yangnfsq-prog/powertoys-local-reframe",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:yaninkstone/companion-memory-kit",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
       "id": "github:yanstd888/awesome-free-ai",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:yapit-tts/yapit",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:yarx/JassCardEye",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3138,47 +3143,47 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:yassinsolim/caldera",
+      "id": "github:yashsrivastavv/orbyte",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:yearring/yearring",
+      "id": "github:yemsy26/aura-sentinel",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:yesid-dev/transit",
+      "id": "github:yktsnet/ccreel",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ykirpichev/tpu-vs-h100-llm-bench",
+      "id": "github:yktsnet/dotfiles-public",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:ynyetname/humordpo",
+      "id": "github:yunjingyu/TruthBenchmark",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:YSocialTwin/YSocial",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ysr666/dsh-vision-router",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "missing-description"
-    },
-    {
-      "id": "github:yueli901/Sycamo",
+      "id": "github:ZacharySF/kitty",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
       "id": "github:ZackO2o/NaiZi",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "insufficient-source-signal"
+    },
+    {
+      "id": "github:ZackO2o/WenFeng",
+      "decision": "REJECTED_BY_METADATA_GATE",
+      "reason": "license-metadata-unavailable"
+    },
+    {
+      "id": "github:zaki-zzz/Veritas-Context-Lab",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3193,42 +3198,12 @@
       "reason": "archived-or-unknown"
     },
     {
-      "id": "github:zhangkaixuan01/Lumen",
+      "id": "github:zerdastudio/vector-memory",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:zhikunqingtao/zhikuncode",
-      "decision": "REVIEW_REQUIRED",
-      "reason": "metadata-gates-passed"
-    },
-    {
-      "id": "github:zimiDev/socimorrow",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ZJoker10/study-copilot",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:zlsgenius-eng/NM999",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:ZoroZoro95/kiski-baat",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
-    },
-    {
-      "id": "github:zpoint/vibe-seller",
-      "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "missing-description"
-    },
-    {
-      "id": "github:zqk-os/zqk",
+      "id": "github:Ziqi/clinproof",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
@@ -3243,14 +3218,14 @@
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:zwaan-labs/zwaan-inference",
+      "id": "github:zyforsure/VeriSpec",
       "decision": "REJECTED_BY_METADATA_GATE",
       "reason": "insufficient-source-signal"
     },
     {
-      "id": "github:zyvorai/note",
+      "id": "github:zzet/gortex",
       "decision": "REJECTED_BY_METADATA_GATE",
-      "reason": "insufficient-source-signal"
+      "reason": "missing-description"
     }
   ]
 }
