@@ -467,3 +467,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 - W83 (2026-12-27): three independently pinned documentary sources for synthetic uncertainty evaluation, simulated logistics analytics and scientific verification; six Git-blob SHA1 and SHA256 matches. No autonomous real-world decisions, live staffing, private document mutation, host hooks, provider calls, data or model rights, runtime, license compliance, security or commercial approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE83_2026-12-27.json.
 
+
+- W84 (2026-12-27): four independently pinned source-grounded memory architecture documentary references; nine Git-blob SHA1 and SHA256 matches. No private dialogue capture, session read, import, provider calls, host installation or hooks, data or model rights, runtime, license compliance, security, cost or commercial approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE84_2026-12-27.json.
+

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-27",
+  "scope": "Four independently pinned documentary sources for source-grounded memory architecture. No private dialogue capture, session read, import, provider calls, host installation or hooks, data or model rights, runtime, license compliance, security, cost or commercial approval.",
+  "records": [
+    {
+      "id": "github:lpaiu-cs/osk-system",
+      "canonical_repository": "lpaiu-cs/osk-system",
+      "repository_id": 1248812734,
+      "source_pin": "4d0af5bba60f9e0c605dc4afff7deb7c154b9211",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "eb654eb874f628ca635f0d064724c6c309337292",
+          "bytes": 1065,
+          "sha256": "cd9278d0393ffafc29263279fc2759db66966faebb00090d4821ff071f8eebd5"
+        },
+        {
+          "path": "README.md",
+          "blob": "67b1dd4f7e2b41990f8ac54089c1203f0f615a82",
+          "bytes": 14591,
+          "sha256": "3f6028f091b841777bb7501434fa026a21e44ce6ce55f7bef753e5f8802c29ef"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:raitoxlol/teresis",
+      "canonical_repository": "raitoxlol/teresis",
+      "repository_id": 1467701903,
+      "source_pin": "02d6d3e0dfac5e1928a3d6078fa676d979c0cffd",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "README.md",
+          "blob": "8f38317fb6e1c26529c178582aba7e45ab81d1e7",
+          "bytes": 16555,
+          "sha256": "6c5e6ffd875d00cb9c42f13417933f2f88bfe707056c7443f4610e3bf27040b5"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:parth271216/repostride",
+      "canonical_repository": "parth271216/RepoStride",
+      "repository_id": 1506163664,
+      "source_pin": "6fa96be8526cd2222af3a9dbdc3517e613398cc2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "7b836a64b443e125464d672f4b98e4590988515c",
+          "bytes": 1104,
+          "sha256": "ec55cd86ba1b4e9c2da808d8b24fe61bf1b8f80c8ee224a412d5dce91062c1fa"
+        },
+        {
+          "path": "README.md",
+          "blob": "3c885c937718284110a54bbc20844591821f9c79",
+          "bytes": 9638,
+          "sha256": "5074fa539c6ded67b2dbf5816b57952d09ecd0cd135fd10cca4cf6d0ea19553d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:zelos02/memweave",
+      "canonical_repository": "Zelos02/MemWeave",
+      "repository_id": 1483027749,
+      "source_pin": "6cde5cb64516475942826a7b6d28e60755a43349",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "18bf2fe7d77b6abd3bb82150f49153e9b1cb3016",
+          "bytes": 11351,
+          "sha256": "4b10fddbccc990679b38fb6088f43d8690672d894efefe915f1262d9d1a85a94"
+        },
+        {
+          "path": "README.md",
+          "blob": "7362c3e447c86d34402c14713b16f7b2f8caae4c",
+          "bytes": 37272,
+          "sha256": "b88683e3fa60ac3911f8d0c352b8c2970be199c53539b4ecfb7d7644a925df31"
+        },
+        {
+          "path": "README_EN.md",
+          "blob": "79e8faf02201020f6d84f92d0ce4c9fad6519307",
+          "bytes": 38522,
+          "sha256": "28200f206d7dd29b92ea52061b61f427f1a7b2646bd73c9ab3955a5b076adf11"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
