@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "3 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:adilshamim8/ai-engineering",
+      "canonical_repository": "AdilShamim8/AI-Engineering",
+      "repository_id": 1209441751,
+      "source_pin": "416d12f0972b6d1629b385a1a357691703d22823",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "674ecf0db2d1f786c6ccff37f15e1c27ad2cb168",
+          "bytes": 16164,
+          "sha256": "b7ae9c63cca24ca55546c6d42d2ed70126705839b4943c26aef189ba3f4b95ad"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b55bcfadbe339949a9e48fc0399a81debdca7d6f",
+          "bytes": 1068,
+          "sha256": "d88a261fa455c14375941f0718d833ad0b624c2d96e344a8738348b447bf22b2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ugurshelby/northstar",
+      "canonical_repository": "ugurshelby/northstar",
+      "repository_id": 1461691584,
+      "source_pin": "0839c99142bf6f3746ab9f1591565f54a819ca58",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4804d20057a3c2587ef963cc140af796949f22b1",
+          "bytes": 10802,
+          "sha256": "0d19f806285708c98588a2d297f620d0b192aeb3774f81f7b51b9168b7678169"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d471e8e1eb5983948288e216538ad68ed68a3e2c",
+          "bytes": 1079,
+          "sha256": "c045c54d948fd3ef1b8c1a44444dcde2d9802eb80c9ebf308e5cb5613a6268be"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:gimjungwook/claude-code-codex-handoff",
+      "canonical_repository": "gimjungwook/claude-code-codex-handoff",
+      "repository_id": 1508421730,
+      "source_pin": "486cc98ab89557f759a2593750c1663a420467ee",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "48f8f09bcb7c1b855b87855b624806a0bec077a0",
+          "bytes": 12501,
+          "sha256": "33236e19c36dfb2c7ab8181a6153a60c5953fef651f5821c288c26468dc586f9"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "05e4b906c9774ffceb70b2a8c1ad0fc51c8c4d51",
+          "bytes": 1069,
+          "sha256": "d1943f3da585fd236b18d5d5d94411ce1b0ea025a5076e2401e3837ad970e0ef"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
