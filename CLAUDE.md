@@ -536,3 +536,6 @@ Eight independent public documentary references added: AI education and engineer
 
 ## W94 and W95 and W96 — Source-only review (2026-12-27)
 16 independently reviewed public upstream documentary references added. Catalogue 1,925 unique sources and 1,940 sitemap URLs. 32 pinned README/root terms exact Git SHA-1 and SHA-256 matches; receipts `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE94_2026-12-27.json`, `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE95_2026-12-27.json`, `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE96_2026-12-27.json`. Runtime/security/license compliance NOT_RUN. No installation, rights clearance, private data sync or token savings claim. Existing Bootstrap and metadata refresh unchanged. Rollback: revert W94–W96 source-only release.
+
+## W97 and W98 — Source-only review (2026-12-27)
+9 independently reviewed public upstream documentary references added. Catalogue 1,934 unique sources and 1,949 sitemap URLs. 18 pinned README/root terms exact Git SHA-1 and SHA-256 matches; receipts `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE97_2026-12-27.json`, `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE98_2026-12-27.json`. Runtime/security/license compliance NOT_RUN. No installation, rights clearance, private data sync or token savings claim. Existing Bootstrap and metadata refresh unchanged. Rollback: revert W97–W98 source-only release.
