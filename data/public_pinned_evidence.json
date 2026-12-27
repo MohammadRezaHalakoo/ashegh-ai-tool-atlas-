@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1883,
-    "pinned_records": 1849,
-    "pinned_documentation": 1774,
-    "pinned_root_terms": 1848,
-    "single_reported_root_label": 1764,
+    "public_catalogue": 1887,
+    "pinned_records": 1853,
+    "pinned_documentation": 1778,
+    "pinned_root_terms": 1852,
+    "single_reported_root_label": 1768,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1927,
+    "accepted_receipt_rows": 1931,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2695,
-    "receipts": 116,
+    "receipt_rows": 2699,
+    "receipts": 117,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -19277,6 +19277,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:duyvuleo/awesome-reliable-text-to-sql",
+      "source_pin": "e2927ee3dcc8813ad6d9c89b114b35ab19777abf",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE87_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/duyvuleo/awesome-reliable-text-to-sql/blob/e2927ee3dcc8813ad6d9c89b114b35ab19777abf/README.md",
+          "blob_sha": "53d8d9c7d7f9bfb0bf0f0e5e8fb2f934adc30705"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "CC0-1.0",
+        "reported_labels": [
+          "CC0-1.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/duyvuleo/awesome-reliable-text-to-sql/blob/e2927ee3dcc8813ad6d9c89b114b35ab19777abf/LICENSE",
+            "blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:dyeto/symod",
       "source_pin": "190bc05bf205129e91f785efadccaa2308f35611",
       "receipt_date": "2026-12-24",
@@ -38016,6 +38054,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:lukeslp/awesome-accessibility",
+      "source_pin": "122211d401f2b780a82df742ed345ec5528f94fb",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE87_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/lukeslp/awesome-accessibility/blob/122211d401f2b780a82df742ed345ec5528f94fb/README.md",
+          "blob_sha": "d18806618ac60a390bc9c5e0300843944ae57712"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "CC0-1.0",
+        "reported_labels": [
+          "CC0-1.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/lukeslp/awesome-accessibility/blob/122211d401f2b780a82df742ed345ec5528f94fb/LICENSE",
+            "blob_sha": "bbfae19f6d6da1a602e7c9155eac8a64131718af"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:luncosim/lunco-sim",
       "source_pin": "c00afa5c8e7131d2c3abf5d7e6161550b94f7b48",
       "receipt_date": "2026-12-21",
@@ -56393,6 +56469,82 @@
             "kind": "root_terms_file",
             "path": "LICENSE",
             "url": "https://github.com/Serennity007/awesome-agent-evals/blob/d6406e09b00a9c3d13204baf5d896ba504639ff5/LICENSE",
+            "blob_sha": "c98ee512f4bbf47910f842381d6a9966df3b3778"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:serennity007/awesome-agent-memory",
+      "source_pin": "2b5af76f849126f13e23ab6dd8b6ba398d477826",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE87_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Serennity007/awesome-agent-memory/blob/2b5af76f849126f13e23ab6dd8b6ba398d477826/README.md",
+          "blob_sha": "b4e005deab242f446fdcb331ddb43214f9b823ab"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Serennity007/awesome-agent-memory/blob/2b5af76f849126f13e23ab6dd8b6ba398d477826/LICENSE",
+            "blob_sha": "c98ee512f4bbf47910f842381d6a9966df3b3778"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:serennity007/awesome-llm-reasoning",
+      "source_pin": "e888939fbab92c3232fe3db10eee6266a5ca1bc7",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE87_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Serennity007/awesome-llm-reasoning/blob/e888939fbab92c3232fe3db10eee6266a5ca1bc7/README.md",
+          "blob_sha": "17b23b42af614a9ebfb8508dd5e97567f086d460"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Serennity007/awesome-llm-reasoning/blob/e888939fbab92c3232fe3db10eee6266a5ca1bc7/LICENSE",
             "blob_sha": "c98ee512f4bbf47910f842381d6a9966df3b3778"
           }
         ],
