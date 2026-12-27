@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-28",
+  "scope": "Independent public upstream source-only documentary reference; no runtime, service or rights approval.",
+  "records": [
+    {
+      "id": "github:hossein1376/ingot",
+      "canonical_repository": "hossein1376/ingot",
+      "repository_id": 1453805347,
+      "source_pin": "7b9ed758eef00fbfd5298c73c72bca649679ed05",
+      "root_license": "MIT OR Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9343442c0a270517c70b39776dca60a17da58aa5",
+          "bytes": 9259,
+          "sha256": "1a94842d02712a22ce7e27de75849ac5bae0743581dc28a6f756e85a7f1357ae"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "blob": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+          "bytes": 10847,
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "blob": "841560a9f04f323ccffcff0d2e4fa72c8bc38916",
+          "bytes": 1074,
+          "sha256": "948e560c399e35c38aa0b1a86b77f8b09bed43dc2745b59e5781dd8330c15aa6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "Documentary systems-language and compiler checks for explicit memory/resource handling; dependencies and compiler runtime not tested."
+    },
+    {
+      "id": "github:notsyncing/sycl-infer",
+      "canonical_repository": "notsyncing/sycl-infer",
+      "repository_id": 1403080569,
+      "source_pin": "87f777138722b073995159c10314eccb711f1491",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8a3e54e60151589f61362dc113594058606b97f9",
+          "bytes": 25711,
+          "sha256": "267ca456dcf415689fa0d0515b345424e7089c2042c5f31beb635e40ddb1c47a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e788372c5acf8ed29cc6e37554d273ce24a9de01",
+          "bytes": 1067,
+          "sha256": "ad8c6014635a983098d7f9487cefcc30a4e9e66c93434b94e0f103b9610d84f9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "Experimental local SYCL inference engine documentation for GGUF models and device evaluation; model rights, HTTP permissions and performance unverified."
+    },
+    {
+      "id": "github:miri-lang/miri",
+      "canonical_repository": "miri-lang/miri",
+      "repository_id": 84775997,
+      "source_pin": "90b64fda632d897a100b74fa48407da23703ab4a",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9ce9d471188eef3c2a2f036e07e2bd4408343db4",
+          "bytes": 9950,
+          "sha256": "df2fb8356343c94c1a5d7af6296e3b77b3db0b5c992bb5d8c7af0055462bd7b9"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c0f7c461514bba6eeace7e1f35643c11f6487b82",
+          "bytes": 11350,
+          "sha256": "eb1e90019da3f2855aaaac4743d3c44f615be2b66f8eeb6fd717a2dfb4946f2b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "Documentary GPU-first compiled language and static checking examples; compiler, binaries, compatibility and runtime not tested."
+    },
+    {
+      "id": "github:jittor/jittor",
+      "canonical_repository": "Jittor/jittor",
+      "repository_id": 248248401,
+      "source_pin": "988dc0afb34ad6264b5d680b570c2c39d56652a3",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7937983b9ca812824eed0a9faa388c059d8b75ff",
+          "bytes": 7647,
+          "sha256": "c8587dd5ababf7f9fbe9c70208896bf918d98fd3152b56c79588ea96abe47b33"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "f6436a57a4099b19a245b8d29529cb785e686685",
+          "bytes": 11410,
+          "sha256": "8b18f18c9c43b17e6e2bcdefc8df9d423c12e6769d5d13cf6a46fed31e7e1666"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "Deep-learning framework documentation for JIT compilation, automatic differentiation and device execution; model, hardware and runtime not approved."
+    },
+    {
+      "id": "github:i-xul/self-hosted-llm-infrastructure",
+      "canonical_repository": "i-xul/self-hosted-llm-infrastructure",
+      "repository_id": 1317652623,
+      "source_pin": "37c9f817aa2bfcef976f8c7def3901f14c31ef19",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7a6dfe11ac2dff2d163a73e715cfd3a1084a2fbf",
+          "bytes": 9846,
+          "sha256": "b1c8ed565003d1f54a28e1e3d2cf42465e560d68464dbec080f5387f0e8c12a1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5037f0a9b0a34cec1c2161bea086039c77408186",
+          "bytes": 1063,
+          "sha256": "bece4020d214a493f55640793c60b7b5c90e6012d8322b57d946d5e86883fdac"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "Self-hosted LLM infrastructure architecture notes for local inference and repeatable evaluation; no configuration, network, privacy or benchmark validation."
+    },
+    {
+      "id": "github:zaneham/booth",
+      "canonical_repository": "Zaneham/Booth",
+      "repository_id": 1159122506,
+      "source_pin": "9f6e756dbefeb3f61c57653fcb8d035d1b6ebfb2",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b035e02ef14af66ab12afa33b0765a9297a8ef7a",
+          "bytes": 7717,
+          "sha256": "10bfd8cb577d224fdc125c4b3187a07589c9cb7e89c755715e62e6941bad1f6f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "db6ea121a0678de6c18cf3e6c6751137939b24dd",
+          "bytes": 11342,
+          "sha256": "f1b5e7fb1344153e4d96869ac0effa45038a86a61c951ed6e4e5401623bab027"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "Documentary GPU kernel compiler targeting multiple architectures; emitted binaries, third-party terms and performance claims not validated."
+    }
+  ]
+}

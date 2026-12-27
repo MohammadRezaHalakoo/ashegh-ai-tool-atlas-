@@ -520,3 +520,7 @@ Two independently pinned public README/root MIT-license references added (2018 u
 
 ## 2026-12-28 — Blotato ContentSkills documentary reference
 One canonical source added (2019 unique, 2034 sitemap URLs). Five exact source and terms/manifest Git SHA-1/SHA-256 observations; 24 broad skill folders from complete tree, not 24 verified YouTube-only installed skills. Old moved alias not duplicated, existing official service reference retained, paid MCP/API excluded. No runtime/security/license compliance or asset rights, account action or private data. Receipt: `docs/reviews/PUBLIC_BLOTATO_CONTENTSKILLS_REFERENCE_2026-12-28.json`. Exact CI required.
+
+
+## 2026-12-28 — W119 and W120 source-only review
+Seven independently reviewed public upstream documentary references added (2026 unique IDs, 2041 sitemap URLs). W119 separate manual documentary evidence preserves historical automatic-discovery gate; W120 local-compute/compiler/infrastructure source references only. Fifteen exact README/root terms Git SHA-1/SHA-256 matches (one dual-license project). Receipts `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE119_2026-12-28.json`, `PUBLIC_SOURCE_SYNC_WAVE120_2026-12-28.json`. No runtime/security/license compliance, provider or cloud billing, benchmark, deployment, dependency, model/data rights or private export. Exact CI required before publication.

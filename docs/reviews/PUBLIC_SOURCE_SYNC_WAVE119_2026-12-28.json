@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-28",
+  "scope": "Independent public upstream source-only documentary reference; no runtime, service or rights approval.",
+  "records": [
+    {
+      "id": "github:jeffma8888/ai-model-routing",
+      "canonical_repository": "jeffma8888/ai-model-routing",
+      "repository_id": 1438124575,
+      "source_pin": "73229fa08c6225da65698bc913f5fc6766e56e78",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4b3702254d1d759658aa9b75e25363cd4f634513",
+          "bytes": 182553,
+          "sha256": "9ada78d75544bf031c7bff3b163f13889d832bfdfc85138ebcc36f2ccdaf8075"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e5753cfb6ae284e2b67ccc40498bd4875b664f29",
+          "bytes": 1067,
+          "sha256": "bc3003e6361c825c2c88d4622195bf04a0f59820a735dea575deaf5377c92402"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_note": "New pinned manual README and root terms evidence describes offline evaluation and admission rules; historical route-specific automatic discovery threshold retained, no provider calls, benchmark validation or savings claims.",
+      "historical_public_disposition": "EXCLUDED_PINNED_DISCOVERY_GATE (route-specific automatic discovery, unchanged)",
+      "manual_review_basis": "New independently verified pinned documentary source evidence; offline example only, no provider costs or benchmarks validated."
+    }
+  ]
+}
