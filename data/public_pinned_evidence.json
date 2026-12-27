@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2013,
-    "pinned_records": 1979,
-    "pinned_documentation": 1904,
-    "pinned_root_terms": 1978,
-    "single_reported_root_label": 1894,
+    "public_catalogue": 2014,
+    "pinned_records": 1980,
+    "pinned_documentation": 1905,
+    "pinned_root_terms": 1979,
+    "single_reported_root_label": 1895,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2057,
+    "accepted_receipt_rows": 2058,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2825,
-    "receipts": 149,
+    "receipt_rows": 2826,
+    "receipts": 150,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -23939,6 +23939,44 @@
             "path": "LICENSE",
             "url": "https://github.com/FluentHaze/ViewCheck/blob/0a26f81e18046de1e38db02fac2cd326f3adb2f6/LICENSE",
             "blob_sha": "467c08b3fd5285cbafde0e7b66cf11512f059077"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:fluidsynth/fluidsynth",
+      "source_pin": "9a6d7c0df06dc87aa2f6ea302b00c4a89ba087df",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_AUDIO_SOURCE_REFERENCE_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/FluidSynth/fluidsynth/blob/9a6d7c0df06dc87aa2f6ea302b00c4a89ba087df/README.md",
+          "blob_sha": "4944435ac749799045798852ba024eb6ac993106"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "LGPL-2.1",
+        "reported_labels": [
+          "LGPL-2.1"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/FluidSynth/fluidsynth/blob/9a6d7c0df06dc87aa2f6ea302b00c4a89ba087df/LICENSE",
+            "blob_sha": "f6683e74e0f0130f246dbf7054f4cacc88ca84b0"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
