@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:decimal-labs/regression-check",
+      "canonical_repository": "decimal-labs/regression-check",
+      "repository_id": 1332339748,
+      "source_pin": "97afb2a692209a2ecc5d9cf5203863171e53112b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "909e2b7f07b7df2c45a60b693ccc986d852c0496",
+          "bytes": 14423,
+          "sha256": "94ab6f7d84282a3414943b8e6f64113b2537cc85fc3504c758813fb06ce944cb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ccd8ae220bce340a25d1f3fbab4f3b3d742b79d4",
+          "bytes": 1066,
+          "sha256": "e9c067b58e40bf8f44d32b126787eeef2a79b5e073e9ba8cbf1488751a4cf562"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:anupsahoo/trust-layer",
+      "canonical_repository": "anupsahoo/trust-layer",
+      "repository_id": 1499072186,
+      "source_pin": "b4750d778e6967d7270776f0851cdd1a08ce5144",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "44d18b0a1515d07d5f90d5c52cd089184b08b55e",
+          "bytes": 40676,
+          "sha256": "8cffb2db24a4322d158dfaf39fa08d362a40f45093c0dad66ebe53e4a2ef5472"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:crystalknife/agent-reliability-lab",
+      "canonical_repository": "crystalknife/agent-reliability-lab",
+      "repository_id": 1407093954,
+      "source_pin": "aa10aac34b3fb4e2a2207fdf4975e607e3178814",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "674fd10c03d49aedfba661810be19f57424e905e",
+          "bytes": 22955,
+          "sha256": "21bc6c643ba57437ef81d6d6fed8e7de7b2265801bc89bcfccea72a834aa5915"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:nibrasd/agent-safety-evidence-engine",
+      "canonical_repository": "NibrasD/agent-safety-evidence-engine",
+      "repository_id": 1475991753,
+      "source_pin": "ef469957a4c6a7f71843fdc86d514154f2ee8dd4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "17d77b02a91f752499de8d21c56d91bd450077a2",
+          "bytes": 22192,
+          "sha256": "218677e2c7d2dbb0bb49850f547a2034b3ae3a3327d85902ae36f88573bc66cc"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "80d91b84326453997e94994f603939531a0c3d65",
+          "bytes": 1105,
+          "sha256": "ec39617f61f6127b946b68a9476b81e3519c4fe1c4916a73321be928d92798d2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
