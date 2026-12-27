@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-27",
+  "scope": "Six independently matched public upstream documentary references only. No private source, user data, account actions, runtime, certification or rights clearance.",
+  "records": [
+    {
+      "id": "github:mrdoob/three.js",
+      "canonical_repository": "mrdoob/three.js",
+      "repository_id": 576201,
+      "source_pin": "9f75186752b0f456519e854f49f326e368bfa956",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7237aa514f305d2e3011a984673c07921076e2b6",
+          "bytes": 2969,
+          "sha256": "d553d824625a07d7690de93af6f8daf13d6aaed42700929d7ce4e725fa5ef10d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8ada2a5f982916b0ba4b7a0aa7de347587e745d7",
+          "bytes": 1081,
+          "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:astral-sh/ty",
+      "canonical_repository": "astral-sh/ty",
+      "repository_id": 976731654,
+      "source_pin": "aca0f46bb44c8d96bca178c74fb43d4b96f473ac",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "812617c4de4bd741d4287934aa7ffff7b8deb001",
+          "bytes": 5246,
+          "sha256": "6a893cc71b2073becd26cd070156226169492f81a642582916acfa7a2949e93e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "014835144877ea9c926d027ece3e1a26290cf481",
+          "bytes": 1077,
+          "sha256": "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:google/anneal",
+      "canonical_repository": "google/anneal",
+      "repository_id": 1470611610,
+      "source_pin": "67c96c46aa870c93d8bb0d4df4c82c163db879af",
+      "root_license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "94e85002b7c4e48d73c8785585988c1f8d9505d0",
+          "bytes": 12663,
+          "sha256": "63d3865f6ee3dee0508ae29fb756b0d9f776666fccb8e625a42138f9db94909e"
+        },
+        {
+          "path": "LICENSE-BSD",
+          "blob": "7ed244f42dce8ae75632684206f3ef237165119b",
+          "bytes": 1275,
+          "sha256": "83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "blob": "cbe6828888c1c4c4ac30056633ea97387508370a",
+          "bytes": 1059,
+          "sha256": "24fa231567ace7e0cdd96e5b2e649b0445d280710f7018d01ba6411e06aa641e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:datadog-labs/ephyra",
+      "canonical_repository": "datadog-labs/ephyra",
+      "repository_id": 1422246121,
+      "source_pin": "4849eada64c65f004be7bda24d65ad82f45da88a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a37a28b21b5427b55fa02ba48949d8683908148a",
+          "bytes": 8351,
+          "sha256": "0062f219cdce3cb855ab437d21356e58c67280ce87cbd5fbc318a72299d78f6c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c8bc7f253815b095dc4d7fa7ac9ccb7b7942b48f",
+          "bytes": 1070,
+          "sha256": "1339eedb15d8ab7927e011b28d8102a461bae25ca36a0c3489d0916e43650fb1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:mattzcarey/everystate",
+      "canonical_repository": "mattzcarey/everystate",
+      "repository_id": 1455880616,
+      "source_pin": "61f81d114696a8c0bf35ce09609346890940fa30",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "89104388bc16c492977e15012cd2d23b968e15c6",
+          "bytes": 31200,
+          "sha256": "7a1cd18d5ee47dbcee71dcfe69dbd48a3d351086fc184c9db1cec5beba5cb8e0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "72f25f4b5edcafc4627ef0d1b56424deffa4574d",
+          "bytes": 1067,
+          "sha256": "eee04a9c71bce82a3790671883adead3fe68714d31d4a3ea0acfcd02996f0c73"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:deadinternetstudios/unslop-godot",
+      "canonical_repository": "DeadInternetStudios/unslop-godot",
+      "repository_id": 1482277955,
+      "source_pin": "64115df06029998727d5a24ea667c3fc508948c4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f3c2ed48a9842e45c986fe8afcf30bd367a39623",
+          "bytes": 16369,
+          "sha256": "a356e9e4d39236e8308acdb3e48610ed5fd21a45fa947722529f71b05baac559"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "008844b1866c6cfe215f04eed6c12ff67b04677a",
+          "bytes": 1070,
+          "sha256": "8155690e9bae759fb39f7a56c24abdfab56a74f416091f9b0b4a63690a401de2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
