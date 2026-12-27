@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "scope": "Five independently pinned documentary sources for DevOps catalogue metadata, synthetic model monitoring, agent-evaluation taxonomy, correctness-first benchmark methodology and fictional support workflow architecture. No external data or account access, operational integration, source execution, provider calls, model weights, hardware results, runtime, license compliance, security, cost or commercial approval.",
+  "records": [
+    {
+      "id": "github:goozcena-gnl/devops-tools-catalog",
+      "canonical_repository": "goozcena-gnl/devops-tools-catalog",
+      "repository_id": 1321575833,
+      "source_pin": "1b9ac8aa1fa1af0b025ae4ef5063ffd9ff3d78b5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "3e32e280664a883f1302c47ca5884072a9c8a14c",
+          "bytes": 1069,
+          "sha256": "814f6bc91d703d46a155578970b28b3804fe4b27f88353e76d8eb43f82c964d6"
+        },
+        {
+          "path": "README.md",
+          "blob": "b3c97b8defa94347f047b02bc70ff62583b3711c",
+          "bytes": 12150,
+          "sha256": "3a29b8fb6d494090275f6e9310c4fb55df5618b9f974b8ce461d9ca149fc9280"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:alman002/driftwatch",
+      "canonical_repository": "alman002/DriftWatch",
+      "repository_id": 1512471809,
+      "source_pin": "0fa6d5cc60f9a107e27b3b35a2e6bb142a8b055d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "21c7536ebc90dbf5432dcd3c432ebe8489bb3c0a",
+          "bytes": 1065,
+          "sha256": "f02ded46000d3efc6dfb0d128e1e16a87e26037565ed6cf886fcec93d0ec0774"
+        },
+        {
+          "path": "README.md",
+          "blob": "377cabd685647746303118c8b107c97bf6a01468",
+          "bytes": 7474,
+          "sha256": "0645fd5e7519bd954d6f9591300efeb92f12e4302532a8190eb9440d38be5bf2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:serennity007/awesome-agent-evals",
+      "canonical_repository": "Serennity007/awesome-agent-evals",
+      "repository_id": 1512340210,
+      "source_pin": "d6406e09b00a9c3d13204baf5d896ba504639ff5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c98ee512f4bbf47910f842381d6a9966df3b3778",
+          "bytes": 1069,
+          "sha256": "6ec5c4cb09807f36ccb0746988006b027373dd5c9c14add48efa4afcbff026cb"
+        },
+        {
+          "path": "README.md",
+          "blob": "7ed3fd17fa19768cd71b46ed1c45ad3157e24eb4",
+          "bytes": 14794,
+          "sha256": "90a41423840a74cd75e27584b0b1941e302cd6373bdffe22e81addd1a55b596d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:airbate/amebench",
+      "canonical_repository": "airbate/amebench",
+      "repository_id": 1512436869,
+      "source_pin": "1394e21201909aa0821d52a21370d59290da2e48",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "23fc516430587bb0b26209d345435f61ca4e1377",
+          "bytes": 1078,
+          "sha256": "ec39e5888522ed13bc472885106e8339f8852f30abd1a8b49773b177cd43a68a"
+        },
+        {
+          "path": "README.md",
+          "blob": "b21226165af23b74a6b4c280d8058f9d6c5d636e",
+          "bytes": 12533,
+          "sha256": "3c846d82cc66dd095574f4a388c950def1bf519c315a250189d30755f64be7f5"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:lejsmont/deploydesk",
+      "canonical_repository": "lejsmont/deploydesk",
+      "repository_id": 1286436266,
+      "source_pin": "a006f5aeaeca4e5d7a8ad553ee8e8a7718cb7826",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0422ea0d5a5364814cd83765670c5fdac1100272",
+          "bytes": 1071,
+          "sha256": "e8db450580179ce904eac3c0f26f2a18c4216044d0bbf8576bf38b5628143b0d"
+        },
+        {
+          "path": "README.md",
+          "blob": "72dff1e878471bedaefb02551c3a80c609da5fdf",
+          "bytes": 38887,
+          "sha256": "cb89cf8be73066e8fe3fb0f8f38d3b5a3b232c80b4e44e8da779df339edf076b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
