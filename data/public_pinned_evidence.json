@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1865,
-    "pinned_records": 1831,
-    "pinned_documentation": 1756,
-    "pinned_root_terms": 1830,
-    "single_reported_root_label": 1746,
+    "public_catalogue": 1868,
+    "pinned_records": 1834,
+    "pinned_documentation": 1759,
+    "pinned_root_terms": 1833,
+    "single_reported_root_label": 1749,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1909,
+    "accepted_receipt_rows": 1912,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2677,
-    "receipts": 112,
+    "receipt_rows": 2680,
+    "receipts": 113,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -22703,6 +22703,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:fournarin/sortdesk",
+      "source_pin": "b91b1a2c4e2e7ab2ee12d9f57ced27ef46d52a0f",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE83_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/fournarin/sortdesk/blob/b91b1a2c4e2e7ab2ee12d9f57ced27ef46d52a0f/README.md",
+          "blob_sha": "6ca525d4beb1ffb7009acac206dee176dbd4491f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/fournarin/sortdesk/blob/b91b1a2c4e2e7ab2ee12d9f57ced27ef46d52a0f/LICENSE",
+            "blob_sha": "fb82be6c6f45aca55f8ea6ef0dc3bf6da341c2f0"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:frames-sg/j2k",
       "source_pin": "9f9aa6dc1c59cccc2cffb830df06150f15361c7b",
       "receipt_date": "2026-12-24",
@@ -37513,6 +37551,44 @@
             "path": "NOTICE",
             "url": "https://github.com/lucas-puerari/libellula/blob/4b39671f747f53f5f48172690d1e21ee9d2b7d6c/NOTICE",
             "blob_sha": "650b1f0bec391f689d3bdc0eb9a3f7542709d870"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:lucasgssantana/sciresearch-guardrails",
+      "source_pin": "8177e7b809063216fe97c46b84b4c49f71143139",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE83_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/lucasgssantana/sciresearch-guardrails/blob/8177e7b809063216fe97c46b84b4c49f71143139/README.md",
+          "blob_sha": "b5b5550573a542fb7f6797450002e6a303a388ef"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/lucasgssantana/sciresearch-guardrails/blob/8177e7b809063216fe97c46b84b4c49f71143139/LICENSE",
+            "blob_sha": "8632935ba8eeb2a03acbf4429378ba38d09d7775"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -61834,6 +61910,44 @@
             "path": "LICENSE",
             "url": "https://github.com/tombelieber/tomstack/blob/826ee2be3927be98a9e95695a1bd41be5d5ee78f/LICENSE",
             "blob_sha": "03fb6c66986420993c3583fdb194ec5023fc63ea"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:tomd-labs/beyond71",
+      "source_pin": "0d49d1b0758de71959fee3e1beb885df59770e66",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE83_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/tomd-labs/beyond71/blob/0d49d1b0758de71959fee3e1beb885df59770e66/README.md",
+          "blob_sha": "7ee29547b6030efa0addde56c6a212e34db9037f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/tomd-labs/beyond71/blob/0d49d1b0758de71959fee3e1beb885df59770e66/LICENSE",
+            "blob_sha": "1af562d62935cb82c1746b814b671bf84c2b0c9c"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

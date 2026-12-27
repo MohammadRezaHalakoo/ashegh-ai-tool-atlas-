@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "Three independently pinned documentary sources for synthetic uncertainty evaluation, simulated logistics analytics and scientific verification design. No autonomous real-world decisions, live staffing, private document mutation, host hooks, provider calls, data or model rights, runtime, license compliance, security or commercial approval.",
+  "records": [
+    {
+      "id": "github:tomd-labs/beyond71",
+      "canonical_repository": "tomd-labs/beyond71",
+      "repository_id": 1509683002,
+      "source_pin": "0d49d1b0758de71959fee3e1beb885df59770e66",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "1af562d62935cb82c1746b814b671bf84c2b0c9c",
+          "bytes": 1067,
+          "sha256": "14b4613007ada479e4da156c54bb28afb6035f04742314a51d5db5de153b9f1b"
+        },
+        {
+          "path": "README.md",
+          "blob": "7ee29547b6030efa0addde56c6a212e34db9037f",
+          "bytes": 24026,
+          "sha256": "aad14674a888d4d1dcfb7bcd6588a4a34a1cec839b656e79495062cd69bcf219"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:fournarin/sortdesk",
+      "canonical_repository": "fournarin/sortdesk",
+      "repository_id": 1495264673,
+      "source_pin": "b91b1a2c4e2e7ab2ee12d9f57ced27ef46d52a0f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "fb82be6c6f45aca55f8ea6ef0dc3bf6da341c2f0",
+          "bytes": 1075,
+          "sha256": "080f5fd217cd19c181a81b51b609a3d43ef27fb84b5ee7e4d35e9492c277954d"
+        },
+        {
+          "path": "README.md",
+          "blob": "6ca525d4beb1ffb7009acac206dee176dbd4491f",
+          "bytes": 9156,
+          "sha256": "392593d42ecef9f52d24df1809e2e3c5b0f8059b2f6eb28d4aadd56fa366b973"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:lucasgssantana/sciresearch-guardrails",
+      "canonical_repository": "lucasgssantana/sciresearch-guardrails",
+      "repository_id": 1497075632,
+      "source_pin": "8177e7b809063216fe97c46b84b4c49f71143139",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "8632935ba8eeb2a03acbf4429378ba38d09d7775",
+          "bytes": 1087,
+          "sha256": "44ae034ff7b84a97eea634488433243edbcd19ad436ce1f02acf8e8f29df5166"
+        },
+        {
+          "path": "README.md",
+          "blob": "b5b5550573a542fb7f6797450002e6a303a388ef",
+          "bytes": 9423,
+          "sha256": "5f04063e7a262a01494c4ac77eb1c2a17668e535130541ac094b05975b5bd3b1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
