@@ -78,7 +78,32 @@ function makeSeoDraft(config,id){
  if(!p)return null;
  return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_SEO_REVIEW',platform:p.id,paths:p.paths,checks:[...o.common,...p.checks],source_status:o.source_status,sources:[...p.sources,...o.sources],limits:o.limits,indexing_status:'UNKNOWN',runtime_status:'NOT_RUN',installation_authorized:false};
 }
-if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft,eligibleBlueprints,makeBlueprintDraft,makeSeoDraft,makeSecurityDraft,makeExecutionSummary};
+function makeTeamDraft(config,profiles,blueprintId,mode='solo',customerDelivery=false,tier='mvp'){
+ const overlay=config.teamOverlay;
+ const chosen=typeof blueprintId==='string'&&Object.hasOwn(overlay.mapping,blueprintId)?eligibleBlueprints(config,profiles).find(b=>b.id===blueprintId):null;
+ const m=overlay.modes.includes(mode)?mode:'solo',t=tier==='production'?'production':'mvp';
+ const plan={schema_version:overlay.schema_version,draft_type:'NON_EXECUTABLE_TEAM_OWNERSHIP_REFERENCE',blueprint_id:chosen?.id??null,mode:m,tier:t,customer_delivery:customerDelivery===true,status:'REVIEW_REQUIRED',release_status:'HOLD',runtime_status:'NOT_RUN',installation_authorized:false,staff_assignment:'NOT_ASSIGNED',primary_hat:null,hat_types:overlay.hat_types,interaction_modes:overlay.interaction_modes,deliverables:[],required_security_gate_ids:[],security_controls:[],sources:overlay.sources,limits:overlay.limits};
+ if(!chosen){plan.reason='UNKNOWN_OR_INELIGIBLE_BLUEPRINT_REVIEW_REQUIRED';return plan}
+ const ref=overlay.mapping[chosen.id],sec=makeSecurityDraft(config,profiles,chosen.id),bp=makeBlueprintDraft(config,profiles,chosen.id,t);
+ plan.primary_hat=ref.primary_hat;
+ plan.skill_categories=[...new Set([...ref.skills,'security','testing evidence'])];
+ plan.security_controls=[...sec.common.map(g=>({id:g.id,applicability:g.applicability,status:g.status})),...sec.layers.flatMap(l=>l.gates.map(g=>({id:g.id,layer:l.id,applicability:l.applicability,status:g.status})))];
+ plan.required_security_gate_ids=plan.security_controls.filter(g=>g.applicability==='REQUIRED').map(g=>g.id);
+ const acceptance=bp.acceptance.map((gate,i)=>({ref:'blueprint:'+chosen.id+':'+(i<chosen.mvp.acceptance.length?'mvp':'production')+':'+(i<chosen.mvp.acceptance.length?i+1:i-chosen.mvp.acceptance.length+1),criterion:gate,status:'NOT_RUN'}));
+ const opsApplicable=ref.primary_hat==='platform'||sec.layers.some(l=>['devops','cloud'].includes(l.id)&&l.applicability==='REQUIRED')||bp.tree.some(x=>x.path.startsWith('ops/'));
+ plan.platform_operations=opsApplicable?'REQUIRED':'REVIEW_REQUIRED';
+ plan.deliverables=[
+ {id:'blueprint-delivery',dri_role:ref.primary_hat,reviewer_role:'architecture-reviewer',artifact:bp.contracts,acceptance_refs:acceptance.map(x=>x.ref),evidence_required:{en:'Exact commit, versioned contract and applicable acceptance test results.',fa:'کامیت دقیق، قرارداد نسخه‌دار و نتیجه آزمون‌های پذیرش مرتبط.'},status:'NOT_RUN'},
+ {id:'quality-acceptance',dri_role:'qa-owner',reviewer_role:'independent-qa-reviewer',artifact:{en:'Reproducible test and review receipt',fa:'رسید بازتولیدپذیر تست و بازبینی'},acceptance_refs:[...acceptance.map(x=>x.ref),...config.executionOverlay.quality_gates.map(x=>x.id)],evidence_required:{en:'Record result, timestamp and artifact for each applicable gate; review unresolved applicability.',fa:'ثبت نتیجه، زمان و خروجی هر دروازه کاربردپذیر؛ بررسی موارد نامشخص.'},status:'NOT_RUN'},
+ {id:'security-acceptance',dri_role:'security-owner',reviewer_role:'independent-security-reviewer',artifact:{en:'Required security evidence and review',fa:'شواهد لازم امنیت و بازبینی'},acceptance_refs:plan.required_security_gate_ids,evidence_required:{en:'All required controls must pass independent evidence review before release.',fa:'همه کنترل‌های اجباری پیش از انتشار باید با شاهد مستقل پذیرفته شوند.'},status:'NOT_RUN'}];
+ if(opsApplicable)plan.deliverables.push({id:'platform-operations',dri_role:'platform',reviewer_role:'operations-reviewer',artifact:{en:'Operations and recovery plan',fa:'طرح بهره‌برداری و بازیابی'},acceptance_refs:['RELIABILITY',...plan.security_controls.filter(x=>['devops','cloud'].includes(x.layer)&&x.applicability==='REQUIRED').map(x=>x.id)],evidence_required:{en:'Define SLO/RTO/RPO where applicable and verify recovery and deployment evidence.',fa:'SLO/RTO/RPO را در صورت کاربرد تعریف کنید و شواهد بازیابی و استقرار را احراز کنید.'},status:'NOT_RUN'});
+ if(plan.customer_delivery)plan.deliverables.push({id:'customer-delivery-interface',dri_role:'customer-delivery',reviewer_role:'product-owner-reviewer',artifact:{en:'Client requirements and delivery acceptance',fa:'نیازمندی مشتری و پذیرش تحویل'},acceptance_refs:['CONTRACT'],evidence_required:{en:'Client-approved requirements, scoped handoff and signed acceptance when applicable.',fa:'نیازمندی‌های تأییدشده مشتری، تحویل محدود و پذیرش معتبر در صورت کاربرد.'},status:'NOT_RUN'});
+ plan.blueprint_acceptance=acceptance;
+ plan.staffing_rule=m==='solo'?'ONE_PRACTITIONER_MAY_FOLD_HATS_INDEPENDENT_REVIEW_UNRESOLVED':'SPLIT_HATS_ONLY_WITH_WORKLOAD_COGNITIVE_LOAD_AND_DOMAIN_EVIDENCE';
+ plan.independent_security_qa_review='REVIEW_REQUIRED';
+ return plan;
+}
+if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft,eligibleBlueprints,makeBlueprintDraft,makeSeoDraft,makeSecurityDraft,makeExecutionSummary,makeTeamDraft};
 if(typeof document!=='undefined'){
  const config=JSON.parse(document.getElementById('bootstrap-data').textContent);
  const $=id=>document.getElementById(id);
@@ -151,6 +176,19 @@ if(typeof document!=='undefined'){
   for(const [id,t] of Object.entries(labels))$(id).textContent=t;
   sel.replaceChildren(...config.seoOverlay.platforms.map(p=>{const o=document.createElement('option');o.value=p.id;o.textContent=p.title[lang];return o}));if(config.seoOverlay.platforms.some(p=>p.id===prev))sel.value=prev;updateSeoDraft();
  }
+ function renderTeam(){
+  const fa=lang==='fa',d=makeTeamDraft(config,selected(),$('blueprint-select').value,$('team-mode').value,$('team-customer').checked,$('blueprint-tier').value);
+  const t=fa?{'team-title':'تیم و مالکیت تحویل · پیش‌نویس آموزشی','team-mode-label':'نحوه همکاری','team-customer-label':'پروژه مشتری · رابط تحویل اختیاری','team-hats-title':'نقش‌ها و شیوه تعامل','team-deliverables-title':'تحویل‌دادنی، مالک پاسخگو و بازبین','team-draft-label':'پیش‌نویس JSON نقش‌ها و مالکیت'}:{'team-title':'Team & ownership · educational draft','team-mode-label':'Working mode','team-customer-label':'Client project · optional customer-delivery interface','team-hats-title':'Hats and interaction modes','team-deliverables-title':'Deliverables, accountable owner and reviewer','team-draft-label':'Copyable team ownership JSON'};
+  for(const [id,value] of Object.entries(t))$(id).textContent=value;
+  $('team-note').textContent=config.teamOverlay.limits[lang];
+  $('team-mode').options[0].textContent=fa?'فردی · ترکیب نقش‌ها':'Solo · combine hats';
+  $('team-mode').options[1].textContent=fa?'سازمانی · تفکیک با دلیل':'Enterprise · justify separation';
+  $('team-status').textContent=d.blueprint_id?(fa?'الگوی منتخب: ':'Selected blueprint: ')+d.blueprint_id+' · '+d.primary_hat+' · REVIEW_REQUIRED · HOLD':(fa?'الگوی معتبر انتخاب کنید. ':'Select a valid blueprint. ')+'REVIEW_REQUIRED · HOLD';
+  listItems('team-hats',[...d.hat_types.map(h=>h[lang]+(h.id===d.primary_hat?(fa?' · نقش اصلی':' · primary hat'):'')+ ' ('+h.id+')'),(fa?'شیوه تعامل: ':'Interaction modes: ')+d.interaction_modes.join(', ')]);
+  listItems('team-deliverables',d.deliverables.map(x=>x.artifact[lang]+' — DRI: '+x.dri_role+' · '+(fa?'بازبین: ':'Reviewer: ')+x.reviewer_role+' · '+x.evidence_required[lang]));
+  $('team-skills').textContent=(fa?'حوزه‌های مهارتی پیشنهادی (نه نصب‌شده): ':'Suggested skill topics (not installed): ')+(d.skill_categories||[]).join(', ');
+  sourceLinks('team-sources',d.sources);$('team-draft').value=JSON.stringify(d,null,2);
+ }
  function renderSecurity(){
   const d=makeSecurityDraft(config,selected(),$('blueprint-select').value||null),fa=lang==='fa';
   const labels=fa?{'security-title':'پذیرش اجباری امنیت','security-note':config.securityOverlay.limits.fa+' '+config.securityOverlay.licensing_note.fa,'security-common-title':'دروازه‌های مشترک · اجباری','security-layers-title':'دروازه‌های اختصاصی و بررسی کاربردپذیری','security-tools-title':'ابزار و موضوع مهارتی · نصب احراز نشده','security-draft-label':'پیش‌نویس امنیت JSON','security-details-summary':'جزئیات لایه‌ها و ابزارها'}:{'security-title':'Mandatory security acceptance','security-note':config.securityOverlay.limits.en+' '+config.securityOverlay.licensing_note.en,'security-common-title':'Common gates · required','security-layers-title':'Layer gates and applicability review','security-tools-title':'Tools and skill topics · installation unverified','security-draft-label':'Copyable security plan JSON','security-details-summary':'Layer and tool details'};
@@ -160,7 +198,7 @@ if(typeof document!=='undefined'){
   listItems('security-common',d?d.common.map(g=>g.id+' · '+g.title[lang]+' — '+g.required_evidence[lang]):[]);
   listItems('security-layers',d?d.layers.flatMap(l=>l.gates.map(g=>l.title[lang]+' · '+labelsFor[l.applicability]+' · '+g.id+' — '+g.title[lang]+' — '+g.required_evidence[lang])):[]);
   listItems('security-tools',d?d.tools.filter(t=>t.selected_for_required_layer).map(t=>t.name+' — '+t.purpose[lang]+' · '+t.limits[lang]):[]);
-  sourceLinks('security-sources',d?d.sources:[]);$('security-draft').value=d?JSON.stringify(d,null,2):'';
+  sourceLinks('security-sources',d?d.sources:[]);$('security-draft').value=d?JSON.stringify(d,null,2):'';renderTeam();
  }
  function selected(){return Array.from($('profiles').selectedOptions).map(o=>o.value)}
  function render(){
@@ -191,7 +229,9 @@ if(typeof document!=='undefined'){
  $('profiles').addEventListener('input',renderBlueprints);
  $('profiles').addEventListener('input',renderSecurity);
  $('blueprint-select').addEventListener('change',()=>{updateBlueprintDraft();renderSecurity();render()});
- $('blueprint-tier').addEventListener('change',()=>{updateBlueprintDraft();render()});
+ $('blueprint-tier').addEventListener('change',()=>{updateBlueprintDraft();renderTeam();render()});
+ $('team-mode').addEventListener('change',renderTeam);
+ $('team-customer').addEventListener('change',renderTeam);
  $('seo-platform').addEventListener('change',updateSeoDraft);
  for(const k of Object.keys(environmentOptions))$('stack-'+k).addEventListener('change',updateStackDraft);
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.value);$('copy-status').textContent=lang==='fa'?'کپی شد':'Copied'}catch{el.focus();el.select();$('copy-status').textContent=lang==='fa'?'متن را دستی کپی کنید':'Copy the selected text manually'}}));

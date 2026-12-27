@@ -4205,5 +4205,184 @@
         "device QA"
       ]
     }
+  },
+  "teamOverlay": {
+    "schema_version": "atlas-team-ownership/v1",
+    "status": "REVIEW_REQUIRED",
+    "hat_types": [
+      {
+        "id": "product-stream",
+        "en": "Stream-aligned product delivery",
+        "fa": "جریان ارزش محصول"
+      },
+      {
+        "id": "platform",
+        "en": "Platform engineering",
+        "fa": "مهندسی پلتفرم"
+      },
+      {
+        "id": "enabling",
+        "en": "Enabling and capability support",
+        "fa": "توانمندسازی و رفع موانع"
+      },
+      {
+        "id": "specialist-subsystem",
+        "en": "Specialist subsystem",
+        "fa": "زیرسیستم تخصصی"
+      }
+    ],
+    "interaction_modes": [
+      "collaboration",
+      "x-as-a-service",
+      "facilitating"
+    ],
+    "modes": [
+      "solo",
+      "enterprise"
+    ],
+    "mapping": {
+      "frontend-react-ts": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "frontend",
+          "testing evidence"
+        ]
+      },
+      "backend-fastapi": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "backend",
+          "database",
+          "testing evidence"
+        ]
+      },
+      "fullstack-fastapi-react": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "frontend",
+          "backend",
+          "database",
+          "reliability",
+          "testing evidence"
+        ]
+      },
+      "ai-agent-rag": {
+        "primary_hat": "specialist-subsystem",
+        "skills": [
+          "agent harness",
+          "LLM evaluation",
+          "database",
+          "testing evidence"
+        ]
+      },
+      "devops-iac-opentofu": {
+        "primary_hat": "platform",
+        "skills": [
+          "reliability",
+          "orchestration",
+          "testing evidence"
+        ]
+      },
+      "database-postgres-migrations": {
+        "primary_hat": "specialist-subsystem",
+        "skills": [
+          "database",
+          "backend",
+          "testing evidence"
+        ]
+      },
+      "security-assurance-asvs": {
+        "primary_hat": "enabling",
+        "skills": [
+          "security",
+          "testing evidence"
+        ]
+      },
+      "python-cli-core": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "orchestration",
+          "testing evidence"
+        ]
+      },
+      "mobile-expo-react-native": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "frontend",
+          "testing evidence"
+        ]
+      },
+      "api-contract-openapi": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "backend",
+          "testing evidence"
+        ]
+      },
+      "async-events-asyncapi": {
+        "primary_hat": "specialist-subsystem",
+        "skills": [
+          "backend",
+          "reliability",
+          "testing evidence"
+        ]
+      },
+      "ml-lifecycle-mlflow": {
+        "primary_hat": "specialist-subsystem",
+        "skills": [
+          "LLM evaluation",
+          "agent harness",
+          "database",
+          "reliability",
+          "testing evidence"
+        ]
+      },
+      "observability-otel": {
+        "primary_hat": "platform",
+        "skills": [
+          "reliability",
+          "testing evidence"
+        ]
+      },
+      "wordpress-block-theme": {
+        "primary_hat": "product-stream",
+        "skills": [
+          "frontend",
+          "backend",
+          "database",
+          "testing evidence"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "name": "Team Topologies · four team types and interaction modes",
+        "url": "https://teamtopologies.com/key-concepts/"
+      },
+      {
+        "name": "DORA · internal platform as a product",
+        "url": "https://dora.dev/capabilities/platform-engineering/"
+      },
+      {
+        "name": "GitLab · directly responsible individual",
+        "url": "https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/"
+      },
+      {
+        "name": "OpenAI · forward-deployed engineering for customer delivery",
+        "url": "https://openai.com/business/forward-deployed-engineering/"
+      },
+      {
+        "name": "NIST SSDF · secure software development",
+        "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+      },
+      {
+        "name": "NIST SSDF mapping · specify roles and responsibilities (PO.2)",
+        "url": "https://pages.nist.gov/nccoe-devsecops/mapping-ssdf.html"
+      }
+    ],
+    "limits": {
+      "en": "Educational role and ownership planning only: no employee assignments, no claim of external team participation, no actual implementation or approval. Solo means combining hats, not removing independent reviews. Enterprise separates roles only with evidence of workload, cognitive load or domain needs. Customer delivery is an optional interface, not a fifth Team Topologies type.",
+      "fa": "فقط برنامه‌ریزی آموزشی نقش و مسئولیت؛ بدون تعیین نیروی انسانی، ادعای همکاری تیم خارجی، اجرا یا تأیید. حالت فردی یعنی ترکیب نقش‌ها، نه حذف بازبینی مستقل. در حالت سازمانی تفکیک نقش فقط با شاهد حجم کار، بار شناختی یا نیاز تخصصی انجام می‌شود. تحویل به مشتری رابط اختیاری است، نه نوع پنجم Team Topologies."
+    }
   }
 }

@@ -140,3 +140,35 @@ const wpRoute=makeBlueprintDraft(config,['frontend'],'wordpress-block-theme','pr
 assert.equal(wpRoute.blueprint_id,'wordpress-block-theme');
 assert(wpRoute.capability_topics.includes('backend engineering')&&wpRoute.capability_topics.includes('database engineering'));
 console.log('Canonical blueprint layer skill routing PASS');
+
+// Team ownership contract: all blueprints, no implicit staffing or release clearance.
+const {makeTeamDraft}=require('./ui.js');
+assert.equal(config.teamOverlay.schema_version,'atlas-team-ownership/v1');
+assert.deepEqual(Object.keys(config.teamOverlay.mapping).sort(),config.projectBlueprints.map(x=>x.id).sort());
+assert.equal(config.teamOverlay.hat_types.length,4);
+assert.deepEqual(config.teamOverlay.interaction_modes,['collaboration','x-as-a-service','facilitating']);
+for(const bp of config.projectBlueprints)for(const mode of ['solo','enterprise'])for(const tier of ['mvp','production']){
+ const d=makeTeamDraft(config,[bp.profiles[0]],bp.id,mode,false,tier);
+ assert.equal(d.blueprint_id,bp.id);
+ assert.equal(d.mode,mode);assert.equal(d.tier,tier);
+ assert.equal(d.primary_hat,config.teamOverlay.mapping[bp.id].primary_hat);
+ assert.equal(d.security_controls.length,25);
+ assert.equal(new Set(d.security_controls.map(x=>x.id)).size,25);
+ assert(d.required_security_gate_ids.includes('SEC-01'));
+ assert(d.security_controls.every(x=>x.status==='NOT_RUN'));
+ assert(d.deliverables.every(x=>typeof x.dri_role==='string'&&x.dri_role&&x.reviewer_role!==x.dri_role&&x.acceptance_refs.length));
+ assert.equal(d.independent_security_qa_review,'REVIEW_REQUIRED');
+ assert.equal(d.staff_assignment,'NOT_ASSIGNED');
+ assert.equal(d.release_status,'HOLD');assert.equal(d.runtime_status,'NOT_RUN');assert.equal(d.installation_authorized,false);
+ assert(!d.deliverables.some(x=>x.id==='customer-delivery-interface'));
+}
+const teamFast=makeTeamDraft(config,['backend'],'backend-fastapi','solo',true,'production');
+assert.equal(teamFast.primary_hat,'product-stream');
+assert(teamFast.deliverables.some(x=>x.dri_role==='customer-delivery'));
+assert.equal(teamFast.hat_types.length,4);assert(teamFast.blueprint_acceptance.length>1);
+assert(teamFast.deliverables.find(x=>x.id==='security-acceptance').acceptance_refs.includes('SEC-API-01'));
+const missingTeam=makeTeamDraft(config,['backend'],'unknown','enterprise',false);
+assert.equal(missingTeam.blueprint_id,null);assert.equal(missingTeam.status,'REVIEW_REQUIRED');assert.equal(missingTeam.release_status,'HOLD');
+assert.equal(missingTeam.deliverables.length,0);
+assert.equal(makeTeamDraft(config,['mobile'],'backend-fastapi').blueprint_id,null);
+console.log('Team ownership: exact 14 blueprints, 56 mode/tier plans, role and mandatory security preservation, customer interface, unresolved unknown');
