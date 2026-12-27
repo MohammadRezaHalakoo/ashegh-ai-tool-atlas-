@@ -504,3 +504,7 @@ Six independently verified public sources added (Three.js, ty, Anneal, Ephyra, E
 
 ## Targeted audio source — Source-only review (2026-12-27)
 1 independently reviewed public upstream documentary references added. Catalogue 2,014 unique sources and 2,029 sitemap URLs. 2 pinned README/root terms exact Git SHA-1 and SHA-256 matches; receipts `docs/reviews/PUBLIC_AUDIO_SOURCE_REFERENCE_2026-12-27.json`. Runtime/security/license compliance NOT_RUN. No installation, rights clearance, private data sync or token savings claim. Existing Bootstrap and metadata refresh unchanged. Rollback: revert this separate audio source-only release.
+
+
+## 2026-12-27 — Motion-design documentary alternatives
+Two independently pinned public source references added, catalogue 2016 unique records; existing Stickman reference unchanged; all prior HOLD dispositions preserved. Four pinned README/root MIT-license exact Git SHA1/SHA256 matches. No installation, runtime, third-party media, model, voice, asset, cost, commercial or security approval. Receipt: docs/reviews/PUBLIC_MOTION_DESIGN_SOURCE_REFERENCE_2026-12-27.json. Exact CI required.

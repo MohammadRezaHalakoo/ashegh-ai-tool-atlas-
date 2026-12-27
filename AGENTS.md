@@ -531,3 +531,7 @@ Six independently verified public sources added (Three.js, ty, Anneal, Ephyra, E
 
 ## YouTube documentary reference notice
 - Existing Jakeschincariol/youtube-agent-skill manual candidate remains HOLD, runtime NOT_RUN; official pinned README and root MIT license were rechecked. The Ecosystem notice links the existing candidate/source only, without adding a promoted tool, modifying registry counts, copying source, running dependencies, or granting media/account/publishing rights. Exact CI required before publication.
+
+
+## 2026-12-27 — Motion-design documentary alternatives
+Two independently pinned public source references added, catalogue 2016 unique records; existing Stickman reference unchanged; all prior HOLD dispositions preserved. Four pinned README/root MIT-license exact Git SHA1/SHA256 matches. No installation, runtime, third-party media, model, voice, asset, cost, commercial or security approval. Receipt: docs/reviews/PUBLIC_MOTION_DESIGN_SOURCE_REFERENCE_2026-12-27.json. Exact CI required.
