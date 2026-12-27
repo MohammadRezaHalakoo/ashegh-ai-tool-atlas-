@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-27",
+  "scope": "Independent public upstream documentary reference update only; no runtime, service or rights approval.",
+  "records": [
+    {
+      "id": "github:vyralcontent/content-skills",
+      "canonical_repository": "vyralcontent/content-skills",
+      "source_pin": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "74f518919eaad7d7844246bfe6cd1d1a84a02454",
+          "bytes": 6141,
+          "sha256": "d5fa06cb78e2b7c993a6833cd6489aa6ab6ee13f0b238f99cc40908429cc4c22"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b65efd44b80ba60a24f78cfdec0bf90b827bdc53",
+          "bytes": 1062,
+          "sha256": "be8811056fcb4e42ffc633e7d6a81d24891b08df063e58178128c5061257265d"
+        },
+        {
+          "path": "skills/viral-youtube-shorts/SKILL.md",
+          "blob": "bb5efc2f14124d0d922aa679608019b00a25d4e5",
+          "bytes": 11869,
+          "sha256": "871db69fc7fb871630749ad9039daef61e24e411bed022235649a848de96a048"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "PROFILE_UPDATED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "skill_version": "0.1.0",
+      "review_note": "Pattern-based editorial guide only; no fixed algorithm thresholds, guaranteed viral recovery, corpus rights or paid-service entitlement verified. Official metric definitions and exact authenticated channel evidence needed."
+    }
+  ]
+}
