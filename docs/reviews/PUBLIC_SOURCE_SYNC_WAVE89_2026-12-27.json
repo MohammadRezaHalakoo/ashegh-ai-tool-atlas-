@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "Four independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "canonical_repository": "mankidev/antialgorithm",
+      "repository_id": 1457605310,
+      "source_pin": "71e13cd50228f9191d941e969ed5cb4b3f952224",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6e19855bcf4919d08fb2acff7def77664496af33",
+          "bytes": 5783,
+          "sha256": "0785182678b87a52c838c143af75aea5c147f8c077ef6ca4c073822ec9a0cf4e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c733b8b841f262ede8f722a082b304146098062c",
+          "bytes": 1065,
+          "sha256": "c951367e9bd58667a98ab957c3546b59578ebc17d25bff0077635b2fb3c22c59"
+        }
+      ],
+      "id": "github:mankidev/antialgorithm",
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "canonical_repository": "Aaryan1524/Visualize",
+      "repository_id": 1453357079,
+      "source_pin": "7acb74bc8aa800a1290f4f4fcf1f7b352c13e29b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1671f11defdc4510ebdab0925f57057613be153f",
+          "bytes": 25760,
+          "sha256": "ff9c2cec02902d85b7570302d9817fede798104fafd0b757737898211a21092c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "156d86db074635c5253b02d1746caf8e6c0427f5",
+          "bytes": 1063,
+          "sha256": "347f1b25cac6bd6f563a248d91a389d342996b6ea1eb451a6f8ef1f74729ab7d"
+        }
+      ],
+      "id": "github:aaryan1524/visualize",
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "canonical_repository": "fahniazz/shorts-studio-skills",
+      "repository_id": 1462467008,
+      "source_pin": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e93d3962c9835bd272cedd1e94038d271f1fe976",
+          "bytes": 15661,
+          "sha256": "c82b26a567ffce917e49f4333cbfe257fb3b7684fced40fe32b770444df0ba82"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ac324ceb4922637213ce27057edc253e88a3655f",
+          "bytes": 1062,
+          "sha256": "82b00b0b3ece51cfba3f9a8275364f68865bc80f581242e5de33e3167163c9bc"
+        }
+      ],
+      "id": "github:fahniazz/shorts-studio-skills",
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "canonical_repository": "danielwh2/ply2d",
+      "repository_id": 1465531278,
+      "source_pin": "ff25a42226608bbe260a7e44b9a68554c56145b4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2cd096ff144f6153719cacffaac4677527866260",
+          "bytes": 18276,
+          "sha256": "3913c76ca9c4ebd92cc8fe439306356a293c8c18498356f8cdeed7d11d7a9b8e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f94c9b150dc7e0cbfcdf9f9d8bcff4aa79ca5688",
+          "bytes": 1069,
+          "sha256": "f18804c99164e7b8d7210d5e2f0f86028be21dfdf861d9a3a763c54722e41893"
+        }
+      ],
+      "id": "github:danielwh2/ply2d",
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
