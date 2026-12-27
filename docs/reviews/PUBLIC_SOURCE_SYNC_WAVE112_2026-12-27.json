@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "3 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:ricotriwahyu/awesome-free-ai",
+      "canonical_repository": "ricotriwahyu/Awesome-Free-AI",
+      "repository_id": 1505661020,
+      "source_pin": "8b5a35f66f42adaed500f0b1241f0840ec07aa7c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1b649d75e8d3f70d0dba67525bd0d52fbb5ae198",
+          "bytes": 23388,
+          "sha256": "7acb47148361be4369ce04be9b94994a1ddfd748896b132c48f72f7717149e4c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "4121089863fccd42dcffa308226d1e83382a8cd9",
+          "bytes": 1069,
+          "sha256": "41ba71e0aa9252f02f2172d7473e75afaefaf3c32ab1cbf21afb60ab932bdbfd"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:serennity007/awesome-local-ai",
+      "canonical_repository": "Serennity007/awesome-local-ai",
+      "repository_id": 1512383900,
+      "source_pin": "729cf7ba9556eef79b9c10ca26a54fa5bfc1b186",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8c62f3eda790912ed6cd8358be6b03c7a7b19d05",
+          "bytes": 12584,
+          "sha256": "63588a95fbcdff5e4d3533a527950b7d325a058d1e484e104e0a418667060d26"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c98ee512f4bbf47910f842381d6a9966df3b3778",
+          "bytes": 1069,
+          "sha256": "6ec5c4cb09807f36ccb0746988006b027373dd5c9c14add48efa4afcbff026cb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:serennity007/awesome-synthetic-data",
+      "canonical_repository": "Serennity007/awesome-synthetic-data",
+      "repository_id": 1512384612,
+      "source_pin": "1f914f4ef53af85e2160b915c11d682e52369d1c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "942c6b362e0c47c0372a36e6d3886a69747e4bef",
+          "bytes": 12511,
+          "sha256": "9ba5e1ff62c2a348d6a2039911197ce83580adebbc9a7051e60379beb7c0785d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c98ee512f4bbf47910f842381d6a9966df3b3778",
+          "bytes": 1069,
+          "sha256": "6ec5c4cb09807f36ccb0746988006b027373dd5c9c14add48efa4afcbff026cb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

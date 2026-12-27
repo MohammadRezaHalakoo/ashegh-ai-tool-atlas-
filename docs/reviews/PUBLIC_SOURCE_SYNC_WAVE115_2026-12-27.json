@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "3 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:vtavakkoli/dflash-mini-lab",
+      "canonical_repository": "vtavakkoli/DFlash-Mini-Lab",
+      "repository_id": 1355237252,
+      "source_pin": "f57da86cae41c79db950ee4b21c9bce5c2700fba",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "73bc74ddaed78675867ca87d98000f4b0a15af8f",
+          "bytes": 71208,
+          "sha256": "4a665351fd3aec14233ca46fe0b6b517188877bfbc2ea7dc6c28bc105adbbc2e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+          "bytes": 1056,
+          "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:haozhe-xing/agent_learning",
+      "canonical_repository": "Haozhe-Xing/agent_learning",
+      "repository_id": 1180445240,
+      "source_pin": "3bf552046e231767fd3240cfc897e892b4110418",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6aecc67495f103798319f26ca27995f670fd8e5c",
+          "bytes": 12451,
+          "sha256": "c1f894ad69b61f1a1cc2d35c402ca7ca4bde78f7fece07c0d7dd8588600fbc6b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b635b7313d4ad6f25cf3a74e028ac990a0a914d1",
+          "bytes": 1068,
+          "sha256": "9dbdd22ba6b40d5a56b3ef3255c24bb692c4d23fe868039f7d042adc7541fc0f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:aimlds7/data-systems-explorer",
+      "canonical_repository": "AIMLDS7/data-systems-explorer",
+      "repository_id": 1513542352,
+      "source_pin": "6534c790076399b6f405a6514904dd081cf60939",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4842dce0a5be0d17e9eba1a0ca0c62229bc1e4d2",
+          "bytes": 5438,
+          "sha256": "fdcdc31fde9345487d45dadc42a32ec2ff484011758060416fafea9896d84046"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "692918285a28d8a83be446294b2d42bcccff08b7",
+          "bytes": 1064,
+          "sha256": "0384bcd23c474a24b7a5d1fdcc8a6913edfc9dc39228a91f2f8cc41b4e20432e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

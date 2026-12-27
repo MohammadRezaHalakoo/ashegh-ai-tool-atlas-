@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "3 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:jsp-it/ai-workflow-toolkit",
+      "canonical_repository": "JSP-IT/ai-workflow-toolkit",
+      "repository_id": 1513492121,
+      "source_pin": "01300c44302f9c8da0f1dc318fe7d4f16bbb3a41",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2bc925413007a67847e58e9bb581b24e68a454ce",
+          "bytes": 6608,
+          "sha256": "67a4b02380d9b1058c60a8e8a959ce48bcb6386eb16f9ad05d69ed637a16da85"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e5dbe68df921cec010e2ded1e247a85ce8756b5d",
+          "bytes": 1063,
+          "sha256": "c7688ddbc432d4d0e5715a4c88261b26b16c5e354ab31347ced1baafc0eb0de4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:saizul/n8n-ai-data-analyst-csv-chat",
+      "canonical_repository": "saizul/n8n-ai-data-analyst-csv-chat",
+      "repository_id": 1510080786,
+      "source_pin": "1a67f5e9d55a2e6f12dd4848dd7061d347c1c582",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "39a8b5b7e7f3392af17571a512abca073278af11",
+          "bytes": 15188,
+          "sha256": "bf04933275b37c8166b9585b50954c7fb9360d5b03b02e104a21dc5c889d45a0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b8c85a0988fea7e2acd31f073d960af161ac4641",
+          "bytes": 1068,
+          "sha256": "bfd874dd1acd865cf4922523b31325bde4634b5fcf618b564cd2eace0f5c33ed"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:xanforge/client-workflow-automation",
+      "canonical_repository": "xanforge/client-workflow-automation",
+      "repository_id": 1366651547,
+      "source_pin": "dc6c53fab747d1e9a13a8a7b383b1b2d2d638da0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f95a077240fd141e8e96daa60a0eddebeac56f93",
+          "bytes": 10548,
+          "sha256": "19675ffaa17ec65e0949d20842444697e03b8ccd2b22a5e919ad9e6e83027cab"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c859aba26639a3b970b0cd3f1fc9c7cdd3ee8875",
+          "bytes": 1072,
+          "sha256": "af913db58e5a527c7984fba360dca4280df2cf8791a589c8465b3b3a0769de69"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
