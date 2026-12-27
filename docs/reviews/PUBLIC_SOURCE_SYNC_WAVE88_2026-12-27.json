@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "Three independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:foldhub/awesome-foldkit",
+      "canonical_repository": "foldhub/awesome-foldkit",
+      "repository_id": 1403490381,
+      "source_pin": "ebb0db80c39ab985d2ba237d230a47cf7da584e6",
+      "root_license": "CC0-1.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "74b00d6c415085fc796b320b50adba810e0f7cc8",
+          "bytes": 235,
+          "sha256": "f0ae52a29ac489b19f11f53d4d8807c02f1e6e9de16a541784a5117062c24a49"
+        },
+        {
+          "path": "README.md",
+          "blob": "e5dd72008d9d26bb0ba3a65804cf8d91760bc3f8",
+          "bytes": 122835,
+          "sha256": "250d2e14aa33990a7157baad2bff40d819dbb0e4d035352189bb5b162e00ea93"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:ekkolearnai/ekko-studio",
+      "canonical_repository": "EKKOLearnAI/ekko-studio",
+      "repository_id": 1207639951,
+      "source_pin": "4ed080ecdc0352243af096bec9fce2b70717a4d5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "3d31cadad4f230c4bfa3fd01db7e74a343d45848",
+          "bytes": 1073,
+          "sha256": "4c3873a31b9de699c8d182b947598cef4a477477e8090dae8c05cf80d95a323f"
+        },
+        {
+          "path": "README.md",
+          "blob": "7fc168f95ba34f285541681e2b5bf6a5e0bcfb9e",
+          "bytes": 40265,
+          "sha256": "4bb278d717066eca60c71b26b39e3cb8ee7a9307729c349897b624276fb71cf7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:zentesimal/faceless-youtube-video-creator-skill",
+      "canonical_repository": "zentesimal/faceless-youtube-video-creator-skill",
+      "repository_id": 1460718266,
+      "source_pin": "a2ab54c9c5d84f0e9f8bf5ce28882986e7e1a397",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5021736cd04864fe4f7c068aeca157c5365c3476",
+          "bytes": 1067,
+          "sha256": "502350165f61ed4a770694d32cbbec2a46dc175aefb423e6f732a5d82fe8d4ee"
+        },
+        {
+          "path": "README.md",
+          "blob": "5df99eff556a0e8ef42a31e4de00c76b6c21fa72",
+          "bytes": 77643,
+          "sha256": "ef77df1887f1213c45e25652df967c5d2e1ae3969208a27487e79aa10dcfd9ce"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}

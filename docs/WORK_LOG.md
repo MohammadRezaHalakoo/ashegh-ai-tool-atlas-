@@ -444,3 +444,8 @@ Independent local repeat: all six public candidate files match their exact relea
 
 - Four independently pinned upstream documentary references added: accessibility, reliable Text-to-SQL, agent memory and LLM reasoning. Public catalogue candidate 1,887 unique entries; 1,902 sitemap URLs. Existing entries and Bootstrap scope preserved.
 - Eight independently checked README/root-license bytes recorded in `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE87_2026-12-27.json`. Runtime/security/license compliance remain NOT_RUN; no installation, downstream rights or performance claims.
+
+## 2026-12-27 — Public source sync W88
+
+- Three independently pinned upstream documentary references added: Foldkit frontend resources, Ekko workspace patterns, and editorial video workflow documentation. Public catalogue candidate 1,890 unique entries; 1,905 sitemap URLs. Existing entries and Bootstrap scope preserved.
+- Six independently checked README/root-license bytes recorded in `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE88_2026-12-27.json`. Runtime/security/license compliance remain NOT_RUN; no installation, service access, media rights or performance claims.
