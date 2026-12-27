@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-27",
+  "scope": "1 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:fluidsynth/fluidsynth",
+      "canonical_repository": "FluidSynth/fluidsynth",
+      "repository_id": 95304991,
+      "source_pin": "9a6d7c0df06dc87aa2f6ea302b00c4a89ba087df",
+      "root_license": "LGPL-2.1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4944435ac749799045798852ba024eb6ac993106",
+          "bytes": 7445,
+          "sha256": "7ae4948418de69296b8457b862e96677c4d82fcc1b71a84ee80ba308708712be"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f6683e74e0f0130f246dbf7054f4cacc88ca84b0",
+          "bytes": 26419,
+          "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
