@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:rtrtarun/agent-evals",
+      "canonical_repository": "rtrtarun/agent-evals",
+      "repository_id": 1510358326,
+      "source_pin": "f4a341c44f1f1e7619db451694bdfd896a60e00f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b73aa2a7779416caf4ebb0a642aacb7e3f989ea2",
+          "bytes": 17487,
+          "sha256": "640b5a8a631515224e9d27222b242c4266e94450fefc0931aa2466a547772459"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "817688afd965c695dfd44c972a6dbc503aacc538",
+          "bytes": 1070,
+          "sha256": "1eb67342004a3aedfb9b6d533685e84080925cab6b6420c09f5031a671341283"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:sihlangu-mthembu/evalkit",
+      "canonical_repository": "sihlangu-mthembu/evalkit",
+      "repository_id": 1442057723,
+      "source_pin": "a445fb18932957a35ee3f6c390b9eb2e4e23ec9e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f85ef5481e91c0df98167c298aca56216a80db98",
+          "bytes": 6352,
+          "sha256": "0f271c8aa61e513a6d894b8b6d3dce51cce2f91ec7962bfb45da5a85d539870c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c17ef6afa9c3d97434a229dfc464e13ea93dc585",
+          "bytes": 1073,
+          "sha256": "75859aec6158916b529f73ccb7a0410fae54103b23d097766afbfe219e273361"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:bluefold-ai/bluefold",
+      "canonical_repository": "bluefold-ai/bluefold",
+      "repository_id": 1512106729,
+      "source_pin": "8422bcbb48f563de50ef7b01aacdda66bcb964bb",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4d404b51e7305147888dbc2ee64a69b5994637b0",
+          "bytes": 32519,
+          "sha256": "012f7dd09e7c4a9b8cecb261655d1e20c34828bb7539195bc0ff779a30e1817c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:pouyapd/docstress",
+      "canonical_repository": "pouyapd/DocStress",
+      "repository_id": 1416074333,
+      "source_pin": "1fd7203e7863bf88a5bf60f44af1dfeb66e15d39",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3ad71a3aeb3702b1f28e929e130e31740f80555f",
+          "bytes": 19029,
+          "sha256": "d505961f636fe657103577e50b65718b2cf755a976739707071a231d43b17e1e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a0860913d79d43cfadfcfed55314b91023066c5e",
+          "bytes": 1062,
+          "sha256": "df1daf294772a3ddde57fcd91baacf0f0f0137e8311936287338b462f6db6165"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:tejas0111/spanhound",
+      "canonical_repository": "tejas0111/spanhound",
+      "repository_id": 1507671850,
+      "source_pin": "369ff348772a92e2f7d26dbb8a340e790fce9f2e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bb9d90227db79b814b82550c931af5f71f831e58",
+          "bytes": 20424,
+          "sha256": "9fbfdeb45ceac26939d3d9d599c80de96cc679a9127cbddb61e619e12b53cf29"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "107fd128e9678fc11d117a1f20d9a6bd9db73e6e",
+          "bytes": 1079,
+          "sha256": "75465a250b42290ea40e182d1917a8a9c59d9a40c218593d92713dd8ef45165d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:skyzh/taskboard",
+      "canonical_repository": "skyzh/taskboard",
+      "repository_id": 1466790914,
+      "source_pin": "c6be449a5e21e9ff7f646a2c602b4a1ff07ea12d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bf69c01f7034ada2c832576927e0b62883ad8d7c",
+          "bytes": 2277,
+          "sha256": "eb27dd4fd9604085c853104c6c04f86545e7203518c983e2358a6a76f0b45dae"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "aed458dfbd7e598687c708582fde1e906c5e7537",
+          "bytes": 1079,
+          "sha256": "e299e0d4a5d9421928ab76d030b84f4c692ba3b8a5e45d93afbc239f46418622"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:anasrashid369/n8n-enquiry-intake",
+      "canonical_repository": "anasrashid369/n8n-enquiry-intake",
+      "repository_id": 1510510797,
+      "source_pin": "7f21e4aadbbaa67e1fc7f874a586253a8a72fb3a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7c995016053741a50c41e739b804bc858de5f05f",
+          "bytes": 22423,
+          "sha256": "0c08eb8e1f2c67dd680c81b76d7f00df391b8dfabc225848dea93f2d9bf2956a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "971a32cad44f0dbfcb67de5a2ee5337eadcb234d",
+          "bytes": 1068,
+          "sha256": "ef88f3cd86f70960fa47344718575b0bcf88fed50fb74040c06a9d299d8222b0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:depechie/kangentic-ai-factory",
+      "canonical_repository": "Depechie/kangentic-ai-factory",
+      "repository_id": 1507492857,
+      "source_pin": "d3fa0147ff05acadf1b3fd3a185e08d6cbcebf78",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "dba950ae61b6bff048e482039973ffe869081e44",
+          "bytes": 10762,
+          "sha256": "c7c03901abaad450e51fc72febb9b5996acea18f0bd4e1c7662efdfef947d871"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "935192d301cbb26dc8680d102024b94683a71373",
+          "bytes": 1074,
+          "sha256": "acc017b7388dd23f2f37867d37138c15c0d8632bcf744a017e5faf46e9eefe0d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

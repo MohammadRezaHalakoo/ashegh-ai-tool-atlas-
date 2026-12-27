@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "3 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:zaki-zzz/veritas-context-lab",
+      "canonical_repository": "zaki-zzz/Veritas-Context-Lab",
+      "repository_id": 1511139793,
+      "source_pin": "21892f5621923fe5287c0dbe1ce69035d6474cb2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7db3624169a2deb2eff712eae5919d7a4a00fbdb",
+          "bytes": 11372,
+          "sha256": "bd62a16e9e3c7d4ecc3fde1dcb8ac3501d517344be95bc9a6ecea0d1b1fb8291"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "455f697c9d6fd79aa40dfe7b03a8991125f9da64",
+          "bytes": 1065,
+          "sha256": "b0e411aaee52ec938aa198cda10b4b3ee729b142e90c5115806a7db92ac08d7b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:hatadong84-design/agent-eval-studio",
+      "canonical_repository": "hatadong84-design/agent-eval-studio",
+      "repository_id": 1505087285,
+      "source_pin": "9e7048e9231b6ef502827fca1a2421f3965db9de",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1d6c3f0ded6f85779438d7e7a455c13f17e475d0",
+          "bytes": 15151,
+          "sha256": "2d4e075b101d0b88673932750b1bcac225c0c6dfe5516a9a3a55676fd5371a92"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3675a644c89b5a844233bdd5c71d9f45b9d21658",
+          "bytes": 1087,
+          "sha256": "0d9317342ddc7714b5e7534d92520a99da8df136e46b1e5d0c41c195a6e6372e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:prathamesh2640/triage-lens-app",
+      "canonical_repository": "Prathamesh2640/triage-lens-app",
+      "repository_id": 1511746481,
+      "source_pin": "0c705b19fcaf76e56dec52a53a6ca4a04a1bf6d3",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "605412cca235fad7a5f79cf174c293842e428056",
+          "bytes": 18710,
+          "sha256": "a46835044db562583c7923486a8ed75cd53864ebe58d12be0cf536a22ee8a722"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3860f2b460b524ef0ae10f7c4c87d0e3db9751d1",
+          "bytes": 1074,
+          "sha256": "2dbd535edc0c0f056b8dc5fce8d1236522e5f7b258a12df7df36fa7e37e1d8f2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-27",
+  "scope": "2 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:miguelangelxramirez/quare-mcp",
+      "canonical_repository": "miguelangelxramirez/quare-mcp",
+      "repository_id": 1476924234,
+      "source_pin": "a54b1e1043a85bc273754df5df9b7e2db52c79b8",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "59c3ae05d70b72399a7ae96237fcd7d6345a6f46",
+          "bytes": 12235,
+          "sha256": "1d182f85089337c772393050aff1eebe5dc85c6bab6bf17bdece424f9815baf2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "491a80734ce194c3343ef077697f495b90bbed2d",
+          "bytes": 1062,
+          "sha256": "1ba3ae504dc2df507a20ce242cac9a4e84317c7f75ac5d44fdb558e7ffd2c8a1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:grolea-hq/paperclip-blueprints",
+      "canonical_repository": "Grolea-HQ/paperclip-blueprints",
+      "repository_id": 1253173624,
+      "source_pin": "1122a3c3a21c0fb6256dc97a2b2547a3485dee15",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "69c9b1893ad314bfc39c7962fecb1314c3c13fd7",
+          "bytes": 14865,
+          "sha256": "162850777939b205c3a3c3293f10446d1b259cd82d76fe8865bbc662ceba8a3e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "10e5ac330ba6260ca5704725a08723dff6de1946",
+          "bytes": 1066,
+          "sha256": "6a37637beb2f211d8f82c43d94371e2d07d2f74e9b18fa04c69a1973863f0098"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:nandan-k-s-27/warehouse-rag-evaluation",
+      "canonical_repository": "Nandan-k-s-27/warehouse-rag-evaluation",
+      "repository_id": 1513681486,
+      "source_pin": "3471bdf68ba7bad03439e237205325f09892b58f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2ef4fd370a57b233d02992d6fcac0d65be34e5ab",
+          "bytes": 9657,
+          "sha256": "a8265db590a313d6143537ee656751085605425072ba591920b00b5fb8475812"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7abacb2dfe8d4121de786de733f791879dd21265",
+          "bytes": 1067,
+          "sha256": "5b2fa076bb5d372afe5c8119de2cf451442f852dd4613169336479de2c022035"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:wildstuff/lakelands",
+      "canonical_repository": "wildstuff/lakelands",
+      "repository_id": 1381386659,
+      "source_pin": "02fc97ec4a1a7671793d81685ad6fbd4d908ea87",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1995b58602ff4ce2892f238c6459abf60774d2cb",
+          "bytes": 22755,
+          "sha256": "d62772bb14829784afdd91f02b1a90ed6519b4fc996ede8a707288fb40c111eb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:okostiuk1992/mem-construct",
+      "canonical_repository": "okostiuk1992/mem-construct",
+      "repository_id": 1470411419,
+      "source_pin": "0a9b26cdcd504cfde84e6f8bec5dbd20e0c22252",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "428452d1d426651f81b2a4bbf2e11172e70bb439",
+          "bytes": 56970,
+          "sha256": "fe0c1273200c8cc975fe1da527226eb751910556fd11f9cb6894be78e71b4351"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7c52a3ba2e44608df82de998bc9471737982ebdc",
+          "bytes": 1074,
+          "sha256": "c8ea7e610c749bada2870012e09ed15e34587d5093a9cd59011b64bc40e4be10"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:lakehouse-typescript/mlflow-typescript",
+      "canonical_repository": "Lakehouse-Typescript/mlflow-typescript",
+      "repository_id": 1496816079,
+      "source_pin": "4d9a20485f54d3b2a01aed55d1189290f81fbfec",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "096815a736cfe62adc23bfba79aa62e8796c4786",
+          "bytes": 4329,
+          "sha256": "b70350568b5747f237019c14ff7ad7398c0e87b3e3a94bbf321c88eb346bebcd"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c0d89b1c80cbe9737d377386fab1473255e4c076",
+          "bytes": 9735,
+          "sha256": "0c7b55f8127c394b82e7f3c8eeb51ff8a00a01a8810ae5604ccaaea3069051fe"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

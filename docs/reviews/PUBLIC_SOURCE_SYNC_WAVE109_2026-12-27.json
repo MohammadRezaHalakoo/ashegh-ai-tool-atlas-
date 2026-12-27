@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:marcelgb-dev/element-picker",
+      "canonical_repository": "marcelgb-dev/element-picker",
+      "repository_id": 1512728213,
+      "source_pin": "474f567d9ccbe24bd64b69d16a9e058609fbfcb1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3d804b4774df8345596907013cd3348a8502d5c6",
+          "bytes": 5348,
+          "sha256": "12d9bad7d9a75027a6cc4da7e11b24947faecff3ba2c4c0a7063c0ce33712a06"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "080521adf065e84c1f15db04fec90b6e7014ef60",
+          "bytes": 1063,
+          "sha256": "11fb55780efeaa8c9c83b536dddd6516ca1eb0f6b07b199f6832a6a2a7fb16d8"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:judexlabs/miter",
+      "canonical_repository": "judexlabs/miter",
+      "repository_id": 1512372548,
+      "source_pin": "1fe4afe42407fdaf2bea6c1ab43586383f71d618",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "648ab644c03006f11d249295fc0735a2fc4b223e",
+          "bytes": 5969,
+          "sha256": "42ef6cce8f320af06018390dd466eaf42cc9d177a8279fe23324372786d0cf17"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7d55ecd7fe1d516ebc8edcfe80a88e94a465ff85",
+          "bytes": 1067,
+          "sha256": "83cfe3ed630f01de6b9616eee01d07be619c535549de6d6497a6da285d77ae12"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:judexlabs/remand",
+      "canonical_repository": "judexlabs/remand",
+      "repository_id": 1505804390,
+      "source_pin": "f5ff111e6a72cc3697721c09ce4443655568f1aa",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e835357dc87056637ac4574cd733b0a220489709",
+          "bytes": 4618,
+          "sha256": "646aa3798f9c01ab0a72e1ccd560180ae622837132ed874001aba61f7e6dbc37"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5475f7f6828ce19ce3f00918009f9598c1e316fe",
+          "bytes": 1066,
+          "sha256": "59ef47ff5f6a5875da1c39a1910920ed3eebfdc7901073678f689f984a7806d1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:odeivdson/federated-ai-skills",
+      "canonical_repository": "odeivdson/federated-ai-skills",
+      "repository_id": 1493850116,
+      "source_pin": "5c7c189d2b13f730c8bcf76a765ef73c143b99c4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9c3775f0e735646992b088d07051f148e94fa36a",
+          "bytes": 22422,
+          "sha256": "2296fba00b8a817c47d7f9900f93fbef36cba72f8fae2c31c7b60cb5d49b62be"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "bd55cee24c235190478be8b705d373f9f8402462",
+          "bytes": 1093,
+          "sha256": "6693fd054281d41a805ba5a789e77c82f479bf99278f3c02ebf8ea534118b687"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

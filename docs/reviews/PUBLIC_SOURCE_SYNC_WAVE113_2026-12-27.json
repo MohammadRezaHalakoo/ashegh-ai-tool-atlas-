@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:agentshow/workbenchbridge",
+      "canonical_repository": "agentshow/workbenchbridge",
+      "repository_id": 1487908605,
+      "source_pin": "6c70717b63098d773bfa3e3cbe6c2bc5f4bac3ec",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b01f7a887c238392ade07c919d814558bed0816c",
+          "bytes": 17265,
+          "sha256": "0324fface029551f0bf874f532b156a328fa496ee3008d29e826d3d245bc3edf"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "636b05cf774daf2245083765dda98bc28cecfa83",
+          "bytes": 11374,
+          "sha256": "b9b9d1f0f5b65311887ffc6cc5083d904836be6bb76b5ed35679555520fba766"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:rabbithole-llc/enterprise-ai-playbook",
+      "canonical_repository": "Rabbithole-llc/enterprise-ai-playbook",
+      "repository_id": 1509193545,
+      "source_pin": "bec67f0a57d89eb44962ab789a66d5703ede2f48",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "422020c27b686b782765464b4e5090a12dc28637",
+          "bytes": 6465,
+          "sha256": "2724990600392d975ac1fdc6f430df86c52e0d04d912d8c44711a5dd43d47ed9"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "cd993f97d0eeaafb1ab3339e144a2d653f148eb9",
+          "bytes": 1087,
+          "sha256": "fe48d33b434ce97db3a24858d8112d276e2e89079fba52d75a8e8e3e07578bf6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:gagharutyunyan1993/ghorc",
+      "canonical_repository": "gagharutyunyan1993/ghorc",
+      "repository_id": 1421016935,
+      "source_pin": "7124a560d83af87fa7996cc913e4125c527acb50",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a98fa61ce8e352e304c420a2478f84fc996f09b7",
+          "bytes": 23711,
+          "sha256": "085fb9fd013cf9838958492546889ad2ab4aa6db5ed0b59324f059300b6b66b4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2f88b4b99e4cda1d41ff48be04a7232767e53867",
+          "bytes": 1074,
+          "sha256": "9582fe04e1aaeaa820e02c3681caebc602b2935071050fad9cb51ef28529ef72"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ishansing/skills-framework",
+      "canonical_repository": "ishansing/skills-framework",
+      "repository_id": 1372000457,
+      "source_pin": "71982f0b32bd657c515cb35d164e9f904184455f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "60cdaa7c0eb7d2c56f0e59cd460ea8cb41f26e5d",
+          "bytes": 8214,
+          "sha256": "cf5ff4147089f4aec747ccd8281a3eafe0df1773b3d0f24ba27ad41c87e7462e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "bc7613316ddfacd4f99c77a735e57bd782da031b",
+          "bytes": 1068,
+          "sha256": "e83572966daa76934f1fbeedd9ed372605c56b97c54f6d1b5e8acf33b603e8b4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

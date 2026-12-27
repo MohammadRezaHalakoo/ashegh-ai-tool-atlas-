@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:dbiscarr-tech/stratamap",
+      "canonical_repository": "dbiscarr-tech/stratamap",
+      "repository_id": 1503815547,
+      "source_pin": "75035f05321bc21dea36b3cdebe354114629fe0b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ce0d5fde1d62f93bbf26f4b513aac9b7bc0437cd",
+          "bytes": 14908,
+          "sha256": "6ec5d199b3d361b17354970fe7ae17b0f7543ed380593253c56a2224ca56e4db"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a97de6017f7b887947ebec4ba94c1f94116746e6",
+          "bytes": 1069,
+          "sha256": "a20c633dc18f8c71166ae1138515ebe4a90bce76c03e0af466ec6c6146a8b3c9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:megastretch23/token-burn-forecaster",
+      "canonical_repository": "MegaStretch23/token-burn-forecaster",
+      "repository_id": 1404501641,
+      "source_pin": "cc2244634c846002f2e46f38dc98087f00a51afa",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e5a40fa6a4c620645fa4af6e1ba6034ff16b614c",
+          "bytes": 1802,
+          "sha256": "f11217e0b56f4490e67122f78cc5990628c6e13aae1a2ea4f548298535d69ad4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "990b8e07ffbeee103bd8cdede27bfdbad598d614",
+          "bytes": 1070,
+          "sha256": "6896c44d1fd858f2b278ee33fc689afd2da44ca16f7e6ee234240a908d1227a9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:lifeiteng/fitskills",
+      "canonical_repository": "lifeiteng/fitskills",
+      "repository_id": 1451073693,
+      "source_pin": "bcad7ca423a57c473c541661e25e8ce70fe2269d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "db284720821b777ea3991f1fd4a3bed7b2341427",
+          "bytes": 5359,
+          "sha256": "be32f626f5f85f9999e5d865833b50ab98f8f57a844c31d315db445724a1b3c0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "98d0ce9eb62eb7cbfceb03ac5cd5d53cfdac4eca",
+          "bytes": 1067,
+          "sha256": "208fe028eea0e7ddd232180cf6bec4e7419ae577f98b370f1880eaf54b02fd37"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:lakehouse-typescript/ollama-typescript",
+      "canonical_repository": "Lakehouse-Typescript/ollama-typescript",
+      "repository_id": 1511621945,
+      "source_pin": "0bc093384e7df9c2af3e665b59b047f8cba0b085",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "942b0edad85822a29c3ce21a967f5e99d7c44bdf",
+          "bytes": 9069,
+          "sha256": "5a2a1b48e2e8508e55391ca34e17c3c378aa4d6208ed8388f0ccff15c379bcdc"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
