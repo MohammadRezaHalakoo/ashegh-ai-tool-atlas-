@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "Four independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:axxess-triaxis/axxesstriaxis",
+      "canonical_repository": "axxess-triaxis/AXXESSTRIAXIS",
+      "repository_id": 1287085226,
+      "source_pin": "4226f2b8ed2103a13336f23003e3f4cb12a925b4",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e2b1f1c8ab42ab2539c36fb28d418e9b456e7689",
+          "bytes": 9835,
+          "sha256": "bddd1a925f349bd909e08879ec69e7bee63927f5fd887586ecfb7bf9cf748d76"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ae8b288186dd569efa288e85a98efd072f42f17f",
+          "bytes": 9077,
+          "sha256": "7e0d9832b73ad37c0d2d293269ef66d912d15c3f92b0832569b85c7e46d6dbef"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:dustystudy/ai-agent-security-toolkit",
+      "canonical_repository": "DustyStudy/ai-agent-security-toolkit",
+      "repository_id": 1378740840,
+      "source_pin": "06ee190a4ba53e2e6c4960f54ee282df7a154e15",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c263504037aed27bee64c627fc554cf5bfb6b142",
+          "bytes": 11032,
+          "sha256": "3356cacfad347dd46b020f8dfbdb8e79ece04328e4d985551f61b13f5ac1bc67"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "dc2f6ef3ee7fd5057b2944fcf285aa776e80957c",
+          "bytes": 1073,
+          "sha256": "8d5365cd2be462fa43f8fe26939d363a1eec390258ef262800003eb92dffc659"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:phirainking/rxntext-bench",
+      "canonical_repository": "PhiRainking/RxnText-Bench",
+      "repository_id": 1420224177,
+      "source_pin": "02f90117fb86fae0cc95c86d0c8d73589316c933",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7ebac111237ee84cb7abe82e76771c8e8ee88215",
+          "bytes": 5602,
+          "sha256": "19a6cbaa697c0e503cefcedc608e50d8e2477becd0ee04f739af7450d74f5f8c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a8a6fad87d92ceab8a292ba2596d02e04b858fd3",
+          "bytes": 1067,
+          "sha256": "2ef3b325aff585ef2119ebd9205594f797008af2552efe8b74404d4265be4717"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:gamedev-skills/awesome-gamedev-agent-skills",
+      "canonical_repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "repository_id": 1278883735,
+      "source_pin": "2edd54a2af7234030770e862b155057df79988be",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bcdafeca7570d90d335327246f02293c16478d00",
+          "bytes": 30854,
+          "sha256": "93c013360f1dc815673a380e40a2fdad4562f1dcd98a0ca8fc0139d4e7ebbe57"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c7fc0c6d59cb8129a0e30fe13f5a6118f3933c44",
+          "bytes": 11395,
+          "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

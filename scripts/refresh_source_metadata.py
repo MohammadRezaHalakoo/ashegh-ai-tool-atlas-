@@ -1,4 +1,5 @@
 """Refresh public GitHub metadata only. No code execution, no private registry access."""
+import argparse
 import json
 import os
 import time
@@ -34,14 +35,23 @@ def snapshot(repo_id):
         "review_status": "METADATA_ONLY_NOT_AUDITED",
     }
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--missing-only", action="store_true", help="Refresh only IDs without a stored observation")
+    parser.add_argument("--max-requests", type=int, default=80, help="Hard cap for missing-only runs (1–80)")
+    args = parser.parse_args(argv)
+    if not 1 <= args.max_requests <= 80:
+        parser.error("--max-requests must be between 1 and 80")
     catalog = json.loads(SOURCE.read_text(encoding="utf-8"))
     existing = {}
     if DEST.exists():
         existing = {x["id"]: x for x in json.loads(DEST.read_text(encoding="utf-8")).get("items", [])}
     errors = []
-    for item in catalog["items"]:
-        key = item["id"]
+    ids = list(dict.fromkeys(item["id"] for item in catalog["items"]))
+    missing = [key for key in ids if key not in existing]
+    selected = missing[:args.max_requests] if args.missing_only else ids
+    print("Metadata request plan:", len(selected), "of", len(ids), "catalogue IDs;", len(missing), "missing before refresh")
+    for key in selected:
         try:
             existing[key] = snapshot(key)
             print("Updated", key)
@@ -57,6 +67,9 @@ def main():
     if errors:
         print("Partial metadata refresh:", len(errors), "errors; old snapshots retained if present")
     print("Snapshots:", len(output["items"]))
+    print("Missing / unknown after refresh:", sum(key not in existing for key in ids))
+    if args.missing_only:
+        print("Existing observation timestamps preserved; full daily refresh remains canonical.")
 
 if __name__ == "__main__":
     main()

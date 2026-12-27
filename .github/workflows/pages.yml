@@ -31,7 +31,7 @@ jobs:
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/refresh_source_metadata.py
+        run: python scripts/refresh_source_metadata.py --missing-only --max-requests 80
       - name: Generate tool profiles and sitemap
         run: python scripts/build_tool_pages.py
       - uses: actions/setup-node@v4

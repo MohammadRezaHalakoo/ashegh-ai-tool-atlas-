@@ -31,3 +31,9 @@ Technical SEO is a separate non-executable overlay for WordPress/CMS, static/SSG
 ## 2026-12-26 — Domain expansion candidate
 
 The four reference architectures are preserved. Five additional distinct starting points cover OpenTofu IaC, PostgreSQL/Alembic migration operations, defensive ASVS-based security assurance, Python CLI packaging and Expo React Native mobile. Mobile is a new profile selector mapped to existing capability categories, not a new installed skill. Each new blueprint contains an MVP, production additions, source provenance and task-minimal context guidance. The SEO overlay retains all four existing platform patterns. Root terms are references only; no source code is redistributed. No native installation, deployment, paid service, security certification or token savings is asserted. Actual Node tests and deterministic builder passed in memory; browser/host/release acceptance requires subsequent CI and deployment evidence.
+
+## 2026-12-27 — Current reference coverage and ownership
+
+The current public configurator contains 14 architecture blueprints across 9 security layers, 25 controls, and four SEO overlays. Team & Ownership uses `atlas-team-ownership/v1`: product-stream, platform, enabling and specialist-subsystem hats; optional customer-delivery interface; one accountable role per deliverable and separate independent review. Solo mode folds hats, not imaginary staff. Security and release gates remain explicit; missing evidence stays REVIEW_REQUIRED/HOLD. The reference output is non-executable and is not native installation, production certification, or proof of token savings.
+
+Pages uses a bounded missing-only public repository-metadata refresh (up to 80 requests) while the scheduled daily refresh remains full. Existing recorded observation times are preserved; absent or failed observations remain unknown. The source-freshness page displays dated observation coverage, not current quality.
