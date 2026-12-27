@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:forger-labs-hq/researchforge",
+      "canonical_repository": "forger-labs-hq/researchforge",
+      "repository_id": 1297724267,
+      "source_pin": "b0fc460defa404a6d8f8699ade34843c719db714",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ff2163ff20603e1ca7a1e4a19d356912ab9545bf",
+          "bytes": 36987,
+          "sha256": "538140f9550f4123976c851ddc4b52ab0a51c63eeb03c9c4c9fb86c4d9fd8d47"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "79fc6be367cc8bc2833b587c1686994e094f7b51",
+          "bytes": 11356,
+          "sha256": "37a7ecc7157a9a345e19a9b220fc02f53c00228348b90b24b392caac0461d67a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:zzhang82/agent-memory-bridge",
+      "canonical_repository": "zzhang82/Agent-Memory-Bridge",
+      "repository_id": 1202350043,
+      "source_pin": "1a5d03d4ac19f3ce89a39c42b095ea4626ddb83e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ec80f05ccb8ebcedd2a5b629ac5e9b9aebaed720",
+          "bytes": 16028,
+          "sha256": "dc3187e20d95f4fa8433a1de9f2cbe8326075380eee470d755274fe509918ec8"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2cc6be92ec70a9b2ce7ede80ad7d76943b21091f",
+          "bytes": 1102,
+          "sha256": "0717c5859f3d217e88c8bc3d9262621efdb2e927dd2f93fd2d82544eb9586da8"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:modelscope/funasr",
+      "canonical_repository": "modelscope/FunASR",
+      "repository_id": 569959091,
+      "source_pin": "a494044309de8a78bf5fb3990dd8eec2f933520c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8a890c402ba6765ad92a971cee96ba1f11c3e941",
+          "bytes": 27576,
+          "sha256": "b3d381ecc39dd79a480a99763d3ad9c460f9b49101d2dc35212040c55a033e33"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "26b5e09e91ef525769c209eabcf58a6e2448ddce",
+          "bytes": 1061,
+          "sha256": "f382b62dcc61fc566b9215b1e3b604b539bfd96ed52ae1eeff5090f6dc176057"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:nexu-io/openmotion",
+      "canonical_repository": "nexu-io/openmotion",
+      "repository_id": 1235403234,
+      "source_pin": "ce1962a7ffdfd0d911e898508786a9c339bd5499",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9c5a2732cdd9999bdac1bd4de9aee682b5e35d04",
+          "bytes": 64982,
+          "sha256": "93d8975d195bf96ff855f64797de44dbb1fccba291b07581ba438b5bec0c61c1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

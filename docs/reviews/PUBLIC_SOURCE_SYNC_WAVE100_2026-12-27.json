@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "scope": "5 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:kornia/kornia",
+      "canonical_repository": "kornia/kornia",
+      "repository_id": 145693916,
+      "source_pin": "945df5008bb70671221efc7e53f6e45ad3d268aa",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "856a8bcb7498db2f50b4267a5a0cf680f7bc1a34",
+          "bytes": 19836,
+          "sha256": "3b9222ed1fd0b4c191c3db4d55dbc5f944f3706336557e6728e47c0d85c612a7"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+          "bytes": 10173,
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:kronbii/360-spherical-stitching",
+      "canonical_repository": "Kronbii/360-spherical-stitching",
+      "repository_id": 1124131684,
+      "source_pin": "3dac2c0095f9955b671f35477d4732392365731b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2419d397152fc1e76e93f1dc924071ad8a09f5b1",
+          "bytes": 13093,
+          "sha256": "50bac0022ff24238993a58a7e5c8a4dc77a60f4ed17e15bc487d3417c0903b88"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "153faa946992719fec85bcfb19aff417a856656f",
+          "bytes": 1093,
+          "sha256": "2e7c1d53b807dd8f11c20efadeafcf90b1456d924236006f3a5a56926a6d63e4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:birder-project/birder-clip",
+      "canonical_repository": "birder-project/birder-clip",
+      "repository_id": 1254410769,
+      "source_pin": "42093ed78f23a16e2c8c53c432e70288943e517b",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2095cc35d8724adc2693861eba71c6770431a578",
+          "bytes": 4677,
+          "sha256": "8b540c0c143d0b41aeff4b8be4d349210ef6d3b0a1e7a51c64433f69d5162411"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f8ccf1c49271f5560bafc5f79f5e3cf93abbfcb2",
+          "bytes": 11341,
+          "sha256": "79711b41ff417d805d51ad6022aa5c329e4f7fb9ea4766da7b70f830c0700e39"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:kouya-marino/alchemydetect",
+      "canonical_repository": "kouya-marino/AlchemyDetect",
+      "repository_id": 1200649734,
+      "source_pin": "4378543417aec3729652a87b629c63599402c2ae",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "19137f8195d384d02dcd170c8ac00f55cdfe4a3d",
+          "bytes": 14828,
+          "sha256": "9156c0529beef3e23072790783d55c3828de79dc561dc5f3ae3a7b2287e1a754"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "eff354ccb84e9f07683b736e365df8f43122874d",
+          "bytes": 1069,
+          "sha256": "b9b11d0e3dff7254c463ef070a257d39e17eab68ed12558384861d2d659d703d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:alman002/pixelrepair",
+      "canonical_repository": "alman002/PixelRepair",
+      "repository_id": 1512469386,
+      "source_pin": "78399808bdd9f5c848302b90f22c6da4c30fd28d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "75685292ec6806ef53101d80af5e971e22cbffdc",
+          "bytes": 6530,
+          "sha256": "964ad7a70ae11de940e475435c03d04085da4f74019ca653f9f7a44707990e45"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "21c7536ebc90dbf5432dcd3c432ebe8489bb3c0a",
+          "bytes": 1065,
+          "sha256": "f02ded46000d3efc6dfb0d128e1e16a87e26037565ed6cf886fcec93d0ec0774"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
