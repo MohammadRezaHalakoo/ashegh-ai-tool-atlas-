@@ -566,3 +566,7 @@ Updated existing Vyral Content Skills profile with independently pinned nested s
 
 ## 2026-12-27 — YouTube analytics documentary alternatives
 Two independently pinned public README/root MIT-license references added (2018 unique sources, 2033 sitemap URLs; four exact Git SHA-1/SHA-256 matches). Receipt: `docs/reviews/PUBLIC_YOUTUBE_ANALYTICS_ALTERNATIVES_2026-12-27.json`. No OAuth/API key, account connection, install, runtime, security, license compliance or growth guarantee; no private data imported. Exact CI required.
+
+
+## 2026-12-28 — Blotato ContentSkills documentary reference
+One canonical source added (2019 unique, 2034 sitemap URLs). Five exact source and terms/manifest Git SHA-1/SHA-256 observations; 24 broad skill folders from complete tree, not 24 verified YouTube-only installed skills. Old moved alias not duplicated, existing official service reference retained, paid MCP/API excluded. No runtime/security/license compliance or asset rights, account action or private data. Receipt: `docs/reviews/PUBLIC_BLOTATO_CONTENTSKILLS_REFERENCE_2026-12-28.json`. Exact CI required.
