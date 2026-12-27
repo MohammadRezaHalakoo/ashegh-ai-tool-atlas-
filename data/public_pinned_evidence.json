@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1898,
-    "pinned_records": 1864,
-    "pinned_documentation": 1789,
-    "pinned_root_terms": 1863,
-    "single_reported_root_label": 1779,
+    "public_catalogue": 1901,
+    "pinned_records": 1867,
+    "pinned_documentation": 1792,
+    "pinned_root_terms": 1866,
+    "single_reported_root_label": 1782,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1942,
+    "accepted_receipt_rows": 1945,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2710,
-    "receipts": 120,
+    "receipt_rows": 2713,
+    "receipts": 121,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -20371,6 +20371,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:ellivien/replyledger",
+      "source_pin": "e1f61af5f3698fbd6d6330678be70223ed18999e",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE91_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/ellivien/ReplyLedger/blob/e1f61af5f3698fbd6d6330678be70223ed18999e/README.md",
+          "blob_sha": "5ab45e4762dd8a24f3993952a3a47328e8dc1283"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/ellivien/ReplyLedger/blob/e1f61af5f3698fbd6d6330678be70223ed18999e/LICENSE",
+            "blob_sha": "69f1ce7616db9adf18c37ad8680826adf5fbc452"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:elsayedelmandoh/arabic-hybrid-rag",
       "source_pin": "bbf69ec2fef20200731678be57448f92ae4d05ab",
       "receipt_date": "2026-12-24",
@@ -31145,6 +31183,44 @@
             "path": "LICENSE",
             "url": "https://github.com/jnMetaCode/ai-coding-guide/blob/9eab79e97a1c0f5cf9fc27af2a3f784c508e10c9/LICENSE",
             "blob_sha": "93a39d3044246c123774f477519b4b2be9146545"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:joahanmorales/upiixia-agentic-kit",
+      "source_pin": "767a70a3eba14944dd61e5818f531996fcb6ced6",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE91_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/blob/767a70a3eba14944dd61e5818f531996fcb6ced6/README.md",
+          "blob_sha": "247486ed5039917ddb145d5a1c9d74fade14c170"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/blob/767a70a3eba14944dd61e5818f531996fcb6ced6/LICENSE",
+            "blob_sha": "848faf390ac2ea7712cd1aea75df43681e5adb1a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -48711,6 +48787,44 @@
             "path": "LICENSE",
             "url": "https://github.com/oster-dev/featureforge/blob/e8f555a4a157f621f12ec016a004ab955400d935/LICENSE",
             "blob_sha": "39e01c870df0881ec101ee05ad24c9cfda46a2c5"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:otavioserra/conn2flow-ai-workspace",
+      "source_pin": "dc0b533d469b9a4e62dfcf9223caa276b208af45",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE91_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/otavioserra/conn2flow-ai-workspace/blob/dc0b533d469b9a4e62dfcf9223caa276b208af45/README.md",
+          "blob_sha": "c2718eca88e4bf7de55d857c0ee7445895c23032"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/otavioserra/conn2flow-ai-workspace/blob/dc0b533d469b9a4e62dfcf9223caa276b208af45/LICENSE",
+            "blob_sha": "93b4031b0116a336f64c8db67b8bc5c91dd07c19"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

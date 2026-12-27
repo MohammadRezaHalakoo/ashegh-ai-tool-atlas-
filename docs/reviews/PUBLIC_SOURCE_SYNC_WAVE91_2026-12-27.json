@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "Three independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:joahanmorales/upiixia-agentic-kit",
+      "canonical_repository": "JoahanMorales/upiixia-agentic-kit",
+      "repository_id": 1407765259,
+      "source_pin": "767a70a3eba14944dd61e5818f531996fcb6ced6",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "247486ed5039917ddb145d5a1c9d74fade14c170",
+          "bytes": 21750,
+          "sha256": "5985caceb9d331dd2c0100b8558bdb886b6cd97934ec394d4c2760ee3385a24c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "848faf390ac2ea7712cd1aea75df43681e5adb1a",
+          "bytes": 1092,
+          "sha256": "64220a8bc5deb740575522ec9a502ea439036daf0e5639378a4c2d779f3ca1de"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ellivien/replyledger",
+      "canonical_repository": "ellivien/ReplyLedger",
+      "repository_id": 1486732372,
+      "source_pin": "e1f61af5f3698fbd6d6330678be70223ed18999e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5ab45e4762dd8a24f3993952a3a47328e8dc1283",
+          "bytes": 3093,
+          "sha256": "36059f355009ba9b4a799c6a809780737ee1c85a210c2bcb6b19642b70fb40a5"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "69f1ce7616db9adf18c37ad8680826adf5fbc452",
+          "bytes": 1065,
+          "sha256": "0443081e87ef8e257075bc7611dbd617b92bd015af0ac8afa9a51de85a105411"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:otavioserra/conn2flow-ai-workspace",
+      "canonical_repository": "otavioserra/conn2flow-ai-workspace",
+      "repository_id": 1250583761,
+      "source_pin": "dc0b533d469b9a4e62dfcf9223caa276b208af45",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c2718eca88e4bf7de55d857c0ee7445895c23032",
+          "bytes": 6958,
+          "sha256": "0e97fe111f3e511abaead1845cc901231ec52f3967f38c54fc72a112e64f2915"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "93b4031b0116a336f64c8db67b8bc5c91dd07c19",
+          "bytes": 1075,
+          "sha256": "66b745f9220bc26ea37aa241312df331623a87954228e450e2d7b4c59b01d4fc"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
