@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-27",
+  "scope": "6 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:laaielichter/gulliver",
+      "canonical_repository": "laaielichter/Gulliver",
+      "repository_id": 1442051289,
+      "source_pin": "ec402b430b01e6b719e59ef3f4637116f93a1341",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4153ae59ef2df4d096fb0a6a30b5f0d924fe7db3",
+          "bytes": 77481,
+          "sha256": "2771e8455c8bd3c2907ac2620a585cec55b983d2eee2fa7f4bcd336e7544a56d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7fce194604b71783e701a487177a6af88143272d",
+          "bytes": 1061,
+          "sha256": "860816bcbe943f59fb03450456fb8c6d0cf9a628fc1d937d63cb33058576cec0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:aditya8405/querymind",
+      "canonical_repository": "ADITYA8405/querymind",
+      "repository_id": 1489662355,
+      "source_pin": "0f83dc8cfc81249551136224afc337bed7ec29a1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7245491ed602eabebcccec5a96704d6df0e64e34",
+          "bytes": 12662,
+          "sha256": "3158d09c4c572e3e1bd6ca71128ca14d2019a3a7db2cdc0963207d5706fe5d50"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "49b2c0ae80b975d98b2144ad6d1ac2e09f63010b",
+          "bytes": 1075,
+          "sha256": "a5dab1c34f9d13d041303b9fd7be9ad93107d41e820cc93370b618b3d3b9b676"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:anshroshan/ragstack",
+      "canonical_repository": "AnshRoshan/ragstack",
+      "repository_id": 1341432108,
+      "source_pin": "5c61a7c6ced709206e3ba98a9b1509fc3a75bb83",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9513ee0e5a3de97920eeb44dbdb480eadd168702",
+          "bytes": 8193,
+          "sha256": "decec735b6b26a0ba91e18a453c587c39efd67beb880ded63a513c673394c46c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "33143df2a7a60723673b7efc9b6f1860ddcfc6f4",
+          "bytes": 1068,
+          "sha256": "72323dfc34ab8cee69bef99ccdd5d5d6ec644e012309ba994611804739530a78"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:aureliolo/sqlinguist",
+      "canonical_repository": "Aureliolo/sqlinguist",
+      "repository_id": 1495433067,
+      "source_pin": "278fa2504492e8be5fd6c2ef7ea97668d067b207",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "192dba039030b4542578d5b1502431ca0b39befd",
+          "bytes": 4275,
+          "sha256": "5429a819bbdf126fecdfde079ffe859e12140e40227421012779e1b9cf2acad1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0cea7ad22087f4f37a56582f28e86b8db84c9f81",
+          "bytes": 1077,
+          "sha256": "d9b3fb0b147e00726b6fd6d28087abaa5751d6ab055fcca53af140e90810a861"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:levantelabs/ask-the-numbers",
+      "canonical_repository": "levantelabs/ask-the-numbers",
+      "repository_id": 1509384182,
+      "source_pin": "f8d497dfce53c7348e5b7f12b80a93b55d2fae9b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "cfe7300db3c36f742c27a6c9eb31b0bbddbb4cb3",
+          "bytes": 6479,
+          "sha256": "2eb6bada65fd872e3eb0fb676d90c85c7db8a53cf83827aa2b0ccfd2acdf5604"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "545543ea7dce0fc9be241633640606cd1860d528",
+          "bytes": 1068,
+          "sha256": "20eeaef0d6bd6534d0c6fbc45bb4382f57ec78952cb27aef38d8b4bd03d4b70e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:srabanmondal/sqllm",
+      "canonical_repository": "SrabanMondal/sqllm",
+      "repository_id": 1209296472,
+      "source_pin": "32806d4b6a98862f32d9e2bde2f56b25555217e1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "882bab9d86ea205b3594056ba0dc218b5d6193f2",
+          "bytes": 27870,
+          "sha256": "2766cca0dbc4dcc780ad896bf27d4d9e58dac49f062a0e259fa9bfa9e27c0c83"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "108e23d3779dd9dbe521f58561f7343798c5c9b1",
+          "bytes": 1074,
+          "sha256": "e5a8fb88ca842fb667f05ce7fc98e4cec059f57a0d6297779799faecc1e7b3b0"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

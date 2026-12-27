@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-27",
+  "scope": "6 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:saqrianoo/pagelore",
+      "canonical_repository": "saqrianoo/Pagelore",
+      "repository_id": 1459218112,
+      "source_pin": "0dfc6eaf6dd2a27d0d5d07ba88309a4e0a9f8ebe",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b698f6712fb18fd0a9eade56b0511a282043b9e9",
+          "bytes": 80021,
+          "sha256": "f87ea2fa1e33eefd0554693fdf1b28e71e4f2b20e8c11ea651b646c8845f0677"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b9b1489d58f3b7e956e5603f90776624532b1243",
+          "bytes": 1081,
+          "sha256": "9c91592b739d23880952168d5a295428b4506e8c198eb14319d136cff566977b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:faultline-lab/faultline",
+      "canonical_repository": "Faultline-lab/faultline",
+      "repository_id": 1299988750,
+      "source_pin": "30bb1b4c630fa8573c6efb90086d677a0e62b025",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f71e626e1428fa359a0c0f8bddaf8276efc203ce",
+          "bytes": 13026,
+          "sha256": "e1d99211a2eb0fd55173f6657f14f08e7a18bcc979df923beb75ce66a6f5e20a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6c4d21c842cfde3c83da88006138de73e5876ced",
+          "bytes": 1071,
+          "sha256": "804b416e0ba1cbc6cf75c45aeec02fef7ccbe2ac19c4f42535ce15c5874c3dd7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ahmed-manai/docs-rag-mcp",
+      "canonical_repository": "Ahmed-Manai/docs-rag-mcp",
+      "repository_id": 1468986531,
+      "source_pin": "d23e69c605f3e9d8929aa1b23a027788bde866b1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5a9c29d6d65874280a0b38aae947cb3c2e2bbcfd",
+          "bytes": 45906,
+          "sha256": "9cfb4a898ee77811b2f4e5972674677f474dc35b96f38a3ef57e432e825736e1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "beacd1432deffcc04adcda6f2b50130d82a2ca7d",
+          "bytes": 1068,
+          "sha256": "154e73546e363467520613de6028474c0fe07930e82a0432f56bc3cfbbecdb8e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:alterlk/cortex",
+      "canonical_repository": "ALTERLK/cortex",
+      "repository_id": 1261717117,
+      "source_pin": "f6d319078a49b6716ad3edc0d86b47b24a2ac711",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ba21157e08696cde2142020bda189317d0b55e85",
+          "bytes": 10001,
+          "sha256": "b72666ea7d15b473d451e05b390ea40a716d869510a87aa11cf27d3434575dea"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "af5b1ba880f9e276b50f128461a12bec9c213acd",
+          "bytes": 1064,
+          "sha256": "e88e8f1b9ffd2b45bb2558a628a381a07558c41b4e3e9ba4b64d685198fbb610"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:mocdew/rag-aware-routing",
+      "canonical_repository": "Mocdew/rag-aware-routing",
+      "repository_id": 1511307167,
+      "source_pin": "03d03baf12c825554ad55d209fc997b1f86a2f50",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6da2a5f6fc5bd7d82f2a25639f95f18e3a1d6dba",
+          "bytes": 11324,
+          "sha256": "716ff1218bc6705462071bd54217333f3e43ed93fe1a5de5d4946d5105cb640b"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "dbccaf705ab18e12d656283f552de18cfffb08e8",
+          "bytes": 1075,
+          "sha256": "85c6faca8f412e574f612e528d786fd5ff68430262d9582dc54a7512103ee66f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:nilesh-mv/docmind",
+      "canonical_repository": "Nilesh-MV/DocMind",
+      "repository_id": 1508546238,
+      "source_pin": "3b20b213c8f41112eb9491e623b93c9c77db4d9e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bb3a2d827c0a42a8140243005a3be665bdc8cf61",
+          "bytes": 12971,
+          "sha256": "499ae63080673e137f89c4ab54ea8db412ef41a48a21bbf8f6d7bea4fe2b35f1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b7553ae30f42449883a3e15c514dededb69b1a6c",
+          "bytes": 1075,
+          "sha256": "b8ad2dea416085c0af62b81cfffb68abd44cab14431453816ce8ca0b7117258f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
