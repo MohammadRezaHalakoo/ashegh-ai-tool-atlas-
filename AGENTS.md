@@ -503,3 +503,6 @@ The comparison is additive: Team Topologies addresses flow and team cognitive lo
 
 ## W91 — Source-only review (2026-12-27)
 Three independent public upstream references added (AI coding coordination, manual workflow and scoped memory architecture). Catalogue 1,901 unique source IDs; 1,916 sitemap URLs. Six pinned README/root MIT-license exact Git SHA-1 and SHA-256 matches; receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE91_2026-12-27.json`. Runtime/security/license compliance NOT_RUN; no installation or operational authorization. Prior entries, exclusions and Bootstrap controls unchanged. Rollback: revert W91 source-only change.
+
+## W92 and W93 — Source-only review (2026-12-27)
+Eight independent public documentary references added: AI education and engineering rules, handoff checks, scoped temporal/project memory and claim-evidence graphs. Catalogue 1,909 unique sources and 1,924 sitemap URLs. Sixteen pinned README/root terms exact Git SHA-1 and SHA-256 matches; receipts `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE92_2026-12-27.json` and `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE93_2026-12-27.json`. Runtime/security/license compliance NOT_RUN. No installation, rights clearance, private data sync or token savings claim. Existing Bootstrap and metadata refresh unchanged. Rollback: revert W92–W93 source-only release.

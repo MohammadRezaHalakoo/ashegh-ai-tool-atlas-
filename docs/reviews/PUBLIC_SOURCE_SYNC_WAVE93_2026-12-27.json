@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "scope": "5 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:avids2/memorix",
+      "canonical_repository": "AVIDS2/memorix",
+      "repository_id": 1157705791,
+      "source_pin": "916284b05af543a20fb28fea72e1bb4c8e8f6117",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "09a07ff396673fb4280e1f06f95ceb574169b153",
+          "bytes": 29816,
+          "sha256": "db1819aa9661c7ee7b2e93da4bb3132ba1a2435e688b43721c1ba37767630808"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "272c1c517e72f8f09765a4772deb94eb671f9789",
+          "bytes": 10776,
+          "sha256": "d5aea037d51181acff99c93cf14b782f07970e7099dcdb4174b68913b66ff821"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:atrislabs/atris",
+      "canonical_repository": "atrislabs/atris",
+      "repository_id": 1080077280,
+      "source_pin": "f0c5b44e3a7bb077d02cc61167e271a21846936a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0e49629112b3f11c36c04a696d322fdc862c2fd5",
+          "bytes": 41064,
+          "sha256": "e72a3dee2291ec386bafa2eb5c2b05e58e63f81dc352c24555dd8bb6922e0880"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c5ef59165e5cd7fb458f69adeff8681b275d4a86",
+          "bytes": 1073,
+          "sha256": "a24443233c2e2d68b2647c9a5bde117f9942e271b89e498810b42981283ad60a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:nicuk/claude-md-memory-architecture",
+      "canonical_repository": "nicuk/claude-md-memory-architecture",
+      "repository_id": 1388832276,
+      "source_pin": "c1efe49330b65245daf7ff55313aada84bea01c1",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "02be116cd78b56882178c1b954c909c162e1fb40",
+          "bytes": 16467,
+          "sha256": "39e723cb7619eaaecdd5eee8be21a3679f0676fbac88ae8c3d84779564743db0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2bf8089640654a6b45b8f5e5d63730ae34bf0453",
+          "bytes": 1065,
+          "sha256": "448795d2163c522a7ee5cbd265e7353a1004cf6a2603989774b5f3081c3fb4a6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:bigthonk/exograph",
+      "canonical_repository": "bigthonk/exograph",
+      "repository_id": 1500089079,
+      "source_pin": "ff6b8d82add7a14f6feb53aa7b5109ca2f55273a",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a8ec6ba5198c73b7125adc83a83b18d6902fe8bc",
+          "bytes": 17276,
+          "sha256": "8508aec739ba26a07d7f8c0374eefbef8194a81ba26799e04be132f04d8dbc54"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:xidianlaoliu/reporelay",
+      "canonical_repository": "xidianlaoliu/RepoRelay",
+      "repository_id": 1507344873,
+      "source_pin": "258efece8781292d05507375a0ad685757432afc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e37d8acdd1187005239e11ea35e78a2957760408",
+          "bytes": 7335,
+          "sha256": "1a8ed859953e3ff122d441ff1154369ae8266fd5deab6cc6d4c28ae442926481"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5998f9e456fe1b230b803779ab1acc06dac55bfe",
+          "bytes": 1076,
+          "sha256": "0f0fe99c4ea21b8f095905e80a3b0232c0a3284fa2fd63880867e4d44acf786f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
