@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-27",
+  "scope": "Five independently pinned documentary sources for retrieval, research trend analysis, coding workflow, classification routing and Git workspace design. No host changes, provider calls, credentials, private indexing, source ingestion, data or model rights, runtime, license compliance, security or commercial approval.",
+  "records": [
+    {
+      "id": "github:ascaronus/rag",
+      "canonical_repository": "Ascaronus/RAG",
+      "repository_id": 1479123813,
+      "source_pin": "8d06e207d05e8bfeee4e1c559fd30291805059b6",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "7dea92b2a96926a3147e1dfeeea755c55f2df324",
+          "bytes": 11345,
+          "sha256": "5d34d3df8fbf043b022e789146816dd5f7cf27ee33dddf71429bb0a4bad2ab71"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "61b700f4254b73f7be4f9e17c9549ec284297954",
+          "bytes": 94,
+          "sha256": "651d403edd3fe73d16f3713440aabe7a4e7ecd7bd959d0d810df6616b9db1a78"
+        },
+        {
+          "path": "README.md",
+          "blob": "990cfa6c84e712f0c4fc9b21a2c823939192e2d2",
+          "bytes": 22778,
+          "sha256": "0913860f078d2beb4904b34e03d43f9c8657f2bcff07a4ddb301b3859eb250f6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:halcyonvector/ai-research-radar",
+      "canonical_repository": "HalcyonVector/AI-Research-Radar",
+      "repository_id": 1276225361,
+      "source_pin": "0de1977d136656109ffdf89bc7b384a3397b399e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "cc7ec420057d15a962daeab6aae2090c0c6cfc1f",
+          "bytes": 1063,
+          "sha256": "98a4a0073f78807096a66697ee910aecdb0f044908dedad9ae6f4eca9a61f851"
+        },
+        {
+          "path": "README.md",
+          "blob": "686c33d9fc02de7b5833c25cdfdbb2e1b09c35bd",
+          "bytes": 20130,
+          "sha256": "076aa9fdf4474ee9dbd1174ee0523d8ad694db452ccc48437851fedf22115310"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:lpsjor/skills",
+      "canonical_repository": "lpsjor/skills",
+      "repository_id": 1485505904,
+      "source_pin": "9c906baa2946311ccea966aeb2cff744804b70c5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "bb6cdada76aa2c4a92b4962115d4d46397dd4a7c",
+          "bytes": 1062,
+          "sha256": "212da0f1b3ebea42880b338390b99defc8a12a0ac45d0acf6a228280b2cc8652"
+        },
+        {
+          "path": "README.md",
+          "blob": "11da2aa5e82c3dea0b9f4efea726f09887f3ca2a",
+          "bytes": 13075,
+          "sha256": "dcc9f16bb2f65211b9338d0e8431267a5f140df812f121de728bdd98356de604"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:getstepdown/stepdown",
+      "canonical_repository": "getstepdown/stepdown",
+      "repository_id": 1481962691,
+      "source_pin": "8eca93a65b38bdf8a5ec4602530ea1c9fe3f3d02",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "README.md",
+          "blob": "1ea42575e6e1165d114912ed5b812c4954a07a06",
+          "bytes": 11658,
+          "sha256": "a572af0c8f97d98fdcce9ac0078d581dbf949534eccf04508eeae48d7b166f6a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:paakofiaidoo/cowtree",
+      "canonical_repository": "paakofiaidoo/cowtree",
+      "repository_id": 1448755767,
+      "source_pin": "996f5c4c1a3ddd4eef7ffd2258d04413dfdd826c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "32b689d917b1c431685f2a89f2c0636882ca81ca",
+          "bytes": 1061,
+          "sha256": "034b4699b577ee6d5f316d8baedee8bdbf5916055b6535fdcd251783b1c6c7b1"
+        },
+        {
+          "path": "README.md",
+          "blob": "00097537a2437e84ba4a804fbc8e2eafb0b6381b",
+          "bytes": 34143,
+          "sha256": "0e036bd169e61b48d25039120b9c8a2a0ab5ad123be8f5a21fea10e476ae2402"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
