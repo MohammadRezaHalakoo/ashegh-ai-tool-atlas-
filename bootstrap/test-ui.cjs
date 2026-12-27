@@ -57,10 +57,10 @@ assert.equal(sdd.installation_authorized,false);
 assert.equal(makeStackDraft(config,['ai'],[],{host:'<script>'}).environment.host,'unknown');
 assert.equal(makeStackDraft(config,['security'],['github:github/spec-kit']).sdd,null);
 console.log('Phase 5 environment + source pin + optional SDD boundaries passed');
-const {eligibleBlueprints,makeBlueprintDraft,makeSeoDraft}=require('./ui.js');
-assert.equal(config.projectBlueprints.length,9);
-assert.equal(new Set(config.projectBlueprints.map(b=>b.id)).size,9);
-const addedBlueprintIds=['devops-iac-opentofu','database-postgres-migrations','security-assurance-asvs','python-cli-core','mobile-expo-react-native'];
+const {eligibleBlueprints,makeBlueprintDraft,makeSeoDraft,makeSecurityDraft,makeExecutionSummary}=require('./ui.js');
+assert.equal(config.projectBlueprints.length,14);
+assert.equal(new Set(config.projectBlueprints.map(b=>b.id)).size,14);
+const addedBlueprintIds=['devops-iac-opentofu','database-postgres-migrations','security-assurance-asvs','python-cli-core','mobile-expo-react-native','api-contract-openapi','async-events-asyncapi','ml-lifecycle-mlflow','observability-otel','wordpress-block-theme'];
 assert.deepEqual(config.projectBlueprints.slice(4).map(b=>b.id),addedBlueprintIds);
 assert.deepEqual(eligibleBlueprints(config,['mobile']).map(b=>b.id),['mobile-expo-react-native']);
 assert.equal(makeBlueprintDraft(config,['mobile'],'frontend-react-ts','mvp'),null);
@@ -76,7 +76,7 @@ for(const b of config.projectBlueprints){
  assert(z.tree.every(t=>!t.path.startsWith('/')&&t.en&&t.fa));
  assert(z.source_references.every(r=>/^[a-f0-9]{40}$/.test(r.pin)&&/^[a-f0-9]{40}$/.test(r.readme_blob)&&/^[a-f0-9]{40}$/.test(r.license_blob)&&r.url.endsWith(r.pin)));
  assert.equal(z.runtime_status,'NOT_RUN');assert.equal(z.installation_authorized,false);
- if(addedBlueprintIds.includes(b.id)){assert(z.token_minimal.en&&z.token_minimal.fa);assert(z.source_references.every(r=>r.readme_path&&r.license_path))}else assert.equal(z.token_minimal,null);
+ if(addedBlueprintIds.includes(b.id)){assert(z.token_minimal.en&&z.token_minimal.fa);assert(z.source_references.every(r=>r.readme_path&&r.license_path))}else assert(z.token_minimal.en&&z.token_minimal.fa);
 }
 assert.equal(makeSeoDraft(config,'bad'),null);
 assert.equal(config.seoOverlay.platforms.length,4);
@@ -87,4 +87,56 @@ for(const p of config.seoOverlay.platforms){
  assert(d.sources.every(x=>x.url.startsWith('https://')));
  assert(d.paths.length>=3&&d.checks.every(c=>c.en&&c.fa));
 }
-console.log('Reference blueprints and four SEO platform overlays: all checks PASS');
+for(const b of config.projectBlueprints.slice(9)){assert(b.source_references.every(r=>r.reference_blobs?.length&&r.reference_blobs.every(x=>/^[0-9a-f]{40}$/.test(x.blob))))}
+console.log('14 reference blueprints and four SEO platform overlays: all checks PASS');
+
+assert.equal(config.securityOverlay.mandatory,true);
+assert.equal(config.securityOverlay.common.length,7);
+assert.equal(config.securityOverlay.layers.length,9);
+assert.equal(new Set([...config.securityOverlay.common,...config.securityOverlay.layers.flatMap(l=>l.gates)].map(g=>g.id)).size,25);
+assert.equal(makeSecurityDraft(config,['unknown']),null);
+for(const profile of Object.keys(config.profiles)){
+ const d=makeSecurityDraft(config,[profile]);
+ assert.equal(d.release_status,'HOLD');assert.equal(d.runtime_status,'NOT_RUN');assert.equal(d.installation_authorized,false);
+ assert(d.common.every(g=>g.applicability==='REQUIRED'&&g.status==='NOT_RUN'));
+ assert(d.layers.every(l=>['REQUIRED','REVIEW_REQUIRED'].includes(l.applicability)&&l.gates.every(g=>g.status==='NOT_RUN')));
+ assert.equal(d.layers.find(l=>l.id==='supply-chain').applicability,'REQUIRED');
+ assert(d.tools.every(t=>['NOT_VERIFIED','ARTIFACT_VERIFIED_NOT_EXECUTED'].includes(t.installation_status)&&t.runtime_status==='NOT_RUN'));
+ assert(makePlan(config,[profile],'/tmp/p','/tmp/s','new','test','en').names.includes('security'));
+ assert(makePlan(config,[profile],'/tmp/p','/tmp/s','new','test','fa').prompt.includes('امنیت اجباری'));
+}
+for(const b of config.projectBlueprints){
+ const sec=makeBlueprintDraft(config,b.profiles,b.id,'production').security;
+ assert.equal(sec.mandatory,true);assert.equal(sec.release_status,'HOLD');assert.equal(sec.required_common.length,7);assert.equal(sec.layer_review.length,9);
+}
+console.log('Mandatory security plan: every profile, 25 controls, HOLD and non-execution boundaries PASS');
+
+assert.equal(config.executionOverlay.phases.length,6);
+assert.equal(makeExecutionSummary(config,['bad']),null);
+for(const p of Object.keys(config.profiles)){
+ const d=makeExecutionSummary(config,[p]);
+ assert.equal(d.runtime_status,'NOT_RUN');assert.equal(d.installation_authorized,false);
+ assert(d.required_contracts.includes('security_acceptance'));
+ assert(d.phase_ids.includes('GRAPH_MEMORY')&&d.phase_ids.includes('HARNESS')&&d.phase_ids.includes('TOKEN'));
+ assert(makePlan(config,[p],'/tmp/p','/tmp/s','new','test','en').prompt.includes('canonical private blueprint'));
+}
+for(const b of config.projectBlueprints){
+ const d=makeBlueprintDraft(config,b.profiles,b.id,'mvp');
+ assert.equal(d.execution.draft_type,'NON_EXECUTABLE_PROJECT_HANDOFF');
+ assert(d.execution.required_contracts.includes('canonical_project_blueprint'));
+ assert.equal(d.execution.installation_authorized,false);
+}
+console.log('Canonical handoff: six phases, every profile, bounded deployment and private boundary PASS');
+
+for(const [id,p,required] of [['wordpress-block-theme','frontend',['backend','api','database']],['ai-agent-rag','core',['ai','database']],['async-events-asyncapi','core',['devops']],['ml-lifecycle-mlflow','core',['ai']]]){
+ const d=makeSecurityDraft(config,[p],id);
+ assert.equal(d.blueprint_id,id);
+ for(const l of required)assert.equal(d.layers.find(x=>x.id===l).applicability,'REQUIRED');
+ assert.equal(makeBlueprintDraft(config,[p],id,'mvp').security.blueprint_id,id);
+}
+assert.equal(makeSecurityDraft(config,['frontend'],'ai-agent-rag'),null);
+console.log('Canonical blueprint security layer propagation (no downgrade) PASS');
+const wpRoute=makeBlueprintDraft(config,['frontend'],'wordpress-block-theme','production').execution;
+assert.equal(wpRoute.blueprint_id,'wordpress-block-theme');
+assert(wpRoute.capability_topics.includes('backend engineering')&&wpRoute.capability_topics.includes('database engineering'));
+console.log('Canonical blueprint layer skill routing PASS');
