@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1872,
-    "pinned_records": 1838,
-    "pinned_documentation": 1763,
-    "pinned_root_terms": 1837,
-    "single_reported_root_label": 1753,
+    "public_catalogue": 1878,
+    "pinned_records": 1844,
+    "pinned_documentation": 1769,
+    "pinned_root_terms": 1843,
+    "single_reported_root_label": 1759,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1916,
+    "accepted_receipt_rows": 1922,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2684,
-    "receipts": 114,
+    "receipt_rows": 2690,
+    "receipts": 115,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -25538,6 +25538,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:gv1shnu/txt2sql2txt",
+      "source_pin": "a92e28f98e806b70827cc38ab449f180411b0586",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE85_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/gv1shnu/txt2sql2txt/blob/a92e28f98e806b70827cc38ab449f180411b0586/README.md",
+          "blob_sha": "ac7cee99de852dd42f7fdd0dfa144055d358d2ba"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/gv1shnu/txt2sql2txt/blob/a92e28f98e806b70827cc38ab449f180411b0586/LICENSE",
+            "blob_sha": "48011697cd61c32009c6cecec4f0bda6994eda14"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:haider7800/ai-research-lab",
       "source_pin": "2dc0ef8c5112795618f6f2de70f7f49373f7e247",
       "receipt_date": "2026-12-24",
@@ -39455,6 +39493,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:martinlee1998/self-confirming-priors",
+      "source_pin": "b69b3d66d19f65ac9ffcaa35ad23152c3f28b907",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE85_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Martinlee1998/self-confirming-priors/blob/b69b3d66d19f65ac9ffcaa35ad23152c3f28b907/README.md",
+          "blob_sha": "1b07cd8c1a7da58788ea1dbb04519ccb0a282307"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Martinlee1998/self-confirming-priors/blob/b69b3d66d19f65ac9ffcaa35ad23152c3f28b907/LICENSE",
+            "blob_sha": "00f9844650934489b294bb5e5df0fc06018d385f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:massimilianoc/sbobinai",
       "source_pin": "372e4f1acbf162dd55aeaf162e475282865690d1",
       "receipt_date": "2026-12-24",
@@ -48557,6 +48633,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:pankaj837/tinyserve",
+      "source_pin": "1cd6066828cf88dbf0762fc5da12dca771533b81",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE85_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Pankaj837/tinyserve/blob/1cd6066828cf88dbf0762fc5da12dca771533b81/README.md",
+          "blob_sha": "997616816b727a4bbf4476abeb10b87439531a8b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Pankaj837/tinyserve/blob/1cd6066828cf88dbf0762fc5da12dca771533b81/LICENSE",
+            "blob_sha": "1c593033ea56d64a2490eb4d313c593fbcc765b3"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:panmorphic/panclip",
       "source_pin": "1ea84bd4fea02c2575c9e8a35f52592f44bb6425",
       "receipt_date": "2026-12-24",
@@ -57390,6 +57504,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:sixb-ai/sixb",
+      "source_pin": "f1fc48b3a83f0201003948f337a8dd820963dc1f",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE85_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/sixb-ai/sixb/blob/f1fc48b3a83f0201003948f337a8dd820963dc1f/README.md",
+          "blob_sha": "197f93c89c8ce98fe7191676b1416f063abfe496"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/sixb-ai/sixb/blob/f1fc48b3a83f0201003948f337a8dd820963dc1f/LICENSE",
+            "blob_sha": "5b3115e19646efb08b731f8108a7b46971400c3c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:skfolio/skfolio",
       "source_pin": "f12502222bce8f38522a54537272beee593bdd20",
       "receipt_date": "2026-12-24",
@@ -60629,6 +60781,94 @@
             "path": "LICENSE",
             "url": "https://github.com/techdeveloper-org/ai-native-sdlc-engine/blob/9bb13c3d01ff1bdc7b7080acf642d7d5647fefd2/LICENSE",
             "blob_sha": "13549309926618913e225eca10555d9b2156ea34"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:technehub-labs/dea-catalog-business-capabilities",
+      "source_pin": "ee453caa990a2e924edaa06b832e878a897a0192",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE85_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/technehub-labs/dea-catalog-business-capabilities/blob/ee453caa990a2e924edaa06b832e878a897a0192/README.md",
+          "blob_sha": "80b4c1dbee992453d53ba28aa01b95996bd98017"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/technehub-labs/dea-catalog-business-capabilities/blob/ee453caa990a2e924edaa06b832e878a897a0192/LICENSE",
+            "blob_sha": "a94f5790f2945c507e6a47ad444238b14df95e88"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "NOTICE",
+            "url": "https://github.com/technehub-labs/dea-catalog-business-capabilities/blob/ee453caa990a2e924edaa06b832e878a897a0192/NOTICE",
+            "blob_sha": "24cb3abd23bad64bdabd564591bbf0ed080df535"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:technehub-labs/dea-metamodel",
+      "source_pin": "8428f42b659fdb9c1e87ac249fd5feca0f46ecd6",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE85_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/technehub-labs/dea-metamodel/blob/8428f42b659fdb9c1e87ac249fd5feca0f46ecd6/README.md",
+          "blob_sha": "ebda568cf71751e19cc3279b25c9dd8b2e43900c"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/technehub-labs/dea-metamodel/blob/8428f42b659fdb9c1e87ac249fd5feca0f46ecd6/LICENSE",
+            "blob_sha": "a94f5790f2945c507e6a47ad444238b14df95e88"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "NOTICE",
+            "url": "https://github.com/technehub-labs/dea-metamodel/blob/8428f42b659fdb9c1e87ac249fd5feca0f46ecd6/NOTICE",
+            "blob_sha": "0663abecf066621a0bc0b549db7b2b7d327ae82a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
