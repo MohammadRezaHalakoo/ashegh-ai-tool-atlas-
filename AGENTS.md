@@ -472,3 +472,10 @@ Independent local repeat: all six public candidate files match their exact relea
 
 - Three independently pinned upstream documentary references added: Foldkit frontend resources, Ekko workspace patterns, and editorial video workflow documentation. Public catalogue candidate 1,890 unique entries; 1,905 sitemap URLs. Existing entries and Bootstrap scope preserved.
 - Six independently checked README/root-license bytes recorded in `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE88_2026-12-27.json`. Runtime/security/license compliance remain NOT_RUN; no installation, service access, media rights or performance claims.
+
+
+## 2026-12-27 — Optional project overview design
+
+Added a compact, opt-in and bilingual pastel overview to the existing Bootstrap route. Native details/summary opens a grid of four navigable reference-count tiles. Data is derived from the existing public configuration (profiles, structures, common mandatory security gates, SEO platforms), not a progress meter or installed-tool claim. The security tile retains release HOLD; all existing form operations, public sources, schema, security decisions, links, sitemap and shared Atlas theme remain unchanged. No new dependency, imagery, network request, data persistence or paid service. Design references: public MDN CSS Grid and CSS gradients, reduced-motion guidance; style is original and scoped to Bootstrap.
+
+Added static and browser tests for closed default, keyboard toggle, dynamic counts, bilingual view-state preservation and overflow in six viewports; prior browser, axe and public CI gates remain mandatory. At authoring time hosted CI and live deployment are pending. Rollback: revert this isolated feature commit.

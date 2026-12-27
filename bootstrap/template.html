@@ -2,9 +2,41 @@
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Project Bootstrap & Native Skills | Ashegh Atlas</title>
 <meta name="description" content="Prepare AI engineering projects with public skill references, review checklists and bilingual project configuration."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/project-bootstrap/">
-__STYLE__</head>
+__STYLE__<style id="bootstrap-overview-style">
+/* Opt-in editorial overview; no global theme or configurator changes. */
+.bootstrap-overview{border:1px solid var(--line);border-radius:1rem;background:var(--surface);margin-block:0 1.2rem;min-width:0;overflow-wrap:anywhere}
+.bootstrap-overview>summary{min-height:44px;padding:.9rem 1rem;font-weight:750;color:var(--link);cursor:pointer}
+.bootstrap-overview>summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.bootstrap-overview .overview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;padding:0 1rem 1rem}
+.bootstrap-overview .overview-intro{grid-column:1/-1;border:1px solid #c8d4c8;border-radius:.9rem;padding:clamp(1rem,3vw,2rem);background:radial-gradient(ellipse at 87% 14%,#f6eadb 0,transparent 58%),linear-gradient(145deg,#edf3e6 12%,#e0e9e9 74%,#f2e7ee);color:var(--ink)}
+.bootstrap-overview .overview-intro h2{font:500 clamp(1.45rem,3.8vw,2rem)/1.21 Georgia,serif;margin-block:0 .45rem}
+[dir=rtl] .bootstrap-overview .overview-intro h2{font-family:system-ui,sans-serif}
+.bootstrap-overview .overview-intro p{max-width:65ch;color:var(--ink);font-size:.92rem}
+.bootstrap-overview .overview-tile{min-width:0;display:grid;align-content:space-between;gap:.45rem;min-height:9rem;padding:1rem;border-radius:.85rem;border:1px solid #b9cabd;color:var(--ink);text-decoration:none}
+.bootstrap-overview .overview-tile:hover{text-decoration:underline;border-color:var(--link)}
+.bootstrap-overview .overview-tile:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.bootstrap-overview .overview-tile h3{font-size:.93rem;font-weight:760;line-height:1.35}
+.bootstrap-overview .overview-value{font-size:clamp(1.6rem,3.8vw,2.1rem);font-weight:750;line-height:1.06;font-variant-numeric:tabular-nums}
+.bootstrap-overview .overview-hint{font-size:.82rem;line-height:1.45;color:#354b42}
+.bootstrap-overview .overview-profiles{background:#e5efdd}
+.bootstrap-overview .overview-blueprints{background:#e5e8f4}
+.bootstrap-overview .overview-security{background:#f4e3db}
+.bootstrap-overview .overview-seo{background:#e0edea}
+@media(max-width:850px){.bootstrap-overview .overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.bootstrap-overview .overview-grid{grid-template-columns:minmax(0,1fr);padding-inline:.7rem}.bootstrap-overview .overview-tile{min-height:7.25rem}.bootstrap-overview>summary{padding-inline:.75rem}}
+@media(prefers-reduced-motion:reduce){.bootstrap-overview a{scroll-behavior:auto;transition:none}}
+</style></head>
 <body><a class="skip" href="#config" id="skip">Skip to configurator</a>__NAV__
 <section class="dark subhero bootstrap-hero" aria-labelledby="hero-title"><div class="wrap"><div class="crumb"><a href="__HOME__" id="home">Atlas</a><span aria-hidden="true">/</span><span id="crumb-current">Project Bootstrap</span></div><p class="eyebrow" id="hero-kicker">Project engineering</p><h1 id="hero-title">Atlas Universal Project Bootstrap &amp; Native Skills</h1><p class="lede" id="intro"></p><p class="scope"><span class="pill">v1.1</span><span class="pill" id="scope-badge"></span></p><p id="boundary" class="boundary"></p><div class="actions"><a class="button primary" href="#config" id="start">Configure project</a><a class="button ghost" href="#registry-title" id="browse-skills">Browse skills</a></div></div></section><main class="wrap main bootstrap-main" id="config" tabindex="-1">
+<details class="bootstrap-overview" id="bootstrap-overview">
+<summary id="overview-toggle">Project overview · optional</summary>
+<div class="overview-grid">
+<div class="overview-intro"><h2 id="overview-title">Plan your project at a glance</h2><p id="overview-note">Explore the public reference configuration. These counts describe the guide, not installed tools or completed tests. Every security review remains mandatory.</p></div>
+<a class="overview-tile overview-profiles" href="#config-title"><h3 id="overview-profiles-label">Project profiles</h3><span class="overview-value" id="overview-profiles-count"></span><span class="overview-hint" id="overview-profiles-hint">Choose your scope</span></a>
+<a class="overview-tile overview-blueprints" href="#blueprint-title"><h3 id="overview-blueprints-label">Structure blueprints</h3><span class="overview-value" id="overview-blueprints-count"></span><span class="overview-hint" id="overview-blueprints-hint">Review structure and tier</span></a>
+<a class="overview-tile overview-security" href="#security-title"><h3 id="overview-security-label">Common security gates</h3><span class="overview-value" id="overview-security-count"></span><span class="overview-hint" id="overview-security-hint">Required · release HOLD</span></a>
+<a class="overview-tile overview-seo" href="#seo-title"><h3 id="overview-seo-label">SEO platform overlays</h3><span class="overview-value" id="overview-seo-count"></span><span class="overview-hint" id="overview-seo-hint">Review technical SEO</span></a>
+</div></details>
 <section class="card"><h2 id="config-title"></h2><div class="detail-grid"><div class="field"><label for="mode" id="mode-label"></label><select id="mode"><option value="new">New project</option><option value="resume">Resume project</option></select><label for="profiles" id="profile-label"></label><select id="profiles" multiple size="7"></select><small id="multi"></small></div><div class="field"><label for="project" id="project-label"></label><input id="project" value="/home/user/projects/my-project" maxlength="240" autocomplete="off"><label for="source" id="source-label"></label><input id="source" maxlength="240" autocomplete="off"><label for="task" id="task-label"></label><input id="task" maxlength="300" autocomplete="off"><h3 id="skills-title"></h3><ul id="skill-list"></ul></div></div></section>
 <div class="detail-grid"><section class="card field"><h2 id="commands-title"></h2><p id="command-note"></p><label for="commands" id="commands-label"></label><textarea id="commands" readonly></textarea><button type="button" data-copy="commands" class="button reset copy"></button></section><section class="card field"><h2 id="prompt-title"></h2><p id="prompt-note"></p><label for="prompt" id="prompt-label"></label><textarea id="prompt" readonly></textarea><button type="button" data-copy="prompt" class="button reset copy"></button></section></div><p id="copy-status" role="status" aria-live="polite"></p>
 <section class="card"><h2 id="registry-title"></h2><p id="registry-note"></p><ul id="registry"></ul></section>
