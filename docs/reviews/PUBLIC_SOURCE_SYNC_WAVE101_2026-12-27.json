@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-27",
+  "scope": "6 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:borhanibarbod/nafnet-alpha",
+      "canonical_repository": "borhanibarbod/NAFNet-Alpha",
+      "repository_id": 1288480574,
+      "source_pin": "5d3dc7eb2f6a78d83957d218c56e37ae920bdaab",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b5038856f2181043da3510879fdcfd7bb2391e2d",
+          "bytes": 3307,
+          "sha256": "2067ec49d8d00ff196c5f45687cb7023493c50216768b293fbb8028e6dd0b4ce"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "791fdcb4f91d61fe3d0877c14fbb812e377dc9b4",
+          "bytes": 1071,
+          "sha256": "efa6ea06c920696b5004d6b1c1022246206cf92c40e71d97423d343817037b4f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:jony100200/comfyui-porosh",
+      "canonical_repository": "jony100200/ComfyUI-Porosh",
+      "repository_id": 1478265131,
+      "source_pin": "e103ae2736df26d0ae498e63b316d8dcbafa90da",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "69ecdd2df3aec3da61ac73483f71f0435ea285f3",
+          "bytes": 7057,
+          "sha256": "1aa51925b3c8a3cb876c1a6ee88fb8d8df38cdfbe2933673c4c2e966317f16ea"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3c12df7a6fc56efb36d2d51806abacab716bdd97",
+          "bytes": 1072,
+          "sha256": "bff2134786e1cb8da660adf8f9b2d63c0d8d571290e906d9ca09e8e30262c98b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:lijy115/paperfathom",
+      "canonical_repository": "lijy115/PaperFathom",
+      "repository_id": 1512645750,
+      "source_pin": "a886c895d589d5721362ab44534a9f9430f4e84d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4cd95b94c007883e759939618e60ea81375a3e88",
+          "bytes": 9619,
+          "sha256": "f54b001195c58ab5e9dad2045ecf602b0a5443c75a93c44e0648997d9cad9cd0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1cb971cdd248ffa9e6e8a2603f8e2861de2d703f",
+          "bytes": 1081,
+          "sha256": "d9882a5ddb18fe59f29fd19e3dd53920bcba8fe389be89282e9da1ee1c851cd2"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:martinfournier/descan",
+      "canonical_repository": "MartinFournier/descan",
+      "repository_id": 1314737851,
+      "source_pin": "82c4f7ec8baf98c5995fdd89526cf0d05427fd8b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "983046d9ee8e1389dffa246818fd5d82df4c4f58",
+          "bytes": 21655,
+          "sha256": "44bbd882d702c487073c3e4cc2f50223e37cbfbb02f6499f8aa0cba51d966d2e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7854f51246533d6a612d57b5756050b89361b732",
+          "bytes": 1072,
+          "sha256": "d97bbd94d20a6e5213a566c84123d27b023c1b2a6794798dacae8c30a9f2048b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:mashintoch/perceptos",
+      "canonical_repository": "Mashintoch/perceptos",
+      "repository_id": 1315490965,
+      "source_pin": "02716dbd8030861670aa8f56725533cfad59106c",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "dda7e5aed4577247aa500bbc365e3f2152c690ab",
+          "bytes": 12836,
+          "sha256": "1566261b34386fd3f32cf20658739e89d241c8e0bcf423dedbbe3066a66a08b2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:nazeeh111/inkproof",
+      "canonical_repository": "nazeeh111/inkproof",
+      "repository_id": 1500211371,
+      "source_pin": "090ddf2e09ada3eea1e7917ff3c15d0ac36cb4b7",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "931f17418ff5939b2b9b3da49b71e4f745d65091",
+          "bytes": 10299,
+          "sha256": "f2684dd4e4ce0c1824875809263593d5c8f5a1c2bf379e7f959adcff1f292fe6"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "57bc88a15a0ee8266c259b2667e64608d3f7e292",
+          "bytes": 11358,
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
