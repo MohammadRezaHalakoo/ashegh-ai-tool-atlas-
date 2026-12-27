@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2014,
-    "pinned_records": 1980,
-    "pinned_documentation": 1905,
-    "pinned_root_terms": 1979,
-    "single_reported_root_label": 1895,
+    "public_catalogue": 2016,
+    "pinned_records": 1982,
+    "pinned_documentation": 1907,
+    "pinned_root_terms": 1981,
+    "single_reported_root_label": 1897,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2058,
+    "accepted_receipt_rows": 2060,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2826,
-    "receipts": 150,
+    "receipt_rows": 2828,
+    "receipts": 151,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -3799,6 +3799,44 @@
             "path": "LICENSE",
             "url": "https://github.com/AkosKappel/Paragraf/blob/60e09f3425976b48bd64d0ea77bfdee5450b9cf8/LICENSE",
             "blob_sha": "1dd8dd6a69678e26623a6fdaff58d805f15bd7af"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:alchaincyf/huashu-art-motion",
+      "source_pin": "c55891be984aed48fa687809f2e3859382e2cf8d",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_MOTION_DESIGN_SOURCE_REFERENCE_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/alchaincyf/huashu-art-motion/blob/c55891be984aed48fa687809f2e3859382e2cf8d/README.md",
+          "blob_sha": "8530c6eda3db401bd2c208a8a2c11d02cd8b0b2e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/alchaincyf/huashu-art-motion/blob/c55891be984aed48fa687809f2e3859382e2cf8d/LICENSE",
+            "blob_sha": "ed67368a2a79ed7be97b2a4852330cdac5b8b12a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -18200,6 +18238,44 @@
             "path": "LICENSE",
             "url": "https://github.com/dedene/Muse-Glimmer-1.5-30B-DGX-Spark/blob/15db1357bc23aa4fb63c8b9635c9adecdce5a61d/LICENSE",
             "blob_sha": "7867f892b1bd52fb1ce7acb07bc2013eb71ee1ee"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:deenukhan/animation-styles",
+      "source_pin": "7f7afbd4c5a216135e51be354cb245dcfabedb3a",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_MOTION_DESIGN_SOURCE_REFERENCE_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/deenukhan/animation-styles/blob/7f7afbd4c5a216135e51be354cb245dcfabedb3a/README.md",
+          "blob_sha": "fd258d758761bf6d95f63b81f2046c2b97c96525"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/deenukhan/animation-styles/blob/7f7afbd4c5a216135e51be354cb245dcfabedb3a/LICENSE",
+            "blob_sha": "74051641c79afa590418f29fde8f25517a5c44e4"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

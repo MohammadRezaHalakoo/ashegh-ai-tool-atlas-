@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-27",
+  "scope": "Public upstream documentary references only, no runtime, service, rights or account approval.",
+  "records": [
+    {
+      "id": "github:deenukhan/animation-styles",
+      "canonical_repository": "deenukhan/animation-styles",
+      "repository_id": 1452215824,
+      "source_pin": "7f7afbd4c5a216135e51be354cb245dcfabedb3a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fd258d758761bf6d95f63b81f2046c2b97c96525",
+          "bytes": 34413,
+          "sha256": "55c3af3934f292ae59f3826205b1fa033e443bda2b38965ba7a56821bf1be12d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "74051641c79afa590418f29fde8f25517a5c44e4",
+          "bytes": 1084,
+          "sha256": "66cda457996ba6c8f41e932ecc5062339897e72f833394294a29c8c2dedbfe1f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:alchaincyf/huashu-art-motion",
+      "canonical_repository": "alchaincyf/huashu-art-motion",
+      "repository_id": 1406706284,
+      "source_pin": "c55891be984aed48fa687809f2e3859382e2cf8d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8530c6eda3db401bd2c208a8a2c11d02cd8b0b2e",
+          "bytes": 20487,
+          "sha256": "0e42adc35c07219a908ccb662ef1289695bbcde989152b133b4c780d55e45bcd"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ed67368a2a79ed7be97b2a4852330cdac5b8b12a",
+          "bytes": 1086,
+          "sha256": "6d6a2a9caf2e6d2b76974050427053b2892d8aa4c33fd168ce63a537fcee9d96"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
