@@ -11,7 +11,7 @@
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2060,
+    "accepted_receipt_rows": 2061,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2828,
-    "receipts": 151,
+    "receipt_rows": 2829,
+    "receipts": 152,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -71080,9 +71080,10 @@
     {
       "id": "github:vyralcontent/content-skills",
       "source_pin": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
-      "receipt_date": "2026-12-23",
+      "receipt_date": "2026-12-27",
       "receipts": [
-        "IMAGE_SOURCE_RECONCILIATION_2026-12-23.json"
+        "IMAGE_SOURCE_RECONCILIATION_2026-12-23.json",
+        "PUBLIC_VYRAL_SHORTS_SKILL_REFERENCE_2026-12-27.json"
       ],
       "documentation": [
         {
@@ -71108,7 +71109,14 @@
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
       },
-      "other_evidence": [],
+      "other_evidence": [
+        {
+          "kind": "component_document",
+          "path": "skills/viral-youtube-shorts/SKILL.md",
+          "url": "https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-youtube-shorts/SKILL.md",
+          "blob_sha": "bb5efc2f14124d0d922aa679608019b00a25d4e5"
+        }
+      ],
       "other_valid_pins": [],
       "model_dependency_license_scope": "NOT_REVIEWED",
       "runtime": "NOT_RUN",

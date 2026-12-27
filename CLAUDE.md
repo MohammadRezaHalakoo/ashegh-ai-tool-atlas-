@@ -558,3 +558,7 @@ Six independently verified public sources added (Three.js, ty, Anneal, Ephyra, E
 
 ## 2026-12-27 — Motion-design documentary alternatives
 Two independently pinned public source references added, catalogue 2016 unique records; existing Stickman reference unchanged; all prior HOLD dispositions preserved. Four pinned README/root MIT-license exact Git SHA1/SHA256 matches. No installation, runtime, third-party media, model, voice, asset, cost, commercial or security approval. Receipt: docs/reviews/PUBLIC_MOTION_DESIGN_SOURCE_REFERENCE_2026-12-27.json. Exact CI required.
+
+
+## 2026-12-27 — Vyral YouTube Shorts skill reference
+Updated existing Vyral Content Skills profile with independently pinned nested skill v0.1.0 and receipt: `docs/reviews/PUBLIC_VYRAL_SHORTS_SKILL_REFERENCE_2026-12-27.json`. Three exact pinned README, root MIT license and component SKILL.md Git SHA-1/SHA-256 matches. No new entry (2016 unique sources; 2031 sitemap URLs), no private registry export, no runtime/security/license compliance, growth guarantee, or account/publishing authorization. Exact CI required.
