@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2016,
-    "pinned_records": 1982,
-    "pinned_documentation": 1907,
-    "pinned_root_terms": 1981,
-    "single_reported_root_label": 1897,
+    "public_catalogue": 2018,
+    "pinned_records": 1984,
+    "pinned_documentation": 1909,
+    "pinned_root_terms": 1983,
+    "single_reported_root_label": 1899,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2061,
+    "accepted_receipt_rows": 2063,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2829,
-    "receipts": 152,
+    "receipt_rows": 2831,
+    "receipts": 153,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -15383,6 +15383,44 @@
             "path": "LICENSE",
             "url": "https://github.com/ComposioHQ/composio/blob/5b4d2d89979a59184b314b99c234b1702893ea9b/LICENSE",
             "blob_sha": "61479ac154a8e5b534361973fdfa0cce3775de9d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:conorbronsdon/yt-analytics-mcp",
+      "source_pin": "f73209b0913094dcdfd3c8d0394c509823071cab",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_YOUTUBE_ANALYTICS_ALTERNATIVES_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/conorbronsdon/yt-analytics-mcp/blob/f73209b0913094dcdfd3c8d0394c509823071cab/README.md",
+          "blob_sha": "31e656e31fc00554ba108645dad5fee633f40458"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/conorbronsdon/yt-analytics-mcp/blob/f73209b0913094dcdfd3c8d0394c509823071cab/LICENSE",
+            "blob_sha": "2fbcd55c452a545d8fe75efeb3bae0c6ab01d1cc"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -49639,6 +49677,44 @@
             "path": "LICENSE",
             "url": "https://github.com/nosistech/governance-templates/blob/3c70503ac7959723559e2c8e9508ae94f3fce996/LICENSE",
             "blob_sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:not-a-real-engineer/youtube-analytics-dashboard",
+      "source_pin": "6bcb56a9640a4334c4acb008aedf62c89a34d714",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_YOUTUBE_ANALYTICS_ALTERNATIVES_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/not-a-real-engineer/youtube-analytics-dashboard/blob/6bcb56a9640a4334c4acb008aedf62c89a34d714/README.md",
+          "blob_sha": "f85d5c2d70f433bf8e9b19089a30fd713318eb20"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/not-a-real-engineer/youtube-analytics-dashboard/blob/6bcb56a9640a4334c4acb008aedf62c89a34d714/LICENSE",
+            "blob_sha": "d5e9a40e63a75a47128b3c8cc41882f70459eca8"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
