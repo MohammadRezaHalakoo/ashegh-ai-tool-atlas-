@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1887,
-    "pinned_records": 1853,
-    "pinned_documentation": 1778,
-    "pinned_root_terms": 1852,
-    "single_reported_root_label": 1768,
+    "public_catalogue": 1890,
+    "pinned_records": 1856,
+    "pinned_documentation": 1781,
+    "pinned_root_terms": 1855,
+    "single_reported_root_label": 1771,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1931,
+    "accepted_receipt_rows": 1934,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2699,
-    "receipts": 117,
+    "receipt_rows": 2702,
+    "receipts": 118,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -19935,6 +19935,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:ekkolearnai/ekko-studio",
+      "source_pin": "4ed080ecdc0352243af096bec9fce2b70717a4d5",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE88_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/EKKOLearnAI/ekko-studio/blob/4ed080ecdc0352243af096bec9fce2b70717a4d5/README.md",
+          "blob_sha": "7fc168f95ba34f285541681e2b5bf6a5e0bcfb9e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/EKKOLearnAI/ekko-studio/blob/4ed080ecdc0352243af096bec9fce2b70717a4d5/LICENSE",
+            "blob_sha": "3d31cadad4f230c4bfa3fd01db7e74a343d45848"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:el1xio/planetgen",
       "source_pin": "cbb444f3aa5ce7160ffba9d79c83f35f77cdc281",
       "receipt_date": "2026-12-24",
@@ -22615,6 +22653,44 @@
             "path": "LICENSE",
             "url": "https://github.com/fmind/brain-framework/blob/412688ec0e50ded7b8be3f65379c8e10df7fff9c/LICENSE",
             "blob_sha": "fa382a4ef178e1027cf535838c820f73cef8d53a"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:foldhub/awesome-foldkit",
+      "source_pin": "ebb0db80c39ab985d2ba237d230a47cf7da584e6",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE88_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/foldhub/awesome-foldkit/blob/ebb0db80c39ab985d2ba237d230a47cf7da584e6/README.md",
+          "blob_sha": "e5dd72008d9d26bb0ba3a65804cf8d91760bc3f8"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "CC0-1.0",
+        "reported_labels": [
+          "CC0-1.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/foldhub/awesome-foldkit/blob/ebb0db80c39ab985d2ba237d230a47cf7da584e6/LICENSE",
+            "blob_sha": "74b00d6c415085fc796b320b50adba810e0f7cc8"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -70370,6 +70446,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Zelos02/MemWeave/blob/6cde5cb64516475942826a7b6d28e60755a43349/LICENSE",
             "blob_sha": "18bf2fe7d77b6abd3bb82150f49153e9b1cb3016"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:zentesimal/faceless-youtube-video-creator-skill",
+      "source_pin": "a2ab54c9c5d84f0e9f8bf5ce28882986e7e1a397",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE88_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/zentesimal/faceless-youtube-video-creator-skill/blob/a2ab54c9c5d84f0e9f8bf5ce28882986e7e1a397/README.md",
+          "blob_sha": "5df99eff556a0e8ef42a31e4de00c76b6c21fa72"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/zentesimal/faceless-youtube-video-creator-skill/blob/a2ab54c9c5d84f0e9f8bf5ce28882986e7e1a397/LICENSE",
+            "blob_sha": "5021736cd04864fe4f7c068aeca157c5365c3476"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
