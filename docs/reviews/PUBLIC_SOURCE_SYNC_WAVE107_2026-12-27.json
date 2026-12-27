@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-27",
+  "scope": "2 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:charled1/blood-port",
+      "canonical_repository": "Charled1/blood-port",
+      "repository_id": 1513694059,
+      "source_pin": "94e20b8f073ff56ce4827a7e4994ec1349de74c4",
+      "root_license": "MPL-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3e3d0102bbe018faa004ee69f00025ea573723e0",
+          "bytes": 3896,
+          "sha256": "b0ba9d567f4704293eeb706564bb64ba9a5808c298837504fa9ec213e55966b1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d0a1fa1482eea82e19510e7920cbe3a03e41f691",
+          "bytes": 16726,
+          "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:kei-naga/behavvy",
+      "canonical_repository": "Kei-naga/behavvy",
+      "repository_id": 1398062772,
+      "source_pin": "0a5b98f8ae51e50cd3a1052e76ba9ceb65531444",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ea0a4f955969743163ae32698913d1a31b568cb5",
+          "bytes": 7732,
+          "sha256": "446793e13472457440b8ccbd3e144680421c2e0084faa645099f6269ab593973"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3d1b64ef17ccdea344abb0df5402d0ed57bb854d",
+          "bytes": 1065,
+          "sha256": "9c02d8b4c2090874d61db074b4565a29ee7870a5d24ce9f73cbead235f867ada"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

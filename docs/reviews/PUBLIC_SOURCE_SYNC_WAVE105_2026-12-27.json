@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "scope": "3 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:milomilo777/whisper-transcriber-suite",
+      "canonical_repository": "Milomilo777/whisper-transcriber-suite",
+      "repository_id": 1235047810,
+      "source_pin": "fac63c47c3b6d3d31933d4875fd4a2f4fd8bebff",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b850e2ef656d73ea35e51fc9b2e12d02c5cf4e67",
+          "bytes": 100857,
+          "sha256": "99f4cfa7d5e833b2dbb3c8bfcbd4fc2b95ff739d9400dc6335b78e855a7437d7"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "4ffdc308b24b7a634d4dc2c436ec726ab30b693d",
+          "bytes": 1542,
+          "sha256": "3b52403462652514e9f9f0dafcc4224f024df9219e46adb65c1f396a18985007"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:mojtaba-arvin/voxpipe",
+      "canonical_repository": "mojtaba-arvin/voxpipe",
+      "repository_id": 1463542177,
+      "source_pin": "033fcd0f15116cdd164b037ea27331fc7007abb5",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f22a9359d23ab78c4ce688671c74fcb0d55e0c9b",
+          "bytes": 26343,
+          "sha256": "17ac23e70f90948c6bf512dc3e3d991effb3cfc4ce47e77c46718077493ee72a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "010c2a49c0de171f77acc12f7e506fabc43f5b83",
+          "bytes": 1070,
+          "sha256": "557e0c3d7b69c5757b1f2bbbf3b937c558d9dc56b1c0bdb74890c642f4f589b7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:jamekriss/koesub",
+      "canonical_repository": "Jamekriss/KoeSub",
+      "repository_id": 1508970989,
+      "source_pin": "7699d2efba44fe566b4414ded1ead1d091cb81d2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "83ddd0004afca5244e04042d448e023a8f196eb7",
+          "bytes": 30102,
+          "sha256": "8d06c9eb2c9ed11374be7d5dde6178d71446ca220edb3c9a691f695a4eac28bb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1f3d9c8845e2087440568424102b41d9709292e8",
+          "bytes": 1075,
+          "sha256": "7b361d03d16d21e4a7eca932b4b3ddb536dde738f0a319b2f70f8d0cac9ff2aa"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
