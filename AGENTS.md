@@ -527,3 +527,7 @@ Six independently verified public sources added (Three.js, ty, Anneal, Ephyra, E
 
 ## Targeted audio source — Source-only review (2026-12-27)
 1 independently reviewed public upstream documentary references added. Catalogue 2,014 unique sources and 2,029 sitemap URLs. 2 pinned README/root terms exact Git SHA-1 and SHA-256 matches; receipts `docs/reviews/PUBLIC_AUDIO_SOURCE_REFERENCE_2026-12-27.json`. Runtime/security/license compliance NOT_RUN. No installation, rights clearance, private data sync or token savings claim. Existing Bootstrap and metadata refresh unchanged. Rollback: revert this separate audio source-only release.
+
+
+## YouTube documentary reference notice
+- Existing Jakeschincariol/youtube-agent-skill manual candidate remains HOLD, runtime NOT_RUN; official pinned README and root MIT license were rechecked. The Ecosystem notice links the existing candidate/source only, without adding a promoted tool, modifying registry counts, copying source, running dependencies, or granting media/account/publishing rights. Exact CI required before publication.
