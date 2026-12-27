@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-28",
+  "scope": "Public upstream documentary reference only; no installation, account or commercial acceptance.",
+  "records": [
+    {
+      "id": "github:blotato/contentskills",
+      "canonical_repository": "blotato/contentskills",
+      "repository_id": 1466778426,
+      "source_pin": "59438e477ae1563e23326bc7b1a96326fbcf72ec",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bb20ba39f1961783edeaef74c6927a0064154f03",
+          "bytes": 24857,
+          "sha256": "395ed489999a9885bf57660392398a106d924cfcef9b5de79bbafa4ca4b1f645"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "345faecd41d548c3a6f7ef5c701e928906ec0642",
+          "bytes": 1064,
+          "sha256": "ca7d505b1bc3a8c4a8b36043c2810aff6d349ceb1d1af22c8ad3ca9852f1bfd8"
+        },
+        {
+          "path": "plugin.json",
+          "blob": "15ee092ba9588e52d3acf07a63df899c09002ac8",
+          "bytes": 580,
+          "sha256": "8cd67e53d804e7c91b79554c347e8c1961fd489d96e81e242b7a4ee1fc258b33"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "blob": "eec9c86dbc96809f07f22d2754365cef9261a7e0",
+          "bytes": 662,
+          "sha256": "1c52bd9b66cafbe1bd324d1d1de9b3758458c6347669e44d1d47373ae2d960bf"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob": "7ad8a1c2bfa050616c8f34bafc0c5b399de6716e",
+          "bytes": 2420,
+          "sha256": "7a510579eb6b13f48a96bd96b6e1efc3b7cf0c823dc311b58423849efcec86fb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "plugin_version": "1.0.0",
+      "skill_folder_paths": [
+        "skills/apply-graphics/SKILL.md",
+        "skills/automate-facebook/SKILL.md",
+        "skills/automate-instagram/SKILL.md",
+        "skills/automate-linkedin/SKILL.md",
+        "skills/automate-twitter/SKILL.md",
+        "skills/automate-youtube/SKILL.md",
+        "skills/brand-brief/SKILL.md",
+        "skills/capture-broll/SKILL.md",
+        "skills/content-coach/SKILL.md",
+        "skills/edit-first-draft/SKILL.md",
+        "skills/generate/SKILL.md",
+        "skills/make-video/SKILL.md",
+        "skills/personal-brand-os/SKILL.md",
+        "skills/post-grader/SKILL.md",
+        "skills/post-scheduler/SKILL.md",
+        "skills/post-writer/SKILL.md",
+        "skills/quality-check/SKILL.md",
+        "skills/reaction-video/SKILL.md",
+        "skills/repurpose/SKILL.md",
+        "skills/reverse-engineer/SKILL.md",
+        "skills/seo-agent/SKILL.md",
+        "skills/setup/SKILL.md",
+        "skills/sound-design/SKILL.md",
+        "skills/viral-hooks/SKILL.md"
+      ],
+      "skill_folder_count": 24,
+      "tree_truncated": false,
+      "review_note": "24 broad content workflow folders, not 24 verified YouTube-only installed skills; local setup and asset/model/dependency rights not tested; paid posting service not included."
+    }
+  ],
+  "identity_disposition": "Old Blotato-Inc/blotato-skills README moved to canonical source, no duplicate. Existing official service site reference preserved; paid MCP/API excluded."
+}

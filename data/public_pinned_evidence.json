@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2018,
-    "pinned_records": 1984,
-    "pinned_documentation": 1909,
-    "pinned_root_terms": 1983,
-    "single_reported_root_label": 1899,
+    "public_catalogue": 2019,
+    "pinned_records": 1985,
+    "pinned_documentation": 1910,
+    "pinned_root_terms": 1984,
+    "single_reported_root_label": 1900,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2063,
+    "accepted_receipt_rows": 2064,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2831,
-    "receipts": 153,
+    "receipt_rows": 2832,
+    "receipts": 154,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -11329,6 +11329,63 @@
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
       },
       "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:blotato/contentskills",
+      "source_pin": "59438e477ae1563e23326bc7b1a96326fbcf72ec",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_BLOTATO_CONTENTSKILLS_REFERENCE_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/blotato/contentskills/blob/59438e477ae1563e23326bc7b1a96326fbcf72ec/README.md",
+          "blob_sha": "bb20ba39f1961783edeaef74c6927a0064154f03"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/blotato/contentskills/blob/59438e477ae1563e23326bc7b1a96326fbcf72ec/LICENSE",
+            "blob_sha": "345faecd41d548c3a6f7ef5c701e928906ec0642"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [
+        {
+          "kind": "component_document",
+          "path": ".claude-plugin/plugin.json",
+          "url": "https://github.com/blotato/contentskills/blob/59438e477ae1563e23326bc7b1a96326fbcf72ec/.claude-plugin/plugin.json",
+          "blob_sha": "eec9c86dbc96809f07f22d2754365cef9261a7e0"
+        },
+        {
+          "kind": "other_root_document",
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/blotato/contentskills/blob/59438e477ae1563e23326bc7b1a96326fbcf72ec/THIRD_PARTY_NOTICES.md",
+          "blob_sha": "7ad8a1c2bfa050616c8f34bafc0c5b399de6716e"
+        },
+        {
+          "kind": "other_root_document",
+          "path": "plugin.json",
+          "url": "https://github.com/blotato/contentskills/blob/59438e477ae1563e23326bc7b1a96326fbcf72ec/plugin.json",
+          "blob_sha": "15ee092ba9588e52d3acf07a63df899c09002ac8"
+        }
+      ],
       "other_valid_pins": [],
       "model_dependency_license_scope": "NOT_REVIEWED",
       "runtime": "NOT_RUN",
