@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-27",
+  "scope": "2 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:anbumannan/sodhanai",
+      "canonical_repository": "AnbuMannan/sodhanai",
+      "repository_id": 1510996718,
+      "source_pin": "65bec9a6046376e2821d8a8a8ca0266e536f2cb6",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "878352c1f57e1e566e05cd65d8758927c51bdd78",
+          "bytes": 25552,
+          "sha256": "07483d3fae74f8ac38e1137e2603d9570cf2eaf0db24a38c87659184e354a866"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "56e7b2e5ea85956b88ae254b739e20feb525932a",
+          "bytes": 1073,
+          "sha256": "2520697d5b3c488cabb72c32c70bbed7907d5573704c1b16c75eb73483ef168f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:m-taimoor12/german-a1-trainer",
+      "canonical_repository": "m-taimoor12/german-a1-trainer",
+      "repository_id": 1498151515,
+      "source_pin": "a95206d4c7f3307b273e69536519fa6e7b1d48cb",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "95d83684adba5199d15d4e6ed00b9e77565780fe",
+          "bytes": 7362,
+          "sha256": "3d06e82ffe380c5880b67b25bc782ca86ef479a4b3b33ae2bcf45fafa0a3c6b4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "4caff8e02982b4e5e754eca2255de0b9265d3562",
+          "bytes": 1073,
+          "sha256": "4af95d0027904dd0e8438d9b5d84192ff74919b779193b36b331035092a76517"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

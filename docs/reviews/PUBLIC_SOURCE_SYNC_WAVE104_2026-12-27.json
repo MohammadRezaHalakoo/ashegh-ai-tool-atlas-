@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "scope": "5 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:maheshyogarajan/floormarks",
+      "canonical_repository": "maheshyogarajan/floormarks",
+      "repository_id": 1512351465,
+      "source_pin": "21e3a30a8bbdc3f74bc40505ac73b6fcce91c249",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1651cf00a85f3e48c1c24e43cc7d2062975cfe88",
+          "bytes": 14977,
+          "sha256": "d397f0badda777859f159f65a20f29436c12e76ae0175ac808a60b8c80c3f534"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3dbf22fe7d48ab3bfb381a51577165e3820f26e1",
+          "bytes": 1120,
+          "sha256": "8bc28b2e4769b316b02fe96a77740a55e0f08df5ad48f077947a6c2bf660a08d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:rainzor/contextrenderer",
+      "canonical_repository": "Rainzor/ContextRenderer",
+      "repository_id": 1501708994,
+      "source_pin": "86c8716b995a27fd59be30bad5f394b1c7f3d185",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6aa54fbe6cc3d68cf7afb2d8414c6a3f0242f4fd",
+          "bytes": 6019,
+          "sha256": "6ff25538f3c32d8248e899f4fb92286bef204b1659914c05f8d63bb358896b48"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:searchur/ai-history-video",
+      "canonical_repository": "Searchur/ai-history-video",
+      "repository_id": 1504241391,
+      "source_pin": "ee4e7e5622fef709db91012fecded1f41fcf2215",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "39b342e18569e36915c3d9271abb06f3745930f6",
+          "bytes": 4943,
+          "sha256": "e112c7b236523e35c02bbd4989587a657d3115f98642150b509c9f6ff083eb3a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "cbd24b8f94f458e883367a59f4cc314aed07dec3",
+          "bytes": 1065,
+          "sha256": "f4d9862ca3a7591648301ac2f6ebae3ae24fd5a9bbd7486d2cc4d8734a6cd877"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:sharp-heiper/remotion-cinema-studio",
+      "canonical_repository": "sharp-heiper/remotion-cinema-studio",
+      "repository_id": 1482661548,
+      "source_pin": "0329855e33e95ce82f79ef91b66f7fc6d10a4659",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1f723246696c03cc0bf29b83d763dc457432a9bc",
+          "bytes": 28006,
+          "sha256": "4cb4828fd3544993b6eaeeee373d4886886a37273dd92ce8781bdd7b73baf84e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5fcc5e40889a5bb0986b3db201fb59a61f062ada",
+          "bytes": 1069,
+          "sha256": "f485e0ddd373a28b6ed1fb968949e7db799fd0133cca292cee2430fe36c2de2e"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:quintinshaw/openasr",
+      "canonical_repository": "QuintinShaw/openasr",
+      "repository_id": 1286845683,
+      "source_pin": "3e7fbfc8bf6a005d1688a568097b874205557b64",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "398ffbea45c587f63e76a497b38a1cd4b8e7de5a",
+          "bytes": 11463,
+          "sha256": "2fdf9ca0261f7e9812fcf0f5d9eb61a85bfa5bfa841c589e23c70582e0601670"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

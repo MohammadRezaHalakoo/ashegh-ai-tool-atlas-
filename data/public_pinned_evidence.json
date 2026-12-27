@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1955,
-    "pinned_records": 1921,
-    "pinned_documentation": 1846,
-    "pinned_root_terms": 1920,
-    "single_reported_root_label": 1836,
+    "public_catalogue": 1975,
+    "pinned_records": 1941,
+    "pinned_documentation": 1866,
+    "pinned_root_terms": 1940,
+    "single_reported_root_label": 1856,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1999,
+    "accepted_receipt_rows": 2019,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2767,
-    "receipts": 132,
+    "receipt_rows": 2787,
+    "receipts": 138,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -5632,6 +5632,82 @@
             "path": "LICENSE",
             "url": "https://github.com/Anapra/agy-productivity-toolkit/blob/b0d4d7b916b14bdd465fc2564780c0fc74ead8d6/LICENSE",
             "blob_sha": "a460df0a415c12acf345ef7d35b22b919a09724d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:anatomik5/codetovideo",
+      "source_pin": "6fa40ed12510226134b5a69c4ca09ced953848d4",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE102_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Anatomik5/codetovideo/blob/6fa40ed12510226134b5a69c4ca09ced953848d4/README.md",
+          "blob_sha": "b46d03c59755366d8ac21b790be1d21478ec5fc0"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Anatomik5/codetovideo/blob/6fa40ed12510226134b5a69c4ca09ced953848d4/LICENSE",
+            "blob_sha": "cc8352e89b0417b33f0d7cbbcaf4570204776767"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:anbumannan/sodhanai",
+      "source_pin": "65bec9a6046376e2821d8a8a8ca0266e536f2cb6",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE106_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/AnbuMannan/sodhanai/blob/65bec9a6046376e2821d8a8a8ca0266e536f2cb6/README.md",
+          "blob_sha": "878352c1f57e1e566e05cd65d8758927c51bdd78"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/AnbuMannan/sodhanai/blob/65bec9a6046376e2821d8a8a8ca0266e536f2cb6/LICENSE",
+            "blob_sha": "56e7b2e5ea85956b88ae254b739e20feb525932a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -13339,6 +13415,44 @@
             "path": "LICENSE",
             "url": "https://github.com/chapi-dev/agent-reasoning-observability/blob/49dbdb1048a7d659ff230e9e43166d7dbda048bc/LICENSE",
             "blob_sha": "321e9d804ee8bfe13b3bc4b9234e9948c0715780"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:charled1/blood-port",
+      "source_pin": "94e20b8f073ff56ce4827a7e4994ec1349de74c4",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE107_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Charled1/blood-port/blob/94e20b8f073ff56ce4827a7e4994ec1349de74c4/README.md",
+          "blob_sha": "3e3d0102bbe018faa004ee69f00025ea573723e0"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MPL-2.0",
+        "reported_labels": [
+          "MPL-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Charled1/blood-port/blob/94e20b8f073ff56ce4827a7e4994ec1349de74c4/LICENSE",
+            "blob_sha": "d0a1fa1482eea82e19510e7920cbe3a03e41f691"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -26842,6 +26956,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:gruver87/dup-presenter",
+      "source_pin": "aac2e924917fff994f9c84137328ed057638f25e",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE103_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Gruver87/dup-presenter/blob/aac2e924917fff994f9c84137328ed057638f25e/README.md",
+          "blob_sha": "7cab697651db1563ef57654961bf787f19ac9cd1"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Gruver87/dup-presenter/blob/aac2e924917fff994f9c84137328ed057638f25e/LICENSE",
+            "blob_sha": "eb430fcde457a0a690f82143627914f9d98110b0"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:gsaini/system-one-models-getting-started",
       "source_pin": "5cb69eaf75120411c9d4a4e2cdd7dc8bc1c64f78",
       "receipt_date": "2026-12-21",
@@ -26906,6 +27058,44 @@
             "path": "LICENSE",
             "url": "https://github.com/GuDaStudio/codexmcp/blob/e55ec64532dd4a0a07d707a88f33d066a1b8c832/LICENSE",
             "blob_sha": "6de19970801e8306c3e3224f7de0d9fb2e5bd79a"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:gufo-org/gufo",
+      "source_pin": "e12a7bc73e344330ebefe9df04661f73d86493d9",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE102_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/gufo-org/gufo/blob/e12a7bc73e344330ebefe9df04661f73d86493d9/README.md",
+          "blob_sha": "d86ecb8c48ad844053e3a2632375277163d74931"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/gufo-org/gufo/blob/e12a7bc73e344330ebefe9df04661f73d86493d9/LICENSE",
+            "blob_sha": "a39b172b11fc6a6f34cd57d02f5f622491c0b4eb"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -27058,6 +27248,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Haider7800/ai-research-lab/blob/2dc0ef8c5112795618f6f2de70f7f49373f7e247/LICENSE",
             "blob_sha": "2896d78c00c344814913bf321a13442a45073458"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:haiderfarooq3/physics-reel",
+      "source_pin": "8440141443eed18d2922f423f63a4d8329ac797a",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE103_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/haiderfarooq3/physics-reel/blob/8440141443eed18d2922f423f63a4d8329ac797a/README.md",
+          "blob_sha": "832d1bb783c8cebbea049486a6fbb9bf50dabf13"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/haiderfarooq3/physics-reel/blob/8440141443eed18d2922f423f63a4d8329ac797a/LICENSE",
+            "blob_sha": "038915c8de2ebc21242df6598deb0eec25f98793"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -31318,6 +31546,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:jamekriss/koesub",
+      "source_pin": "7699d2efba44fe566b4414ded1ead1d091cb81d2",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE105_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Jamekriss/KoeSub/blob/7699d2efba44fe566b4414ded1ead1d091cb81d2/README.md",
+          "blob_sha": "83ddd0004afca5244e04042d448e023a8f196eb7"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Jamekriss/KoeSub/blob/7699d2efba44fe566b4414ded1ead1d091cb81d2/LICENSE",
+            "blob_sha": "1f3d9c8845e2087440568424102b41d9709292e8"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:jan-bogaerts/md2",
       "source_pin": "5ea922e3e9e6c9596911be458485f0e5b0141f68",
       "receipt_date": "2026-12-24",
@@ -33486,6 +33752,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:kaichen-z/honeycomb",
+      "source_pin": "1ba1d1d64cd0524ce1bcc40eb19c6ea0195b3c5d",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE102_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/kaichen-z/HoneyComb/blob/1ba1d1d64cd0524ce1bcc40eb19c6ea0195b3c5d/README.md",
+          "blob_sha": "f6bcb3e3355e5a7c119115421335d2256ca52d6a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/kaichen-z/HoneyComb/blob/1ba1d1d64cd0524ce1bcc40eb19c6ea0195b3c5d/LICENSE",
+            "blob_sha": "e0950875d00f2065ccd84d5ed9c065a1defc88ac"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:kaikatsumata/awesome-awesome",
       "source_pin": "96742fe469e7b4cc6c72224d138245e0cead5bae",
       "receipt_date": "2026-12-25",
@@ -34331,6 +34635,44 @@
             "path": "LICENSE",
             "url": "https://github.com/kdlbs/kandev/blob/1b4e00dfac3a77a79554b545d702d243da197d2a/LICENSE",
             "blob_sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:kei-naga/behavvy",
+      "source_pin": "0a5b98f8ae51e50cd3a1052e76ba9ceb65531444",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE107_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Kei-naga/behavvy/blob/0a5b98f8ae51e50cd3a1052e76ba9ceb65531444/README.md",
+          "blob_sha": "ea0a4f955969743163ae32698913d1a31b568cb5"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Kei-naga/behavvy/blob/0a5b98f8ae51e50cd3a1052e76ba9ceb65531444/LICENSE",
+            "blob_sha": "3d1b64ef17ccdea344abb0df5402d0ed57bb854d"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -36137,6 +36479,44 @@
             "path": "LICENSE",
             "url": "https://github.com/kskblzdjd-wkzkbl-xixi/chatbi-traceable-finance-qa/blob/47e0aa4680528f233a7898164174207f0f279a2a/LICENSE",
             "blob_sha": "af162ffebd716cb790cb8820eccd01df3d28137c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:kstd123/walkthrough-video",
+      "source_pin": "afb26f8939f0ff34b929fd493f2082dc6a3bd582",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE103_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/kstd123/walkthrough-video/blob/afb26f8939f0ff34b929fd493f2082dc6a3bd582/README.md",
+          "blob_sha": "bc675c7c771955e3060c21f80aa4e35b4ae2677a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/kstd123/walkthrough-video/blob/afb26f8939f0ff34b929fd493f2082dc6a3bd582/LICENSE",
+            "blob_sha": "012137e12129e1785347c80a584319d55d68a741"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -40042,6 +40422,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:m-taimoor12/german-a1-trainer",
+      "source_pin": "a95206d4c7f3307b273e69536519fa6e7b1d48cb",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE106_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/m-taimoor12/german-a1-trainer/blob/a95206d4c7f3307b273e69536519fa6e7b1d48cb/README.md",
+          "blob_sha": "95d83684adba5199d15d4e6ed00b9e77565780fe"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/m-taimoor12/german-a1-trainer/blob/a95206d4c7f3307b273e69536519fa6e7b1d48cb/LICENSE",
+            "blob_sha": "4caff8e02982b4e5e754eca2255de0b9265d3562"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:m0shaban/ai-io-guard",
       "source_pin": "a01ec8984cb060f2eebd6e71d8b41bcf54a973f6",
       "receipt_date": "2026-12-24",
@@ -40146,6 +40564,44 @@
             "path": "LICENSE",
             "url": "https://github.com/mahdiAsefi20/rfam-vs-rfamxcore/blob/f29c576fd08be9532d5dd84aa95fad2b73bb74e0/LICENSE",
             "blob_sha": "dde709168e46672f0164da5fc72242ba835ab9fc"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:maheshyogarajan/floormarks",
+      "source_pin": "21e3a30a8bbdc3f74bc40505ac73b6fcce91c249",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE104_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/maheshyogarajan/floormarks/blob/21e3a30a8bbdc3f74bc40505ac73b6fcce91c249/README.md",
+          "blob_sha": "1651cf00a85f3e48c1c24e43cc7d2062975cfe88"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/maheshyogarajan/floormarks/blob/21e3a30a8bbdc3f74bc40505ac73b6fcce91c249/LICENSE",
+            "blob_sha": "3dbf22fe7d48ab3bfb381a51577165e3820f26e1"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -43572,6 +44028,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:milomilo777/whisper-transcriber-suite",
+      "source_pin": "fac63c47c3b6d3d31933d4875fd4a2f4fd8bebff",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE105_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Milomilo777/whisper-transcriber-suite/blob/fac63c47c3b6d3d31933d4875fd4a2f4fd8bebff/README.md",
+          "blob_sha": "b850e2ef656d73ea35e51fc9b2e12d02c5cf4e67"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "BSD-3-Clause",
+        "reported_labels": [
+          "BSD-3-Clause"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Milomilo777/whisper-transcriber-suite/blob/fac63c47c3b6d3d31933d4875fd4a2f4fd8bebff/LICENSE",
+            "blob_sha": "4ffdc308b24b7a634d4dc2c436ec726ab30b693d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:mindfold-ai/trellis",
       "source_pin": "f089cb3286071199e84118dee86b6d76aab032f1",
       "receipt_date": "2026-12-22",
@@ -44762,6 +45256,44 @@
             "path": "NOTICE",
             "url": "https://github.com/mojtaba-arvin/open-ielts-strategy/blob/5e7c6010c05aec43be1cb945eb9e2eb04dc1edb7/NOTICE",
             "blob_sha": "3b609b3bc43fd33f7370c08b55bee160b6f1657b"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:mojtaba-arvin/voxpipe",
+      "source_pin": "033fcd0f15116cdd164b037ea27331fc7007abb5",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE105_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/mojtaba-arvin/voxpipe/blob/033fcd0f15116cdd164b037ea27331fc7007abb5/README.md",
+          "blob_sha": "f22a9359d23ab78c4ce688671c74fcb0d55e0c9b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/mojtaba-arvin/voxpipe/blob/033fcd0f15116cdd164b037ea27331fc7007abb5/LICENSE",
+            "blob_sha": "010c2a49c0de171f77acc12f7e506fabc43f5b83"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -54168,6 +54700,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:quintinshaw/openasr",
+      "source_pin": "3e7fbfc8bf6a005d1688a568097b874205557b64",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE104_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/QuintinShaw/openasr/blob/3e7fbfc8bf6a005d1688a568097b874205557b64/README.md",
+          "blob_sha": "398ffbea45c587f63e76a497b38a1cd4b8e7de5a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/QuintinShaw/openasr/blob/3e7fbfc8bf6a005d1688a568097b874205557b64/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:qwed-ai/qwed-verification",
       "source_pin": "6055f2f05728991c4ff80b56ce18d118b13f8436",
       "receipt_date": "2026-12-23",
@@ -54548,6 +55118,44 @@
             "path": "LICENSE",
             "url": "https://github.com/rain6fish/KeelBase4J/blob/f256f63820efc9b32d23a72a359b2f4c4309c3fe/LICENSE",
             "blob_sha": "b4c43a6bf433fd53e436be0185b516173dd37d74"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:rainzor/contextrenderer",
+      "source_pin": "86c8716b995a27fd59be30bad5f394b1c7f3d185",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE104_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Rainzor/ContextRenderer/blob/86c8716b995a27fd59be30bad5f394b1c7f3d185/README.md",
+          "blob_sha": "6aa54fbe6cc3d68cf7afb2d8414c6a3f0242f4fd"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Rainzor/ContextRenderer/blob/86c8716b995a27fd59be30bad5f394b1c7f3d185/LICENSE",
+            "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -58394,6 +59002,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:searchur/ai-history-video",
+      "source_pin": "ee4e7e5622fef709db91012fecded1f41fcf2215",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE104_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Searchur/ai-history-video/blob/ee4e7e5622fef709db91012fecded1f41fcf2215/README.md",
+          "blob_sha": "39b342e18569e36915c3d9271abb06f3745930f6"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Searchur/ai-history-video/blob/ee4e7e5622fef709db91012fecded1f41fcf2215/LICENSE",
+            "blob_sha": "cbd24b8f94f458e883367a59f4cc314aed07dec3"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:seealake/rule-readout-precedes-replacement",
       "source_pin": "76e2f5badd0e58d0d3b60910580d453d5f606a5d",
       "receipt_date": "2026-12-24",
@@ -59168,6 +59814,44 @@
             "path": "LICENSE",
             "url": "https://github.com/sharifalmahmodi/lahjafair/blob/d3731259801a0b7539a509adad0705b5171c245c/LICENSE",
             "blob_sha": "e38827336c1fc81895b73244f042c3ef59cb6fad"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:sharp-heiper/remotion-cinema-studio",
+      "source_pin": "0329855e33e95ce82f79ef91b66f7fc6d10a4659",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE104_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/sharp-heiper/remotion-cinema-studio/blob/0329855e33e95ce82f79ef91b66f7fc6d10a4659/README.md",
+          "blob_sha": "1f723246696c03cc0bf29b83d763dc457432a9bc"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/sharp-heiper/remotion-cinema-studio/blob/0329855e33e95ce82f79ef91b66f7fc6d10a4659/LICENSE",
+            "blob_sha": "5fcc5e40889a5bb0986b3db201fb59a61f062ada"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -68090,6 +68774,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:victormineto/computer-vision-plateau-inclinable",
+      "source_pin": "67e68068663e03e29e0d56269a4648e7e15c0156",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE102_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/VictorMineto/Computer-Vision-plateau-inclinable/blob/67e68068663e03e29e0d56269a4648e7e15c0156/README.md",
+          "blob_sha": "0b6dde999a110726a4521c19499622e99b655a90"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/VictorMineto/Computer-Vision-plateau-inclinable/blob/67e68068663e03e29e0d56269a4648e7e15c0156/LICENSE",
+            "blob_sha": "ed67e5cf9b1dc53ea84bce830a2f2797ca51e722"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:victoroide/quarry-rag",
       "source_pin": "3b025e5297875827ff41c0b29b718519a61d249f",
       "receipt_date": "2026-12-24",
@@ -71984,6 +72706,44 @@
             "path": "LICENSE",
             "url": "https://github.com/yepapa-nest/eke-hive/blob/dc2e3bb9e9862bceec8408c43e2419ac23622f3f/LICENSE",
             "blob_sha": "26ee7f430dcb65c5bd7f6e63374a47e012d9d114"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:yimingcai-cgyear/cg-world-benchmark",
+      "source_pin": "9b8d361e94c4d695410011fa85b0867d96063846",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE103_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/YimingCAI-cgyear/CG-World-Benchmark/blob/9b8d361e94c4d695410011fa85b0867d96063846/README.md",
+          "blob_sha": "e7bff93e85c30c3bbeb84c492921cdf8dbd513f4"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/YimingCAI-cgyear/CG-World-Benchmark/blob/9b8d361e94c4d695410011fa85b0867d96063846/LICENSE",
+            "blob_sha": "57dd1e69e233be353c524f214d7c559af436b663"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

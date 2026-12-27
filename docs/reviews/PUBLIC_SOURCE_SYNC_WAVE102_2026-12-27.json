@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:victormineto/computer-vision-plateau-inclinable",
+      "canonical_repository": "VictorMineto/Computer-Vision-plateau-inclinable",
+      "repository_id": 1506293416,
+      "source_pin": "67e68068663e03e29e0d56269a4648e7e15c0156",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0b6dde999a110726a4521c19499622e99b655a90",
+          "bytes": 5014,
+          "sha256": "d67133e4abb2f90e9888b7482d1f05ef987577bcc1f0ebc6a5cbdc5c3c890484"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ed67e5cf9b1dc53ea84bce830a2f2797ca51e722",
+          "bytes": 1070,
+          "sha256": "c1f92c4a478c48fe3c3f1b7567fd907904a34e679983aa70d8f7410801732760"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:gufo-org/gufo",
+      "canonical_repository": "gufo-org/gufo",
+      "repository_id": 1331203700,
+      "source_pin": "e12a7bc73e344330ebefe9df04661f73d86493d9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d86ecb8c48ad844053e3a2632375277163d74931",
+          "bytes": 10782,
+          "sha256": "baa026c23617d2076696c60dba3816f61b3c2c30a7ec36082875a9e8e8653950"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a39b172b11fc6a6f34cd57d02f5f622491c0b4eb",
+          "bytes": 1074,
+          "sha256": "dc53ee4f56ce33a1587e64df04b0d9ace8abd3e875e2b00f6f9f292405bf1001"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:kaichen-z/honeycomb",
+      "canonical_repository": "kaichen-z/HoneyComb",
+      "repository_id": 1394126524,
+      "source_pin": "1ba1d1d64cd0524ce1bcc40eb19c6ea0195b3c5d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f6bcb3e3355e5a7c119115421335d2256ca52d6a",
+          "bytes": 10082,
+          "sha256": "e6e126572121fdd4ce57e3734ccfa7d41a9e5d3aa1215a4310421ab218ef8aaa"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e0950875d00f2065ccd84d5ed9c065a1defc88ac",
+          "bytes": 1102,
+          "sha256": "397f6d448b72dc5714e9016344ad2a7ca63108f36921745ef53d11bc39284cc4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:anatomik5/codetovideo",
+      "canonical_repository": "Anatomik5/codetovideo",
+      "repository_id": 1470711770,
+      "source_pin": "6fa40ed12510226134b5a69c4ca09ced953848d4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b46d03c59755366d8ac21b790be1d21478ec5fc0",
+          "bytes": 23596,
+          "sha256": "4e1f568956c56770a4dec3e68eae4ba672d3fe184195f8fc65d5b7113f5790f7"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "cc8352e89b0417b33f0d7cbbcaf4570204776767",
+          "bytes": 1081,
+          "sha256": "0af75061a098d3f5c7088436af5860fe8236c207c61692ad2c3c76971a6854c7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:yimingcai-cgyear/cg-world-benchmark",
+      "canonical_repository": "YimingCAI-cgyear/CG-World-Benchmark",
+      "repository_id": 1491150066,
+      "source_pin": "9b8d361e94c4d695410011fa85b0867d96063846",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e7bff93e85c30c3bbeb84c492921cdf8dbd513f4",
+          "bytes": 21367,
+          "sha256": "43436a4e03c8126d8ee990a38470dea3740ab29b775a3c3924e6f4210234d1d7"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "57dd1e69e233be353c524f214d7c559af436b663",
+          "bytes": 1088,
+          "sha256": "6c32dcc807c388ac5845cd90e7c72aff1be015d8a222c1862546ad355f727177"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:haiderfarooq3/physics-reel",
+      "canonical_repository": "haiderfarooq3/physics-reel",
+      "repository_id": 1482907823,
+      "source_pin": "8440141443eed18d2922f423f63a4d8329ac797a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "832d1bb783c8cebbea049486a6fbb9bf50dabf13",
+          "bytes": 50701,
+          "sha256": "f5913a1dbf1cb582ddaced54e196180080704f59e1673da0eb6ae13eadc0e035"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "038915c8de2ebc21242df6598deb0eec25f98793",
+          "bytes": 1070,
+          "sha256": "ff609398ef2adffc88c4856afef52e13a4ceae902d775a7e2b6f6e4db2af7a7f"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:kstd123/walkthrough-video",
+      "canonical_repository": "kstd123/walkthrough-video",
+      "repository_id": 1508471264,
+      "source_pin": "afb26f8939f0ff34b929fd493f2082dc6a3bd582",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bc675c7c771955e3060c21f80aa4e35b4ae2677a",
+          "bytes": 15896,
+          "sha256": "98591fd75e335bfbc977ff33e9771fe9a642ace644ce00a3acd0b8d51503ae3f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "012137e12129e1785347c80a584319d55d68a741",
+          "bytes": 1064,
+          "sha256": "878386d0fcc612a22827ee09eeb1dbc8cc0a70f86552f3f2aae5c96b3fb622c6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:gruver87/dup-presenter",
+      "canonical_repository": "Gruver87/dup-presenter",
+      "repository_id": 1471451628,
+      "source_pin": "aac2e924917fff994f9c84137328ed057638f25e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7cab697651db1563ef57654961bf787f19ac9cd1",
+          "bytes": 7711,
+          "sha256": "009915ac2430699a602e9b73f264ab73bf2c52d448d1a1bf4540ab1203265b42"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "eb430fcde457a0a690f82143627914f9d98110b0",
+          "bytes": 1087,
+          "sha256": "50636f0fa4a504683a4974ca9ce368802184ace126250eecb9e64a33c4063922"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
