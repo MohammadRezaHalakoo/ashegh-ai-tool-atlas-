@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-27",
+  "scope": "Eight independently pinned documentary sources for retrieval, context engineering, application evaluation and synthetic database architecture. No host hooks, provider calls, credentials, private indexing, live database, data or model rights, runtime, license compliance, security or commercial approval.",
+  "records": [
+    {
+      "id": "github:marcelroozekrans/rag.net",
+      "canonical_repository": "MarcelRoozekrans/Rag.NET",
+      "repository_id": 1316134631,
+      "source_pin": "b20aa79d8d900b048d99af7bbbc2fd293019fdb2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "79794dfb79434f0778f205d681180d7213882217",
+          "bytes": 1074,
+          "sha256": "801b982de75a0e2254a205ef40171c81d0970d8ae95efe3af00b2d1bd05f8caf"
+        },
+        {
+          "path": "README.md",
+          "blob": "0fa84658ad5bdb914123426a8b9384affc471d03",
+          "bytes": 20357,
+          "sha256": "893b87f7e05f582c08f2a54703ac5bf8d725ab35960040cb8a97f48b5fd1a7fe"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:kontext-tech/kontext-studio",
+      "canonical_repository": "kontext-tech/kontext-studio",
+      "repository_id": 1444139107,
+      "source_pin": "3db633e4ce20f874fe00451a1cfd88c6a4c6f9b4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "65f198aba144d01b1aa791dd088be162db2bbe67",
+          "bytes": 1069,
+          "sha256": "15f3b4b0ffd1e662379c4e526650a0423d11ce77ebb998c84e68373a5b5379ed"
+        },
+        {
+          "path": "README.md",
+          "blob": "080cabc63ba6aa81423a727f5abec270ab574621",
+          "bytes": 5293,
+          "sha256": "ca42e95b8bd8356a5be28a519a8c96744857f28427cdd358b3033e6949397f30"
+        },
+        {
+          "path": "TERMS.md",
+          "blob": "3fa9b08d5e389fd51f6cad7b448c0948fd9b3aea",
+          "bytes": 2173,
+          "sha256": "3f03c1aa2e1361ff8e2f10966fa698cc95ebf96b91cb8f8e2d012183f71e3f32"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "blob": "f689c7d2b7e3cfcbaccdb1b9cd634ba617876da1",
+          "bytes": 36437,
+          "sha256": "0c8db2881247001055d3830f92146ffb1fb200b967f2bafbacf1952187974ad3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:stxyup/trimtok",
+      "canonical_repository": "StxyuP/trimtok",
+      "repository_id": 1414584777,
+      "source_pin": "68280442c6884a34e29b6975eb13d18c5775bd32",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "5c98452baf2082e13c72b923642c511c1888ec7c",
+          "bytes": 1071,
+          "sha256": "697557c8cbb624b8d7dc072ce8b855805dab1f081f4b543714985a7be0b141fb"
+        },
+        {
+          "path": "README.md",
+          "blob": "045f07cb2e952b97533ccaa9decf668b0a87280a",
+          "bytes": 16672,
+          "sha256": "34a45717fa4734315581111282f69218a235364fe08fdc4a422ec895c046dc61"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:greenlv/codex-context-guard",
+      "canonical_repository": "GreenLv/codex-context-guard",
+      "repository_id": 1324431490,
+      "source_pin": "5f6cc89c8e0fc137ae1b76f39e2dbf5dab5ab59a",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "edfcb2b93e8539cfdb64dd30859ef98a60fdfffb",
+          "bytes": 11361,
+          "sha256": "070b7bae9a58f4d61ae95006dadc98385e98e25e6bc3abc78b564e2fbec45439"
+        },
+        {
+          "path": "README.md",
+          "blob": "620e5cf2c195f5d21d97730d5e4a7d4f2cb262b8",
+          "bytes": 16275,
+          "sha256": "6d241766d55743b61f4ca318566053ae7cbb26b244c65744cc1b0f899339a13a"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:its-magdy/evalup",
+      "canonical_repository": "its-magdy/evalup",
+      "repository_id": 1398468436,
+      "source_pin": "0cdcec3cc09e4909796d068c086b2dab5bb553f3",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c306ab3afba61362d5dd276660f86497add66ac6",
+          "bytes": 1071,
+          "sha256": "219617c3f38dec523d3aaea288e184e93bf75675f6be8e1a26be2b444a32401e"
+        },
+        {
+          "path": "README.md",
+          "blob": "fceb945a030ee0387723232e2b2fafa0358bfd41",
+          "bytes": 12271,
+          "sha256": "be09fabd8fa3a094a8d75ac5d5639e4d30fd175c5df5cbd2c1f51d58ace8f04d"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:rahulmahadik/asksql",
+      "canonical_repository": "rahulmahadik/AskSQL",
+      "repository_id": 1298496993,
+      "source_pin": "09dedf360a3898565b43c73c13801094188a1865",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "34bb57e5040a4ca12d91b6b790e8f7c24531d3c3",
+          "bytes": 11343,
+          "sha256": "98a2cbe52c34d63a6144fafa02d52b7332c021ec76bcbb54480c88dfdb3dfe28"
+        },
+        {
+          "path": "README.md",
+          "blob": "b0e48d2432891ec59b2b095ba867be726b06beea",
+          "bytes": 10120,
+          "sha256": "46cd2e8cc28882b6c361c6e084aa9f9133db6fb58cb987bbb12983a417a99c02"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:shashanks1011/advanced-hybrid-rag",
+      "canonical_repository": "ShashankS1011/advanced-hybrid-rag",
+      "repository_id": 1319952745,
+      "source_pin": "9a30e53401b7043d639608f151d070877bb58c89",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "45a81872f7b470144023dd606b779db215e4e621",
+          "bytes": 1082,
+          "sha256": "a36420215b0aa183f2d24d62b495b81c27ebe3fc2dee5e60093ca4fa5303472e"
+        },
+        {
+          "path": "README.md",
+          "blob": "1fdaa30acc5a6baf87e7ecc0666e6d84ee17726f",
+          "bytes": 22710,
+          "sha256": "0cdf433c6e423eb3fafdc791eeb4670ba3848e076cdc13d1784ede6dd7b372d8"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:andrewgoodchild/conceptual-layer",
+      "canonical_repository": "andrewgoodchild/conceptual-layer",
+      "repository_id": 1388351655,
+      "source_pin": "c61321fcab2b4ac34570b7db13f6f514ee891755",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "17d8088f29f90fb5f015f25035c66304fde12f55",
+          "bytes": 11359,
+          "sha256": "23955cdadb0c51c9b30c06b2cbbc23843e0e0a6c1dacd8dd100df99a94722d4a"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "b99eb920d7a8c2979019566f7b8ea618e03cf209",
+          "bytes": 7396,
+          "sha256": "4bc5df001dd8cdf3544c1a3086920635cb6561152e9aa46df11978348994fcd2"
+        },
+        {
+          "path": "README.md",
+          "blob": "c6b5b89378e41ca07c4eb3e61c109756ffc8326f",
+          "bytes": 12898,
+          "sha256": "461f3510002fa18552a00c6a97fa1f6678ab0224d6b5c9bf3037cb36aa118345"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}

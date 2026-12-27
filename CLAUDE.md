@@ -458,3 +458,6 @@ Added 5 independently reverified public upstream source profiles with exact pinn
 
 - W80 (2026-12-27): two independently pinned source references for inference serving and synthetic data-analysis architecture; five Git-blob SHA1 and SHA256 matches. No deployment, hardware, cloud credentials, live database, model or data rights, runtime, license compliance or security acceptance. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE80_2026-12-27.json.
 
+
+- W81 (2026-12-27): eight independently pinned sources for retrieval, context engineering, application evaluation and synthetic database architecture; 19 Git-blob SHA1 and SHA256 matches. No host hooks, provider calls, credentials, private indexing, live database, data or model rights, runtime, license compliance, security or commercial approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE81_2026-12-27.json.
+
