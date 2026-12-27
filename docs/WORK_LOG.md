@@ -470,3 +470,10 @@ The comparison is additive: Team Topologies addresses flow and team cognitive lo
 - Four independently pinned upstream documentary references added: creative alternatives, educational interactive visuals, code-driven short-video workflow, and 2.5D sprite canvas rendering. Candidate catalogue 1,894 unique IDs and 1,909 sitemap URLs; prior entries, Bootstrap team/overview and prior exclusions preserved.
 - Eight exact pinned README/root MIT-license Git SHA-1 and SHA-256 matches; receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE89_2026-12-27.json`. Root terms do not grant rights to models, game assets, music, dependencies, third-party IP or other services. Runtime/security/license compliance NOT_RUN; no installation or operational authorization.
 - Actual local public unittest suite 80/80 PASS against regenerated site; hosted CI and live Pages still required. No private inputs or provenance exported. Rollback: revert this isolated source-only wave.
+
+
+## 2026-12-27 — Public source sync W90
+
+- Four independently pinned upstream documentary references added: organizational workspace governance, defensive agent-policy toolkit, consistency-focused NLP benchmark, game-development skill routing. Candidate catalogue 1,898 unique IDs and 1,913 sitemap URLs; prior entries, Bootstrap team/overview and prior exclusions preserved.
+- Eight exact pinned README/root-license Git SHA-1 and SHA-256 matches; receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE90_2026-12-27.json`. Root terms do not grant rights to models, datasets, asset dependencies, engines or other services. Runtime/security/license compliance NOT_RUN; no installation or operational authorization.
+- Actual local public unittest suite 80/80 PASS against regenerated candidate. Hosted CI and combined live Pages verification remain required. No private inputs or provenance exported. Rollback: revert this isolated source-only wave.

@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1894,
-    "pinned_records": 1860,
-    "pinned_documentation": 1785,
-    "pinned_root_terms": 1859,
-    "single_reported_root_label": 1775,
+    "public_catalogue": 1898,
+    "pinned_records": 1864,
+    "pinned_documentation": 1789,
+    "pinned_root_terms": 1863,
+    "single_reported_root_label": 1779,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1938,
+    "accepted_receipt_rows": 1942,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2706,
-    "receipts": 119,
+    "receipt_rows": 2710,
+    "receipts": 120,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -8773,6 +8773,44 @@
             "path": "LICENSE",
             "url": "https://github.com/awslabs/unified-kg-rag-on-aws/blob/87ab91a1feea4b39d1e84286b9c48aaa8ed2abab/LICENSE",
             "blob_sha": "a817527255ce7376532bc2eed0eeef2b118714a9"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:axxess-triaxis/axxesstriaxis",
+      "source_pin": "4226f2b8ed2103a13336f23003e3f4cb12a925b4",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE90_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/axxess-triaxis/AXXESSTRIAXIS/blob/4226f2b8ed2103a13336f23003e3f4cb12a925b4/README.md",
+          "blob_sha": "e2b1f1c8ab42ab2539c36fb28d418e9b456e7689"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/axxess-triaxis/AXXESSTRIAXIS/blob/4226f2b8ed2103a13336f23003e3f4cb12a925b4/LICENSE",
+            "blob_sha": "ae8b288186dd569efa288e85a98efd072f42f17f"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -19353,6 +19391,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:dustystudy/ai-agent-security-toolkit",
+      "source_pin": "06ee190a4ba53e2e6c4960f54ee282df7a154e15",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE90_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/DustyStudy/ai-agent-security-toolkit/blob/06ee190a4ba53e2e6c4960f54ee282df7a154e15/README.md",
+          "blob_sha": "c263504037aed27bee64c627fc554cf5bfb6b142"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/DustyStudy/ai-agent-security-toolkit/blob/06ee190a4ba53e2e6c4960f54ee282df7a154e15/LICENSE",
+            "blob_sha": "dc2f6ef3ee7fd5057b2944fcf285aa776e80957c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:duyvuleo/awesome-reliable-text-to-sql",
       "source_pin": "e2927ee3dcc8813ad6d9c89b114b35ab19777abf",
       "receipt_date": "2026-12-27",
@@ -23393,6 +23469,44 @@
             "path": "LICENSE",
             "url": "https://github.com/gamai-io/gama-harness/blob/f58d862513ca4bed27bc6de58e9a31d9ca045438/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:gamedev-skills/awesome-gamedev-agent-skills",
+      "source_pin": "2edd54a2af7234030770e862b155057df79988be",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE90_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/README.md",
+          "blob_sha": "bcdafeca7570d90d335327246f02293c16478d00"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/2edd54a2af7234030770e862b155057df79988be/LICENSE",
+            "blob_sha": "c7fc0c6d59cb8129a0e30fe13f5a6118f3933c44"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -50118,6 +50232,44 @@
             "path": "LICENSE",
             "url": "https://github.com/PhilipAsiala/moepa-cognitive-architecture/blob/7527b5cbb493ad4730620f3042b520c315062a92/LICENSE",
             "blob_sha": "12ba67880d6899f0cb18106a1f5862aed485bf83"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:phirainking/rxntext-bench",
+      "source_pin": "02f90117fb86fae0cc95c86d0c8d73589316c933",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE90_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/PhiRainking/RxnText-Bench/blob/02f90117fb86fae0cc95c86d0c8d73589316c933/README.md",
+          "blob_sha": "7ebac111237ee84cb7abe82e76771c8e8ee88215"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/PhiRainking/RxnText-Bench/blob/02f90117fb86fae0cc95c86d0c8d73589316c933/LICENSE",
+            "blob_sha": "a8a6fad87d92ceab8a292ba2596d02e04b858fd3"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
