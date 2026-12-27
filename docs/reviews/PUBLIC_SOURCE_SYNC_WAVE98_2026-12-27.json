@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "4 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:kirasvg/cutctl",
+      "canonical_repository": "kirasvg/cutctl",
+      "repository_id": 1474738460,
+      "source_pin": "f90daf70f9ef342b1471148d6c1ecb9b67e30aae",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "86b79bc917bacfd34351e68ae2b3349d1b1a111a",
+          "bytes": 7084,
+          "sha256": "13362ecdbbbc5d5077e47d459fd8464daa8ed6ee3dc0f4fc2a2af40f9b31939d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:graphvein/graphvein",
+      "canonical_repository": "graphvein/graphvein",
+      "repository_id": 1472812837,
+      "source_pin": "962a4ad7c18208da19f905a7ea395acab0647533",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ad4145c230def84be9218c46aa1b8951e4ddeaab",
+          "bytes": 20812,
+          "sha256": "014634909181d593932a60632dd03a8af34083b38cdbc4f80ea5b0247c18db3f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:ashudhanda/deadcode-map",
+      "canonical_repository": "ashudhanda/deadcode-map",
+      "repository_id": 1466155322,
+      "source_pin": "7f24c86e76601d624feee5aa03d70890901aeb7e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1f6d9606e2606a227b0e11b67b0d88f444b7e68d",
+          "bytes": 62065,
+          "sha256": "f1344b75cbc92913a0f170dd66c3a93552e7795ceffe68a3e858cd0698ae4a33"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "95994619a34f7a024fd9c1722afa726d54040bf6",
+          "bytes": 1082,
+          "sha256": "03fcc9c2ca29a1f348efc1381183dd53d3965294a4911201348499ef537ffd91"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:sovai-0/codeatlas",
+      "canonical_repository": "Sovai-0/CodeAtlas",
+      "repository_id": 1509157752,
+      "source_pin": "acbd9ca0ab777df3018c2eab0944d30f399074a0",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ea52f2d7c3d4316ff0f003fffef9bf03a4296517",
+          "bytes": 22771,
+          "sha256": "834f32f19b712cbdb5b8e97dd461c125cbada85e2ba82d20300564fe3917e2f5"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d6043972e13e476d003a4c6871fac1c6a3d2491e",
+          "bytes": 11276,
+          "sha256": "23acbfadf33b35295c009dc4221933f2912f4fcc178d433cbed44dda79aa14a1"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

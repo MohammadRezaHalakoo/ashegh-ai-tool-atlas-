@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "scope": "5 independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance, asset or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:algibran18/machineguard-ai",
+      "canonical_repository": "AlGibran18/MachineGuard-AI",
+      "repository_id": 1493791058,
+      "source_pin": "9364ae865e7e1e660d9bda3ef166b7fb4a7917ad",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b3b2358451153bf5c4ee4edef2367d7d2186fe23",
+          "bytes": 12997,
+          "sha256": "d995c86f14a4bc13d902f6ad26baf804133d9cb167528a06476ccd2dd5d75f92"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5bf3d041130ba632c77bc6a1b205741ed01c5d71",
+          "bytes": 1066,
+          "sha256": "d07989111da1c91e0880bb8e73c1448f10947ae6dfa76b13b5c79e2c9987acea"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:rk0297/routegate",
+      "canonical_repository": "RK0297/routegate",
+      "repository_id": 1085403989,
+      "source_pin": "6fcd4ef90e3e470111485a6e2dfc6a85d3eeb151",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "37f269517932337b647bdda372ee53f73afafd8b",
+          "bytes": 14077,
+          "sha256": "16c6cda6689d8a3318d94f5fd1d9aa2413bc60e271ef313ac4403d8bfeeb54cf"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ef6d07a7f8c86961a36f1225190e54d23b5c138c",
+          "bytes": 1063,
+          "sha256": "5ce567ebf90c274ae6b55572b440446e693dc4db36b0fd09e0ba0044e250d8ea"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:jamalshahverdiev/terraform-provider-mlflow",
+      "canonical_repository": "jamalshahverdiev/terraform-provider-mlflow",
+      "repository_id": 1491697166,
+      "source_pin": "6d7866ad3939ed4aaccfb6ee3d00d9d0fafc555c",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5699a1add489765861d9419192013f931486f8e2",
+          "bytes": 5960,
+          "sha256": "a5497c646e0735bafcdb2642cf7966aa1b22440ede8aa9db1156b3539d7382ee"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "350126e16bbd4b0f8c0918071de2c9ccb0d56737",
+          "bytes": 10769,
+          "sha256": "3b74a5d9138846be1898b3da030277acd12b565281e2f1fb02120eabe83d4b19"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:mohoualiamrouni/steel-defect-ml-platform",
+      "canonical_repository": "mohoualiamrouni/steel-defect-ml-platform",
+      "repository_id": 1427438594,
+      "source_pin": "fed4f6115529dad4b21fe126e06dc6c1282fb820",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "03b46e7b8654d1b3b81ab8cbefde6ede4362e325",
+          "bytes": 57749,
+          "sha256": "a924bc10b2726cdd06864cc5f910530bdf6624b6ef0efca84f6e6887ad88305c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "fe21943b098f09fe45ad7055a61bef830a9c5cdb",
+          "bytes": 1074,
+          "sha256": "2eba5c352b51b639c0015b28d4bab306757f73574c9832a90e24597b85e22e15"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:viraj97-sl/100-days-of-mlops",
+      "canonical_repository": "Viraj97-SL/100-days-of-mlops",
+      "repository_id": 1511897762,
+      "source_pin": "33f503fe9684a4e75fd857a3bdc9ab627816f5d8",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a766b0c0f5b7920ca6f9d2aefb07ae23cf5bc4d2",
+          "bytes": 17853,
+          "sha256": "cde2ed6cd8c60df70c18fbeb6910f3317ae984d3a30aaa7439e80736cabbc671"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6f89e3d6b0e0b2c078550410181fc14c87099b58",
+          "bytes": 1067,
+          "sha256": "dfaa678cd69479f8dbb5a48cb1e76b355acd68a322ab0f9f046c54be4a3b24cf"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}
