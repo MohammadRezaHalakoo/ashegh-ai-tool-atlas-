@@ -87,6 +87,41 @@ def main():
                 page.locator('#language').click()
                 expect(page.locator('#blueprint-token-minimal')).to_contain_text('One screen')
                 assert json.loads(page.locator('#blueprint-draft').input_value())==mobile1
+                page.locator('#profiles').select_option(['backend'])
+                page.locator('#blueprint-select').select_option('api-contract-openapi')
+                api=json.loads(page.locator('#blueprint-draft').input_value())
+                assert api['blueprint_id']=='api-contract-openapi' and api['runtime_status']=='NOT_RUN'
+                assert {'contracts/openapi.yaml','tests/contract/','tests/integration/'} <= {t['path'] for t in api['tree']}
+                assert api['source_references'][0]['reference_blobs'][0]['path']=='versions/3.1.0.md'
+                page.locator('#blueprint-select').select_option('wordpress-block-theme')
+                wp=json.loads(page.locator('#blueprint-draft').input_value())
+                assert wp['runtime_status']=='NOT_RUN' and wp['installation_authorized'] is False
+                page.locator('#seo-platform').select_option('wordpress')
+                seo=json.loads(page.locator('#seo-draft').input_value())
+                assert seo['platform']=='wordpress' and seo['indexing_status']=='UNKNOWN'
+                page.locator('#language').click()
+                expect(page.locator('#blueprint-select')).to_have_value('wordpress-block-theme')
+                assert json.loads(page.locator('#blueprint-draft').input_value())==wp
+                assert json.loads(page.locator('#seo-draft').input_value())==seo
+                security=json.loads(page.locator('#security-draft').input_value())
+                assert security['mandatory'] is True and security['release_status']=='HOLD'
+                assert len(security['common'])==7 and len(security['layers'])==9
+                assert all(g['status']=='NOT_RUN' for g in security['common'])
+                expect(page.locator('#security-title')).to_have_text('پذیرش اجباری امنیت')
+                expect(page.locator('#security-release')).to_contain_text('HOLD')
+                page.locator('#profiles').select_option(['frontend'])
+                frontend=json.loads(page.locator('#security-draft').input_value())
+                assert frontend['profiles']==['frontend']
+                assert next(l for l in frontend['layers'] if l['id']=='supply-chain')['applicability']=='REQUIRED'
+                assert next(l for l in frontend['layers'] if l['id']=='cloud')['applicability']=='REVIEW_REQUIRED'
+                page.locator('#blueprint-select').select_option('wordpress-block-theme')
+                forced=json.loads(page.locator('#security-draft').input_value())
+                assert forced['blueprint_id']=='wordpress-block-theme'
+                assert next(l for l in forced['layers'] if l['id']=='database')['applicability']=='REQUIRED'
+                page.locator('#source').fill('/tmp/reviewed-skill')
+                assert 'امنیت اجباری' in page.locator('#prompt').input_value()
+                assert 'canonical' in page.locator('#prompt').input_value()
+                expect(page.locator('#blueprint-execution-title')).to_have_text('مسیر اجرای canonical در Codex')
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
                 assert not errors,errors
                 assert not outside,outside

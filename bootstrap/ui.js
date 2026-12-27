@@ -1,9 +1,9 @@
 'use strict';
 const quote = s => "'" + String(s).replace(/'/g, "'\\''") + "'";
 const cleanPath = s => typeof s === 'string' && s.startsWith('/') && !/[\x00-\x1f\x7f]/.test(s);
-function makePlan(config, selected, project, source, mode, task, lang) {
+function makePlan(config, selected, project, source, mode, task, lang, blueprintId=null, tier='mvp') {
   const valid=selected.filter(p=>Object.hasOwn(config.profiles,p));
-  const names=[...new Set(valid.flatMap(p=>config.profiles[p]))].sort();
+  const names=[...new Set([...valid.flatMap(p=>config.profiles[p]),...(valid.length&&config.securityOverlay?.mandatory?['security']:[])])].sort();
   if(!valid.length || !cleanPath(project) || !cleanPath(source))return {names,commands:lang==='fa'?'مسیر مطلق معتبر و حداقل یک پروفایل انتخاب کنید.':'Choose an absolute path and at least one profile.',prompt:''};
   const base=['set -eu','PROJECT='+quote(project),'SOURCE='+quote(source),'codex --version','git --version'];
   if(mode==='new')base.push('mkdir -p -- "$PROJECT"','git -C "$PROJECT" init');
@@ -14,7 +14,10 @@ function makePlan(config, selected, project, source, mode, task, lang) {
   const capabilities=names.join(', ');
   const prompt=lang==='fa'?'وظیفه: '+(task||'وظیفه پروژه را وارد کنید')+'\nپروفایل: '+valid.join(', ')+'\n'+'قابلیت‌های پیشنهادی (نه نام Skill نصب‌شده): '+capabilities+'\nابتدا AGENTS.md، معماری، Git و Checkpoint را بررسی کن. فقط مهارت‌های واقعاً شناخته‌شده در /skills را در صورت نیاز با $ فراخوانی کن. از نصب منبع بررسی‌نشده و بارگذاری کامل کاتالوگ خودداری کن. نصب، Native Discovery، فراخوانی و شواهد Workflow را جدا مشخص کن. تست مرتبط و موانع را ثبت کن. مصرف توکن را تنها از Telemetry واقعی گزارش کن.':
   'Task: '+(task||'Enter your task')+'\nProfiles: '+valid.join(', ')+'\n'+'Suggested capabilities (not installed skill names): '+capabilities+'\nRead AGENTS.md, architecture, Git and checkpoint first. Use only relevant skills actually visible in /skills; invoke with $ when needed. Do not install unreviewed sources or load the full catalogue. Separate install, native discovery, invocation and workflow evidence. Record relevant tests and blockers. Report token usage only from real telemetry.';
-  return {names,commands:base.join('\n'),prompt};
+  const securityPrompt=config.securityOverlay?.mandatory?(lang==='fa'?'\nامنیت اجباری است: مدل تهدید، مجوز، اسرار، قفل وابستگی، تست منفی، شواهد و بازگشت را ثبت کن. قبل از انتشار همه دروازه‌های لازم و کاربردپذیری باید شاهد دقیق داشته باشند؛ NOT_RUN یا FAIL مانع انتشار است. هیچ اسکن خارجی یا نصب بدون مجوز.':'\nSecurity is mandatory: record threat model, authorization, secrets, dependency lock, negative tests, evidence and rollback. Release HOLD until every required/applicability gate has exact evidence; NOT_RUN or FAIL blocks release. No external scan or unapproved installation.'):'';
+  const executionPrompt=config.executionOverlay?(lang==='fa'?'\nاز الگوی canonical خصوصی و سطح منتخب استفاده کن؛ رجیستر موازی نساز. مسیر Compact Bootstrap، Context Gateway، Harness و Verifier را از معماری موجود اعمال کن. گراف/حافظه فقط در پروژه و هنگام نیاز، یک موتور بهینه‌سازی پس از احراز، checkpoint و CI دقیق. هرگز اسکیل یا نسخه نصب‌شده را از این پیش‌نویس فرض نکن.':'\nUse the canonical private blueprint and selected tier; no parallel registry. Follow existing compact bootstrap, context gateway, harness and verifier. Scope graph and memory to project when needed, one verified optimization engine, checkpoint and exact CI. Never infer installed skills from this draft.'):'';
+  const chosen=blueprintId&&config.projectBlueprints?.find(b=>b.id===blueprintId&&b.profiles.some(p=>valid.includes(p)));const selectionPrompt=chosen?(lang==='fa'?'\nالگوی منتخب: ':'\nSelected blueprint: ')+chosen.id+'; tier: '+(tier==='production'?'production':'mvp'):'';
+  return {names,commands:base.join('\n'),prompt:prompt+securityPrompt+executionPrompt+selectionPrompt};
 }
 
 const stackReviewChecks=['PINNED_SOURCE_AND_LICENSE','DEPENDENCIES_AND_HOST_COMPATIBILITY','PERMISSIONS_AND_DATA_FLOW','ROLE_OVERLAP_AND_RESOURCE_CONFLICTS','ISOLATED_TEST_AND_EVIDENCE_RECEIPT'];
@@ -49,21 +52,40 @@ function eligibleBlueprints(config, profiles) {
 function makeBlueprintDraft(config,profiles,id,tier){
  const b=eligibleBlueprints(config,profiles).find(x=>x.id===id);if(!b)return null;
  const t=tier==='production'?'production':'mvp';
- return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_ARCHITECTURE_REFERENCE',blueprint_id:b.id,tier:t,stack:b.stack,tree:t==='production'?[...b.mvp.tree,...b.production.extend]:b.mvp.tree,contracts:b.mvp.contracts,acceptance:t==='production'?[...b.mvp.acceptance,...b.production.acceptance]:b.mvp.acceptance,alternative:b.alternative,limits:b.limits,token_minimal:b.token_minimal||null,source_references:b.source_references,runtime_status:'NOT_RUN',installation_authorized:false};
+ return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_ARCHITECTURE_REFERENCE',blueprint_id:b.id,tier:t,stack:b.stack,tree:t==='production'?[...b.mvp.tree,...b.production.extend]:b.mvp.tree,contracts:b.mvp.contracts,acceptance:t==='production'?[...b.mvp.acceptance,...b.production.acceptance]:b.mvp.acceptance,alternative:b.alternative,limits:b.limits,token_minimal:b.token_minimal||config.executionOverlay?.default_token_minimal||null,source_references:b.source_references,security:makeSecuritySummary(config,profiles,b.id),execution:makeExecutionSummary(config,profiles,b.id),runtime_status:'NOT_RUN',installation_authorized:false};
+}
+function makeSecurityDraft(config,profiles,blueprintId=null){
+ const o=config.securityOverlay,valid=[...new Set(profiles.filter(p=>Object.hasOwn(config.profiles,p)))].sort();if(!o||!valid.length)return null;
+ const canonical=blueprintId===null?null:config.projectBlueprints.find(b=>b.id===blueprintId&&b.profiles.some(p=>valid.includes(p)));if(blueprintId!==null&&!canonical)return null;
+ const forced=canonical?o.blueprintRequiredLayers[canonical.id]||[]:[];
+ const common=o.common.map(x=>({...x,applicability:'REQUIRED',status:'NOT_RUN'}));
+ const layers=o.layers.map(x=>({id:x.id,title:x.title,applicability:(x.profiles.some(p=>valid.includes(p))||forced.includes(x.id))?'REQUIRED':'REVIEW_REQUIRED',gates:x.gates.map(g=>({...g,status:'NOT_RUN'})),skills:x.skills,tool_ids:x.tool_ids}));
+ const tools=o.tools.map(x=>({...x,selected_for_required_layer:layers.some(l=>l.applicability==='REQUIRED'&&l.tool_ids.includes(x.id))}));
+ return {schema_version:o.schema_version,draft_type:'NON_EXECUTABLE_SECURITY_ACCEPTANCE_PLAN',blueprint_id:canonical?.id??null,profiles:valid,mandatory:true,common,layers,tools,sources:o.sources,decision:o.decision,limits:o.limits,licensing_note:o.licensing_note,release_status:'HOLD',runtime_status:'NOT_RUN',installation_authorized:false};
+}
+function makeSecuritySummary(config,profiles,blueprintId){
+ const d=makeSecurityDraft(config,profiles,blueprintId);if(!d)return null;
+ return {mandatory:true,blueprint_id:d.blueprint_id,release_status:'HOLD',runtime_status:'NOT_RUN',required_common:d.common.map(x=>x.id),layer_review:d.layers.map(x=>({layer:x.id,applicability:x.applicability,controls:x.gates.map(g=>g.id)})),full_plan:'Use separate security acceptance JSON',installation_authorized:false};
+}
+function makeExecutionSummary(config,profiles,blueprintId=null){
+ const o=config.executionOverlay,valid=[...new Set(profiles.filter(p=>Object.hasOwn(config.profiles,p)))].sort();if(!o||!valid.length)return null;
+ const security=makeSecurityDraft(config,profiles,blueprintId);if(!security)return null;
+ const layerTopics=security.layers.filter(l=>l.applicability==='REQUIRED').flatMap(l=>o.layerCapabilityTopics[l.id]||[]);
+ return {schema_version:o.schema_version,draft_type:o.draft_type,blueprint_id:security.blueprint_id,profiles:valid,required_contracts:o.mandatory_contracts,phase_ids:o.phases.map(p=>p.id),capability_topics:[...new Set([...o.commonCapabilities,...valid.flatMap(p=>o.profileRouting[p]||[]),...layerTopics])],optional_routes:o.optionalRoutes,quality_gate_ids:o.quality_gates.map(g=>g.id),runtime_status:'NOT_RUN',installation_authorized:false};
 }
 function makeSeoDraft(config,id){
  const o=config.seoOverlay,p=o?.platforms.find(x=>x.id===id);
  if(!p)return null;
  return {schema_version:'1.0',draft_type:'NON_EXECUTABLE_SEO_REVIEW',platform:p.id,paths:p.paths,checks:[...o.common,...p.checks],source_status:o.source_status,sources:[...p.sources,...o.sources],limits:o.limits,indexing_status:'UNKNOWN',runtime_status:'NOT_RUN',installation_authorized:false};
 }
-if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft,eligibleBlueprints,makeBlueprintDraft,makeSeoDraft};
+if(typeof module!=='undefined')module.exports={quote,cleanPath,makePlan,eligibleStackCandidates,makeStackDraft,eligibleBlueprints,makeBlueprintDraft,makeSeoDraft,makeSecurityDraft,makeExecutionSummary};
 if(typeof document!=='undefined'){
  const config=JSON.parse(document.getElementById('bootstrap-data').textContent);
  const $=id=>document.getElementById(id);
  const copyText={en:'Copy',fa:'کپی'};
  const labels={
- en:{intro:'Prepare a project, select capabilities and generate commands and prompts locally.',configTitle:'Project configurator',modeLabel:'Workflow',profileLabel:'Project profiles',multi:'Select one or more profiles (Ctrl/Command or Shift).',projectLabel:'Absolute project path',taskLabel:'Task (optional)',skillsTitle:'Suggested capabilities',commandsTitle:'Linux / Codex commands',commandsLabel:'Review commands before running',commandNote:'This website does not run commands or install software. Commented installation commands require your explicit review.',promptTitle:'Codex prompt',promptNote:'Paste into a fresh session in your project.',promptLabel:'Generated prompt',registryTitle:'Native Skills Registry',referencesTitle:'Public reference documentation',footer:'No credentials, uploads or inference calls. Inputs stay in this page.'},
- fa:{intro:'محیط پروژه را آماده کنید، قابلیت‌ها را انتخاب کنید و دستور و پرامپت را به‌صورت محلی دریافت کنید.',configTitle:'تنظیم پروژه',modeLabel:'نوع عملیات',profileLabel:'پروفایل‌های پروژه',multi:'یک یا چند پروفایل انتخاب کنید (Ctrl/Command یا Shift).',projectLabel:'مسیر مطلق پروژه',taskLabel:'وظیفه (اختیاری)',skillsTitle:'قابلیت‌های پیشنهادی',commandsTitle:'دستورات Linux / Codex',commandsLabel:'قبل از اجرا دستورات را بررسی کنید',commandNote:'سایت دستوری اجرا نمی‌کند و نرم‌افزاری نصب نمی‌کند. نصب‌های کامنت‌شده نیاز به بررسی و تأیید شما دارند.',promptTitle:'پرامپت Codex',promptNote:'در جلسه جدید Codex در پروژه وارد کنید.',promptLabel:'پرامپت تولیدشده',registryTitle:'رجیستری Native Skills',referencesTitle:'مستندات عمومی',footer:'بدون اعتبارنامه، ارسال داده یا اجرای مدل. ورودی‌ها در همین صفحه می‌مانند.'}};
+ en:{intro:'Prepare a project, select capabilities and generate commands and prompts locally.',configTitle:'Project configurator',modeLabel:'Workflow',profileLabel:'Project profiles',multi:'Choose one or more profiles. Tap options on mobile; use Ctrl/Command or Shift on desktop.',projectLabel:'Absolute project path',taskLabel:'Task (optional)',skillsTitle:'Suggested capabilities',commandsTitle:'Linux / Codex commands',commandsLabel:'Review commands before running',commandNote:'This website does not run commands or install software. Commented installation commands require your explicit review.',promptTitle:'Codex prompt',promptNote:'Paste into a fresh session in your project.',promptLabel:'Generated prompt',registryTitle:'Native Skills Registry',referencesTitle:'Public reference documentation',footer:'No credentials, uploads or inference calls. Inputs stay in this page.'},
+ fa:{intro:'محیط پروژه را آماده کنید، قابلیت‌ها را انتخاب کنید و دستور و پرامپت را به‌صورت محلی دریافت کنید.',configTitle:'تنظیم پروژه',modeLabel:'نوع عملیات',profileLabel:'پروفایل‌های پروژه',multi:'یک یا چند پروفایل؛ در موبایل گزینه‌ها را لمس کنید و در دسکتاپ Ctrl/Command یا Shift را به کار ببرید.',projectLabel:'مسیر مطلق پروژه',taskLabel:'وظیفه (اختیاری)',skillsTitle:'قابلیت‌های پیشنهادی',commandsTitle:'دستورات Linux / Codex',commandsLabel:'قبل از اجرا دستورات را بررسی کنید',commandNote:'سایت دستوری اجرا نمی‌کند و نرم‌افزاری نصب نمی‌کند. نصب‌های کامنت‌شده نیاز به بررسی و تأیید شما دارند.',promptTitle:'پرامپت Codex',promptNote:'در جلسه جدید Codex در پروژه وارد کنید.',promptLabel:'پرامپت تولیدشده',registryTitle:'رجیستری Native Skills',referencesTitle:'مستندات عمومی',footer:'بدون اعتبارنامه، ارسال داده یا اجرای مدل. ورودی‌ها در همین صفحه می‌مانند.'}};
  let lang='en';$('source').value='/home/user/reviewed-skills/my-skill';
 
  const stackSelection=new Set();
@@ -108,15 +130,15 @@ if(typeof document!=='undefined'){
  function sourceLinks(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li'),a=document.createElement('a');a.textContent=v.name||v.repo;a.href=v.url;a.rel='noopener';el.append(a);return el}));}
  function updateBlueprintDraft(){
   const d=makeBlueprintDraft(config,selected(),$('blueprint-select').value,$('blueprint-tier').value);
-  if(!d){listItems('blueprint-tree',[]);listItems('blueprint-gates',[]);sourceLinks('blueprint-sources',[]);for(const id of ['blueprint-contract','blueprint-alternative','blueprint-token-minimal'])$(id).textContent='';$('blueprint-draft').value='';return}
-  listItems('blueprint-tree',d.tree.map(t=>t.path+' — '+t[lang]));listItems('blueprint-gates',d.acceptance.map(t=>t[lang]));$('blueprint-contract').textContent=d.contracts[lang];$('blueprint-alternative').textContent=d.alternative[lang]+' · '+d.limits[lang];$('blueprint-token-minimal').textContent=d.token_minimal?.[lang]||(lang==='fa'?'فقط فایل‌ها، قراردادها و رسیدهای مرتبط با وظیفه؛ از بارگذاری کل پروژه خودداری کنید.':'Use only task-relevant files, contracts and receipts; avoid loading the entire project.');sourceLinks('blueprint-sources',d.source_references);$('blueprint-draft').value=JSON.stringify(d,null,2);
+  if(!d){listItems('blueprint-tree',[]);listItems('blueprint-gates',[]);sourceLinks('blueprint-sources',[]);listItems('blueprint-execution-phases',[]);for(const id of ['blueprint-contract','blueprint-alternative','blueprint-token-minimal','blueprint-execution-note'])$(id).textContent='';$('blueprint-draft').value='';return}
+  listItems('blueprint-tree',d.tree.map(t=>t.path+' — '+t[lang]));listItems('blueprint-gates',d.acceptance.map(t=>t[lang]));$('blueprint-contract').textContent=d.contracts[lang];$('blueprint-alternative').textContent=d.alternative[lang]+' · '+d.limits[lang];$('blueprint-token-minimal').textContent=d.token_minimal?.[lang]||(lang==='fa'?'فقط فایل‌ها، قراردادها و رسیدهای مرتبط با وظیفه؛ از بارگذاری کل پروژه خودداری کنید.':'Use only task-relevant files, contracts and receipts; avoid loading the entire project.');$('blueprint-execution-note').textContent=config.executionOverlay.limits[lang];listItems('blueprint-execution-phases',[...config.executionOverlay.phases.map(p=>p.title[lang]+' — '+p.contract[lang]),...config.executionOverlay.quality_gates.map(g=>g.title[lang]+' — '+g.evidence[lang])]);sourceLinks('blueprint-sources',[...d.source_references,...config.executionOverlay.quality_sources]);$('blueprint-draft').value=JSON.stringify(d,null,2);
  }
  function renderBlueprints(){
   const fa=lang==='fa', sel=$('blueprint-select'),prev=sel.value,opts=eligibleBlueprints(config,selected());
-  const labels=fa?{'blueprint-title':'ساختار مرجع پروژه','blueprint-note':'ساختارهای پیشنهادی مبتنی بر منبع، نه پروژه نصب یا اجراشده. MVP و Production را جدا بررسی کنید.','blueprint-label':'الگوی ساختار','blueprint-tier-label':'سطح پروژه','blueprint-tree-title':'فایل‌ها و نقش‌ها','blueprint-gates-title':'معیارهای پذیرش پیشنهادی','blueprint-token-title':'زمینه کمینه و مدیریت توکن','blueprint-draft-label':'پیش‌نویس ساختار JSON'}:{'blueprint-title':'Project structure blueprints','blueprint-note':'Source-backed reference designs, not deployed templates. Choose MVP or Production.','blueprint-label':'Structure pattern','blueprint-tier-label':'Project tier','blueprint-tree-title':'Files and responsibilities','blueprint-gates-title':'Proposed acceptance checks','blueprint-token-title':'Minimal context and token management','blueprint-draft-label':'Copyable architecture JSON'};
+  const labels=fa?{'blueprint-title':'ساختار مرجع پروژه','blueprint-note':'ساختارهای پیشنهادی مبتنی بر منبع، نه پروژه نصب یا اجراشده. MVP و Production را جدا بررسی کنید.','blueprint-label':'الگوی ساختار','blueprint-tier-label':'سطح پروژه','blueprint-tree-title':'فایل‌ها و نقش‌ها','blueprint-gates-title':'معیارهای پذیرش پیشنهادی','blueprint-token-title':'زمینه کمینه و مدیریت توکن','blueprint-execution-title':'مسیر اجرای canonical در Codex','blueprint-draft-label':'پیش‌نویس ساختار JSON'}:{'blueprint-title':'Project structure blueprints','blueprint-note':'Source-backed reference designs, not deployed templates. Choose MVP or Production.','blueprint-label':'Structure pattern','blueprint-tier-label':'Project tier','blueprint-tree-title':'Files and responsibilities','blueprint-gates-title':'Proposed acceptance checks','blueprint-token-title':'Minimal context and token management','blueprint-execution-title':'Canonical Codex execution handoff','blueprint-draft-label':'Copyable architecture JSON'};
   for(const [id,t] of Object.entries(labels))$(id).textContent=t;
   sel.replaceChildren(...opts.map(b=>{const o=document.createElement('option');o.value=b.id;o.textContent=b.title[lang];return o}));
-  if(opts.some(b=>b.id===prev))sel.value=prev;updateBlueprintDraft();
+  if(opts.some(b=>b.id===prev))sel.value=prev;updateBlueprintDraft();render();
  }
  function updateSeoDraft(){
   const d=makeSeoDraft(config,$('seo-platform').value),p=config.seoOverlay.platforms.find(x=>x.id===d?.platform);
@@ -129,14 +151,25 @@ if(typeof document!=='undefined'){
   for(const [id,t] of Object.entries(labels))$(id).textContent=t;
   sel.replaceChildren(...config.seoOverlay.platforms.map(p=>{const o=document.createElement('option');o.value=p.id;o.textContent=p.title[lang];return o}));if(config.seoOverlay.platforms.some(p=>p.id===prev))sel.value=prev;updateSeoDraft();
  }
+ function renderSecurity(){
+  const d=makeSecurityDraft(config,selected(),$('blueprint-select').value||null),fa=lang==='fa';
+  const labels=fa?{'security-title':'پذیرش اجباری امنیت','security-note':config.securityOverlay.limits.fa+' '+config.securityOverlay.licensing_note.fa,'security-common-title':'دروازه‌های مشترک · اجباری','security-layers-title':'دروازه‌های اختصاصی و بررسی کاربردپذیری','security-tools-title':'ابزار و موضوع مهارتی · نصب احراز نشده','security-draft-label':'پیش‌نویس امنیت JSON','security-details-summary':'جزئیات لایه‌ها و ابزارها'}:{'security-title':'Mandatory security acceptance','security-note':config.securityOverlay.limits.en+' '+config.securityOverlay.licensing_note.en,'security-common-title':'Common gates · required','security-layers-title':'Layer gates and applicability review','security-tools-title':'Tools and skill topics · installation unverified','security-draft-label':'Copyable security plan JSON','security-details-summary':'Layer and tool details'};
+  for(const [id,t] of Object.entries(labels))$(id).textContent=t;
+  const labelsFor={REQUIRED:fa?'اجباری':'REQUIRED',REVIEW_REQUIRED:fa?'بررسی کاربردپذیری':'REVIEW REQUIRED'};
+  $('security-release').textContent=fa?'وضع انتشار: HOLD — هیچ شاهد اجرایی در این فرم ثبت نمی‌شود.':'Release: HOLD — this form records no execution evidence.';
+  listItems('security-common',d?d.common.map(g=>g.id+' · '+g.title[lang]+' — '+g.required_evidence[lang]):[]);
+  listItems('security-layers',d?d.layers.flatMap(l=>l.gates.map(g=>l.title[lang]+' · '+labelsFor[l.applicability]+' · '+g.id+' — '+g.title[lang]+' — '+g.required_evidence[lang])):[]);
+  listItems('security-tools',d?d.tools.filter(t=>t.selected_for_required_layer).map(t=>t.name+' — '+t.purpose[lang]+' · '+t.limits[lang]):[]);
+  sourceLinks('security-sources',d?d.sources:[]);$('security-draft').value=d?JSON.stringify(d,null,2):'';
+ }
  function selected(){return Array.from($('profiles').selectedOptions).map(o=>o.value)}
  function render(){
-  const p=makePlan(config,selected(),$('project').value,$('source').value,$('mode').value,$('task').value,lang);
+  const p=makePlan(config,selected(),$('project').value,$('source').value,$('mode').value,$('task').value,lang,$('blueprint-select').value||null,$('blueprint-tier').value);
   $('commands').value=p.commands;$('prompt').value=p.prompt;$('skill-list').replaceChildren(...p.names.map(v=>{const el=document.createElement('li');el.textContent=v;return el}));
  }
  function localize(){
    const prev=selected();document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';$('language').textContent=lang==='fa'?'English':'فارسی';$('language').setAttribute('aria-label',lang==='fa'?'English — تغییر زبان':'فارسی — Change language');
-   const shell=lang==='fa'?{'skip':'رفتن به تنظیم پروژه','crumb-current':'آماده‌سازی پروژه','hero-kicker':'مهندسی پروژه','start':'تنظیم پروژه','browse-skills':'مشاهده مهارت‌ها','nav-catalogue':'کاتالوگ','nav-compare':'مقایسه','nav-profiles':'پروفایل‌ها','nav-bootstrap':'آماده‌سازی پروژه','nav-guide':'راهنما'}:{'skip':'Skip to configurator','crumb-current':'Project Bootstrap','hero-kicker':'Project engineering','start':'Configure project','browse-skills':'Browse skills','nav-catalogue':'Catalogue','nav-compare':'Compare','nav-profiles':'Profiles','nav-bootstrap':'Project Bootstrap','nav-guide':'Guide'};
+   const shell=lang==='fa'?{'skip':'رفتن به تنظیم پروژه','crumb-current':'آماده‌سازی پروژه','hero-kicker':'مهندسی پروژه','hero-title':'آماده‌سازی یکپارچه پروژه و مهارت‌های Native اطلس','start':'تنظیم پروژه','browse-skills':'مشاهده مهارت‌ها','nav-catalogue':'کاتالوگ','nav-compare':'مقایسه','nav-profiles':'پروفایل‌ها','nav-bootstrap':'آماده‌سازی پروژه','nav-guide':'راهنما'}:{'skip':'Skip to configurator','crumb-current':'Project Bootstrap','hero-kicker':'Project engineering','hero-title':'Atlas Universal Project Bootstrap & Native Skills','start':'Configure project','browse-skills':'Browse skills','nav-catalogue':'Catalogue','nav-compare':'Compare','nav-profiles':'Profiles','nav-bootstrap':'Project Bootstrap','nav-guide':'Guide'};
    for(const [id,value] of Object.entries(shell)){if($(id))$(id).textContent=value}
    const dict=labels[lang];for(const k of Object.keys(dict)){const id=k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase());$(id).textContent=dict[k]}
    $('scope-badge').textContent=config.scope[lang];$('boundary').textContent=config.boundary[lang];$('source-label').textContent=config.sourceLabel[lang];$('registry-note').textContent=config.registryNote[lang];
@@ -144,14 +177,15 @@ if(typeof document!=='undefined'){
    $('profiles').replaceChildren(...Object.keys(config.profiles).map(p=>{const o=document.createElement('option');o.value=p;o.textContent=(config.profileLabels[p]?.[lang]||p)+' · '+p;o.selected=prev.length?prev.includes(p):p==='fullstack';return o}));
    $('registry').replaceChildren(...config.registry.map(v=>{const li=document.createElement('li');li.textContent=v;return li}));
    $('modules').replaceChildren(...config.modules.map(m=>{const sec=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');sec.className='card';h.textContent=m.title[lang];p.textContent=m.text[lang];sec.append(h,p);return sec}));
-   document.querySelectorAll('.copy').forEach(b=>b.textContent=copyText[lang]);render();renderEnvironment();renderStack();renderBlueprints();renderSeo();
+   document.querySelectorAll('.copy').forEach(b=>{b.textContent=copyText[lang];const label=document.querySelector('label[for="'+b.dataset.copy+'"]');b.setAttribute('aria-label',copyText[lang]+' '+(label?.textContent||b.dataset.copy))});render();renderEnvironment();renderStack();renderBlueprints();renderSeo();renderSecurity();document.querySelectorAll('.copy').forEach(b=>{const label=document.querySelector('label[for="'+b.dataset.copy+'"]');b.setAttribute('aria-label',copyText[lang]+' '+(label?.textContent||b.dataset.copy))});
  }
  $('language').addEventListener('click',()=>{lang=lang==='en'?'fa':'en';localize()});
  for(const id of ['project','source','task','mode','profiles'])$(id).addEventListener('input',render);
  $('profiles').addEventListener('input',renderStack);
  $('profiles').addEventListener('input',renderBlueprints);
- $('blueprint-select').addEventListener('change',updateBlueprintDraft);
- $('blueprint-tier').addEventListener('change',updateBlueprintDraft);
+ $('profiles').addEventListener('input',renderSecurity);
+ $('blueprint-select').addEventListener('change',()=>{updateBlueprintDraft();renderSecurity();render()});
+ $('blueprint-tier').addEventListener('change',()=>{updateBlueprintDraft();render()});
  $('seo-platform').addEventListener('change',updateSeoDraft);
  for(const k of Object.keys(environmentOptions))$('stack-'+k).addEventListener('change',updateStackDraft);
  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const el=$(b.dataset.copy);try{await navigator.clipboard.writeText(el.value);$('copy-status').textContent=lang==='fa'?'کپی شد':'Copied'}catch{el.focus();el.select();$('copy-status').textContent=lang==='fa'?'متن را دستی کپی کنید':'Copy the selected text manually'}}));
