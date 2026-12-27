@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 1868,
-    "pinned_records": 1834,
-    "pinned_documentation": 1759,
-    "pinned_root_terms": 1833,
-    "single_reported_root_label": 1749,
+    "public_catalogue": 1872,
+    "pinned_records": 1838,
+    "pinned_documentation": 1763,
+    "pinned_root_terms": 1837,
+    "single_reported_root_label": 1753,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 1912,
+    "accepted_receipt_rows": 1916,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 121,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 614,
-    "receipt_rows": 2680,
-    "receipts": 113,
+    "receipt_rows": 2684,
+    "receipts": 114,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -37361,6 +37361,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:lpaiu-cs/osk-system",
+      "source_pin": "4d0af5bba60f9e0c605dc4afff7deb7c154b9211",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE84_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/lpaiu-cs/osk-system/blob/4d0af5bba60f9e0c605dc4afff7deb7c154b9211/README.md",
+          "blob_sha": "67b1dd4f7e2b41990f8ac54089c1203f0f615a82"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/lpaiu-cs/osk-system/blob/4d0af5bba60f9e0c605dc4afff7deb7c154b9211/LICENSE",
+            "blob_sha": "eb654eb874f628ca635f0d064724c6c309337292"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:lpsjor/skills",
       "source_pin": "9c906baa2946311ccea966aeb2cff744804b70c5",
       "receipt_date": "2026-12-27",
@@ -48755,6 +48793,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:parth271216/repostride",
+      "source_pin": "6fa96be8526cd2222af3a9dbdc3517e613398cc2",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE84_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/parth271216/RepoStride/blob/6fa96be8526cd2222af3a9dbdc3517e613398cc2/README.md",
+          "blob_sha": "3c885c937718284110a54bbc20844591821f9c79"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/parth271216/RepoStride/blob/6fa96be8526cd2222af3a9dbdc3517e613398cc2/LICENSE",
+            "blob_sha": "7b836a64b443e125464d672f4b98e4590988515c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:paul-cch/which-gguf",
       "source_pin": "87d76d529aef2241900ca5b8036a2110cf3b14ac",
       "receipt_date": "2026-12-26",
@@ -51876,6 +51952,44 @@
             "path": "LICENSE",
             "url": "https://github.com/rain6fish/KeelBase4J/blob/f256f63820efc9b32d23a72a359b2f4c4309c3fe/LICENSE",
             "blob_sha": "b4c43a6bf433fd53e436be0185b516173dd37d74"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:raitoxlol/teresis",
+      "source_pin": "02d6d3e0dfac5e1928a3d6078fa676d979c0cffd",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE84_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/raitoxlol/teresis/blob/02d6d3e0dfac5e1928a3d6078fa676d979c0cffd/README.md",
+          "blob_sha": "8f38317fb6e1c26529c178582aba7e45ab81d1e7"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/raitoxlol/teresis/blob/02d6d3e0dfac5e1928a3d6078fa676d979c0cffd/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -69630,6 +69744,50 @@
             "path": "LICENSE-APACHE",
             "url": "https://github.com/zed-industries/gpui/blob/103068cf4d334032c25729e9eb34fca8035776b4/LICENSE-APACHE",
             "blob_sha": "461a0fe5ba20a096c281a2686da08fef79f534a3"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:zelos02/memweave",
+      "source_pin": "6cde5cb64516475942826a7b6d28e60755a43349",
+      "receipt_date": "2026-12-27",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE84_2026-12-27.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Zelos02/MemWeave/blob/6cde5cb64516475942826a7b6d28e60755a43349/README.md",
+          "blob_sha": "7362c3e447c86d34402c14713b16f7b2f8caae4c"
+        },
+        {
+          "kind": "documentation",
+          "path": "README_EN.md",
+          "url": "https://github.com/Zelos02/MemWeave/blob/6cde5cb64516475942826a7b6d28e60755a43349/README_EN.md",
+          "blob_sha": "79e8faf02201020f6d84f92d0ce4c9fad6519307"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Zelos02/MemWeave/blob/6cde5cb64516475942826a7b6d28e60755a43349/LICENSE",
+            "blob_sha": "18bf2fe7d77b6abd3bb82150f49153e9b1cb3016"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
