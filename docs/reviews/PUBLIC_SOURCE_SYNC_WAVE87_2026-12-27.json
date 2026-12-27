@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "scope": "Four independently reviewed public upstream documentary references only; no runtime, service entitlement, legal compliance or downstream rights claims.",
+  "records": [
+    {
+      "id": "github:lukeslp/awesome-accessibility",
+      "canonical_repository": "lukeslp/awesome-accessibility",
+      "repository_id": 722641789,
+      "source_pin": "122211d401f2b780a82df742ed345ec5528f94fb",
+      "root_license": "CC0-1.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "bbfae19f6d6da1a602e7c9155eac8a64131718af",
+          "bytes": 6464,
+          "sha256": "be7faaa11ec18b3bc7b912899b06299cb0dec791ee45a25da66535014b5592e1"
+        },
+        {
+          "path": "README.md",
+          "blob": "d18806618ac60a390bc9c5e0300843944ae57712",
+          "bytes": 175217,
+          "sha256": "fdfca09da76aff3d7230d644a935896ad54b961cf74499c9c8274ae0a59bbd62"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:duyvuleo/awesome-reliable-text-to-sql",
+      "canonical_repository": "duyvuleo/awesome-reliable-text-to-sql",
+      "repository_id": 1429008603,
+      "source_pin": "e2927ee3dcc8813ad6d9c89b114b35ab19777abf",
+      "root_license": "CC0-1.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+          "bytes": 7048,
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        },
+        {
+          "path": "README.md",
+          "blob": "53d8d9c7d7f9bfb0bf0f0e5e8fb2f934adc30705",
+          "bytes": 14546,
+          "sha256": "88f87c0447dc1ddca8d8005e1fb8544fcb21ec8eaadf879264a1c3a582aea039"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:serennity007/awesome-agent-memory",
+      "canonical_repository": "Serennity007/awesome-agent-memory",
+      "repository_id": 1512340011,
+      "source_pin": "2b5af76f849126f13e23ab6dd8b6ba398d477826",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c98ee512f4bbf47910f842381d6a9966df3b3778",
+          "bytes": 1069,
+          "sha256": "6ec5c4cb09807f36ccb0746988006b027373dd5c9c14add48efa4afcbff026cb"
+        },
+        {
+          "path": "README.md",
+          "blob": "b4e005deab242f446fdcb331ddb43214f9b823ab",
+          "bytes": 12687,
+          "sha256": "6d8cedb7fb1ef5840beed5fdb26933e2a932ebcd7dee252a771a6d87d4bb73eb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:serennity007/awesome-llm-reasoning",
+      "canonical_repository": "Serennity007/awesome-llm-reasoning",
+      "repository_id": 1512384092,
+      "source_pin": "e888939fbab92c3232fe3db10eee6266a5ca1bc7",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c98ee512f4bbf47910f842381d6a9966df3b3778",
+          "bytes": 1069,
+          "sha256": "6ec5c4cb09807f36ccb0746988006b027373dd5c9c14add48efa4afcbff026cb"
+        },
+        {
+          "path": "README.md",
+          "blob": "17b23b42af614a9ebfb8508dd5e97567f086d460",
+          "bytes": 12264,
+          "sha256": "e9d0bed674c1d25020e8442a98b3dcc1a0f5b2467bf670594bd223fa0339e8a5"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}

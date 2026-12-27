@@ -462,3 +462,8 @@ Independent local repeat: all six public candidate files match their exact relea
 
 
 - W86 (2026-12-27): five independently pinned engineering documentary references, ten exact immutable README/root MIT-license Git SHA1 and SHA256 matches. Prior public entries, Bootstrap, earlier exclusions and source-only boundaries preserved. No installation, runtime, external data, model/hardware, account, provider, commercial, cost or security approval. Receipt: docs/reviews/PUBLIC_SOURCE_SYNC_WAVE86_2026-12-27.json.
+
+## 2026-12-27 — Public source sync W87
+
+- Four independently pinned upstream documentary references added: accessibility, reliable Text-to-SQL, agent memory and LLM reasoning. Public catalogue candidate 1,887 unique entries; 1,902 sitemap URLs. Existing entries and Bootstrap scope preserved.
+- Eight independently checked README/root-license bytes recorded in `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE87_2026-12-27.json`. Runtime/security/license compliance remain NOT_RUN; no installation, downstream rights or performance claims.
