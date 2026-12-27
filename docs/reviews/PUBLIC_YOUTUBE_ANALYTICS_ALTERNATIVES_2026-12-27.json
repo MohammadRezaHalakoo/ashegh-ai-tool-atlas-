@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-27",
+  "scope": "Independent public upstream documentary references only; no account, runtime or rights approval.",
+  "records": [
+    {
+      "id": "github:conorbronsdon/yt-analytics-mcp",
+      "canonical_repository": "conorbronsdon/yt-analytics-mcp",
+      "repository_id": 1327035545,
+      "source_pin": "f73209b0913094dcdfd3c8d0394c509823071cab",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "31e656e31fc00554ba108645dad5fee633f40458",
+          "bytes": 19995,
+          "sha256": "fc85f5d944aea5209dc968491bcbabf12549b38082b384d6efc4bf8743d5679e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2fbcd55c452a545d8fe75efeb3bae0c6ab01d1cc",
+          "bytes": 1071,
+          "sha256": "4da9b9f0bb899269b6e79fb383b4c3f24ebcadf7352f970871bae3e215401589"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    },
+    {
+      "id": "github:not-a-real-engineer/youtube-analytics-dashboard",
+      "canonical_repository": "not-a-real-engineer/youtube-analytics-dashboard",
+      "repository_id": 1321903304,
+      "source_pin": "6bcb56a9640a4334c4acb008aedf62c89a34d714",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f85d5c2d70f433bf8e9b19089a30fd713318eb20",
+          "bytes": 5950,
+          "sha256": "bf0cecd81c9627b97b14186cdd7426953c899bf51999f89d4efb750c17b2af80"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d5e9a40e63a75a47128b3c8cc41882f70459eca8",
+          "bytes": 1097,
+          "sha256": "70eda1be7ddfc202404423237a77ea20c06475514d60ec81104144983f48e242"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "public_disposition": "ADDED_REFERENCE",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED"
+    }
+  ]
+}

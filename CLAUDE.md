@@ -562,3 +562,7 @@ Two independently pinned public source references added, catalogue 2016 unique r
 
 ## 2026-12-27 — Vyral YouTube Shorts skill reference
 Updated existing Vyral Content Skills profile with independently pinned nested skill v0.1.0 and receipt: `docs/reviews/PUBLIC_VYRAL_SHORTS_SKILL_REFERENCE_2026-12-27.json`. Three exact pinned README, root MIT license and component SKILL.md Git SHA-1/SHA-256 matches. No new entry (2016 unique sources; 2031 sitemap URLs), no private registry export, no runtime/security/license compliance, growth guarantee, or account/publishing authorization. Exact CI required.
+
+
+## 2026-12-27 — YouTube analytics documentary alternatives
+Two independently pinned public README/root MIT-license references added (2018 unique sources, 2033 sitemap URLs; four exact Git SHA-1/SHA-256 matches). Receipt: `docs/reviews/PUBLIC_YOUTUBE_ANALYTICS_ALTERNATIVES_2026-12-27.json`. No OAuth/API key, account connection, install, runtime, security, license compliance or growth guarantee; no private data imported. Exact CI required.
