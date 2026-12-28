@@ -2,3 +2,15 @@
 # Generated browser runtime; lockfile and source are tracked.
 semantic/node_modules/
 semantic/runtime/
+
+# Astro isolated build dependencies and artifacts
+/node_modules/
+/.npm-cache/
+/.astro/
+/dist/
+/_site/
+
+/.astro-config/
+/.browser-bin/
+__pycache__/
+/_site-v*/

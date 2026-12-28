@@ -1,0 +1,15 @@
+---
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import GraphExplorer from '../../../components/GraphExplorer';
+const source=readFileSync(resolve(process.cwd(),'ecosystem/graph/index.html'),'utf8');
+const match=source.match(/<head>([\s\S]*?)<\/head>\s*<body>([\s\S]*?)<section class="card graph-panel"[\s\S]*?<\/section>(<\/main>[\s\S]*?)<\/body>/);
+if(!match)throw Error('Graph page structure drift');
+const head=match[1].replace('<script src="../../assets/knowledge-graph.js" defer></script>','');
+if(head===match[1])throw Error('Expected legacy graph script not found');
+const intro=match[2].replace('کل ۴۰۱ ابزار','کل کاتالوگ ابزارها');
+---
+<!doctype html>
+<html lang="en"><head><Fragment set:html={head}/></head>
+<body><Fragment set:html={intro}/><GraphExplorer client:load/><Fragment set:html={match[3]}/></body>
+</html>

@@ -1,0 +1,196 @@
+{
+  "status": "BROWSER_PARITY_PASS",
+  "field_lcp_inp_cls": "NOT_MEASURED",
+  "lab_only": [
+    {
+      "width": 320,
+      "scenario_states": 7,
+      "graph_states": 5,
+      "graph_export_parity": true,
+      "graph_invalid_source_rejected": true,
+      "baseline": [
+        {
+          "route": "home",
+          "lcp": 532,
+          "cls": 0.13293084128367202,
+          "js": 0
+        },
+        {
+          "route": "catalogue",
+          "lcp": 376,
+          "cls": 0.13728600543478262,
+          "js": 0
+        }
+      ],
+      "candidate": [
+        {
+          "route": "home",
+          "lcp": 336,
+          "cls": 0.016361137058423913,
+          "js": 3180
+        },
+        {
+          "route": "catalogue",
+          "lcp": 192,
+          "cls": 0.0008035477347995923,
+          "js": 222084
+        }
+      ],
+      "axe_baseline": [],
+      "axe_candidate": [],
+      "graph_axe": []
+    },
+    {
+      "width": 360,
+      "scenario_states": 7,
+      "graph_states": 5,
+      "graph_export_parity": true,
+      "graph_invalid_source_rejected": true,
+      "baseline": [
+        {
+          "route": "home",
+          "lcp": 152,
+          "cls": 0.13155504132699275,
+          "js": 0
+        },
+        {
+          "route": "catalogue",
+          "lcp": 92,
+          "cls": 0.15980072463768116,
+          "js": 0
+        }
+      ],
+      "candidate": [
+        {
+          "route": "home",
+          "lcp": 228,
+          "cls": 0.01537478011447175,
+          "js": 3180
+        },
+        {
+          "route": "catalogue",
+          "lcp": 180,
+          "cls": 0.007765096618357488,
+          "js": 221784
+        }
+      ],
+      "axe_baseline": [],
+      "axe_candidate": [],
+      "graph_axe": []
+    },
+    {
+      "width": 390,
+      "scenario_states": 7,
+      "graph_states": 5,
+      "graph_export_parity": true,
+      "graph_invalid_source_rejected": true,
+      "baseline": [
+        {
+          "route": "home",
+          "lcp": 308,
+          "cls": 0.21422631901022735,
+          "js": 0
+        },
+        {
+          "route": "catalogue",
+          "lcp": 176,
+          "cls": 0.17853121516164994,
+          "js": 0
+        }
+      ],
+      "candidate": [
+        {
+          "route": "home",
+          "lcp": 296,
+          "cls": 0.01394740923852455,
+          "js": 3180
+        },
+        {
+          "route": "catalogue",
+          "lcp": 140,
+          "cls": 0.008455406911928651,
+          "js": 221784
+        }
+      ],
+      "axe_baseline": [],
+      "axe_candidate": [],
+      "graph_axe": []
+    },
+    {
+      "width": 768,
+      "scenario_states": 7,
+      "graph_states": 5,
+      "graph_export_parity": true,
+      "graph_invalid_source_rejected": true,
+      "baseline": [
+        {
+          "route": "home",
+          "lcp": 500,
+          "cls": 0.09320645219962703,
+          "js": 0
+        },
+        {
+          "route": "catalogue",
+          "lcp": 1236,
+          "cls": 0.21183197463768116,
+          "js": 0
+        }
+      ],
+      "candidate": [
+        {
+          "route": "home",
+          "lcp": 484,
+          "cls": 0.0005279049696077997,
+          "js": 3180
+        },
+        {
+          "route": "catalogue",
+          "lcp": 176,
+          "cls": 0.10108695652173913,
+          "js": 221784
+        }
+      ],
+      "axe_baseline": [],
+      "axe_candidate": [],
+      "graph_axe": []
+    },
+    {
+      "width": 1280,
+      "scenario_states": 7,
+      "graph_states": 5,
+      "graph_export_parity": true,
+      "graph_invalid_source_rejected": true,
+      "baseline": [
+        {
+          "route": "home",
+          "lcp": 572,
+          "cls": 0.000228061116260031,
+          "js": 0
+        },
+        {
+          "route": "catalogue",
+          "lcp": 1832,
+          "cls": 0.28072010869565217,
+          "js": 0
+        }
+      ],
+      "candidate": [
+        {
+          "route": "home",
+          "lcp": 312,
+          "cls": 0.000228061116260031,
+          "js": 3180
+        },
+        {
+          "route": "catalogue",
+          "lcp": 1432,
+          "cls": 0,
+          "js": 221784
+        }
+      ],
+      "axe_baseline": [],
+      "axe_candidate": [],
+      "graph_axe": []
+    }
+  ]
+}
