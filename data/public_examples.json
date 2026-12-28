@@ -1271,6 +1271,13 @@
       "description": "Native development workspace for coordinating coding agents, review and graph-based project memory."
     },
     {
+      "id": "github:antvis/g6",
+      "name": "G6",
+      "category": "Interfaces",
+      "url": "https://github.com/antvis/G6",
+      "description": "TypeScript graph visualization reference for relationship maps; no external resource, network or runtime checks."
+    },
+    {
       "id": "github:antvis/mcp-server-chart",
       "name": "AntV Chart MCP",
       "category": "MCP, Skills & Plugins",
@@ -1304,6 +1311,13 @@
       "category": "Automation & Integration",
       "description": "Workflow orchestration for scheduled data pipelines.",
       "url": "https://github.com/apache/airflow"
+    },
+    {
+      "id": "github:apache/echarts",
+      "name": "Apache ECharts",
+      "category": "Interfaces",
+      "url": "https://github.com/apache/echarts",
+      "description": "Interactive JavaScript chart and visualization library; root terms and NOTICE only, no downstream component rights or performance verification."
     },
     {
       "id": "github:apache/seatunnel",
@@ -2109,6 +2123,13 @@
       "category": "Model Optimization",
       "url": "https://github.com/bojieli/OpenTallas",
       "description": "Exploratory research on model-specific inference silicon, compiler and runtime models; hardware feasibility claims are not independently validated."
+    },
+    {
+      "id": "github:bokeh/bokeh",
+      "name": "Bokeh",
+      "category": "Data Engineering",
+      "url": "https://github.com/bokeh/bokeh",
+      "description": "Interactive web visualization library for plots, dashboards and research data presentation; no server deployment or dataset checks."
     },
     {
       "id": "github:bolttaha/mcp-data-analyst",
@@ -5359,6 +5380,13 @@
       "url": "https://github.com/hny287/vats"
     },
     {
+      "id": "github:holoviz/holoviews",
+      "name": "HoloViews",
+      "category": "Data Engineering",
+      "url": "https://github.com/holoviz/holoviews",
+      "description": "High-level data annotation and visualization reference for Python analysis; no environment, backend or dataset checks."
+    },
+    {
       "id": "github:hongbo-miao/lab",
       "name": "lab",
       "category": "Serving & MLOps",
@@ -6318,6 +6346,13 @@
       "description": "Test-time harness evolution research using execution-trace feedback with frozen model weights; no code execution or evaluation accuracy independently verified."
     },
     {
+      "id": "github:jupyterlite/jupyterlite",
+      "name": "JupyterLite",
+      "category": "Learning & Education",
+      "url": "https://github.com/jupyterlite/jupyterlite",
+      "description": "Browser-based educational notebook environment documentation; no package loading, classroom/student data or deployment approval."
+    },
+    {
       "id": "github:justinchuby/nxrt",
       "name": "nxrt",
       "category": "Local Inference",
@@ -7100,6 +7135,13 @@
       "category": "Document Processing",
       "description": "Accessible document reader and writing interface designed for spoken text and keyboard-first workflows.",
       "url": "https://github.com/leavesofgrass/textweaver"
+    },
+    {
+      "id": "github:leeoniya/uplot",
+      "name": "uPlot",
+      "category": "Interfaces",
+      "url": "https://github.com/leeoniya/uPlot",
+      "description": "Canvas-based time-series, line and OHLC presentation reference for historical charts; no live feed, trade actions or performance claims."
     },
     {
       "id": "github:lejsmont/deploydesk",
@@ -9375,6 +9417,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/obra/superpowers-marketplace",
       "description": "Marketplace metadata for Superpowers skills; no installation."
+    },
+    {
+      "id": "github:observablehq/plot",
+      "name": "Observable Plot",
+      "category": "Data Engineering",
+      "url": "https://github.com/observablehq/plot",
+      "description": "JavaScript grammar-of-graphics reference for exploratory tabular data visualization; no hosted service, telemetry or runtime checks."
     },
     {
       "id": "github:obsidianmd/obsidian-skills",
@@ -12945,6 +12994,13 @@
       "category": "RAG & Search",
       "description": "Structured document indexing for retrieval; no private documents processed.",
       "url": "https://github.com/VectifyAI/PageIndex"
+    },
+    {
+      "id": "github:vega/vega-lite",
+      "name": "Vega-Lite",
+      "category": "Data Engineering",
+      "url": "https://github.com/vega/vega-lite",
+      "description": "Declarative statistical chart specifications and interactive visual analysis; no runtime or dataset checks."
     },
     {
       "id": "github:velella-sh/ebb",
