@@ -22,6 +22,8 @@ jobs:
           python -m pip install playwright==1.62.0
           python -m playwright install --with-deps chromium
           npm install --prefix "$RUNNER_TEMP/atlas-qa" --ignore-scripts --no-package-lock --no-save axe-core@4.14.1
+      - name: Local font and five-viewport bilingual typography
+        run: python scripts/test_typography_browser.py
       - name: Generate and four-viewport functional smoke
         run: python scripts/test_home_browser.py
       - name: Bilingual directory and strict facets
@@ -45,6 +47,7 @@ jobs:
         with:
           name: ux-facet-browser-receipt
           path: |
+            typography-browser-receipt.json
             ux-facet-browser-receipt.json
             ui-priority-artifacts/
           if-no-files-found: ignore
