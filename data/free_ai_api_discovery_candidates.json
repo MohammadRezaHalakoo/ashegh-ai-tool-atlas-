@@ -30,8 +30,8 @@
     "openrouter:qwen/qwen3-coder:free"
   ],
   "state": "METADATA_ONLY",
-  "checked_at": "2026-12-26T11:51:37+00:00",
-  "source_catalog_date": "2026-12-26",
+  "checked_at": "2026-12-28T14:43:00+00:00",
+  "source_catalog_date": "2026-12-28",
   "models": [
     {
       "id": "agnes:agnes-2.0-flash",
@@ -2768,6 +2768,7 @@
       "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
       "reported_input_modalities": [
         "image",
+        "pdf",
         "text",
         "video"
       ],
@@ -2783,6 +2784,7 @@
       "approved_for_execution": false,
       "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
       "reported_input_modalities": [
+        "pdf",
         "text"
       ],
       "reported_tool_calling": true
@@ -2797,6 +2799,7 @@
       "approved_for_execution": false,
       "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
       "reported_input_modalities": [
+        "pdf",
         "text"
       ],
       "reported_tool_calling": true
@@ -2813,6 +2816,7 @@
       "reported_input_modalities": [
         "audio",
         "image",
+        "pdf",
         "text",
         "video"
       ],
@@ -2828,6 +2832,7 @@
       "approved_for_execution": false,
       "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
       "reported_input_modalities": [
+        "pdf",
         "text"
       ],
       "reported_tool_calling": true
@@ -2919,20 +2924,6 @@
         "image",
         "text",
         "video"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "kilo:nvidia/nemotron-3-ultra-550b-a55b:free",
-      "provider": "kilo",
-      "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "text"
       ],
       "reported_tool_calling": true
     },
@@ -3908,70 +3899,6 @@
       "reported_tool_calling": true
     },
     {
-      "id": "modelscope:Qwen/Qwen3.5-122B-A10B",
-      "provider": "modelscope",
-      "model_id": "Qwen/Qwen3.5-122B-A10B",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "modelscope:Qwen/Qwen3.5-27B",
-      "provider": "modelscope",
-      "model_id": "Qwen/Qwen3.5-27B",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "modelscope:Qwen/Qwen3.5-35B-A3B",
-      "provider": "modelscope",
-      "model_id": "Qwen/Qwen3.5-35B-A3B",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "modelscope:Qwen/Qwen3.5-397B-A17B",
-      "provider": "modelscope",
-      "model_id": "Qwen/Qwen3.5-397B-A17B",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "reported_tool_calling": true
-    },
-    {
       "id": "modelscope:Qwen/Qwen3.8-27B",
       "provider": "modelscope",
       "model_id": "Qwen/Qwen3.8-27B",
@@ -4016,34 +3943,6 @@
         "image",
         "text",
         "video"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "modelscope:ZhipuAI/GLM-5.2",
-      "provider": "modelscope",
-      "model_id": "ZhipuAI/GLM-5.2",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "text"
-      ],
-      "reported_tool_calling": true
-    },
-    {
-      "id": "modelscope:deepseek-ai/DeepSeek-V4-Pro-0813",
-      "provider": "modelscope",
-      "model_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "text"
       ],
       "reported_tool_calling": true
     },
@@ -4134,6 +4033,21 @@
         "text"
       ],
       "reported_tool_calling": false
+    },
+    {
+      "id": "nano-gpt:z-ai/glm-5.4-uncensored:free",
+      "provider": "nano-gpt",
+      "model_id": "z-ai/glm-5.4-uncensored:free",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "image",
+        "text"
+      ],
+      "reported_tool_calling": true
     },
     {
       "id": "nova:nova-2-lite-v1",
@@ -6753,6 +6667,21 @@
       "reported_tool_calling": true
     },
     {
+      "id": "umans-ai-coding-plan:umans-glm-5.4",
+      "provider": "umans-ai-coding-plan",
+      "model_id": "umans-glm-5.4",
+      "source_url": "https://models.dev/api.json",
+      "state": "DISCOVERED_UNREVIEWED",
+      "runtime_status": "NOT_RUN",
+      "approved_for_execution": false,
+      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
+      "reported_input_modalities": [
+        "image",
+        "text"
+      ],
+      "reported_tool_calling": true
+    },
+    {
       "id": "umans-ai-coding-plan:umans-kimi-k3",
       "provider": "umans-ai-coding-plan",
       "model_id": "umans-kimi-k3",
@@ -7581,7 +7510,7 @@
     },
     {
       "id": "amd",
-      "reported_model_count": 13,
+      "reported_model_count": 15,
       "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
       "state": "COMMUNITY_REPORT_ONLY",
       "approved_for_execution": false
