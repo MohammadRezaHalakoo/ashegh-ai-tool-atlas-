@@ -36,10 +36,14 @@ def relationship_map(items):
             +'#catalogue">Catalogue filters</a></p>'
             f'<ul class="checklist" aria-label="{esc(category,quote=True)} tools">{"".join(children)}</ul></details>'
         )
+    top=sorted(((category,len(members)) for category,members in groups.items()),key=lambda x:(-x[1],x[0].casefold()))[:6]
+    bars=''.join(f'<li><div class="atlas-taxonomy-label"><a href="?{esc(urlencode({"category":cat}),quote=True)}#relationship-map">{esc(cat)}</a><strong>{count}</strong></div><progress class="atlas-motion-track" value="{count}" max="{len(items)}" aria-label="{esc(cat,quote=True)} — {count} of {len(items)} catalogue tools">{count}</progress></li>' for cat,count in top)
+    overview=f'<section class="atlas-motion-panel" aria-labelledby="atlas-taxonomy-title"><h2 id="atlas-taxonomy-title">Largest six categories | <span lang="fa" dir="rtl">شش دستهٔ بزرگ‌تر</span></h2><p>{len(items)} unique public tools · {len(groups)} categories. Bars are membership counts relative to the complete catalogue, not adoption or compatibility. <span lang="fa" dir="rtl">میله‌ها فقط تعداد اعضای دسته نسبت به کل کاتالوگ را نشان می‌دهند؛ نه محبوبیت یا سازگاری.</span></p><ul class="atlas-taxonomy-bars">{bars}</ul></section>'
     return f"""<section aria-labelledby="relationship-map" class="notice">
 <h2 id="relationship-map">Explore catalogue relationships <span lang="fa" dir="rtl">| نقشهٔ ارتباط دسته‌ها و ابزارها</span></h2>
 <p>This map connects each public category to its listed tools. Membership is a catalogue relationship, not integration, compatibility, endorsement, or runtime acceptance.</p>
 <p lang="fa" dir="rtl">این نقشه فقط عضویت ابزارها در دستهٔ عمومی را نشان می‌دهد؛ اتصال فنی، سازگاری یا اجرای آزموده‌شده را اثبات نمی‌کند.</p>
+{overview}
 <form id="map-controls" class="filters" role="search" aria-label="Filter map" hidden>
 <div class="field"><label for="map-query">Find a category or tool</label><input id="map-query" name="q" type="search" autocomplete="off" placeholder="RAG, Whisper, MCP"></div>
 <div class="field"><label for="map-category">Category</label><select id="map-category" name="category"><option value="">All categories</option>{"".join(options)}</select></div>
@@ -91,7 +95,7 @@ def build():
     registry_section=f'<section class="notice" id="official-registry-references"><h2>Official model and package registry references | منابع رجیستری مدل و بسته</h2><p>{len(official)} separate registry records, not additional GitHub tool profiles. Model cards and exact revisions, or publisher-declared package versions only. No weights or packages downloaded, no API access/free entitlement or runtime/security acceptance. Package release digests are published metadata, not independently recomputed.</p><p lang="fa" dir="rtl">این منابع جدا از شمار ابزارهای گیت‌هاب‌اند؛ صرفاً کارت مدل، نسخه یا دادهٔ رسمی رجیستری، بدون تأیید اجرا یا دسترسی رایگان.</p><ul class="checklist">{"".join(registry_links)}</ul></section>' if official else ""
     out=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"></head>
+<title>Atlas ecosystem | Ashegh AI Tool Atlas</title><meta name="description" content="Explore public tool categories, documented model and API references, and source-linked catalogue relationships."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/ecosystem/"><link rel="stylesheet" href="../assets/atlas.css"><link rel="stylesheet" href="../assets/atlas-motion.css"></head>
 <body><a class="skip" href="#content">Skip to ecosystem</a><header class="dark top"><nav class="wrap nav" aria-label="Site navigation">
 <a href="../index.html" class="brand">{logo}Ashegh AI Tool Atlas</a><div class="navlinks"><a href="../tools/">Catalogue</a><a href="../compare/">Compare</a><a href="../project-bootstrap/">Project Bootstrap</a><a href="./" aria-current="page">Ecosystem</a></div>
 </nav></header>

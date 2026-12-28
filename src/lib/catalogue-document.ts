@@ -38,12 +38,30 @@ export function catalogueDocument(route:'index.html'|'tools/index.html') {
   }
   restoreCardFocus(previous);`;
   if(!doc[3].includes(controls))throw Error('Catalogue control source drift');
-  const body=doc[3].replace(old,replacement).replace(controls,controlsReplacement)
+  let body=doc[3].replace(old,replacement).replace(controls,controlsReplacement)
     .replace('id="cards" class="grid"','id="cards" class="grid" data-atlas-loading="1"')
     .replace('const previous=captureCardFocus();','const previous=captureCardFocus();')
     .replace('restoreCardFocus(previous);','cards.removeAttribute("data-atlas-loading");restoreCardFocus(previous);')
     .replace("count.textContent=AtlasUX.text('Catalogue unavailable.'","cards.removeAttribute('data-atlas-loading');count.textContent=AtlasUX.text('Catalogue unavailable.'")
     .replace('syncView();\n</script>','window.addEventListener("atlas-react-ready",()=>render());\nsyncView();\n</script>');
   if (!body.includes('atlas-react-ready')) throw new Error('Catalogue init source drift');
-  return {head:doc[1],className:doc[2]||undefined,body};
+  let head=doc[1];
+  if(route==='index.html'){
+    const manifest=JSON.parse(readFileSync(resolve(process.cwd(),'data/public_examples.json'),'utf8'));
+    const rows=manifest.items as {id:string,category:string}[];
+    if(!Array.isArray(rows)||new Set(rows.map(r=>r.id.toLowerCase())).size!==rows.length)throw Error('Invalid public tool rows for motion dashboard');
+    const count=rows.length,target=3500,remaining=Math.max(target-count,0),categories=new Set(rows.map(r=>r.category)).size;
+    const esc=(text:string)=>text.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+    const pair=(en:string,fa:string)=>`data-en="${esc(en)}" data-fa="${esc(fa)}">${esc(en)}`;
+    const panel=`<section class="atlas-motion-panel" id="atlas-catalogue-progress" aria-labelledby="atlas-progress-heading">
+      <h2 id="atlas-progress-heading" ${pair('Public catalogue · current count','کاتالوگ عمومی · تعداد فعلی')}</h2>
+      <p class="atlas-motion-stats"><strong id="atlas-motion-count">${count.toLocaleString('en-US')}</strong> <span ${pair('source-linked tools','ابزار دارای پیوند منبع')}</span><span ${pair(categories+' categories',categories+' دسته')}</span></p>
+      <progress class="atlas-motion-track" id="atlas-motion-progress" value="${Math.min(count,target)}" max="${target}" aria-labelledby="atlas-progress-heading" aria-describedby="atlas-progress-note">${count} / ${target}</progress>
+      <p class="help" id="atlas-progress-note" ${pair('Goal: '+target.toLocaleString('en-US')+' · '+remaining.toLocaleString('en-US')+' remaining. Current public reference count, not a forecast or runtime test.','هدف: '+target+' · باقی‌مانده: '+remaining+'؛ شمار فعلی منابع عمومی، نه پیش‌بینی یا آزمون اجرا.')}</p>
+    </section>`;
+    if(!body.includes('<div class="home-task-grid">'))throw Error('Dashboard insertion point changed');
+    body=body.replace('<div class="home-task-grid">',panel+'<div class="home-task-grid">');
+    head+='<link rel="stylesheet" href="assets/atlas-motion.css">';
+  }
+  return {head,className:doc[2]||undefined,body};
 }

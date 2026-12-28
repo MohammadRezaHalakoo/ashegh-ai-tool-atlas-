@@ -153,8 +153,18 @@ if(typeof document!=='undefined'){
 
  function listItems(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li');el.textContent=v;return el}));}
  function sourceLinks(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li'),a=document.createElement('a');a.textContent=v.name||v.repo;a.href=v.url;a.rel='noopener';el.append(a);return el}));}
+ function updateStageVisual(d){
+   const fa=lang==='fa',status=d?'REFERENCE_SELECTED':'REVIEW_REQUIRED';
+   $('atlas-stage-title').textContent=fa?'مسیر معماری، ساخت، آزمون و انتشار':'Architecture → build → test → release';
+   $('atlas-stage-note').textContent=fa?'فقط مرجع آموزشی؛ شواهد نصب، ساخت، آزمون یا انتشار در این فرم ثبت نمی‌شود.':'Educational reference only. No installation, build, test or release evidence is recorded.';
+   for(const [id,en,per] of [['architecture','Architecture','معماری'],['build','Build','ساخت'],['test','Test','آزمون'],['release','Release','انتشار']])$('atlas-stage-'+id).textContent=fa?per:en;
+   $('atlas-stage-architecture-status').textContent=status;
+   $('atlas-stage-list').firstElementChild.dataset.stageState=status;
+   $('atlas-stage-detail').textContent=d?(fa?'مرجع انتخاب‌شده: ':'Selected reference: ')+d.blueprint_id+' · '+d.tier.toUpperCase()+' · '+(fa?'بازبینی لازم است':'review required'):(fa?'الگوی معتبری انتخاب نشده است.':'No validated blueprint selected.');
+ }
  function updateBlueprintDraft(){
   const d=makeBlueprintDraft(config,selected(),$('blueprint-select').value,$('blueprint-tier').value);
+  updateStageVisual(d);
   if(!d){listItems('blueprint-tree',[]);listItems('blueprint-gates',[]);sourceLinks('blueprint-sources',[]);listItems('blueprint-execution-phases',[]);for(const id of ['blueprint-contract','blueprint-alternative','blueprint-token-minimal','blueprint-execution-note'])$(id).textContent='';$('blueprint-draft').value='';return}
   listItems('blueprint-tree',d.tree.map(t=>t.path+' — '+t[lang]));listItems('blueprint-gates',d.acceptance.map(t=>t[lang]));$('blueprint-contract').textContent=d.contracts[lang];$('blueprint-alternative').textContent=d.alternative[lang]+' · '+d.limits[lang];$('blueprint-token-minimal').textContent=d.token_minimal?.[lang]||(lang==='fa'?'فقط فایل‌ها، قراردادها و رسیدهای مرتبط با وظیفه؛ از بارگذاری کل پروژه خودداری کنید.':'Use only task-relevant files, contracts and receipts; avoid loading the entire project.');$('blueprint-execution-note').textContent=config.executionOverlay.limits[lang];listItems('blueprint-execution-phases',[...config.executionOverlay.phases.map(p=>p.title[lang]+' — '+p.contract[lang]),...config.executionOverlay.quality_gates.map(g=>g.title[lang]+' — '+g.evidence[lang])]);sourceLinks('blueprint-sources',[...d.source_references,...config.executionOverlay.quality_sources]);$('blueprint-draft').value=JSON.stringify(d,null,2);
  }
