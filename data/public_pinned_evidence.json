@@ -11,7 +11,7 @@
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2102,
+    "accepted_receipt_rows": 2103,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2870,
-    "receipts": 165,
+    "receipt_rows": 2871,
+    "receipts": 166,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -35418,18 +35418,17 @@
     },
     {
       "id": "github:kajisho5/ffmpeg-skill",
-      "source_pin": "69925be3fd4041630b760909738442b5b3cdc516",
-      "receipt_date": "2026-12-20",
+      "source_pin": "460e629b2ea5d05c994832a38bfd47029c813697",
+      "receipt_date": "2026-12-28",
       "receipts": [
-        "TEAM_SKILLS_2026-12-20_SOURCE_RECEIPT.json",
-        "TEAM_SKILLS_FOLLOWUP_2026-12-20_SOURCE_RECEIPT.json"
+        "PUBLIC_SOURCE_REFRESH_FFMPEG_SKILL_2026-12-28.json"
       ],
       "documentation": [
         {
           "kind": "documentation",
           "path": "README.md",
-          "url": "https://github.com/kajisho5/ffmpeg-skill/blob/69925be3fd4041630b760909738442b5b3cdc516/README.md",
-          "blob_sha": "d8093ca682fea655b7670e459ccde40f42ba4c33"
+          "url": "https://github.com/kajisho5/ffmpeg-skill/blob/460e629b2ea5d05c994832a38bfd47029c813697/README.md",
+          "blob_sha": "1c2c2119793f415cb4cb36f49e39ce7754279a50"
         }
       ],
       "root_terms": {
@@ -35442,7 +35441,7 @@
           {
             "kind": "root_terms_file",
             "path": "LICENSE",
-            "url": "https://github.com/kajisho5/ffmpeg-skill/blob/69925be3fd4041630b760909738442b5b3cdc516/LICENSE",
+            "url": "https://github.com/kajisho5/ffmpeg-skill/blob/460e629b2ea5d05c994832a38bfd47029c813697/LICENSE",
             "blob_sha": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe"
           }
         ],
@@ -35450,7 +35449,8 @@
       },
       "other_evidence": [],
       "other_valid_pins": [
-        "041d3f3a8ef97c76a248ea68db72eff2271f3cf9"
+        "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
+        "69925be3fd4041630b760909738442b5b3cdc516"
       ],
       "model_dependency_license_scope": "NOT_REVIEWED",
       "runtime": "NOT_RUN",

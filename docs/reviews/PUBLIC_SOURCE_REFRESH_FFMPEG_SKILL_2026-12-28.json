@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "scope": "Existing source-link reference pinned metadata update, not new catalogue addition or runtime approval.",
+  "records": [
+    {
+      "id": "github:kajisho5/ffmpeg-skill",
+      "canonical_repository": "kajisho5/ffmpeg-skill",
+      "repository_id": 1356077516,
+      "source_pin": "460e629b2ea5d05c994832a38bfd47029c813697",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1c2c2119793f415cb4cb36f49e39ce7754279a50",
+          "bytes": 18329,
+          "sha256": "1a85a19b643f615540cc58b1d1274c7a029fee8a4c1c0aa98a3933cc612b1234"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe",
+          "bytes": 1065,
+          "sha256": "7522b29e4d6e90f2a8fab15f07d224b1064c70692a872be9996ac1a88cf474e9"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "README v5 documents four MCP entry tools (edit, make_short, look, tool), a local FFmpeg composition and validation workflow, and optional speech features. Older reel's 42 count not current. Scope local directory permissions explicitly; no binary, codec, dependency, speech model, uploaded media, account or runtime clearance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "PROFILE_UPDATED"
+    }
+  ]
+}

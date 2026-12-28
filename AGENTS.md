@@ -589,3 +589,7 @@ Preserve licensed local Vazirmatn and green palette; scope typography to RTL Per
 ## 2026-12-28 — Eight video-agent documentary source references
 
 Eight independently pinned public source-only video agent and motion design references, 2,057 candidate unique IDs, 16 exact official README/root terms byte hashes. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json. Existing 2,049 entries unchanged, no private registry data included. No installation, runtime, media generation, external service, dependency, commercial, copyright, model, music, asset or security clearance. Exact hosted CI and direct Pages readback required before release. Rollback: revert isolated source-only addition.
+
+## 2026-12-28 — FFmpeg Skill existing pinned-source refresh
+
+The sole existing FFmpeg Skill public reference remains listed; current pinned README and MIT root license byte hashes at 460e629b2ea5d05c994832a38bfd47029c813697 added, historical revisions retained. Receipt docs/reviews/PUBLIC_SOURCE_REFRESH_FFMPEG_SKILL_2026-12-28.json. No added public record, no changed manifest count or sitemap, no install/runtime, dependency, codec, media, model, privacy, commercial or security clearance. Exact hosted CI and direct Pages readback required.
