@@ -8,7 +8,7 @@ def measure(page):
     return page.evaluate("""async()=>{
       await document.fonts.ready;
       const loaded=await document.fonts.load('650 16px AtlasVazirmatn','سلام ابزارها');
-      const metric=s=>{const e=document.querySelector(s);if(!e||!e.getClientRects().length)return null;const c=getComputedStyle(e),r=e.getBoundingClientRect();return {size:parseFloat(c.fontSize),leading:parseFloat(c.lineHeight),weight:parseInt(c.fontWeight),family:c.fontFamily,top:Math.round(r.top),bottom:Math.round(r.bottom)}};
+      const metric=s=>{const e=[...document.querySelectorAll(s)].find(node=>node.getClientRects().length);if(!e)return null;const c=getComputedStyle(e),r=e.getBoundingClientRect();return {size:parseFloat(c.fontSize),leading:parseFloat(c.lineHeight),weight:parseInt(c.fontWeight),family:c.fontFamily,top:Math.round(r.top),bottom:Math.round(r.bottom)}};
       return {lang:document.documentElement.lang,dir:document.documentElement.dir,faceLoaded:loaded.length>0&&loaded.every(f=>f.status==='loaded'),body:metric('body'),heading:metric('h1'),section:metric('.headrow h2,.home-intro h2'),label:metric('#filters label,.bootstrap-main .field label'),card:metric('#cards article h3'),description:metric('#cards article p'),metadata:metric('#cards article .meta'),search:metric('#filters input[name=q]'),summary:metric('#count'),mixed:metric('h1 [lang=fa]'),overflow:document.documentElement.scrollWidth>innerWidth};
     }""")
 def inspect(browser,base,width,route,mode,screens,tag,axe=None):
@@ -19,7 +19,7 @@ def inspect(browser,base,width,route,mode,screens,tag,axe=None):
         page.goto(base+route+'?lang=fa');expect(page.locator('#cards article')).to_have_count(24)
         if tag=='candidate':expect(page.locator('html')).to_have_attribute('data-atlas-react-catalogue','ready')
     elif mode=='home':
-        page.goto(base+'?lang=fa');expect(page.locator('#home-guide')).to_be_visible()
+        page.goto(base+'?lang=fa&view=legacy');expect(page.locator('#home-guide')).to_be_visible()
     elif mode=='bootstrap':
         page.goto(base+route);page.locator('#language').click();expect(page.locator('html')).to_have_attribute('dir','rtl')
     elif mode=='mixed':
@@ -27,7 +27,7 @@ def inspect(browser,base,width,route,mode,screens,tag,axe=None):
     elif mode=='profile':
         page.goto(base+route);expect(page.locator('h2',has_text='Source evidence | شواهد منبع')).to_be_visible()
     elif mode=='english':
-        page.goto(base+'?lang=en');expect(page.locator('#home-guide')).to_be_visible()
+        page.goto(base+'?lang=en&view=legacy');expect(page.locator('#home-guide')).to_be_visible()
     result=measure(page);assert result['faceLoaded'] and resource and not errors
     if mode=='profile':
         result['evidenceHeading']=page.locator('h2',has_text='Source evidence | شواهد منبع').evaluate("""async el=>{const loaded=await document.fonts.load('500 16px AtlasPersianGlyphs','شواهد');return {family:getComputedStyle(el).fontFamily,arabicFaceLoaded:loaded.length>0&&loaded.every(f=>f.status==='loaded'),text:el.textContent}}""")

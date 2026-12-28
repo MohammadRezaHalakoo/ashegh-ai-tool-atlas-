@@ -1,0 +1,66 @@
+"""New default Studio actual packaged runtime; original legacy fallback is tested separately."""
+import argparse,json,os
+from pathlib import Path
+from playwright.sync_api import sync_playwright,expect
+from test_astro_migration_browser import serve
+
+def main():
+ parser=argparse.ArgumentParser();parser.add_argument('--candidate',type=Path,required=True);parser.add_argument('--receipt',type=Path,required=True);a=parser.parse_args()
+ manifest=json.loads((a.candidate/'data/public_examples.json').read_text())['items'];side=json.loads((a.candidate/'data/discovery_studio_evidence.json').read_text())
+ assert len({x['id'] for x in manifest})==len(manifest)==len(side['items']) and side['scope']=='PUBLIC_REFERENCE_ONLY'
+ assert {x['id'] for x in manifest}=={x['id'] for x in side['items']}
+ server,base=serve(a.candidate);rows=[];axe=os.getenv('ATLAS_AXE_PATH')
+ try:
+  with sync_playwright() as pw:
+   browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
+   for width in (320,360,390,768,1280):
+    for lang in ('fa','en'):
+     p=browser.new_page(viewport={'width':width,'height':900},reduced_motion='reduce')
+     requests=[];errors=[];p.on('request',lambda r:requests.append(r.url));p.on('pageerror',lambda e: errors.append(str(e)))
+     p.goto(base+'?lang='+lang);expect(p.locator('#atlas-studio-shell')).to_be_visible()
+     expect(p.locator('#atlas-studio-shell astro-island')).not_to_have_attribute('ssr','')
+     expect(p.locator('#atlas-studio-shell .tool-card')).to_have_count(6)
+     expect(p.locator('#atlas-legacy-shell')).to_be_hidden()
+     assert p.locator('html').get_attribute('dir')==('rtl' if lang=='fa' else 'ltr')
+     assert not any('/data/public_examples.json' in x or '/data/discovery_studio_evidence.json' in x or '/ecosystem/graph/relations.json' in x for x in requests),requests
+     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+     assert 'AtlasVazirmatn' in p.locator('#atlas-studio-shell h1').evaluate('(e)=>getComputedStyle(e).fontFamily')
+     assert p.locator('#atlas-studio-shell h1').evaluate('(e)=>e.getBoundingClientRect().height')>0
+     assert p.locator('#atlas-studio-shell .brand strong').evaluate('(e)=>getComputedStyle(e).color')=='rgb(24, 62, 49)'
+     assert p.locator('#atlas-studio-shell a[href^="?view=legacy"]').get_attribute('href')=='?view=legacy&lang='+lang
+     if axe:
+      p.add_script_tag(path=axe);violations=p.evaluate("async()=> (await axe.run(document.querySelector('#atlas-studio-shell'),{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.filter(v=>v.impact==='critical'||v.impact==='serious').map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)}))")
+      assert not violations,(width,lang,violations)
+     q=p.locator('#intent-query');q.fill('تشخیص گفتار فارسی' if lang=='fa' else 'Persian ASR')
+     expect(p.locator('#atlas-studio-shell .tool-card').first).to_be_visible(timeout=30000)
+     expect(p.locator('#atlas-studio-shell .notice')).to_be_visible()
+     assert sum('/data/public_examples.json' in x for x in requests)==1,requests
+     assert sum('/data/discovery_studio_evidence.json' in x for x in requests)==1,requests
+     q.fill('Whisper');expect(p.locator('#atlas-studio-shell .tool-card').first).to_be_visible()
+     p.locator('#atlas-studio-shell .tool-card .icon-select').first.focus();p.keyboard.press('Enter')
+     p.locator('#atlas-studio-shell .tool-card .icon-select').nth(1).click()
+     p.locator('#atlas-studio-shell .studio-nav button').nth(1).click()
+     expect(p.locator('#atlas-studio-shell .compare-card')).to_have_count(2)
+     assert not any('/ecosystem/graph/relations.json' in x for x in requests)
+     p.locator('#atlas-studio-shell .studio-nav button').nth(2).click()
+     expect(p.locator('#atlas-studio-shell .network')).to_be_visible(timeout=30000)
+     assert sum('/ecosystem/graph/relations.json' in x for x in requests)==1
+     assert p.locator('#atlas-studio-shell .edge-draw').first.evaluate('(e)=>getComputedStyle(e).animationName')=='none'
+     p.locator('#atlas-studio-shell .studio-nav button').nth(3).click()
+     assert p.locator('#atlas-studio-shell .stage-flow code').all_text_contents()==['REFERENCE_SELECTED','NOT_RUN','NOT_RUN','HOLD']
+     assert p.locator('#atlas-studio-shell .build-config select option').count()==14
+     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
+     assert not errors,errors
+     p.goto(base+'?view=legacy&lang='+lang);expect(p.locator('#home-guide')).to_be_visible();expect(p.locator('#atlas-studio-shell')).to_be_hidden()
+     p.goto(base+'?q=whisper#catalogue');expect(p.locator('#cards article').first).to_be_visible();expect(p.locator('#atlas-studio-shell')).to_be_hidden()
+     rows.append({'width':width,'lang':lang,'lazy_initial':'PASS','search':'PASS','compare':'PASS','graph':'PASS','bootstrap':'PASS','legacy':'PASS','errors':errors});print('PASS',width,lang,flush=True);p.close()
+   p=browser.new_page(viewport={'width':1280,'height':900},reduced_motion='no-preference')
+   p.goto(base);p.locator('#atlas-studio-shell .studio-nav button').nth(2).click();expect(p.locator('.network')).to_be_visible()
+   p.locator('#atlas-studio-shell .graph-controls button').click()
+   samples=p.locator('.edge-draw').first.evaluate('''async e=>{const out=[];for(let k=0;k<5;k++){out.push(getComputedStyle(e).strokeDashoffset);await new Promise(r=>setTimeout(r,450))}return out}''')
+   assert len(set(samples))>=3,samples
+   browser.close()
+  a.receipt.write_text(json.dumps({'classification':'ACTUAL_PACKAGED_BROWSER_NOT_FIELD_PERFORMANCE','rows':rows,'motion':samples},indent=2))
+ finally:server.shutdown()
+
+if __name__=='__main__':main()

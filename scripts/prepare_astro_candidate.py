@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parents[1]
 PAGES_PREFIX='/ashegh-ai-tool-atlas-/'
 OVERLAYS=('index.html','tools/index.html','ecosystem/graph/index.html')
-PUBLIC_DATA=('public_examples.json','public_evidence.json','public_pinned_evidence.json','public_documented_claims.json','public_facet_index.json','free_ai_model_api.json','source_metadata.json')
+PUBLIC_DATA=('public_examples.json','public_evidence.json','public_pinned_evidence.json','public_documented_claims.json','public_facet_index.json','free_ai_model_api.json','source_metadata.json','discovery_studio_evidence.json')
 SEMANTIC=('index.html','ui.js','semantic-worker.js','atlas-core.js','source_manifest.json','atlas-semantic-index.json','atlas-semantic-vectors.bin')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def snapshot(stage):return {str(p.relative_to(stage)):digest(p) for p in stage.rglob('*') if p.is_file()}

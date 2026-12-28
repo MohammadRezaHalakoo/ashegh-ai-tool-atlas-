@@ -601,3 +601,7 @@ Isolated public UX enhancement from exact public source HEAD 46580b9dc3e1573529c
 ## 2026-12-29 — Eight documentary tooling references
 
 Eight independently pinned public source-only references, sixteen official README/root terms byte hashes, candidate 2,065 unique source IDs against 3,500 target. Existing 2,057 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json. No runtime, install, dependency/data/service or commercial clearance, and no private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
+
+## 2026-12-29 — Discovery Studio redesign (owner approved; release gated)
+
+Existing canonical Atlas home now has a progressive React + TypeScript Studio with actual compiled Tailwind utilities, server-rendered six reference examples, task search using the canonical literal/synonym matcher, compact optional metadata filters, 3-source comparison, actual documented graph replay, and educational Bootstrap steps. The complete public catalogue and derived evidence fetch only on search/filter/browse; graph fetches on graph view. Default home is the new studio; old home remains reachable with `?view=legacy`, all existing query/hash and stable advanced routes remain, and the 2065 public IDs/2080 sitemap URLs are unchanged by this UI-only change. No tool promotion or installation claim. Preserve prior motion dashboard in the explicit legacy view. User-authorized publication requires exact browser/CI/security review and Pages readback; rollback revert isolated change.
