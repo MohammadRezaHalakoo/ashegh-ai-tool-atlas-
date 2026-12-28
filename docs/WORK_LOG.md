@@ -536,3 +536,8 @@ Local canonical site build: 2,034 unique IDs and 2,049 unique sitemap URLs; exis
 ## 2026-12-28 — W122 game and quantitative-research source-only review
 
 Six independently pinned public documentary references added, catalogue candidate 2,040 unique source identities, 2,055 sitemap URLs. 12 exact pinned README/root terms Git SHA-1 and SHA-256 observations. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json`. All previous entries preserved; no private data exported. Local canonical site build and actual 84/84 unittest PASS. Runtime/security/license compliance NOT_RUN. No installation, account, financial advice, trading, paid services, dependency, data, model, asset, or commercial clearance. Exact hosted CI and direct Pages readback are mandatory before claiming publication. Rollback: revert W122 source-only change.
+
+
+## 2026-12-28 — W123 educational interface and notebook documentary sources
+
+Nine independently pinned source-only references, 2,049 public candidate unique IDs and 2,064 sitemap URLs. Eighteen pinned README/root terms byte hashes. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json`. Existing 2,040 public source rows unchanged. Source-specific scope, dependency/data/extension/font/asset/service/license-compliance and runtime NOT_RUN; no private data exported. Local canonical build and 84/84 unittest PASS. Exact hosted CI and live Pages readback required before release. Rollback revert W123.

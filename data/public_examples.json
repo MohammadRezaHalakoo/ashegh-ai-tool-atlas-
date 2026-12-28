@@ -3147,6 +3147,13 @@
       "description": "Local product-video workflow for organizing briefs, narration, visual scene drafts and reviewable exports; artwork rights separate from code."
     },
     {
+      "id": "github:d3/d3",
+      "name": "D3",
+      "category": "Interfaces",
+      "url": "https://github.com/d3/d3",
+      "description": "Data-driven SVG, Canvas and HTML visualization reference; no browser runtime or third-party data review."
+    },
+    {
       "id": "github:da3m0/cheetah",
       "name": "Cheetah",
       "category": "Local Inference",
@@ -6381,6 +6388,20 @@
       "description": "Test-time harness evolution research using execution-trace feedback with frozen model weights; no code execution or evaluation accuracy independently verified."
     },
     {
+      "id": "github:jupyter-widgets/ipywidgets",
+      "name": "ipywidgets",
+      "category": "Learning & Education",
+      "url": "https://github.com/jupyter-widgets/ipywidgets",
+      "description": "Interactive notebook widget source reference; no notebook execution, data collection, widget trust or deployment tested."
+    },
+    {
+      "id": "github:jupyterlab/jupyterlab",
+      "name": "JupyterLab",
+      "category": "Learning & Education",
+      "url": "https://github.com/jupyterlab/jupyterlab",
+      "description": "Computational notebook workspace documentation; kernels, user data, extension permissions and deployment remain untested."
+    },
+    {
       "id": "github:jupyterlite/jupyterlite",
       "name": "JupyterLite",
       "category": "Learning & Education",
@@ -6582,6 +6603,13 @@
       "category": "Learning & Education",
       "description": "Research survey on Sinhala language coverage with source-linked evidence; report CC BY 4.0, scripts MIT.",
       "url": "https://github.com/kasunben/sinhala-llm-landscape"
+    },
+    {
+      "id": "github:katex/katex",
+      "name": "KaTeX",
+      "category": "Learning & Education",
+      "url": "https://github.com/KaTeX/KaTeX",
+      "description": "Web mathematical typesetting source reference; no browser execution or separate font and asset rights accepted."
     },
     {
       "id": "github:kazimbalti/intelligent-vision-systems",
@@ -7933,6 +7961,13 @@
       "category": "Agent Memory",
       "url": "https://github.com/margincode-dev/open-margincode",
       "description": "Shared coding-agent memory with code-anchored notes, context packs, tasks and review workflows; account and data handling not assessed."
+    },
+    {
+      "id": "github:marimo-team/marimo",
+      "name": "marimo",
+      "category": "Learning & Education",
+      "url": "https://github.com/marimo-team/marimo",
+      "description": "Reactive Python notebook interface for reproducible educational examples; no cell, agent, service or deployment tested."
     },
     {
       "id": "github:mario-andreschak/flujo",
@@ -10035,6 +10070,13 @@
       "description": "Research-report tooling for evidence snapshots, claim verification records and versioned report manifests."
     },
     {
+      "id": "github:perspective-dev/perspective",
+      "name": "Perspective",
+      "category": "Data Engineering",
+      "url": "https://github.com/perspective-dev/perspective",
+      "description": "Interactive tabular visualization and analytics component; no stream or dataset connection tested."
+    },
+    {
       "id": "github:petercorke/robotics-toolbox-python",
       "name": "Robotics Toolbox for Python",
       "category": "Learning & Education",
@@ -10194,6 +10236,20 @@
       "category": "RAG & Search",
       "url": "https://github.com/PlainSightX/geo-agent",
       "description": "Geospatial question-answering demonstration on public map and planning references; map data and regulatory text have separate terms."
+    },
+    {
+      "id": "github:plotly/dash",
+      "name": "Dash",
+      "category": "Data Engineering",
+      "url": "https://github.com/plotly/dash",
+      "description": "Python framework for analytical application and dashboard interfaces; no service or deployment tested."
+    },
+    {
+      "id": "github:plotly/plotly.js",
+      "name": "Plotly.js",
+      "category": "Interfaces",
+      "url": "https://github.com/plotly/plotly.js",
+      "description": "Interactive browser charting components for labeled visual examples; no dependency, chart-data or runtime checks."
     },
     {
       "id": "github:pmackowka/complaints-returns-agent",
@@ -13036,6 +13092,13 @@
       "category": "RAG & Search",
       "description": "Structured document indexing for retrieval; no private documents processed.",
       "url": "https://github.com/VectifyAI/PageIndex"
+    },
+    {
+      "id": "github:vega/altair",
+      "name": "Vega-Altair",
+      "category": "Data Engineering",
+      "url": "https://github.com/vega/altair",
+      "description": "Declarative Python visualization specification reference; no notebook, renderer or datasets executed."
     },
     {
       "id": "github:vega/vega-lite",
