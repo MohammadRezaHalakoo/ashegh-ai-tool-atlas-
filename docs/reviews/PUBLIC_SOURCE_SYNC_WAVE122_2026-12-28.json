@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-28",
+  "scope": "Independent public source-only game-development and quantitative research documentary references; no runtime, trading, services or rights approval.",
+  "records": [
+    {
+      "id": "github:jammyfu/open-game-skills",
+      "canonical_repository": "jammyfu/open-game-skills",
+      "repository_id": 1367451428,
+      "source_pin": "cdd133e8fd71b45fb519c49cd3532b1bed3ec83c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fbdff6a5d285bbec993a7f53914e8af326a586b8",
+          "bytes": 29320,
+          "sha256": "bc6d0c94ae6809f9526661b0eddffd36d45a08f78dedc209d0bcc9ae7d181ec1"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "4dc60b54893a7f9957aadc02f86f5e98fc2c1235",
+          "bytes": 1080,
+          "sha256": "92d740b066b19628f9c5e48e32d52bb7d7dae0cc7e32a98b71bf02b6df1b5fd8"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Game development skill directory; scoped engine and individual skill review required. No dependency, asset, or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:anthropics/financial-services",
+      "canonical_repository": "anthropics/financial-services",
+      "repository_id": 1165056385,
+      "source_pin": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5c203c0ea8f19361b447c7f9592f4658b33b5fae",
+          "bytes": 15894,
+          "sha256": "52f689c6c32bd2a505fb75e774c8857d4a70db77b1b0057353fb10e7a6e5ca42"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Financial research workflow documentation only; connector, account, model, trade, investment advice and data permissions excluded.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:dgunning/edgartools",
+      "canonical_repository": "dgunning/edgartools",
+      "repository_id": 581872397,
+      "source_pin": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a4ea3cc75b744f47d40ecaa2ca1cfff745931cfd",
+          "bytes": 13246,
+          "sha256": "b15612b8068eef2f56700955abd181cd7ca3fb6bc76fe6a1ce278b887d582e2e"
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "dc9079e0ebc14cc9432b5070a8a23267a399667e",
+          "bytes": 1100,
+          "sha256": "249fb5021f07689c5fb17925c4d8bcd04fd9e2cee4b4b789499fb80b1e9dfe0c"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "SEC filing research library documentary reference. EDGAR service terms, filings, datasets and requests remain separate; no investment advice or runtime.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "canonical_repository": "shiyu-coder/Kronos",
+      "repository_id": 1011567289,
+      "source_pin": "67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "faffa1578cf0172f6b88f5db8a9b1205668ffef1",
+          "bytes": 16657,
+          "sha256": "b815b608192afa4b805a11bcbb66268f3e3db55736218964944318da7865357e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "88b04125e828241d8aada64bfe7f700bb03bcef8",
+          "bytes": 1062,
+          "sha256": "acb2d194d378204e5f2be4dcd24d39ecac437903620c790c3315a96dab388fdc"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Financial time-series model research source only; weights, data rights, benchmarks, prediction and trading are not reviewed or authorized.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:jesse-ai/jesse",
+      "canonical_repository": "jesse-ai/jesse",
+      "repository_id": 156847937,
+      "source_pin": "84008032798fbb0a02da6297827f52d530da869f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0febd17ca80af10455646cfd2617737a37b02bcf",
+          "bytes": 12914,
+          "sha256": "8920a92679daa006aa6664b8e849f148d0be54031ecc82d119668e43b3cc37a0"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "436d9edffaf3dbcb9099c02d82370a21a130da46",
+          "bytes": 1068,
+          "sha256": "8985ca8447e233f34397a52fe77989c02e27b8145d43bd8c715ae9c7a96056d4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Historical strategy/backtesting documentation reference only; live exchange connectivity, trading, paid services and performance claims excluded.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:51bodila/quant-trading-math",
+      "canonical_repository": "51bodila/quant-trading-math",
+      "repository_id": 1490501084,
+      "source_pin": "19e52378e8ac499bd833d51c35bb6efbadf4315c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea",
+          "bytes": 11307,
+          "sha256": "710823bbf2e633aad531d379a3ed140fe9eaacca6f34e63dce9763ba995ab8b2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9ae53428270f3d4f94372028f259c15fff3e571a",
+          "bytes": 1090,
+          "sha256": "28d61ca3a302a8886ffa5b78cf753d40c2922b14db7c3219e4c11073e058f408"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Educational quantitative mathematics and strategy research documentation; no simulation, strategy validation, financial advice or trading approval.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
