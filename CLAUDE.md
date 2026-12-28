@@ -602,3 +602,6 @@ Isolated draft migration: two existing catalogue shells built with Astro and typ
 
 ### Astro candidate v3 follow-up
 Typed knowledge graph Explorer and catalogue quick filters/pagination now included, with early prepaint and reserved loading layout. Local typecheck/build 3 routes, actual 5-width baseline parity and zero axe findings on exercised catalogue/graph states, exact public graph export and private-node negative check. Public packaging 2049 rows/2064 sitemap URLs/2090 unchanged legacy files, no registry changes. Local lab shift reduced but field metrics NOT_MEASURED. Existing compare/bootstrap/semantic evidence pipeline and static generated profiles preserved. See docs/ASTRO_FRONTEND_MIGRATION.md and linked receipts. Release requires latest exact-head hosted checks and independent acceptance.
+
+### Astro candidate v3 supply-chain remediation
+Initial npm audit flagged high and moderate transitive advisories in build-only SVG optimizer. Narrow scoped patched overrides installed, clean lockfile install and full npm audit 0 findings, SVG fixture and typecheck/build pass, all 11 browser-tested Astro output files byte-identical. CI now runs advisory high/critical gate and fixture. Independent exact-head release review still required; no broad security claim.

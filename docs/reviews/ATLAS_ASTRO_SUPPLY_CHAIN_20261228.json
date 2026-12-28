@@ -1,0 +1,51 @@
+{
+  "status": "LOCAL_DEPENDENCY_ADVISORY_GATE_PASS",
+  "baseline_audit_omit_dev": {
+    "info": 0,
+    "low": 0,
+    "moderate": 4,
+    "high": 2,
+    "critical": 0,
+    "total": 6
+  },
+  "remediation": {
+    "path": "astro@7.5.3 > svgo@4.1.0",
+    "before": {
+      "css-select": "6.0.0",
+      "css-what": "7.0.0",
+      "domutils": "3.2.2"
+    },
+    "after": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0",
+      "domutils": "4.1.2"
+    },
+    "advisories": [
+      "https://github.com/advisories/GHSA-2xp8-p559-r942",
+      "https://github.com/advisories/GHSA-42h4-gpjh-8xhf",
+      "https://github.com/advisories/GHSA-4x64-245j-54h4",
+      "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj",
+      "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+      "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+      "https://github.com/advisories/GHSA-f3vc-4w2g-4762",
+      "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp",
+      "https://github.com/advisories/GHSA-qx47-vpjg-465w"
+    ],
+    "scope": "build-time SVG optimizer; targeted scoped overrides; do not treat advisory absence as security certification"
+  },
+  "full_audit_after_clean_ci": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "lock_sha256": "36cb133fb33bc56a3b946859d968387254525600d3ebeee153ec21881ff0b392",
+  "clean_npm_ci": "PASS",
+  "svg_css_selector_fixture": "PASS",
+  "typescript_build": "PASS",
+  "astro_build": "PASS",
+  "byte_identical_browser_tested_artifact_files": 11,
+  "independent_review": "PENDING"
+}

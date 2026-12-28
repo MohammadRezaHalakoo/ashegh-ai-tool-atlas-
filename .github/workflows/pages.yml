@@ -85,6 +85,8 @@ jobs:
           ASTRO_TELEMETRY_DISABLED: '1'
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
+          npm audit --audit-level=high
+          node scripts/test_svg_optimizer.mjs
           npm run typecheck
           npm run build
           python scripts/prepare_astro_candidate.py --stage _site

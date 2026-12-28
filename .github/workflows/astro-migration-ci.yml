@@ -22,6 +22,8 @@ jobs:
         env:
           ASTRO_TELEMETRY_DISABLED: '1'
         run: |
+          npm audit --audit-level=high
+          node scripts/test_svg_optimizer.mjs
           npm run typecheck
           python scripts/build_tool_pages.py
           npm run build
