@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-28",
+  "scope": "Independent public source-only video agent and motion design documentation; no installation, output, runtime, services, asset rights, copyright or approval.",
+  "records": [
+    {
+      "id": "github:artemnovitckii/claude-animation-skills",
+      "canonical_repository": "artemnovitckii/claude-animation-skills",
+      "repository_id": 1441434221,
+      "source_pin": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "cd81cbc4cf4a5cc9acace97914176250d351915f",
+          "bytes": 6779,
+          "sha256": "9a53da2c0e390e12eaef97ba5808c496cf7ffc17ddf31648c0e237fdcdce6cf3"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "4941cadb8ad2ccccccc6016c7d157a1fb6a2c88c",
+          "bytes": 1072,
+          "sha256": "657b29541a91fe86079cfab018559d1c0bf6595ec30a5383f877f034928b21f7"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Agent skill references for locally rendered short-animation styles; no generated footage, style rights or dependencies tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:latent-spaces/brag",
+      "canonical_repository": "latent-spaces/brag",
+      "repository_id": 1271560627,
+      "source_pin": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7b6f80a6850e2ac73b39691648b4af01fcedbc0a",
+          "bytes": 6868,
+          "sha256": "6d7a571cfc014cafa1d309f2144f5cd814956a5b40c1a050cd898044c4abc213"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "0fe6a519bfbed7b6872cd81c1316aac818975d14",
+          "bytes": 1076,
+          "sha256": "92d538e0da9abeaafff8ecfc62e142f5053fa92b2c3ef29978742c325c554089"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Agent skill workflow for project launch videos using Hyperframes; no external service, music, asset or runtime approval.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:vincentwei1021/video-shotcraft",
+      "canonical_repository": "Vincentwei1021/video-shotcraft",
+      "repository_id": 1305663861,
+      "source_pin": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "fb6294cb2697c50c6f13521bf6af011107a2686a",
+          "bytes": 20070,
+          "sha256": "9be799cedd8f315036387e3189ddcf8ec1ce53c8843e44fab4dd6b36c4f1015d"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "71ffb8bd20fc152507c1b3dd48f2890bef493ca6",
+          "bytes": 11340,
+          "sha256": "b2ce9877a55547ada9b870150664d1468ff777e67cc9888806a73927d31c5771"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Shot and storyboard planning references for video production; no upstream code, generated footage, models or dependencies tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:nexu-io/html-video",
+      "canonical_repository": "nexu-io/html-video",
+      "repository_id": 1250822765,
+      "source_pin": "016f888f19478e8a6df374b52f06e566da2e89a3",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bea2f10c5cc6917eadb50b0d5f5e68f340da458b",
+          "bytes": 18852,
+          "sha256": "ce457406864fe37c69052241b2adff4cfa200cf936f4768fa41e1a11bd018e2f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "HTML-to-video rendering and composition documentation; no browser, encoder, cloud service or dependency tests.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:openfilm/openfilm",
+      "canonical_repository": "openfilm/openfilm",
+      "repository_id": 1404197626,
+      "source_pin": "77601e7a2dfde5bdbb9e1678631e458d65f25e9e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "99322f952c658bad3baf9e56ee8323dd4d9d2538",
+          "bytes": 8206,
+          "sha256": "27fe6e252930b10fd4a83b600a7ed176ff669e874e4d5edbdf94853cba62faaa"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "084981bef79a4e43e883db9964220e717f6de9c3",
+          "bytes": 1078,
+          "sha256": "4f39fecc5d074a4795bb7c55c5aaad1a4505b5e022ae6c2c3b55b4f26e7c43fc"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "AI video agent workflow documentation; no provider credentials, external generation, assets or runtime verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:bangtutorial/bang-motion",
+      "canonical_repository": "bangtutorial/bang-motion",
+      "repository_id": 1358561036,
+      "source_pin": "2383b228dca8497b6d046f7c215ceeb969b79c8a",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "305c51e745ecf85a9e42fc08fb8c0abba4c8892b",
+          "bytes": 26898,
+          "sha256": "6624acc760fe2ac6e421b3810fe1ee39992629d6c873663eea142636c9cf123f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "fd4c939a7fd6d6e277293fa36a85145309623aa3",
+          "bytes": 1070,
+          "sha256": "5baa6f2a531baa97eb2d3dea7778990fb244d5c6627025b5c2a5bdebd8d1bf5c"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Agent motion-design and HTML composition reference for typography, explainers and promos; no browser runtime, assets or dependencies tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:gokayfem/shader-skills",
+      "canonical_repository": "gokayfem/shader-skills",
+      "repository_id": 1275327182,
+      "source_pin": "6b5b79a60355a65126fede68501b22306bfc43be",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6b1f435aec883fe5481c7ac00fab87bdc76c8c3e",
+          "bytes": 28164,
+          "sha256": "c07161283eaed7c5c6c42274df00315437ab7b1b49cf2e18d2071b9e8c1c9923"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9c70bdc8bad3d368a3a3e199c6424df0d0f90e75",
+          "bytes": 1065,
+          "sha256": "ac8a01b40cdfade035cdcdee1925594014e450796c2641aaf4a215a1dca3555a"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "GLSL shader writing and optimization references for coding agents; Shadertoy example rights, browser execution and dependencies not reviewed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:tejashmakwana/motionmaxxing",
+      "canonical_repository": "Tejashmakwana/motionmaxxing",
+      "repository_id": 1407754231,
+      "source_pin": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "69dbe52f294a0a760778f4287c3b25502cdfacae",
+          "bytes": 22896,
+          "sha256": "2b78e7dbc07170d9bf9d27afdda7b662d7fcfa65db8396ae7eec0cfa67fdc80c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Motion craft references for typography and animation design; no runtime, generated output, examples or asset rights verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
