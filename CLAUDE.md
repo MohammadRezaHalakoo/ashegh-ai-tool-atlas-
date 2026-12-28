@@ -608,3 +608,7 @@ Initial npm audit flagged high and moderate transitive advisories in build-only 
 
 ## 2026-12-28 — Persian typography refinement
 Preserve licensed local Vazirmatn and green palette; scope typography to RTL Persian and mixed-script evidence titles, with same-font Unicode-range alias for unlabeled Arabic glyphs. Stronger headings, calmer labels and more readable card metadata, exact 2049 public rows/2064 sitemap URLs and application output preserved. Actual five widths plus Bootstrap/mixed/English/profile checks passed locally, existing 86 unit tests prior to isolated glyph alias passed. No source registry modification, new dependency or database. See docs/PERSIAN_TYPOGRAPHY_20261228.md and docs/typography receipts; require exact hosted and live Pages checks before release.
+
+## 2026-12-28 — Eight video-agent documentary source references
+
+Eight independently pinned public source-only video agent and motion design references, 2,057 candidate unique IDs, 16 exact official README/root terms byte hashes. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json. Existing 2,049 entries unchanged, no private registry data included. No installation, runtime, media generation, external service, dependency, commercial, copyright, model, music, asset or security clearance. Exact hosted CI and direct Pages readback required before release. Rollback: revert isolated source-only addition.

@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2049,
-    "pinned_records": 2015,
-    "pinned_documentation": 1940,
-    "pinned_root_terms": 2014,
-    "single_reported_root_label": 1930,
+    "public_catalogue": 2057,
+    "pinned_records": 2023,
+    "pinned_documentation": 1948,
+    "pinned_root_terms": 2022,
+    "single_reported_root_label": 1938,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2094,
+    "accepted_receipt_rows": 2102,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2862,
-    "receipts": 159,
+    "receipt_rows": 2870,
+    "receipts": 165,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -8301,6 +8301,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:artemnovitckii/claude-animation-skills",
+      "source_pin": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/README.md",
+          "blob_sha": "cd81cbc4cf4a5cc9acace97914176250d351915f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/LICENSE",
+            "blob_sha": "4941cadb8ad2ccccccc6016c7d157a1fb6a2c88c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:artheras/aria-code",
       "source_pin": "8fac6ae7df79a07834b948ecb93122d873a1c8e3",
       "receipt_date": "2026-12-25",
@@ -10198,6 +10236,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Balistid/balistid-lab/blob/adff94ab01c389240d80f8d1b1937cb54fa3039b/LICENSE",
             "blob_sha": "137069b823873b8bcf42979bcf8e9371052d26a2"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:bangtutorial/bang-motion",
+      "source_pin": "2383b228dca8497b6d046f7c215ceeb969b79c8a",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/bangtutorial/bang-motion/blob/2383b228dca8497b6d046f7c215ceeb969b79c8a/README.md",
+          "blob_sha": "305c51e745ecf85a9e42fc08fb8c0abba4c8892b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/bangtutorial/bang-motion/blob/2383b228dca8497b6d046f7c215ceeb969b79c8a/LICENSE",
+            "blob_sha": "fd4c939a7fd6d6e277293fa36a85145309623aa3"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -26665,6 +26741,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:gokayfem/shader-skills",
+      "source_pin": "6b5b79a60355a65126fede68501b22306bfc43be",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/gokayfem/shader-skills/blob/6b5b79a60355a65126fede68501b22306bfc43be/README.md",
+          "blob_sha": "6b1f435aec883fe5481c7ac00fab87bdc76c8c3e"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/gokayfem/shader-skills/blob/6b5b79a60355a65126fede68501b22306bfc43be/LICENSE",
+            "blob_sha": "9c70bdc8bad3d368a3a3e199c6424df0d0f90e75"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:gominimal/minimal",
       "source_pin": "9f7887707172b08a52db57ce7310196862094ee7",
       "receipt_date": "2026-12-24",
@@ -38814,6 +38928,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:latent-spaces/brag",
+      "source_pin": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/latent-spaces/brag/blob/51a7c5adb8d8dbd766882b12aa35dd167dfa358f/README.md",
+          "blob_sha": "7b6f80a6850e2ac73b39691648b4af01fcedbc0a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/latent-spaces/brag/blob/51a7c5adb8d8dbd766882b12aa35dd167dfa358f/LICENSE",
+            "blob_sha": "0fe6a519bfbed7b6872cd81c1316aac818975d14"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:lavanito/python-rag-textbook",
       "source_pin": "cdfeb29baeb497148001ea36ee5da4429923b101",
       "receipt_date": "2026-12-24",
@@ -49360,6 +49512,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:nexu-io/html-video",
+      "source_pin": "016f888f19478e8a6df374b52f06e566da2e89a3",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/nexu-io/html-video/blob/016f888f19478e8a6df374b52f06e566da2e89a3/README.md",
+          "blob_sha": "bea2f10c5cc6917eadb50b0d5f5e68f340da458b"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/nexu-io/html-video/blob/016f888f19478e8a6df374b52f06e566da2e89a3/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:nexu-io/open-design",
       "source_pin": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
       "receipt_date": "2026-12-20",
@@ -52496,6 +52686,44 @@
             "path": "LICENSE",
             "url": "https://github.com/opencue/cuecards/blob/98a4a6044a9353c1dfd006ecc8cc02af7344f7ff/LICENSE",
             "blob_sha": "0a9acd8b4d7599bc6aebd871792bc0aca5b0e599"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:openfilm/openfilm",
+      "source_pin": "77601e7a2dfde5bdbb9e1678631e458d65f25e9e",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/openfilm/openfilm/blob/77601e7a2dfde5bdbb9e1678631e458d65f25e9e/README.md",
+          "blob_sha": "99322f952c658bad3baf9e56ee8323dd4d9d2538"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/openfilm/openfilm/blob/77601e7a2dfde5bdbb9e1678631e458d65f25e9e/LICENSE",
+            "blob_sha": "084981bef79a4e43e883db9964220e717f6de9c3"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -67048,6 +67276,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:tejashmakwana/motionmaxxing",
+      "source_pin": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/README.md",
+          "blob_sha": "69dbe52f294a0a760778f4287c3b25502cdfacae"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Tejashmakwana/motionmaxxing/blob/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:tenderlove/zruby",
       "source_pin": "0b11aaf97f6d6f2585de50f191b56a6eb9ab1aea",
       "receipt_date": "2026-12-17",
@@ -71529,6 +71795,44 @@
             "path": "LICENSE",
             "url": "https://github.com/vidiko/vmafx/blob/b42b211c4267f84136f38c2f037c65ee3c89195e/LICENSE",
             "blob_sha": "6d8cea430e21d06532225018850da91a3f44abf5"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:vincentwei1021/video-shotcraft",
+      "source_pin": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_VIDEO_AGENTS_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft/blob/ab34074c46f78e9bce3ea8455203d5c684f136eb/README.md",
+          "blob_sha": "fb6294cb2697c50c6f13521bf6af011107a2686a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Vincentwei1021/video-shotcraft/blob/ab34074c46f78e9bce3ea8455203d5c684f136eb/LICENSE",
+            "blob_sha": "71ffb8bd20fc152507c1b3dd48f2890bef493ca6"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
