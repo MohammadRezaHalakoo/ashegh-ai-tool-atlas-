@@ -574,3 +574,10 @@ One canonical source added (2019 unique, 2034 sitemap URLs). Five exact source a
 
 ## 2026-12-28 — W119 and W120 source-only review
 Seven independently reviewed public upstream documentary references added (2026 unique IDs, 2041 sitemap URLs). W119 separate manual documentary evidence preserves historical automatic-discovery gate; W120 local-compute/compiler/infrastructure source references only. Fifteen exact README/root terms Git SHA-1/SHA-256 matches (one dual-license project). Receipts `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE119_2026-12-28.json`, `PUBLIC_SOURCE_SYNC_WAVE120_2026-12-28.json`. No runtime/security/license compliance, provider or cloud billing, benchmark, deployment, dependency, model/data rights or private export. Exact CI required before publication.
+
+
+## 2026-12-28 — W121 educational visualization source-only review
+
+Eight independently pinned upstream visualization and educational notebook references added: Vega-Lite, Observable Plot, Apache ECharts, Bokeh, HoloViews, JupyterLite, G6, and uPlot. Candidate catalogue 2,034 unique source identities, prior public entries preserved; 17 exact pinned README/root terms/NOTICE Git SHA-1 and SHA-256 observations. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE121_2026-12-28.json`. Runtime/security/license compliance NOT_RUN. No deployment, dependency, data, classroom/student privacy, external service, financial, asset or commercial approval. Independent hosted CI and direct Pages readback are mandatory before claiming publication. No private inputs, no installation and no external source code copied. Rollback: revert W121 source-only change.
+
+Local canonical site build: 2,034 unique IDs and 2,049 unique sitemap URLs; existing 2,026 public entries and prior pinned/source/facet rows unchanged. Actual local unittest suite 84/84 PASS. Only new profile pages staged; pre-existing generated profile refresh remains handled by existing Pages workflow.

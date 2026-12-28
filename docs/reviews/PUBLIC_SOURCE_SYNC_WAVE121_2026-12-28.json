@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-28",
+  "scope": "Independent public upstream source-only educational visualization and notebook documentary references; no runtime, service or rights approval.",
+  "records": [
+    {
+      "id": "github:vega/vega-lite",
+      "canonical_repository": "vega/vega-lite",
+      "repository_id": 26931359,
+      "source_pin": "64c38b5a350b63b0817b214baec57c5cc278156d",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "850162439caa666a0761260bc6b7ecbc25a6dbf3",
+          "bytes": 1529,
+          "sha256": "f618900fd0d64046963b29f40590cdd1e341a2f41449f99110d82fd81fea808c"
+        },
+        {
+          "path": "README.md",
+          "blob": "71db9bab05b2a8ebbccf84da2d7085453d5f62bf",
+          "bytes": 2829,
+          "sha256": "fc43a69cb2874d9ecf8e94e0e560cd86620d916170ecdba5d308f3efc12845eb"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Declarative statistical chart specifications and interactive visual analysis; no runtime or dataset checks.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:observablehq/plot",
+      "canonical_repository": "observablehq/plot",
+      "repository_id": 308464842,
+      "source_pin": "fddb8ce10b4a7dc459038321178d02ffa53dc2e8",
+      "root_license": "ISC",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "21be248f93dc018474f248e5d9d582a14faeda10",
+          "bytes": 735,
+          "sha256": "4b295e011e0e046170041b5b46f1349393aeceb95797793a55bd21dbb543363a"
+        },
+        {
+          "path": "README.md",
+          "blob": "7e1eb0b59c82d4707cbce4fc4449c20ce107c061",
+          "bytes": 1621,
+          "sha256": "855c69fe6e5e0cc83c6beedf8b782f5944f5fa852da8b880936e158865b029d6"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "JavaScript grammar-of-graphics reference for exploratory tabular data visualization; no hosted service, telemetry or runtime checks.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:apache/echarts",
+      "canonical_repository": "apache/echarts",
+      "repository_id": 9185792,
+      "source_pin": "bd490448c3859f90ed204e5894f25f804c643b79",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "c633765305b658c2b42837d2b72071d73c0379c5",
+          "bytes": 11990,
+          "sha256": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a"
+        },
+        {
+          "path": "NOTICE",
+          "blob": "c6a6e5e43b0d3cf6524297b9fa0c346f96b70602",
+          "bytes": 168,
+          "sha256": "d491d358344f842685c1b1585970999db65fe30ecf7ef3867af8814f4016c016"
+        },
+        {
+          "path": "README.md",
+          "blob": "35164a15e30832259d8a0728adccfca7252d3f92",
+          "bytes": 4194,
+          "sha256": "8cc8864325843d975f082cba0fd4cf208093feffb03568f48f164725dab8ebf9"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Interactive JavaScript chart and visualization library; root terms and NOTICE only, no downstream component rights or performance verification.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:bokeh/bokeh",
+      "canonical_repository": "bokeh/bokeh",
+      "repository_id": 3834332,
+      "source_pin": "6d4609ea210eb714d46195a4b3164810cad0a3b4",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "fe8ecacb452c764f91dec61635bd74232d09a487",
+          "bytes": 1481,
+          "sha256": "3aecbc527e6f34c88bfef45695682cff659086899d051856203bd68cb5d5b4ec"
+        },
+        {
+          "path": "README.md",
+          "blob": "d01fe6186c5c9c8b640aacb67d7db1bebbd06e50",
+          "bytes": 8657,
+          "sha256": "8b1062cb2ccd25f7ce26bfb9a57a281e31ab1fe2e808627d3d11e38f7d468c64"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Interactive web visualization library for plots, dashboards and research data presentation; no server deployment or dataset checks.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:holoviz/holoviews",
+      "canonical_repository": "holoviz/holoviews",
+      "repository_id": 19542768,
+      "source_pin": "e6e0e8f5f572d5d05899df7d768718efca780f6c",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE.txt",
+          "blob": "1d0e65021c96de2de65d8bac5c5a84e0446f1d14",
+          "bytes": 1504,
+          "sha256": "968d4de496a1aca97ea98d877002c32411d59802dec999632c0de1a91a92dd9c"
+        },
+        {
+          "path": "README.md",
+          "blob": "3c033f8cb075a23908cf68715f02b4c0e4ce98e0",
+          "bytes": 5694,
+          "sha256": "eeb2be2f00292cc110ad8d9998be4b6e1d5ec5cc1f0cae46f96eb49b2c23aed4"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "High-level data annotation and visualization reference for Python analysis; no environment, backend or dataset checks.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:jupyterlite/jupyterlite",
+      "canonical_repository": "jupyterlite/jupyterlite",
+      "repository_id": 352160885,
+      "source_pin": "9d0816dfc5b59a5905ec971998616730ce4f579e",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "d4360fc54deb0d88422c101670cb517c6acd39e9",
+          "bytes": 1525,
+          "sha256": "574f8a9cab1ec418be4a8e00ba19d0629446a5b47d182f821331a6b09f2326dd"
+        },
+        {
+          "path": "README.md",
+          "blob": "5393c14f814b85799a7444da30109dd160204f4c",
+          "bytes": 5994,
+          "sha256": "11a6e86494fede970942606b8ab7c7501fbcf22915d8cf2531f61506972673ee"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Browser-based educational notebook environment documentation; no package loading, classroom/student data or deployment approval.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:antvis/g6",
+      "canonical_repository": "antvis/G6",
+      "repository_id": 81810486,
+      "source_pin": "6325e500a9dc321d5fb99bafcfe1454381d4d737",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "7ac73188b91dc2c51382259a9f5430a8b11c1562",
+          "bytes": 1067,
+          "sha256": "d296127a77fae081300d5b18fcfa5ccda75cd16670c1b46dc890a8903ca95128"
+        },
+        {
+          "path": "README.md",
+          "blob": "fd185ea538ec17e04f0dbd8d1ed245fabfc6afdc",
+          "bytes": 6792,
+          "sha256": "78a64c70bb5a59dc7b3029f70c7945c2be3dd998f1f374635d5e70c7899f37f3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "TypeScript graph visualization reference for relationship maps; no external resource, network or runtime checks.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:leeoniya/uplot",
+      "canonical_repository": "leeoniya/uPlot",
+      "repository_id": 211381955,
+      "source_pin": "817eba3069b992dc577ff7855b6c4feb4aa37783",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob": "cde4b3f8352d147d5e626fea36358797c4fc06f2",
+          "bytes": 1078,
+          "sha256": "8f989229699b4fe2f1a0432d0e9edc338a8a911e250e2d1b01ecd770a5f5b1bd"
+        },
+        {
+          "path": "README.md",
+          "blob": "980f9b379bcb5a6487233fce69a0a0b4ac0ef181",
+          "bytes": 11070,
+          "sha256": "48499ce25d867bbae4b9c716103389f01bd5a434e637f150072608ef0a000c75"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Canvas-based time-series, line and OHLC presentation reference for historical charts; no live feed, trade actions or performance claims.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
