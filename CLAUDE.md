@@ -620,3 +620,7 @@ The sole existing FFmpeg Skill public reference remains listed; current pinned R
 ## 2026-12-29 — Eight documentary tooling references
 
 Eight independently pinned public source-only references, sixteen official README/root terms byte hashes, candidate 2,065 unique source IDs against 3,500 target. Existing 2,057 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json. No runtime, install, dependency/data/service or commercial clearance, and no private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
+
+## 2026-12-29 — Nineteen follow-on documentary tooling references
+
+Nineteen independently pinned source-only references, 42 official source document byte hashes, candidate 2,084 unique IDs against 3,500 target. Existing 2,065 entries unchanged. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_TOOLING_FOLLOWON_2026-12-29.json. Dagster symlink target exact; ONNX/Arrow bundled notice and uv dual root terms retained. No install, runtime, dependency, data, service, commercial or security acceptance; no private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
