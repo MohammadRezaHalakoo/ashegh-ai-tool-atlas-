@@ -597,3 +597,7 @@ The sole existing FFmpeg Skill public reference remains listed; current pinned R
 ## 2026-12-28 — Purposeful catalogue, relationship and Bootstrap motion
 
 Isolated public UX enhancement from exact public source HEAD 46580b9dc3e1573529c051b5f6ec6aad38a8a6bf. Dashboard count is built from unique public source references against the owner's 3,500 target (not a forecast); taxonomy bars show only six largest actual membership categories; reviewed graph edges animate briefly only when a focus entity is selected. Bootstrap visualization is a reference selection and leaves build/test NOT_RUN and release HOLD. No catalogue-row animations, changes to registry/evidence/URLs, new dependencies or inferred execution. Motion is finite, respects reduced-motion and FA/EN, and preserves keyboard equivalents. Require canonical static build, public package parity, real browser acceptance at five widths, hosted CI and direct Pages readback before release. Rollback: revert this isolated enhancement.
+
+## 2026-12-29 — Eight documentary tooling references
+
+Eight independently pinned public source-only references, sixteen official README/root terms byte hashes, candidate 2,065 unique source IDs against 3,500 target. Existing 2,057 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json. No runtime, install, dependency/data/service or commercial clearance, and no private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
