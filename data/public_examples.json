@@ -1327,6 +1327,13 @@
       "url": "https://github.com/apache/airflow"
     },
     {
+      "id": "github:apache/arrow",
+      "name": "Apache Arrow",
+      "category": "Data Engineering",
+      "url": "https://github.com/apache/arrow",
+      "description": "Columnar data interchange and analytics library source reference; root terms and NOTICE include bundled component terms; no dependency, dataset, runtime or distribution clearance."
+    },
+    {
       "id": "github:apache/echarts",
       "name": "Apache ECharts",
       "category": "Interfaces",
@@ -1605,6 +1612,13 @@
       "category": "Developer Tooling",
       "url": "https://github.com/astral-sh/ty",
       "description": "Documentary Python static typing and development diagnostics; target-host installation and native invocation remain unverified."
+    },
+    {
+      "id": "github:astral-sh/uv",
+      "name": "uv",
+      "category": "Developer Tooling",
+      "url": "https://github.com/astral-sh/uv",
+      "description": "Python package and project management source reference; upstream README explicitly states dual MIT or Apache-2.0 option; dependency resolution, installation, packages, indexes and security untested."
     },
     {
       "id": "github:aswin402/agent_wiki_rs",
@@ -3182,6 +3196,13 @@
       "description": "Rust/C language-model inference runtime and API gateway with CPU and Vulkan backends; code and model terms are separate."
     },
     {
+      "id": "github:dagster-io/dagster",
+      "name": "Dagster",
+      "category": "Data Engineering",
+      "url": "https://github.com/dagster-io/dagster",
+      "description": "Data asset orchestration source reference; root README is a Git symlink with exact pinned target verified, no deployment, services, data, integrations or runtime tested."
+    },
+    {
       "id": "github:dagucloud/dagu",
       "name": "Dagu",
       "category": "Automation & Integration",
@@ -3376,6 +3397,13 @@
       "category": "AI Coding",
       "description": "Self-hosted workspace for supervising coding agents on remote machines; connection security and platform support not independently tested.",
       "url": "https://github.com/dbpprt/dieter"
+    },
+    {
+      "id": "github:dbt-labs/dbt",
+      "name": "dbt repository",
+      "category": "Data Engineering",
+      "url": "https://github.com/dbt-labs/dbt",
+      "description": "Data transformation repository source reference; former dbt-core redirects here; separate dbt product distribution terms not covered or tested."
     },
     {
       "id": "github:dcz66614/warmupmap",
@@ -3796,6 +3824,13 @@
       "category": "Evaluation & Observability",
       "url": "https://github.com/dslthu/trace-lab",
       "description": "Observability and analysis tooling for agent trajectories and model inference-cache diagnostics."
+    },
+    {
+      "id": "github:duckdb/duckdb",
+      "name": "DuckDB",
+      "category": "Data Engineering",
+      "url": "https://github.com/duckdb/duckdb",
+      "description": "Embedded analytical SQL engine source reference; no query, extensions, data or benchmark tested."
     },
     {
       "id": "github:dungactvn/kma-ai-lab",
@@ -4223,6 +4258,13 @@
       "category": "MCP, Skills & Plugins",
       "url": "https://github.com/exa-labs/exa-mcp-server",
       "description": "Official Exa MCP integration for search, content fetching and research; remote service cost, retention and terms separate."
+    },
+    {
+      "id": "github:excalidraw/excalidraw",
+      "name": "Excalidraw",
+      "category": "Interfaces",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "description": "Hand-drawn diagram and whiteboard source reference; collaboration, services, encryption, fonts and data not tested."
     },
     {
       "id": "github:execbound/execbound",
@@ -5548,11 +5590,25 @@
       "description": "Python diffusion-model tooling and pipelines; model and dataset rights are separate."
     },
     {
+      "id": "github:huggingface/optimum",
+      "name": "Optimum",
+      "category": "Model Optimization",
+      "url": "https://github.com/huggingface/optimum",
+      "description": "Model optimization tooling source reference; no model, accelerator, inference, provider or benchmark tested."
+    },
+    {
       "id": "github:huggingface/paperswithcode",
       "name": "Papers with Code",
       "category": "Learning & Education",
       "url": "https://github.com/huggingface/paperswithcode",
       "description": "Open research-discovery site source linking papers, code, datasets and benchmarks; dataset and paper rights separate."
+    },
+    {
+      "id": "github:huggingface/peft",
+      "name": "PEFT",
+      "category": "Model Training",
+      "url": "https://github.com/huggingface/peft",
+      "description": "Parameter-efficient fine-tuning library source reference; model weights, training and benchmark results untested."
     },
     {
       "id": "github:huggingface/transformers",
@@ -6442,6 +6498,13 @@
       "category": "Learning & Education",
       "url": "https://github.com/jupyter-widgets/ipywidgets",
       "description": "Interactive notebook widget source reference; no notebook execution, data collection, widget trust or deployment tested."
+    },
+    {
+      "id": "github:jupyter/nbconvert",
+      "name": "nbconvert",
+      "category": "Learning & Education",
+      "url": "https://github.com/jupyter/nbconvert",
+      "description": "Notebook conversion source reference; no data, rendering dependencies, templates or execution tested."
     },
     {
       "id": "github:jupyterlab/jupyterlab",
@@ -7550,6 +7613,13 @@
       "description": "Directory of trading-agent research sources only; no financial advice, execution or backtest validation."
     },
     {
+      "id": "github:lm-sys/fastchat",
+      "name": "FastChat",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/lm-sys/FastChat",
+      "description": "LLM chatbot training, serving and evaluation source reference; external model licenses, services, models, dataset and benchmarks untested."
+    },
+    {
       "id": "github:lmflow-ai/lmflow-onnx",
       "name": "LMFlow ONNX",
       "category": "Serving & MLOps",
@@ -8313,6 +8383,13 @@
       "description": "Agent skill for color selection and accessibility-oriented palette review."
     },
     {
+      "id": "github:mermaid-js/mermaid",
+      "name": "Mermaid",
+      "category": "Interfaces",
+      "url": "https://github.com/mermaid-js/mermaid",
+      "description": "Text-defined diagram rendering source reference; upstream v13 substantial rewrite noted; no renderer, assets or compatibility verified."
+    },
+    {
       "id": "github:mertkayacs/jevoss",
       "name": "JevOss",
       "category": "Evaluation & Observability",
@@ -8388,6 +8465,13 @@
       "category": "Document Processing",
       "url": "https://github.com/microsoft/markitdown",
       "description": "Document-to-Markdown conversion utility."
+    },
+    {
+      "id": "github:microsoft/onnxruntime",
+      "name": "ONNX Runtime",
+      "category": "Model Optimization",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "description": "ML inference/training accelerator documentary reference; bundled third-party notices separately identified, no packaged dependency, hardware benchmark, model or redistribution clearance."
     },
     {
       "id": "github:microsoft/playwright",
@@ -9706,6 +9790,20 @@
       "description": "TypeScript business-application framework with domain modules, tenancy and access conventions; enterprise modules separately licensed."
     },
     {
+      "id": "github:open-telemetry/opentelemetry-collector",
+      "name": "OpenTelemetry Collector",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "description": "Telemetry collection/export source reference; no service, credentials, data handling, exporter or deployment tested."
+    },
+    {
+      "id": "github:open-telemetry/opentelemetry-python",
+      "name": "OpenTelemetry Python",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/open-telemetry/opentelemetry-python",
+      "description": "Python telemetry instrumentation source reference; exporters, personal data, endpoints, runtime and integration not verified."
+    },
+    {
       "id": "github:open-webui/open-webui",
       "name": "open-webui",
       "category": "Interfaces",
@@ -10357,6 +10455,13 @@
       "description": "Historical financial time-series analysis utilities and retrospective performance reporting; source only."
     },
     {
+      "id": "github:pola-rs/polars",
+      "name": "Polars",
+      "category": "Data Engineering",
+      "url": "https://github.com/pola-rs/polars",
+      "description": "Dataframe processing source reference; no data, performance, hardware, dependencies or runtime acceptance."
+    },
+    {
       "id": "github:polder-ai/polder",
       "name": "Polder",
       "category": "Interfaces",
@@ -10558,6 +10663,13 @@
       "category": "Data Engineering",
       "description": "Public index of data-agent architectures, implementation references, evaluation and production practices. No linked papers, notes, data, benchmark results or runtime approval.",
       "url": "https://github.com/Pyramiding/awesome-data-agents"
+    },
+    {
+      "id": "github:pytest-dev/pytest",
+      "name": "pytest",
+      "category": "Developer Tooling",
+      "url": "https://github.com/pytest-dev/pytest",
+      "description": "Python testing framework source reference; no execution, plugin or test-suite results attributed to this record."
     },
     {
       "id": "github:python-pillow/pillow",
@@ -10852,6 +10964,13 @@
       "category": "Local Inference",
       "description": "Pure-C local model-serving research engine targeting ARM/NPU hardware; model terms and benchmarks separate.",
       "url": "https://github.com/rcarmo/qwen4-zhouyi-engine"
+    },
+    {
+      "id": "github:react/react",
+      "name": "React",
+      "category": "Interfaces",
+      "url": "https://github.com/react/react",
+      "description": "UI library source reference; former facebook/react canonical redirect; no renderer, dependency audit, frontend integration or runtime verification."
     },
     {
       "id": "github:realfoye/shiftnote",
@@ -12021,6 +12140,13 @@
       "category": "Agent Frameworks",
       "url": "https://github.com/Splendent/edict-orca",
       "description": "Role-oriented agent collaboration reference for planning, implementation and review; derived-source notice verified."
+    },
+    {
+      "id": "github:sqlfluff/sqlfluff",
+      "name": "SQLFluff",
+      "category": "Developer Tooling",
+      "url": "https://github.com/sqlfluff/sqlfluff",
+      "description": "SQL linting and formatting source reference; no dialect compatibility, repository integration or execution tested."
     },
     {
       "id": "github:srabanmondal/sqllm",
@@ -13393,6 +13519,13 @@
       "category": "Speech & Audio",
       "description": "On-device macOS dictation interface; audio consent, clipboard and system interaction untested.",
       "url": "https://github.com/vitaly-kashtalyan/vocula"
+    },
+    {
+      "id": "github:vitejs/vite",
+      "name": "Vite",
+      "category": "Developer Tooling",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Web development build-tool source reference; no package installation, dependency audit or project performance tested."
     },
     {
       "id": "github:vllm-project/vllm",

@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-29",
+  "scope": "Follow-on source-only public upstream tooling references. 42 exact pinned source-document hashes; no installation, runtime, third-party access or approval.",
+  "records": [
+    {
+      "id": "github:apache/arrow",
+      "canonical_repository": "apache/arrow",
+      "repository_id": 51905353,
+      "source_pin": "ac59924e8cc15edc0b9ea6ec9ec8718cee85134d",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7ba3f56fce388c2ce16001f2cfa26f3d22d476ae",
+          "sha256": "a8240517de55f26840b8d798cba46d2159ee62cf3a9ea8758565db7fe2db86e7",
+          "bytes": 5855
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "c79575b97b7190984dd66830546a84db2bb40007",
+          "sha256": "7bc88de3add36684750736ae08977e02e2b67725d7fbdeeb4611e822cfdfc7c1",
+          "bytes": 108415
+        },
+        {
+          "path": "NOTICE.txt",
+          "blob": "8046f20a0b919dba562dee3d5097fdee7bdd4010",
+          "sha256": "afd895d61a00101f6d5a41cf518c83865d815e8109e956f512a0ce4ea9738c06",
+          "bytes": 2916
+        }
+      ],
+      "evidence_state": "PINNED_OFFICIAL_RAW_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Columnar data interchange and analytics library source reference; root terms and NOTICE include bundled component terms; no dependency, dataset, runtime or distribution clearance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:astral-sh/uv",
+      "canonical_repository": "astral-sh/uv",
+      "repository_id": 699532645,
+      "source_pin": "26bb5c78b06c26b55bf29f766eeb5ab703ad0f1d",
+      "root_license": "MIT OR Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "66caaf9ccc62add8c63de8e71184c9b7677377ad",
+          "sha256": "57a84a5a635f30e3a26541ebc16ca690944a7750f05713b1af92d3170b58f704",
+          "bytes": 9859
+        },
+        {
+          "path": "LICENSE-MIT",
+          "blob": "7d8f45f7d4f2197af775bb33ffd89d2766b6f81d",
+          "sha256": "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3",
+          "bytes": 1108
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        }
+      ],
+      "evidence_state": "PINNED_OFFICIAL_RAW_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Python package and project management source reference; upstream README explicitly states dual MIT or Apache-2.0 option; dependency resolution, installation, packages, indexes and security untested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:dagster-io/dagster",
+      "canonical_repository": "dagster-io/dagster",
+      "repository_id": 131619646,
+      "source_pin": "0706cc7f933f825ea3f66187156b1164620a7df9",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "cfde4bc11893d8569289ea95da725b27b804ae7e",
+          "bytes": 32,
+          "sha256": "edd1cb00df322ab24faff58fa62b83986a4bd023d8f82cad86ea7052018da6ce",
+          "note": "Root README is Git symlink; bytes encode target path python_modules/dagster/README.md."
+        },
+        {
+          "path": "python_modules/dagster/README.md",
+          "blob": "93aed1dec84d15801939d969d284f84ccd145143",
+          "bytes": 6831,
+          "sha256": "c67be78a0355a34b38964ba3e64fa615604e175afbc00bef4506afd4bf0a0b34"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "82b6b68d6ad4d65757310c2e7dab12ccae01de36",
+          "bytes": 11348,
+          "sha256": "e25b0c5be442bdf543e3f179ef0ae6a5edef5f5c70524fce00a2a657f5d3ed9d"
+        }
+      ],
+      "evidence_state": "PINNED_OFFICIAL_SYMLINK_AND_TARGET_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Data asset orchestration source reference; root README is a Git symlink with exact pinned target verified, no deployment, services, data, integrations or runtime tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:dbt-labs/dbt",
+      "canonical_repository": "dbt-labs/dbt",
+      "repository_id": 53548867,
+      "source_pin": "b0c589603a98a6966d301aa50fc751b074e0938a",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e879e4e705dedb1f227e0889473cb9c9afc2dc5d",
+          "bytes": 4412,
+          "sha256": "a003fe448ca06aebb748467227d2dc8b8be263173c6c070400efb95dfb9cb618"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "abfe23575f32409b1bf3897a993df77aa2041733",
+          "bytes": 11343,
+          "sha256": "aaec0fc491a8093b76b7301f6168b9ac05b0fd20e8ea717f7d90691b3b7d8772"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Data transformation repository source reference; former dbt-core redirects here; separate dbt product distribution terms not covered or tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:duckdb/duckdb",
+      "canonical_repository": "duckdb/duckdb",
+      "repository_id": 138754790,
+      "source_pin": "963fdefcd1046f08835a685cf7ededad2c471994",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f9cd154ac7c41b49784cc66e659d60412d468fce",
+          "bytes": 5808,
+          "sha256": "d9c2afdbd78821e5cd28731bdefa22760374c7670ef2100cd4c44e2d8ced8a8a"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2719c9a23d2a37c1dfb7402e79f03bd615701e53",
+          "bytes": 1072,
+          "sha256": "075c33400ffcb0c586dd106a029d3e733e9da3693f8fcb9cebfc651c8a2f14e3"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Embedded analytical SQL engine source reference; no query, extensions, data or benchmark tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:excalidraw/excalidraw",
+      "canonical_repository": "excalidraw/excalidraw",
+      "repository_id": 231283452,
+      "source_pin": "65d0ecd9010eb5aaba3e504ca7c5bf851e36489e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e2fc9d03d37e9e33e9dad8b735761541517c3d91",
+          "bytes": 12085,
+          "sha256": "5af026cc3d4ebccaaa268abcd718078fe7ebcc406e614bb3dbd80c4a9dabfb7e"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8a844bc750a313db95d147bea9e4c9537b2cebc0",
+          "bytes": 1067,
+          "sha256": "1352d204fdb90d5e482c13139d848bc2c9300a9a7de358a0a558a23e72d0d8be"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Hand-drawn diagram and whiteboard source reference; collaboration, services, encryption, fonts and data not tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:huggingface/optimum",
+      "canonical_repository": "huggingface/optimum",
+      "repository_id": 387786881,
+      "source_pin": "483a0ee26954918d1dfbc83fdf6f026bf197255e",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4e9d73a366ab91dfb77c5c103b0661ed6a9caa8b",
+          "bytes": 9401,
+          "sha256": "da4ec25313652b0fa242d042107b2d04d2e09c71cb0ba401a926a586af42caac"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Model optimization tooling source reference; no model, accelerator, inference, provider or benchmark tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:huggingface/peft",
+      "canonical_repository": "huggingface/peft",
+      "repository_id": 570384908,
+      "source_pin": "ffbece50fa9bb146853a28e92e5cc4cb9f4a31af",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "dcc5d569db74dde84f69543e09b8d09eb062c851",
+          "bytes": 12250,
+          "sha256": "bded606f05727a975a03625a7b0b561be8b048ffacafd78874e80242d981f2d2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Parameter-efficient fine-tuning library source reference; model weights, training and benchmark results untested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:jupyter/nbconvert",
+      "canonical_repository": "jupyter/nbconvert",
+      "repository_id": 33653617,
+      "source_pin": "6153a9b20c02dc992f3fcc048ea4c974580b1cb0",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "22af74f7babb5b3da41be694070adb867f255270",
+          "bytes": 3835,
+          "sha256": "797479560919df62e7f7121c1485f87bcbaa75af5bd879a703811336da35aa24"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "076177a497fae1482179137af028465c4f6b9c94",
+          "bytes": 1588,
+          "sha256": "5ca74e4d2eeb9330b0d129c25f874d3544a13413bc62ae8d367819100d095072"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Notebook conversion source reference; no data, rendering dependencies, templates or execution tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:lm-sys/fastchat",
+      "canonical_repository": "lm-sys/FastChat",
+      "repository_id": 615882673,
+      "source_pin": "587d5cfa1609a43d192cedb8441cac3c17db105d",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6510b8ab70acc61e2bf23ff826a7f6f4ad53b71a",
+          "bytes": 20103,
+          "sha256": "fba2bace33da09a922bfb8f2f49463f958c7cecfdb77a98a07c04e758a09b694"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "LLM chatbot training, serving and evaluation source reference; external model licenses, services, models, dataset and benchmarks untested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:mermaid-js/mermaid",
+      "canonical_repository": "mermaid-js/mermaid",
+      "repository_id": 26066727,
+      "source_pin": "8816152368322bfe6c617ceeafe4269b9c83e7ee",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f85bfd8d4d45cc37bfc8e4d85a5eaa5f9e19221a",
+          "bytes": 26811,
+          "sha256": "535fa8b1d202f011ca8160d7ac3e5cd26de4655b49f89d1874389f172e6de9b2"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "fdc638f2b04c887a636eb865745c80ea7214e96b",
+          "bytes": 1089,
+          "sha256": "15df3015b013b1cf80d70fcc108c59d5acb281dac7571379dc45c4e4e5be4aaf"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Text-defined diagram rendering source reference; upstream v13 substantial rewrite noted; no renderer, assets or compatibility verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:microsoft/onnxruntime",
+      "canonical_repository": "microsoft/onnxruntime",
+      "repository_id": 156939672,
+      "source_pin": "ab4fade32988b80f1dd5ad20244dd31106227566",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3e4e46f9aa04a769e83790037da70908e4bc1c9e",
+          "sha256": "d9de78283cf00a77f907f2183fb8df1dda8706b79e4ab3517f2a06c6de0c6a4c",
+          "bytes": 3087
+        },
+        {
+          "path": "LICENSE",
+          "blob": "48bc6bb4996ac924359e8e28b9ae88970e5ed3fc",
+          "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+          "bytes": 1073
+        },
+        {
+          "path": "ThirdPartyNotices.txt",
+          "blob": "cbbf4cef81e49e7270e2bd86dbd141f559274106",
+          "sha256": "d8696258afcf9df7827a5e01d6b6d55ee9b461b4e82020f5f48242deb9cc2270",
+          "bytes": 334795
+        }
+      ],
+      "evidence_state": "PINNED_OFFICIAL_RAW_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "ML inference/training accelerator documentary reference; bundled third-party notices separately identified, no packaged dependency, hardware benchmark, model or redistribution clearance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:open-telemetry/opentelemetry-collector",
+      "canonical_repository": "open-telemetry/opentelemetry-collector",
+      "repository_id": 185861173,
+      "source_pin": "b9b1982ddf5d86996b4edfd8a2c57de36e1eca42",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "314ced10d5ea071a43a294644be2a0ea52d94867",
+          "bytes": 24585,
+          "sha256": "33461da1382d747244c1c7f1f013f28f3512c9e9ce8653900d51f1ca7dae425c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Telemetry collection/export source reference; no service, credentials, data handling, exporter or deployment tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:open-telemetry/opentelemetry-python",
+      "canonical_repository": "open-telemetry/opentelemetry-python",
+      "repository_id": 185478926,
+      "source_pin": "9b910c1b53ad1ad39bf57e74c7d5984668e054f5",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e85cdb58044db5c8e802ad95445f0a693d9d0f33",
+          "bytes": 8471,
+          "sha256": "fd1648d30545d30a3d4901b16fde468769896cc44dcab586c99f88dbefa5e78c"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Python telemetry instrumentation source reference; exporters, personal data, endpoints, runtime and integration not verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:pola-rs/polars",
+      "canonical_repository": "pola-rs/polars",
+      "repository_id": 263727855,
+      "source_pin": "f6852baeafd9b3462ee51b79b5efa3a690352edd",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "3bec3488d1b787692dfdf365696f94b944d4dbf9",
+          "bytes": 7202,
+          "sha256": "35885ea0aee4a50c9bd5cc5b3da7ca6a1a95170e28b5aea71a94396386829239"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "33b09bbb6c5bd43c5e985e2affed64c5ed093616",
+          "bytes": 1145,
+          "sha256": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Dataframe processing source reference; no data, performance, hardware, dependencies or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:pytest-dev/pytest",
+      "canonical_repository": "pytest-dev/pytest",
+      "repository_id": 37489525,
+      "source_pin": "4d8466c895b2fb71976c5b3c263d0bdc64fdb3e2",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.rst",
+          "blob": "ae990f45ccb4d011407fdd5424719b6a70099fcc",
+          "bytes": 4898,
+          "sha256": "9a4f5ee964ccfd15cc452f98bb20b3380091406a24071154e991a1b84340ae45"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "c3f1657fce94589bd1ec7cead810639047f3d359",
+          "bytes": 1091,
+          "sha256": "ca836a5f9ecca3b2f350230faa20a48fb8b145653b5568d784862df864706b9b"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Python testing framework source reference; no execution, plugin or test-suite results attributed to this record.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:react/react",
+      "canonical_repository": "react/react",
+      "repository_id": 10270250,
+      "source_pin": "599f5cd016e136d27f191af4312be13d20284397",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6dd74794143a0ebfb6c6f094d3f2632d87ad628a",
+          "bytes": 5296,
+          "sha256": "9b6ac13cb03c06ae5643376cebd8d0e6cbae7ec0dd30a5cdc443a93160c348eb"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b93be90515ccd0b9daedaa589e42bf5929693f1f",
+          "bytes": 1088,
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "UI library source reference; former facebook/react canonical redirect; no renderer, dependency audit, frontend integration or runtime verification.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:sqlfluff/sqlfluff",
+      "canonical_repository": "sqlfluff/sqlfluff",
+      "repository_id": 155790228,
+      "source_pin": "dd2602f24fde95851fa66309a2e004a33d29dd00",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "71f4038263ee56555462a27129bb7273566cfd2d",
+          "bytes": 10100,
+          "sha256": "cae39c9f1ec5af425c8df0b6a61e2da740888b355e944cd81596059bd0d80891"
+        },
+        {
+          "path": "LICENSE.md",
+          "blob": "1c61d85de026444a6bab747f2e73142ea5b44371",
+          "bytes": 1078,
+          "sha256": "22dce2dc3663d299ccc2606289647982d757e6157393081e59736a9db335c77f"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "SQL linting and formatting source reference; no dialect compatibility, repository integration or execution tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:vitejs/vite",
+      "canonical_repository": "vitejs/vite",
+      "repository_id": 257485422,
+      "source_pin": "744c1c3c6a98234674b51a081467c4c17e16337f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "069c468a98123f873f4626f6fb5a666389cdfb45",
+          "bytes": 3416,
+          "sha256": "588718673f32a3691b8e75b93fb4c2f8e8bc9a6dc0bf61794ba7b6c006594111"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b7e97ecb6aa4dd70b3e3a637afa2ae16feb7cd12",
+          "bytes": 1101,
+          "sha256": "692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Web development build-tool source reference; no package installation, dependency audit or project performance tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
