@@ -41,6 +41,8 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_persian_typography_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-persian-typography-receipt.json
+      - name: Purposeful motion, reduced-motion and status evidence
+        run: python scripts/test_atlas_motion_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-motion-browser-receipt.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

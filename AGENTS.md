@@ -593,3 +593,7 @@ Eight independently pinned public source-only video agent and motion design refe
 ## 2026-12-28 — FFmpeg Skill existing pinned-source refresh
 
 The sole existing FFmpeg Skill public reference remains listed; current pinned README and MIT root license byte hashes at 460e629b2ea5d05c994832a38bfd47029c813697 added, historical revisions retained. Receipt docs/reviews/PUBLIC_SOURCE_REFRESH_FFMPEG_SKILL_2026-12-28.json. No added public record, no changed manifest count or sitemap, no install/runtime, dependency, codec, media, model, privacy, commercial or security clearance. Exact hosted CI and direct Pages readback required.
+
+## 2026-12-28 — Purposeful catalogue, relationship and Bootstrap motion
+
+Isolated public UX enhancement from exact public source HEAD 46580b9dc3e1573529c051b5f6ec6aad38a8a6bf. Dashboard count is built from unique public source references against the owner's 3,500 target (not a forecast); taxonomy bars show only six largest actual membership categories; reviewed graph edges animate briefly only when a focus entity is selected. Bootstrap visualization is a reference selection and leaves build/test NOT_RUN and release HOLD. No catalogue-row animations, changes to registry/evidence/URLs, new dependencies or inferred execution. Motion is finite, respects reduced-motion and FA/EN, and preserves keyboard equivalents. Require canonical static build, public package parity, real browser acceptance at five widths, hosted CI and direct Pages readback before release. Rollback: revert this isolated enhancement.

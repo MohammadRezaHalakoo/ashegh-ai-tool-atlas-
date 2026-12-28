@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Project Bootstrap & Native Skills | Ashegh Atlas</title>
 <meta name="description" content="Prepare AI engineering projects with public skill references, review checklists and bilingual project configuration."><link rel="canonical" href="https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/project-bootstrap/">
-<link rel="stylesheet" href="../assets/atlas.css?v=340badaf950b"><style id="bootstrap-overview-style">
+<link rel="stylesheet" href="../assets/atlas.css?v=340badaf950b"><link rel="stylesheet" href="../assets/atlas-motion.css"><style id="bootstrap-overview-style">
 /* Opt-in editorial overview; no global theme or configurator changes. */
 .bootstrap-overview{border:1px solid var(--line);border-radius:1rem;background:var(--surface);margin-block:0 1.2rem;min-width:0;overflow-wrap:anywhere}
 .bootstrap-overview>summary{min-height:44px;padding:.9rem 1rem;font-weight:750;color:var(--link);cursor:pointer}
@@ -53,6 +53,16 @@
 <button type="button" data-copy="stack-draft" class="button reset copy"></button></section>
 <div class="grid" id="modules"></div>
 <section class="card field" aria-labelledby="blueprint-title"><h2 id="blueprint-title"></h2><p id="blueprint-note"></p><div class="detail-grid"><div class="field"><label for="blueprint-select" id="blueprint-label"></label><select id="blueprint-select"></select></div><div class="field"><label for="blueprint-tier" id="blueprint-tier-label"></label><select id="blueprint-tier"><option value="mvp">MVP</option><option value="production">Production</option></select></div></div><h3 id="blueprint-tree-title"></h3><ul id="blueprint-tree" class="checklist"></ul><p id="blueprint-contract"></p><h3 id="blueprint-gates-title"></h3><ul id="blueprint-gates" class="checklist"></ul><p id="blueprint-alternative"></p><h3 id="blueprint-token-title"></h3><p id="blueprint-token-minimal"></p><h3 id="blueprint-execution-title"></h3><p id="blueprint-execution-note"></p><ul id="blueprint-execution-phases" class="checklist"></ul><ul id="blueprint-sources"></ul><label for="blueprint-draft" id="blueprint-draft-label"></label><textarea id="blueprint-draft" readonly dir="ltr"></textarea><button type="button" data-copy="blueprint-draft" class="button reset copy"></button></section>
+<section class="atlas-motion-panel" aria-labelledby="atlas-stage-title" id="atlas-stage-panel">
+<h2 id="atlas-stage-title">Architecture → build → test → release | مسیر آماده‌سازی تا انتشار</h2>
+<p id="atlas-stage-note">Educational reference only. No installation, build, test or release evidence is recorded.</p>
+<ol class="atlas-stage-list" id="atlas-stage-list">
+<li data-stage-state="REVIEW_REQUIRED"><span class="atlas-stage-number">01</span><strong id="atlas-stage-architecture">Architecture</strong><span class="atlas-stage-status" id="atlas-stage-architecture-status">REVIEW_REQUIRED</span></li>
+<li data-stage-state="NOT_RUN"><span class="atlas-stage-number">02</span><strong id="atlas-stage-build">Build</strong><span class="atlas-stage-status">NOT_RUN</span></li>
+<li data-stage-state="NOT_RUN"><span class="atlas-stage-number">03</span><strong id="atlas-stage-test">Test</strong><span class="atlas-stage-status">NOT_RUN</span></li>
+<li data-stage-state="HOLD"><span class="atlas-stage-number">04</span><strong id="atlas-stage-release">Release</strong><span class="atlas-stage-status">HOLD</span></li>
+</ol><p id="atlas-stage-detail" class="help" aria-live="polite">No validated blueprint selected.</p>
+</section>
 <section class="card field" aria-labelledby="team-title" id="team-ownership">
 <h2 id="team-title">Team &amp; ownership · educational draft</h2><p id="team-note"></p>
 <div class="detail-grid"><div class="field"><label for="team-mode" id="team-mode-label">Working mode</label><select id="team-mode"><option value="solo">Solo · combine hats</option><option value="enterprise">Enterprise · justify separation</option></select></div><div class="field"><label for="team-customer"><input type="checkbox" id="team-customer"> <span id="team-customer-label">Client project · optional customer-delivery interface</span></label></div></div>
@@ -219,8 +229,18 @@ if(typeof document!=='undefined'){
 
  function listItems(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li');el.textContent=v;return el}));}
  function sourceLinks(id,items){$(id).replaceChildren(...items.map(v=>{const el=document.createElement('li'),a=document.createElement('a');a.textContent=v.name||v.repo;a.href=v.url;a.rel='noopener';el.append(a);return el}));}
+ function updateStageVisual(d){
+   const fa=lang==='fa',status=d?'REFERENCE_SELECTED':'REVIEW_REQUIRED';
+   $('atlas-stage-title').textContent=fa?'مسیر معماری، ساخت، آزمون و انتشار':'Architecture → build → test → release';
+   $('atlas-stage-note').textContent=fa?'فقط مرجع آموزشی؛ شواهد نصب، ساخت، آزمون یا انتشار در این فرم ثبت نمی‌شود.':'Educational reference only. No installation, build, test or release evidence is recorded.';
+   for(const [id,en,per] of [['architecture','Architecture','معماری'],['build','Build','ساخت'],['test','Test','آزمون'],['release','Release','انتشار']])$('atlas-stage-'+id).textContent=fa?per:en;
+   $('atlas-stage-architecture-status').textContent=status;
+   $('atlas-stage-list').firstElementChild.dataset.stageState=status;
+   $('atlas-stage-detail').textContent=d?(fa?'مرجع انتخاب‌شده: ':'Selected reference: ')+d.blueprint_id+' · '+d.tier.toUpperCase()+' · '+(fa?'بازبینی لازم است':'review required'):(fa?'الگوی معتبری انتخاب نشده است.':'No validated blueprint selected.');
+ }
  function updateBlueprintDraft(){
   const d=makeBlueprintDraft(config,selected(),$('blueprint-select').value,$('blueprint-tier').value);
+  updateStageVisual(d);
   if(!d){listItems('blueprint-tree',[]);listItems('blueprint-gates',[]);sourceLinks('blueprint-sources',[]);listItems('blueprint-execution-phases',[]);for(const id of ['blueprint-contract','blueprint-alternative','blueprint-token-minimal','blueprint-execution-note'])$(id).textContent='';$('blueprint-draft').value='';return}
   listItems('blueprint-tree',d.tree.map(t=>t.path+' — '+t[lang]));listItems('blueprint-gates',d.acceptance.map(t=>t[lang]));$('blueprint-contract').textContent=d.contracts[lang];$('blueprint-alternative').textContent=d.alternative[lang]+' · '+d.limits[lang];$('blueprint-token-minimal').textContent=d.token_minimal?.[lang]||(lang==='fa'?'فقط فایل‌ها، قراردادها و رسیدهای مرتبط با وظیفه؛ از بارگذاری کل پروژه خودداری کنید.':'Use only task-relevant files, contracts and receipts; avoid loading the entire project.');$('blueprint-execution-note').textContent=config.executionOverlay.limits[lang];listItems('blueprint-execution-phases',[...config.executionOverlay.phases.map(p=>p.title[lang]+' — '+p.contract[lang]),...config.executionOverlay.quality_gates.map(g=>g.title[lang]+' — '+g.evidence[lang])]);sourceLinks('blueprint-sources',[...d.source_references,...config.executionOverlay.quality_sources]);$('blueprint-draft').value=JSON.stringify(d,null,2);
  }

@@ -10,6 +10,6 @@ if(head===match[1])throw Error('Expected legacy graph script not found');
 const intro=match[2].replace('کل ۴۰۱ ابزار','کل کاتالوگ ابزارها');
 ---
 <!doctype html>
-<html lang="en"><head><Fragment set:html={head}/></head>
+<html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href="../../assets/atlas-motion.css"/></head>
 <body><Fragment set:html={intro}/><GraphExplorer client:load/><Fragment set:html={match[3]}/></body>
 </html>
