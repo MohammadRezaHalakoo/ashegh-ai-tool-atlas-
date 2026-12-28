@@ -166,6 +166,8 @@ def build():
     from build_freshness import build as build_freshness
     build_freshness(snapshot)
     build_facet_index(snapshot,pin_snapshot,claims)
+    from build_discovery_studio import build as build_discovery_studio
+    build_discovery_studio()
     evidence = {x["id"]: x for x in snapshot["items"]}
     build_bootstrap()
     build_ecosystem()

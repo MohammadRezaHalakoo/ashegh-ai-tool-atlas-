@@ -4,13 +4,16 @@
   "private": true,
   "scripts": {
     "build": "astro build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prebuild": "python scripts/build_discovery_studio.py"
   },
   "dependencies": {
     "@astrojs/react": "7.1.11",
     "astro": "7.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/vite": "4.3.5"
   },
   "devDependencies": {
     "@types/node": "24.19.5",

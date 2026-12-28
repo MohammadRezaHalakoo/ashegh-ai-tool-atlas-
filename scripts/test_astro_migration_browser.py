@@ -23,7 +23,7 @@ def exercise(browser, url, width, candidate=False, axe=None):
     errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
     metrics=[]
     page.add_init_script("""window.__lab={lcp:0,cls:0};try{new PerformanceObserver(l=>{for(const e of l.getEntries())window.__lab.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(l=>{for(const e of l.getEntries())if(!e.hadRecentInput)window.__lab.cls+=e.value}).observe({type:'layout-shift',buffered:true})}catch(e){}""")
-    page.goto(url);expect(page.locator('#home-guide')).to_be_visible()
+    page.goto(url+('?view=legacy' if candidate else ''));expect(page.locator('#home-guide')).to_be_visible()
     page.wait_for_timeout(250)
     assert not page.locator('#cards article').count()
     if candidate:

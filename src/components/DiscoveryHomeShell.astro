@@ -1,0 +1,32 @@
+---
+import {catalogueDocument} from '../lib/catalogue-document';
+import {discoverySummary} from '../lib/discovery-summary';
+import {DiscoveryStudio} from './DiscoveryStudio';
+import '../styles/discovery-studio.css';
+const {head,className,body}=catalogueDocument('index.html');
+const summary=discoverySummary();
+---
+<!doctype html>
+<html lang="en">
+<head>
+<script is:inline>document.documentElement.dataset.atlasUi='1';</script>
+<Fragment set:html={head}/>
+<style is:inline>
+.atlas-studio-shell{display:none}
+body.home-mode[data-atlas-discovery="true"] .atlas-studio-shell{display:block}
+body.home-mode[data-atlas-discovery="true"] #atlas-legacy-shell{display:none}
+#cards[data-atlas-loading]:empty{min-block-size:72vh}
+</style>
+</head>
+<body class={className}>
+<script is:inline>
+(()=>{let b=document.body;function mode(){const p=new URLSearchParams(location.search),open=location.hash==='#catalogue'||['q','category','sort','license','archive','basis','deployment','platform','page'].some(k=>p.has(k));b.classList.toggle('home-mode',!open);b.classList.toggle('catalogue-mode',open);b.dataset.atlasDiscovery=p.get('view')==='legacy'?'false':'true';}mode();window.addEventListener('popstate',mode);let lang=new URLSearchParams(location.search).get('lang')==='fa'?'fa':'en';if(!new URLSearchParams(location.search).has('lang'))try{lang=localStorage.getItem('atlas-ui-language')==='fa'?'fa':'en'}catch(_){}document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';})();
+</script>
+<div class="atlas-studio-shell" id="atlas-studio-shell"><DiscoveryStudio summary={summary} client:visible /></div>
+<div id="atlas-legacy-shell"><Fragment set:html={body}/></div>
+<script>
+  import {initCatalogueIsland} from '../lib/catalogue-island';
+  initCatalogueIsland();
+</script>
+</body>
+</html>

@@ -53,6 +53,8 @@ jobs:
           cp data/public_documented_claims.json _site/data/public_documented_claims.json
           python -m json.tool _site/data/public_documented_claims.json > /dev/null
           cp data/public_facet_index.json _site/data/public_facet_index.json
+          cp data/discovery_studio_evidence.json _site/data/discovery_studio_evidence.json
+          python -m json.tool _site/data/discovery_studio_evidence.json > /dev/null
           python -m json.tool _site/data/public_facet_index.json > /dev/null
           python -m json.tool _site/data/public_evidence.json > /dev/null
           if [ -f data/source_metadata.json ]; then cp data/source_metadata.json _site/data/source_metadata.json; fi

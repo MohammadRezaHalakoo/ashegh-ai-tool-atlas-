@@ -25,7 +25,7 @@ def main():
                     page.on('pageerror',lambda e: errors.append(str(e)))
                     page.on('request',lambda r:external.append(r.url) if not r.url.startswith(url) and not r.url.startswith('data:') else None)
                     def no_overflow():assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,preference,page.url)
-                    page.goto(url+'?lang=en')
+                    page.goto(url+'?lang=en&view=legacy')
                     progress=page.locator('#atlas-motion-progress')
                     visual=page.locator('#atlas-catalogue-progress .atlas-measure')
                     expect(visual).to_be_visible()
