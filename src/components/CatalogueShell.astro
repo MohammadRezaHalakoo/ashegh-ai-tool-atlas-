@@ -1,0 +1,17 @@
+---
+import {catalogueDocument} from '../lib/catalogue-document';
+interface Props {route:'index.html'|'tools/index.html'}
+const {route}=Astro.props;
+const {head,className,body}=catalogueDocument(route);
+---
+<!doctype html>
+<html lang="en">
+<head><Fragment set:html={head}/></head>
+<body class={className}>
+<Fragment set:html={body}/>
+<script>
+  import {initCatalogueIsland} from '../lib/catalogue-island';
+  initCatalogueIsland();
+</script>
+</body>
+</html>
