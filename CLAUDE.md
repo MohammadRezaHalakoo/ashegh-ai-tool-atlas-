@@ -616,3 +616,7 @@ Eight independently pinned public source-only video agent and motion design refe
 ## 2026-12-28 — FFmpeg Skill existing pinned-source refresh
 
 The sole existing FFmpeg Skill public reference remains listed; current pinned README and MIT root license byte hashes at 460e629b2ea5d05c994832a38bfd47029c813697 added, historical revisions retained. Receipt docs/reviews/PUBLIC_SOURCE_REFRESH_FFMPEG_SKILL_2026-12-28.json. No added public record, no changed manifest count or sitemap, no install/runtime, dependency, codec, media, model, privacy, commercial or security clearance. Exact hosted CI and direct Pages readback required.
+
+## 2026-12-29 — Eight documentary tooling references
+
+Eight independently pinned public source-only references, sixteen official README/root terms byte hashes, candidate 2,065 unique source IDs against 3,500 target. Existing 2,057 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json. No runtime, install, dependency/data/service or commercial clearance, and no private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.

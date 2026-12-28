@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-29",
+  "scope": "Independent public source-only upstream tooling references; no installation, runtime, third-party access or approval.",
+  "records": [
+    {
+      "id": "github:boringmarketer/boring-marketing-skills",
+      "canonical_repository": "boringmarketer/boring-marketing-skills",
+      "repository_id": 1460180740,
+      "source_pin": "bd5aaedab44368d76326d98d488697158b886679",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "dd54dde42edaaaacdcae9a77506132316be98e1a",
+          "bytes": 8172,
+          "sha256": "2e4bdabba8e33046dde8296b6e021f0f50ca6fc99e378130e7865cb27b18c572"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "dea89a6a74cd892f1c77db976b6adc5dcb886696",
+          "bytes": 1078,
+          "sha256": "5f762facdd3aaaa304a17e2117498b6073e7d64f25fcd5c3355c0715fc8efa17"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Marketing workflow skill-pack documentation for research, positioning, SEO and content; no individual skill install, campaign, account access or claimed results verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:getzep/graphiti",
+      "canonical_repository": "getzep/graphiti",
+      "repository_id": 840056306,
+      "source_pin": "dddb835bc26cfe84eec5d9e83816bf904bf06f68",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ca6a1753367aba2386d585155c69781c0af1a5cf",
+          "bytes": 41326,
+          "sha256": "c6d93e6dc509113f07deafd10eb03bf4ea7aa61075c7cdb67a41054b82bcde71"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5feb0d9d299a1107adfa8331306b13cc0eff2d78",
+          "bytes": 11325,
+          "sha256": "2825300b20d7b951209835a4a331f29e24725a39d65168e4b831df53aa372650"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Temporal knowledge-graph framework source reference; graph stores, private data, service calls and retrieval quality remain untested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:huggingface/accelerate",
+      "canonical_repository": "huggingface/accelerate",
+      "repository_id": 308638334,
+      "source_pin": "377d83314a4221b165269ee25cee276f1058825e",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "344d31807fcb44ec034e2606233b7845b7b28942",
+          "bytes": 15185,
+          "sha256": "e58dac7d7fb2301c67be6d5050f8242b7b3949f89a4e90fe6fad5218a6ccc047"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Distributed PyTorch training orchestration source reference; no accelerator, model, distributed execution or training benchmark tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:huggingface/trl",
+      "canonical_repository": "huggingface/trl",
+      "repository_id": 250510075,
+      "source_pin": "ae51994f0b86a221426c3aa493896ca88f9b5f98",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a78e879233d95399c8ff1c7a355eca28e6883b12",
+          "bytes": 10013,
+          "sha256": "a8c0f79fc0c8449c58a8437d08e6a6545e3e80fac7138962c953e24865bc9a38"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f577b7741dfb5c6af119f250971549dd7750acb9",
+          "bytes": 11355,
+          "sha256": "1bf614b1fdc40fbd344aa58d00d17d5fd0d252ea333a05be018a38959c8b2998"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Framework reference for foundation-model post-training; model and dataset terms, GPU runs and performance remain unverified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:papapitufo/atlas",
+      "canonical_repository": "papapitufo/atlas",
+      "repository_id": 1487328807,
+      "source_pin": "392e75ed76d45ae051cda3636285b52426644fe0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "97298551ae35a675364546b7ac6e22a906dca89a",
+          "bytes": 26347,
+          "sha256": "d88b6840c6c072e3a265f651facb850239fe211e69c37f71c14e6f5f5a4945ee"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "3adb989bb311cb02933a7a0da7ca74ae5f29a0e6",
+          "bytes": 1068,
+          "sha256": "398d5e487bfe307548441c8804091891151eda9ea13b9c6b4e03b93f7bc78806"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Source reference for interactive codebase, dependency and Git-change visualization; code reading, hooks, private-file exposure and host compatibility remain untested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:prefecthq/fastmcp",
+      "canonical_repository": "PrefectHQ/fastmcp",
+      "repository_id": 896296825,
+      "source_pin": "19e012a3e8e568a062f57dc738da18309a875ce2",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2959aefb0ba83b84c2ed5a47e8e17fbb5db6f93f",
+          "bytes": 7779,
+          "sha256": "7000ae92e7a7520dcc9dc0a7232bb61056100bdf61fcdeea0c008008c632d942"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "f49a4e16e68b128803cc2dcea614603632b04eac",
+          "bytes": 11356,
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MCP server/client SDK source reference; no server or connector activation, tools, authentication, deployment or security clearance. Former jlowin/fastmcp redirects to this canonical repository.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:prefecthq/prefect",
+      "canonical_repository": "PrefectHQ/prefect",
+      "repository_id": 139199684,
+      "source_pin": "74c03a73e04ee5e84e4ee716683156a515dc0f91",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "95f2bfa8a02f6bf45ed4ee32e1db57dba73b035d",
+          "bytes": 9071,
+          "sha256": "4ca5f30ab9da13af2044720cd6d6fce2b7d1b343cac2e7183a84780a3f9956f6"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8a8f20eedc6c4c32a671d51b12a46a543e27f1eb",
+          "bytes": 11357,
+          "sha256": "302c6c9fca2c024cdfc4a0b8082fdd2dc52453c0d92e4ca2859f261acdc08774"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Workflow orchestration reference; no deployment, scheduled run, credentials, service or operational acceptance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:pydantic/pydantic-ai",
+      "canonical_repository": "pydantic/pydantic-ai",
+      "repository_id": 818331198,
+      "source_pin": "b42b996f804999c2759b7ae6785bd5850151d9eb",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "785c5e91fa8b9d22970f49829e40b08522ac1e80",
+          "bytes": 26493,
+          "sha256": "e88928914b2d1cc5aa10b0c7da780ec6c2ca33675350e34b24d126f1d60dbb5f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1bf1f55e6d1736b499ded961ec6b94bfebb17aec",
+          "bytes": 1100,
+          "sha256": "bc0e89738f36944c8106e1947c3d69631f9c33b8f1bcb60ec4f89d677d2dfcf4"
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Typed Python agent framework source reference; no models, provider calls, tool access, account or runtime acceptance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
