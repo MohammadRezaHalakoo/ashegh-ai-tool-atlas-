@@ -28,3 +28,17 @@ export function renderCards(container:Element,items:readonly ToolCard[]) {
  }
  flushSync(()=>root!.render(<ToolCards items={items}/>));
 }
+
+export type QuickFilter = Readonly<{key:string;label:string;active:boolean}>;
+export type Pagination = Readonly<{previous:string;next:string;status:string;hasPrevious:boolean;hasNext:boolean}>;
+function mount(container:Element,node:React.ReactNode){
+ let root=roots.get(container);
+ if(!root){root=createRoot(container);roots.set(container,root)}
+ flushSync(()=>root!.render(node));
+}
+export function renderQuickFilters(container:Element,heading:string,groups:readonly QuickFilter[],choose:(key:string)=>void){
+ mount(container,<><span>{heading}</span>{groups.map(g=><button key={g.key} type="button" className="chip" data-category={g.key} aria-pressed={g.active} onClick={()=>choose(g.key)}>{g.label}</button>)}</>);
+}
+export function renderPagination(container:Element,view:Pagination,change:(delta:number)=>void){
+ mount(container,<><button id="atlas-prev" className="button reset" type="button" aria-controls="cards" disabled={!view.hasPrevious} onClick={()=>change(-1)}>{view.previous}</button><span id="atlas-page-status">{view.status}</span><button id="atlas-next" className="button reset" type="button" aria-controls="cards" disabled={!view.hasNext} onClick={()=>change(1)}>{view.next}</button></>);
+}

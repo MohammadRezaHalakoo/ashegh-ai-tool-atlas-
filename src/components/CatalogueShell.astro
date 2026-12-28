@@ -6,8 +6,19 @@ const {head,className,body}=catalogueDocument(route);
 ---
 <!doctype html>
 <html lang="en">
-<head><Fragment set:html={head}/></head>
+<head>
+<script is:inline>
+document.documentElement.dataset.atlasUi='1';
+</script>
+<Fragment set:html={head}/>
+<style is:inline>
+#cards[data-atlas-loading]:empty{min-block-size:72vh}
+</style>
+</head>
 <body class={className}>
+<script is:inline>
+(()=>{const p=new URLSearchParams(location.search),b=document.body,open=b.classList.contains('browse-only')||location.hash==='#catalogue'||['q','category','sort','license','archive','basis','deployment','platform','page'].some(k=>p.has(k));b.classList.toggle('home-mode',!open);b.classList.toggle('catalogue-mode',open);let lang=p.get('lang')==='fa'?'fa':'en';if(!p.has('lang'))try{lang=localStorage.getItem('atlas-ui-language')==='fa'?'fa':'en'}catch(_){}document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';})();
+</script>
 <Fragment set:html={body}/>
 <script>
   import {initCatalogueIsland} from '../lib/catalogue-island';

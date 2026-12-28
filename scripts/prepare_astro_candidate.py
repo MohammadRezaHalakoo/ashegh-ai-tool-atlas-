@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from urllib.parse import urlparse
 ROOT=Path(__file__).resolve().parents[1]
 PAGES_PREFIX='/ashegh-ai-tool-atlas-/'
-OVERLAYS=('index.html','tools/index.html')
+OVERLAYS=('index.html','tools/index.html','ecosystem/graph/index.html')
 PUBLIC_DATA=('public_examples.json','public_evidence.json','public_pinned_evidence.json','public_documented_claims.json','public_facet_index.json','free_ai_model_api.json','source_metadata.json')
 SEMANTIC=('index.html','ui.js','semantic-worker.js','atlas-core.js','source_manifest.json','atlas-semantic-index.json','atlas-semantic-vectors.bin')
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -32,7 +32,9 @@ def overlay(stage):
     for name in OVERLAYS:
         p=dist/name
         text=p.read_text()
-        assert 'atlas-react-ready' in text and 'AtlasReactCards' in text and 'id="cards"' in text, name
+        if name=='ecosystem/graph/index.html':
+            assert 'astro-island' in text and 'id="graph-controls"' in text and 'knowledge-graph.js' not in text,name
+        else:assert 'atlas-react-ready' in text and 'AtlasReactCards' in text and 'id="cards"' in text,name
         shutil.copyfile(p,stage/name)
     assert not (stage/'_astro').exists()
     shutil.copytree(dist/'_astro',stage/'_astro')

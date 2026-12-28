@@ -1,0 +1,70 @@
+{
+  "status": "BROWSER_PARITY_PASS",
+  "field_lcp_inp_cls": "NOT_MEASURED",
+  "lab_medians": {
+    "baseline": {
+      "home": {
+        "lcp": 368,
+        "cls": 0.13037891514892638,
+        "js": 0
+      },
+      "catalogue": {
+        "lcp": 164,
+        "cls": 0.17853121516164994,
+        "js": 0
+      }
+    },
+    "candidate": {
+      "home": {
+        "lcp": 320,
+        "cls": 0.01394740923852455,
+        "js": 3180
+      },
+      "catalogue": {
+        "lcp": 176,
+        "cls": 0.008455406911928651,
+        "js": 221784
+      }
+    }
+  },
+  "lab_only": [
+    {
+      "width": 390,
+      "scenario_states": 8,
+      "graph_states": 5,
+      "graph_export_parity": true,
+      "graph_invalid_source_rejected": true,
+      "baseline": [
+        {
+          "route": "home",
+          "lcp": 368,
+          "cls": 0.13037891514892638,
+          "js": 0
+        },
+        {
+          "route": "catalogue",
+          "lcp": 164,
+          "cls": 0.17853121516164994,
+          "js": 0
+        }
+      ],
+      "candidate": [
+        {
+          "route": "home",
+          "lcp": 320,
+          "cls": 0.01394740923852455,
+          "js": 3180
+        },
+        {
+          "route": "catalogue",
+          "lcp": 176,
+          "cls": 0.008455406911928651,
+          "js": 221784
+        }
+      ],
+      "axe_baseline": [],
+      "axe_candidate": [],
+      "graph_axe": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "LOCAL_PACKAGE_PARITY",
+  "public_rows": 2049,
+  "unique_sitemap_urls": 2064,
+  "preserved_files": 2090,
+  "changed": {
+    "ecosystem/graph/index.html": {
+      "before": "984b06bb855176c7652278e414f7c59a56f5b55bd1b56e61b8086010ce7baf49",
+      "after": "7ccd17485eed9e1f2a17e26495edb493c514b8ea8323febbcccfe3dd3d5be9d2"
+    },
+    "index.html": {
+      "before": "557cd0d4cdb50e5d95775302dee7c25c3358e4b3c155058fb70eb52e403188be",
+      "after": "291883045a01514d55e79273b1489f92b5420b595c40f625fd5b116b6a5ad3b0"
+    },
+    "tools/index.html": {
+      "before": "df01157c405d72f111d64338bcd268c71f1847565619e02a4d7faec72ba8d5a1",
+      "after": "0e88ea09fe7e5d3f53a02fea7720afb0587e6e5a8ea00a7a6fcd9a88abbce98c"
+    }
+  },
+  "compiled_assets": {
+    "_astro/CatalogueShell.astro_astro_type_script_index_0_lang.Zxk8G7XA.js": {
+      "sha256": "b8df3c402b5a86e378eec0226827290b76de2da7ab4809ef9991920bfe21d0c5",
+      "bytes": 2880
+    },
+    "_astro/GraphExplorer.C2kN2A8w.js": {
+      "sha256": "e2c0a150d8fa67c2d96b00e1ad3e9388c264cb0b6c7bcc57fabbe1f2e44e09f8",
+      "bytes": 9477
+    },
+    "_astro/ToolCards.w_Bv4OnA.js": {
+      "sha256": "1645634d145d4fb4199e1afcb87b3d299bf6b50323ef36e03d5b4268a0cddc6a",
+      "bytes": 1898
+    },
+    "_astro/client.CoL3CsoP.js": {
+      "sha256": "ed5f0007c347683701d9e6a180359335ac8980e67379a875ae711b93d1364138",
+      "bytes": 210010
+    },
+    "_astro/client.D0slosI0.js": {
+      "sha256": "89b8bc1e81ae2010b59588364bd537cbf773b9f526928a33ddc0e9bb627216a8",
+      "bytes": 1949
+    },
+    "_astro/jsx-runtime.DnhVv19e.js": {
+      "sha256": "057a6a4023b7c2ab7b509874f6ea6b2a149fe0e586925fc5f3c6bbd48a2a5593",
+      "bytes": 426
+    },
+    "_astro/react.D-UTsEVe.js": {
+      "sha256": "09f25464e2298edefbbd534941d923e014f71dcae032f875eec1fd742771174c",
+      "bytes": 7854
+    },
+    "_astro/rolldown-runtime.DN1TCW_I.js": {
+      "sha256": "28ef31b01085d48539eaa460104e6cdeb379f1ff2fb3f66ee3c2bc3e7cbd0409",
+      "bytes": 96
+    }
+  },
+  "semantic_runtime_present": false
+}

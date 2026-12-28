@@ -43,12 +43,12 @@ def exercise(browser, url, width, candidate=False, axe=None):
     page.locator('#atlas-lang').focus();page.keyboard.press('Enter')
     expect(page.locator('html')).to_have_attribute('dir','rtl');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     states.append(state(page))
-    q=page.locator('#q');q.fill('whisper');expect(page.locator('#count')).to_contain_text('ابزار منطبق');states.append(state(page))
+    q=page.locator('#search');q.fill('whisper');expect(page.locator('#count')).to_contain_text('ابزار منطبق');states.append(state(page))
     q.fill('unknown-never-match-x98765');expect(page.locator('#empty')).to_be_visible();states.append(state(page))
     page.locator('#reset-empty').click();expect(q).to_be_focused()
     page.locator('#atlas-lang').click()
     expect(page.locator('html')).to_have_attribute('dir','ltr')
-    page.locator('#category').select_option('Agent Frameworks');states.append(state(page))
+    chip=page.locator('#topics button[data-category="Agent Frameworks"]');chip.focus();page.keyboard.press('Enter');expect(page.locator('#category')).to_have_value('Agent Frameworks');states.append(state(page))
     page.locator('#advanced-filters').evaluate('(x)=>x.open=true')
     page.locator('#basis').select_option('pinned');page.wait_for_timeout(300);states.append(state(page))
     page.locator('#reset').click();assert page.locator('#cards article').count()==24
@@ -58,25 +58,64 @@ def exercise(browser, url, width, candidate=False, axe=None):
     if axe:
         page.add_script_tag(path=str(axe))
         axe_count=page.evaluate("async()=> (await axe.run()).violations.map(v=>v.id).sort()")
+    page.goto(url+'?q=whisper#catalogue');expect(page.locator('#cards article').first).to_be_visible()
+    if candidate:expect(page.locator('html')).to_have_attribute('data-atlas-react-catalogue','ready')
+    page.wait_for_timeout(250);expect(page.locator('#q')).to_have_value('whisper');states.append(state(page))
     assert not errors,errors
     page.close()
     return states,metrics,axe_count
+def graph_exercise(browser,url,width,candidate=False,axe=None):
+    page=browser.new_page(viewport={'width':width,'height':920},accept_downloads=True)
+    errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
+    page.goto(url+'ecosystem/graph/')
+    expect(page.locator('#graph-ledger article')).to_have_count(30)
+    if candidate:expect(page.locator('html')).to_have_attribute('data-atlas-react-graph','ready')
+    def snap():
+        return page.locator('#graph-ledger article').evaluate_all("(xs)=>xs.map(x=>[x.innerText,[...x.querySelectorAll('a')].map(a=>a.getAttribute('href'))])")
+    states=[snap()]
+    page.locator('#graph-node').select_option('github:openai/whisper')
+    expect(page.locator('#graph-ledger article')).to_have_count(4);states.append(snap())
+    page.locator('#graph-kind').select_option('requires')
+    expect(page.locator('#graph-ledger article')).to_have_count(2);states.append(snap())
+    page.reload();expect(page.locator('#graph-node')).to_have_value('github:openai/whisper');expect(page.locator('#graph-kind')).to_have_value('requires')
+    expect(page.locator('#graph-ledger article')).to_have_count(2)
+    with page.expect_download() as dl:page.locator('#graph-export').click()
+    exported=json.loads(Path(dl.value.path()).read_text())
+    assert len(exported['nodes'])==3 and len(exported['edges'])==2
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),width
+    axe_count=None
+    if axe:
+        page.add_script_tag(path=str(axe))
+        axe_count=page.evaluate("async()=> (await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>v.id).sort()")
+    page.locator('#graph-query').fill('not a supported relationship xyz')
+    expect(page.locator('#graph-empty')).to_be_visible();states.append(snap())
+    page.locator('#graph-reset').click();expect(page.locator('#graph-ledger article')).to_have_count(30)
+    page.locator('#graph-visual-grid button').first.click();expect(page.locator('#graph-node')).not_to_have_value('')
+    states.append(snap());assert not errors,errors
+    page.route('**/relations.json',lambda route:route.fulfill(status=200,content_type='application/json',body='{"schema_version":"1.0.0","nodes":[{"id":"github:private/not-public","type":"catalogue-tool","label":"Fake"}],"edges":[]}'))
+    page.reload();expect(page.locator('#graph-error')).to_be_visible();expect(page.locator('#graph-ledger article')).to_have_count(0)
+    page.close()
+    return states,exported,axe_count
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--candidate',type=Path,required=True);p.add_argument('--receipt',type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--candidate',type=Path,required=True);p.add_argument('--receipt',type=Path,required=True);p.add_argument('--widths',nargs='+',type=int,default=[320,360,390,768,1280]);a=p.parse_args()
     s1,url1=serve(ROOT);s2,url2=serve(a.candidate)
     results=[]
     try:
         with sync_playwright() as pw:
             browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
-            for width in (320,360,390,768,1280):
+            for width in a.widths:
                 axe=Path(os.environ['ATLAS_AXE_PATH']) if os.getenv('ATLAS_AXE_PATH') else None
                 baseline,bm,ba=exercise(browser,url1,width,axe=axe)
                 candidate,cm,ca=exercise(browser,url2,width,True,axe=axe)
                 assert baseline==candidate, f'result parity failed at width {width}'
                 assert ba==ca,(width,ba,ca)
-                results.append({'width':width,'scenario_states':len(candidate),'baseline':bm,'candidate':cm,'axe_baseline':ba,'axe_candidate':ca})
+                gb,gb_export,gb_axe=graph_exercise(browser,url1,width,axe=axe)
+                gc,gc_export,gc_axe=graph_exercise(browser,url2,width,True,axe=axe)
+                assert gb==gc and gb_export==gc_export and gb_axe==gc_axe, (width,'graph parity')
+                results.append({'width':width,'scenario_states':len(candidate),'graph_states':len(gc),'graph_export_parity':True,'graph_invalid_source_rejected':True,'baseline':bm,'candidate':cm,'axe_baseline':ba,'axe_candidate':ca,'graph_axe':gc_axe})
                 print('PASS',width,'result states',len(candidate),'axe',ca,flush=True)
             browser.close()
     finally:s1.shutdown();s2.shutdown()
-    a.receipt.write_text(json.dumps({'status':'BROWSER_PARITY_PASS','field_lcp_inp_cls':'NOT_MEASURED','lab_only':results},indent=2)+'\n')
+    summary={side:{route:{metric:statistics.median(m[metric] for z in results for m in z[side] if m['route']==route) for metric in ('lcp','cls','js')} for route in ('home','catalogue')} for side in ('baseline','candidate')}
+    a.receipt.write_text(json.dumps({'status':'BROWSER_PARITY_PASS','field_lcp_inp_cls':'NOT_MEASURED','lab_medians':summary,'lab_only':results},indent=2)+'\n')
 if __name__=='__main__':main()

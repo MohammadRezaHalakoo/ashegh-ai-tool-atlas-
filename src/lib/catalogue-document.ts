@@ -26,7 +26,24 @@ export function catalogueDocument(route:'index.html'|'tools/index.html') {
    cards.replaceChildren(frag);updateMetadata();
  }`;
   if (!doc[3].includes(old) || doc[3].split(old).length!==2) throw new Error('Catalogue renderer source drift: '+route);
-  const body=doc[3].replace(old,replacement).replace('syncView();\n</script>','window.addEventListener("atlas-react-ready",()=>render());\nsyncView();\n</script>');
+  const controls='AtlasUX.refreshPagination();updateAdvanced();restoreCardFocus(previous);';
+  const controlsReplacement=`AtlasUX.refreshPagination();updateAdvanced();
+  if(typeof window.AtlasReactTopics==='function'){
+   const group=Array.from(topics.querySelectorAll('button[data-category]')).map(b=>({key:b.dataset.category,label:b.textContent,active:b.getAttribute('aria-pressed')==='true'}));
+   window.AtlasReactTopics(topics,AtlasUX.text('Quick filters','فیلترهای سریع'),group,key=>{cat.value=cat.value===key?'':key;render(true)});
+  }
+  if(typeof window.AtlasReactPagination==='function'){
+   const a=AtlasUX.pageInfo();
+   window.AtlasReactPagination($('atlas-pagination'),{previous:AtlasUX.text('Previous','قبلی'),next:AtlasUX.text('Next','بعدی'),status:AtlasUX.text('Page '+a.page+' of '+a.pages,'صفحه '+a.page+' از '+a.pages),hasPrevious:a.page>1,hasNext:a.page<a.pages},changePage);
+  }
+  restoreCardFocus(previous);`;
+  if(!doc[3].includes(controls))throw Error('Catalogue control source drift');
+  const body=doc[3].replace(old,replacement).replace(controls,controlsReplacement)
+    .replace('id="cards" class="grid"','id="cards" class="grid" data-atlas-loading="1"')
+    .replace('const previous=captureCardFocus();','const previous=captureCardFocus();')
+    .replace('restoreCardFocus(previous);','cards.removeAttribute("data-atlas-loading");restoreCardFocus(previous);')
+    .replace("count.textContent=AtlasUX.text('Catalogue unavailable.'","cards.removeAttribute('data-atlas-loading');count.textContent=AtlasUX.text('Catalogue unavailable.'")
+    .replace('syncView();\n</script>','window.addEventListener("atlas-react-ready",()=>render());\nsyncView();\n</script>');
   if (!body.includes('atlas-react-ready')) throw new Error('Catalogue init source drift');
   return {head:doc[1],className:doc[2]||undefined,body};
 }
