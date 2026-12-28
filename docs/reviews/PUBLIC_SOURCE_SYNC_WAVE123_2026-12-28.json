@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-28",
+  "scope": "Independent public source-only educational interfaces, notebooks and charting documentary references; no runtime, services or approval.",
+  "records": [
+    {
+      "id": "github:d3/d3",
+      "canonical_repository": "d3/d3",
+      "repository_id": 943149,
+      "source_pin": "04628441044a8259892ea722146872eb7c58a41e",
+      "root_license": "ISC",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "cf409a546f5af0b535d2413069ba4bb5ee238592",
+          "bytes": 1216,
+          "sha256": "1a0ae703426b282df2102bb5944ed3dd56940759dadc416cf45dad83b1cd6f40"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a8918c41d974616d6c8d3e31d76af1923028083a",
+          "bytes": 731,
+          "sha256": "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Data-driven SVG, Canvas and HTML visualization reference; no browser runtime or third-party data review.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:jupyter-widgets/ipywidgets",
+      "canonical_repository": "jupyter-widgets/ipywidgets",
+      "repository_id": 34138622,
+      "source_pin": "8ada3542abe85fdc52e2bfeeecc07f8db351cb9c",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "8333dfc4c51799346d1697849c8cf45f1b99851f",
+          "bytes": 10016,
+          "sha256": "231421bbf9ca5f58b1a6ab0f0f7b241ca2bb48c43d1d0e667a880a2bdda6134f"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "deb2c38c8ecf6a0a88e5ad8cfdd42625dab32d05",
+          "bytes": 1513,
+          "sha256": "e5ac2be30b2bcefe330ee9e5ad7fe5b0d1156fecb3555fcaaa908a8d29f9fded"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Interactive notebook widget source reference; no notebook execution, data collection, widget trust or deployment tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:jupyterlab/jupyterlab",
+      "canonical_repository": "jupyterlab/jupyterlab",
+      "repository_id": 60374819,
+      "source_pin": "88e8203f85997960fa3f6f0a20b7eb7e6921bf49",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1b6521c29c5e3b96fb374450cde558c2e6387a4f",
+          "bytes": 10884,
+          "sha256": "f2a9d4e09ca81a79ffe7f21ca31cbb51d8e04cf0a801d638ae3f32c3317b67d3"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "5df16e6eb196ff092e4c7413e9a218fe3705f25c",
+          "bytes": 1518,
+          "sha256": "56b2e89eae0571033d778a9790872f17ee219c723b826399052522ddb94b2853"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Computational notebook workspace documentation; kernels, user data, extension permissions and deployment remain untested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:katex/katex",
+      "canonical_repository": "KaTeX/KaTeX",
+      "repository_id": 11195700,
+      "source_pin": "f74b146e3c211b0f72601324686a35d61eda5a6d",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "69214cc049ead7c3a4526cd80bad64e6e8754bfc",
+          "bytes": 6603,
+          "sha256": "d311f0a4eff7e11874d5e50cd5234a4eedfc471db65857f3203133e2382c8cc7"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "37c6433e3bedca7a97e08fe35d98582a5f7bac0c",
+          "bytes": 1107,
+          "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Web mathematical typesetting source reference; no browser execution or separate font and asset rights accepted.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:marimo-team/marimo",
+      "canonical_repository": "marimo-team/marimo",
+      "repository_id": 678526156,
+      "source_pin": "ac497c139e89cf8eb579cba346959c21897da8f4",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "4f9fd8140f314e171f38a9aa20882011b4c6d0e7",
+          "bytes": 16719,
+          "sha256": "94bb360b2959b035e69985268c68ab024e4f252c0f609e0b88d2878595cdfd55"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Reactive Python notebook interface for reproducible educational examples; no cell, agent, service or deployment tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:perspective-dev/perspective",
+      "canonical_repository": "perspective-dev/perspective",
+      "repository_id": 109291007,
+      "source_pin": "5227725056137d27c687f5862b0b09266942b6b4",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "292964ea515151b51b832495a29ced80208d9079",
+          "bytes": 12054,
+          "sha256": "15163d52cc513729c325f679eeee50025b8b044ff8a1afba1e4189a67633eaf9"
+        },
+        {
+          "path": "LICENSE.md",
+          "blob": "1ffb266a1a85fcec1a520583683928a242366aaa",
+          "bytes": 10541,
+          "sha256": "4339a06f638aa50ed33dbca17b29d8f397b6072837724054726e8c94f9ffe23b"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Interactive tabular visualization and analytics component; no stream or dataset connection tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:plotly/dash",
+      "canonical_repository": "plotly/dash",
+      "repository_id": 33702544,
+      "source_pin": "c9219b6d974ce070eddf738cab3c347a68dabd3b",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "bc69274825451fd20aab842ac019673818455817",
+          "bytes": 6489,
+          "sha256": "806a4b3ed68667ff40a07699c8ddae733cab5945202b68453a349d3979ec4c83"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2c4d2c3116933473b9958470e6c28d5db860cb46",
+          "bytes": 1086,
+          "sha256": "527533b931f0eb1bbf6ecf2b2c0927a57de0967601eb41cd682946a3578cd696"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Python framework for analytical application and dashboard interfaces; no service or deployment tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:plotly/plotly.js",
+      "canonical_repository": "plotly/plotly.js",
+      "repository_id": 45646037,
+      "source_pin": "a7d7ccfaeac602dff5180cbeadbb8fd201fbfe29",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "03b8b4bc431ccbaa27b53f558d3e460e8b5f1275",
+          "bytes": 11185,
+          "sha256": "121d6a16b3c3ddfbde25b6ac7c8fd7a587eb19f95baa8ee0433db900c5d40ca4"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "13ffac3c942fd6f6e8af7d4e58860bb306db3e2f",
+          "bytes": 1086,
+          "sha256": "8c45d9eaf50c2f72dd9c7ab9ef440788ba58a3538484b5c51c1f17d5128752e7"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Interactive browser charting components for labeled visual examples; no dependency, chart-data or runtime checks.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:vega/altair",
+      "canonical_repository": "vega/altair",
+      "repository_id": 42757577,
+      "source_pin": "0808580a6143b533a8358df701f9663ece6f4153",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a74d66bb799de90c70b15a6c9de5d82202a3183c",
+          "bytes": 6507,
+          "sha256": "8b46105179a57eaaee03a3b137518a22ed50e984074b9de2a8d02e6748da04ca"
+        },
+        {
+          "path": "LICENSE",
+          "blob": "da22983b8c331c6171ab33d79b936c4c0720810d",
+          "bytes": 1497,
+          "sha256": "648332da6631555f71f18305b96e9a2c409e73d73613b6c96587cdc0a449e054"
+        }
+      ],
+      "evidence_state": "FRESH_PINNED_BYTES_HASH_MATCHED",
+      "review_note": "Declarative Python visualization specification reference; no notebook, renderer or datasets executed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}

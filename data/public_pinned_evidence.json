@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2040,
-    "pinned_records": 2006,
-    "pinned_documentation": 1931,
-    "pinned_root_terms": 2005,
-    "single_reported_root_label": 1921,
+    "public_catalogue": 2049,
+    "pinned_records": 2015,
+    "pinned_documentation": 1940,
+    "pinned_root_terms": 2014,
+    "single_reported_root_label": 1930,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2085,
+    "accepted_receipt_rows": 2094,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2853,
-    "receipts": 158,
+    "receipt_rows": 2862,
+    "receipts": 159,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -17242,6 +17242,44 @@
             "path": "LICENSE",
             "url": "https://github.com/d2k-klin/reelhive/blob/b5be78282d697a1fa345cbcba8dec3b597ff2c3a/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:d3/d3",
+      "source_pin": "04628441044a8259892ea722146872eb7c58a41e",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/d3/d3/blob/04628441044a8259892ea722146872eb7c58a41e/README.md",
+          "blob_sha": "cf409a546f5af0b535d2413069ba4bb5ee238592"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "ISC",
+        "reported_labels": [
+          "ISC"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/d3/d3/blob/04628441044a8259892ea722146872eb7c58a41e/LICENSE",
+            "blob_sha": "a8918c41d974616d6c8d3e31d76af1923028083a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -34714,6 +34752,82 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:jupyter-widgets/ipywidgets",
+      "source_pin": "8ada3542abe85fdc52e2bfeeecc07f8db351cb9c",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/jupyter-widgets/ipywidgets/blob/8ada3542abe85fdc52e2bfeeecc07f8db351cb9c/README.md",
+          "blob_sha": "8333dfc4c51799346d1697849c8cf45f1b99851f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "BSD-3-Clause",
+        "reported_labels": [
+          "BSD-3-Clause"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/jupyter-widgets/ipywidgets/blob/8ada3542abe85fdc52e2bfeeecc07f8db351cb9c/LICENSE",
+            "blob_sha": "deb2c38c8ecf6a0a88e5ad8cfdd42625dab32d05"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:jupyterlab/jupyterlab",
+      "source_pin": "88e8203f85997960fa3f6f0a20b7eb7e6921bf49",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/jupyterlab/jupyterlab/blob/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/README.md",
+          "blob_sha": "1b6521c29c5e3b96fb374450cde558c2e6387a4f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "BSD-3-Clause",
+        "reported_labels": [
+          "BSD-3-Clause"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/jupyterlab/jupyterlab/blob/88e8203f85997960fa3f6f0a20b7eb7e6921bf49/LICENSE",
+            "blob_sha": "5df16e6eb196ff092e4c7413e9a218fe3705f25c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:jupyterlite/jupyterlite",
       "source_pin": "9d0816dfc5b59a5905ec971998616730ce4f579e",
       "receipt_date": "2026-12-28",
@@ -35844,6 +35958,44 @@
             "path": "LICENSE-text",
             "url": "https://github.com/kasunben/sinhala-llm-landscape/blob/d1db36984ea0eb8dfe0cc67b416063c11ecc0aa8/LICENSE-text",
             "blob_sha": "757fc81200c496cc962f5c3117bb824a88e74da6"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:katex/katex",
+      "source_pin": "f74b146e3c211b0f72601324686a35d61eda5a6d",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/KaTeX/KaTeX/blob/f74b146e3c211b0f72601324686a35d61eda5a6d/README.md",
+          "blob_sha": "69214cc049ead7c3a4526cd80bad64e6e8754bfc"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/KaTeX/KaTeX/blob/f74b146e3c211b0f72601324686a35d61eda5a6d/LICENSE",
+            "blob_sha": "37c6433e3bedca7a97e08fe35d98582a5f7bac0c"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -43077,6 +43229,44 @@
             "path": "LICENSE",
             "url": "https://github.com/margincode-dev/open-margincode/blob/8deb9113e5521354937372a418108072bccc26fb/LICENSE",
             "blob_sha": "004addda91b568caaa26153bf716c9cf086e232e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:marimo-team/marimo",
+      "source_pin": "ac497c139e89cf8eb579cba346959c21897da8f4",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/marimo-team/marimo/blob/ac497c139e89cf8eb579cba346959c21897da8f4/README.md",
+          "blob_sha": "4f9fd8140f314e171f38a9aa20882011b4c6d0e7"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/marimo-team/marimo/blob/ac497c139e89cf8eb579cba346959c21897da8f4/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -54233,6 +54423,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:perspective-dev/perspective",
+      "source_pin": "5227725056137d27c687f5862b0b09266942b6b4",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/perspective-dev/perspective/blob/5227725056137d27c687f5862b0b09266942b6b4/README.md",
+          "blob_sha": "292964ea515151b51b832495a29ced80208d9079"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE.md",
+            "url": "https://github.com/perspective-dev/perspective/blob/5227725056137d27c687f5862b0b09266942b6b4/LICENSE.md",
+            "blob_sha": "1ffb266a1a85fcec1a520583683928a242366aaa"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:petercorke/robotics-toolbox-python",
       "source_pin": "8a66a1787d1e561d55ee3d2f2bedc15a444496e7",
       "receipt_date": "2026-12-21",
@@ -55128,6 +55356,82 @@
             "path": "LICENSE",
             "url": "https://github.com/PlainSightX/geo-agent/blob/3cf8d4b2a1ddf68e813ddc264f3992fc26803ea2/LICENSE",
             "blob_sha": "c7923968225d605732d87a328957cb3caa677643"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:plotly/dash",
+      "source_pin": "c9219b6d974ce070eddf738cab3c347a68dabd3b",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/plotly/dash/blob/c9219b6d974ce070eddf738cab3c347a68dabd3b/README.md",
+          "blob_sha": "bc69274825451fd20aab842ac019673818455817"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/plotly/dash/blob/c9219b6d974ce070eddf738cab3c347a68dabd3b/LICENSE",
+            "blob_sha": "2c4d2c3116933473b9958470e6c28d5db860cb46"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:plotly/plotly.js",
+      "source_pin": "a7d7ccfaeac602dff5180cbeadbb8fd201fbfe29",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/plotly/plotly.js/blob/a7d7ccfaeac602dff5180cbeadbb8fd201fbfe29/README.md",
+          "blob_sha": "03b8b4bc431ccbaa27b53f558d3e460e8b5f1275"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/plotly/plotly.js/blob/a7d7ccfaeac602dff5180cbeadbb8fd201fbfe29/LICENSE",
+            "blob_sha": "13ffac3c942fd6f6e8af7d4e58860bb306db3e2f"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -70574,6 +70878,44 @@
             "path": "LICENSE",
             "url": "https://github.com/VectifyAI/PageIndex/blob/d6edcddf39900033d955002a8afb56d9347b58a3/LICENSE",
             "blob_sha": "c9081e44901e1584a323377a072f29efb997d718"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:vega/altair",
+      "source_pin": "0808580a6143b533a8358df701f9663ece6f4153",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/vega/altair/blob/0808580a6143b533a8358df701f9663ece6f4153/README.md",
+          "blob_sha": "a74d66bb799de90c70b15a6c9de5d82202a3183c"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "BSD-3-Clause",
+        "reported_labels": [
+          "BSD-3-Clause"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/vega/altair/blob/0808580a6143b533a8358df701f9663ece6f4153/LICENSE",
+            "blob_sha": "da22983b8c331c6171ab33d79b936c4c0720810d"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
