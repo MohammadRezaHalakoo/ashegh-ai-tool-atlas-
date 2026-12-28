@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2034,
-    "pinned_records": 2000,
-    "pinned_documentation": 1925,
-    "pinned_root_terms": 1999,
-    "single_reported_root_label": 1915,
+    "public_catalogue": 2040,
+    "pinned_records": 2006,
+    "pinned_documentation": 1931,
+    "pinned_root_terms": 2005,
+    "single_reported_root_label": 1921,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2079,
+    "accepted_receipt_rows": 2085,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2847,
-    "receipts": 157,
+    "receipt_rows": 2853,
+    "receipts": 158,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -630,6 +630,44 @@
             "path": "LICENSE",
             "url": "https://github.com/51bodila/all-uncensored-ai/blob/c16c1dc50e15bd20ef69f8ce6bc60c0affdf9832/LICENSE",
             "blob_sha": "b44e16cbe08c0d3b8531b05d9b1ac4b241a2967e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:51bodila/quant-trading-math",
+      "source_pin": "19e52378e8ac499bd833d51c35bb6efbadf4315c",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+          "blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/LICENSE",
+            "blob_sha": "9ae53428270f3d4f94372028f259c15fff3e571a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -6738,6 +6776,44 @@
             "path": "LICENSE",
             "url": "https://github.com/anthropics/claude-quickstarts/blob/e8af19b80b483eb805b54e1559a3498a32006535/LICENSE",
             "blob_sha": "e0d914d8c81feba1a081620902f8c4877ad6313d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:anthropics/financial-services",
+      "source_pin": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/README.md",
+          "blob_sha": "5c203c0ea8f19361b447c7f9592f4658b33b5fae"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
+            "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -19385,6 +19461,44 @@
             "path": "NOTICE",
             "url": "https://github.com/dfch/biz.dfch.SpecMgr/blob/9d6a8d2d027a7b57efde7e4976cda198565a2fc4/NOTICE",
             "blob_sha": "4853f14fea256566d61603e7e447f29bcd6f4021"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:dgunning/edgartools",
+      "source_pin": "fae502bcbdf8d729dc8fa99dafc65c7484afd6bd",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/dgunning/edgartools/blob/fae502bcbdf8d729dc8fa99dafc65c7484afd6bd/README.md",
+          "blob_sha": "a4ea3cc75b744f47d40ecaa2ca1cfff745931cfd"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE.txt",
+            "url": "https://github.com/dgunning/edgartools/blob/fae502bcbdf8d729dc8fa99dafc65c7484afd6bd/LICENSE.txt",
+            "blob_sha": "dc9079e0ebc14cc9432b5070a8a23267a399667e"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -32451,6 +32565,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:jammyfu/open-game-skills",
+      "source_pin": "cdd133e8fd71b45fb519c49cd3532b1bed3ec83c",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/jammyfu/open-game-skills/blob/cdd133e8fd71b45fb519c49cd3532b1bed3ec83c/README.md",
+          "blob_sha": "fbdff6a5d285bbec993a7f53914e8af326a586b8"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/jammyfu/open-game-skills/blob/cdd133e8fd71b45fb519c49cd3532b1bed3ec83c/LICENSE",
+            "blob_sha": "4dc60b54893a7f9957aadc02f86f5e98fc2c1235"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:jan-bogaerts/md2",
       "source_pin": "5ea922e3e9e6c9596911be458485f0e5b0141f68",
       "receipt_date": "2026-12-24",
@@ -33050,6 +33202,44 @@
             "path": "LICENSE",
             "url": "https://github.com/jesdga95/basalt/blob/c65088338e25a5448d5ffef9cd8116410db32498/LICENSE",
             "blob_sha": "2edc883b8c1ff7a2538a04678b91ec078e33365d"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:jesse-ai/jesse",
+      "source_pin": "84008032798fbb0a02da6297827f52d530da869f",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/jesse-ai/jesse/blob/84008032798fbb0a02da6297827f52d530da869f/README.md",
+          "blob_sha": "0febd17ca80af10455646cfd2617737a37b02bcf"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/jesse-ai/jesse/blob/84008032798fbb0a02da6297827f52d530da869f/LICENSE",
+            "blob_sha": "436d9edffaf3dbcb9099c02d82370a21a130da46"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -62093,6 +62283,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Shixi216/aiquant-lite/blob/1905bbb704b662415dd6a1459d57a7c7e6cb79aa/LICENSE",
             "blob_sha": "247fa409fc391e13e1e050d761f7b5c2025469df"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "source_pin": "67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+      "receipt_date": "2026-12-28",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_WAVE122_2026-12-28.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/shiyu-coder/Kronos/blob/67b630e67f6a18c9e9be918d9b4337c960db1e9a/README.md",
+          "blob_sha": "faffa1578cf0172f6b88f5db8a9b1205668ffef1"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/shiyu-coder/Kronos/blob/67b630e67f6a18c9e9be918d9b4337c960db1e9a/LICENSE",
+            "blob_sha": "88b04125e828241d8aada64bfe7f700bb03bcef8"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
