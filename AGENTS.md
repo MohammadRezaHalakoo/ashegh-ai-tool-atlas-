@@ -609,3 +609,7 @@ Existing canonical Atlas home now has a progressive React + TypeScript Studio wi
 ## 2026-12-29 — Nineteen follow-on documentary tooling references
 
 Nineteen independently pinned source-only references, 42 official source document byte hashes, candidate 2,084 unique IDs against 3,500 target. Existing 2,065 entries unchanged. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_TOOLING_FOLLOWON_2026-12-29.json. Dagster symlink target exact; ONNX/Arrow bundled notice and uv dual root terms retained. No install, runtime, dependency, data, service, commercial or security acceptance; no private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
+
+## 2026-12-29 — Four owner media-workflow documentary references
+
+Four independently pinned official source-only references, 10 exact source document hashes, candidate 2,088 unique IDs against 3,500 target. Existing 2,084 entries unchanged. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_OWNER_MEDIA_2026-12-29.json. Pragma film/clips/characters/music/stems excluded; Odysseus code MIT and project-held content CC BY4.0 with attribution/no third-party rights; face consent and optional external fees not verified. No media copied or generation, install/runtime, external services, dependency, commercial or security clearance. No private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.

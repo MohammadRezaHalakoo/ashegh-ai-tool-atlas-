@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2084,
-    "pinned_records": 2050,
-    "pinned_documentation": 1975,
-    "pinned_root_terms": 2049,
-    "single_reported_root_label": 1965,
+    "public_catalogue": 2088,
+    "pinned_records": 2054,
+    "pinned_documentation": 1979,
+    "pinned_root_terms": 2053,
+    "single_reported_root_label": 1969,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2130,
+    "accepted_receipt_rows": 2134,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2898,
-    "receipts": 168,
+    "receipt_rows": 2902,
+    "receipts": 169,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -14174,6 +14174,44 @@
             "path": "LICENSE",
             "url": "https://github.com/charlie947/social-media-skills/blob/10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b/LICENSE",
             "blob_sha": "82feab771185584190c5050ffc244a22cdd6f4f9"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:charliedreemur/anyone3d",
+      "source_pin": "d018c7d8dbb6cc97aa5fa71e345fc4a360fb877c",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_OWNER_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/CharlieDreemur/Anyone3D/blob/d018c7d8dbb6cc97aa5fa71e345fc4a360fb877c/README.md",
+          "blob_sha": "f168121216c0398504d8c5739eced78d5289429c"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/CharlieDreemur/Anyone3D/blob/d018c7d8dbb6cc97aa5fa71e345fc4a360fb877c/LICENSE",
+            "blob_sha": "e6bfba0db903aa58fdd1f4f0a4809a4a0f55236f"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -57312,6 +57350,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:prithvi-web/cinematic-city-blender",
+      "source_pin": "e507bb439a4e7f8b549265dad5738ed6b8b5b3d0",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_OWNER_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/Prithvi-Web/cinematic-city-blender/blob/e507bb439a4e7f8b549265dad5738ed6b8b5b3d0/README.md",
+          "blob_sha": "51d59a6bf987aeb13d6ece88276358639637b776"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/Prithvi-Web/cinematic-city-blender/blob/e507bb439a4e7f8b549265dad5738ed6b8b5b3d0/LICENSE",
+            "blob_sha": "d281abebbf8016983928c6dfcf06111f115f7c81"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:privatekey7/ru-ai-channels",
       "source_pin": "86b70eb399bb828f34a59007f5d639cc6ded62f2",
       "receipt_date": "2026-12-24",
@@ -63683,6 +63759,57 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:shihaanhussain/odysseus",
+      "source_pin": "9ab5ec7aa5043edb31d5bfddc1750f3647cbe5e7",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_OWNER_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/shihaanhussain/odysseus/blob/9ab5ec7aa5043edb31d5bfddc1750f3647cbe5e7/README.md",
+          "blob_sha": "e41de9fddf4e43329a990a1af936983a4ed18d38"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT code; CC BY 4.0 content",
+        "reported_labels": [
+          "MIT code; CC BY 4.0 content"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/shihaanhussain/odysseus/blob/9ab5ec7aa5043edb31d5bfddc1750f3647cbe5e7/LICENSE",
+            "blob_sha": "a5acd688afddcfcd478b10614be81ce44ae34095"
+          },
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE-CONTENT.md",
+            "url": "https://github.com/shihaanhussain/odysseus/blob/9ab5ec7aa5043edb31d5bfddc1750f3647cbe5e7/LICENSE-CONTENT.md",
+            "blob_sha": "bc19fdac0a74326dcd4902dfc4bc1de4cc58d2ef"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [
+        {
+          "kind": "other_root_document",
+          "path": "CREDITS.md",
+          "url": "https://github.com/shihaanhussain/odysseus/blob/9ab5ec7aa5043edb31d5bfddc1750f3647cbe5e7/CREDITS.md",
+          "blob_sha": "847279b5cda800b22214f95ea8155f7d4439f117"
+        }
+      ],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:shirodoromoto/amenbo",
       "source_pin": "788e4af671b728d20c0327ca2efdb3d9370b2689",
       "receipt_date": "2026-12-24",
@@ -67494,6 +67621,44 @@
             "path": "NOTICE",
             "url": "https://github.com/Syraxius/vramshift-unified-memory/blob/f456105ff6a2231efd25cd208bdd0a284ee173e9/NOTICE",
             "blob_sha": "70636a7b659898300767d72b66a2a20db889934a"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:systoai-design/astra-animation",
+      "source_pin": "a98742e1ba8f0e2a7da9d93cea3e846b8619a0f3",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_OWNER_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/systoai-design/astra-animation/blob/a98742e1ba8f0e2a7da9d93cea3e846b8619a0f3/README.md",
+          "blob_sha": "931d1e1f85a8dbbcc049420218da48d712a37bd8"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT (code only)",
+        "reported_labels": [
+          "MIT (code only)"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/systoai-design/astra-animation/blob/a98742e1ba8f0e2a7da9d93cea3e846b8619a0f3/LICENSE",
+            "blob_sha": "ee29f6e3fd6f05f918f5bc010ffc94981ff9a279"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

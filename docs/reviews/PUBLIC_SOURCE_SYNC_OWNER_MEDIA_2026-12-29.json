@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-29",
+  "scope": "Four owner media-workflow source-only official references; 10 exact pinned document hashes; no media copied, external services, install/runtime, generation or rights clearance.",
+  "records": [
+    {
+      "id": "github:charliedreemur/anyone3d",
+      "canonical_repository": "CharlieDreemur/Anyone3D",
+      "repository_id": 1497710712,
+      "source_pin": "d018c7d8dbb6cc97aa5fa71e345fc4a360fb877c",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f168121216c0398504d8c5739eced78d5289429c",
+          "sha256": "445fd8d521dc78939f4851daec71c27ca5b5de8450f1d15f40cc44028bda84ee",
+          "bytes": 6586
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e6bfba0db903aa58fdd1f4f0a4809a4a0f55236f",
+          "sha256": "83d2e609b18d767db9b25bde9df964b6eee7e6cfdda0db8475e8aee86e13c6fd",
+          "bytes": 1071
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Portrait-to-3D head workflow source reference; optional external model/mesh services may cost money; no account or service calls, real likeness/face consent, data or generated output rights verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:prithvi-web/cinematic-city-blender",
+      "canonical_repository": "Prithvi-Web/cinematic-city-blender",
+      "repository_id": 1498756514,
+      "source_pin": "e507bb439a4e7f8b549265dad5738ed6b8b5b3d0",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "51d59a6bf987aeb13d6ece88276358639637b776",
+          "sha256": "7e8c1ab49eab84ec28537f74baf8713f2962f214dc4d20cb5562ba3a30b82d5c",
+          "bytes": 15447
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d281abebbf8016983928c6dfcf06111f115f7c81",
+          "sha256": "df143ad6509dc75dd26fe4a9c0ee959fe0d32cdbbccac089e555770ea7184e76",
+          "bytes": 1096
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Procedural city-geometry and cinematic Blender workflow documentary reference; use only independently original geometry and assets, no example footage, downloaded media, music or runtime rights approval.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:shihaanhussain/odysseus",
+      "canonical_repository": "shihaanhussain/odysseus",
+      "repository_id": 1481614934,
+      "source_pin": "9ab5ec7aa5043edb31d5bfddc1750f3647cbe5e7",
+      "root_license": "MIT code; CC BY 4.0 content",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e41de9fddf4e43329a990a1af936983a4ed18d38",
+          "sha256": "80a40cf78cb3bf2d56222872fa17b01f2c41ef3f5cc82a593f96b887e3229574",
+          "bytes": 19316
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a5acd688afddcfcd478b10614be81ce44ae34095",
+          "sha256": "f45e1e7881c783faf92522cdb8b6320fad87e189db503a16bea11c9fa7044584",
+          "bytes": 1293
+        },
+        {
+          "path": "LICENSE-CONTENT.md",
+          "blob": "bc19fdac0a74326dcd4902dfc4bc1de4cc58d2ef",
+          "sha256": "b7e2ae962ff93121a28d3d00478983f7453e2ba6f03a36c46f82a0f39035d4a2",
+          "bytes": 697
+        },
+        {
+          "path": "CREDITS.md",
+          "blob": "847279b5cda800b22214f95ea8155f7d4439f117",
+          "sha256": "2d66fa078de83ce69c08c9586d0102b79e5d7b9589e44a2c9a3c0d1523616a53",
+          "bytes": 30716
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Video workflow/style-library source reference; project-held text/prompt/picture rights are CC BY 4.0 with credit and change notices; no third-party names, trademarks, characters, likenesses or music rights; no generation/service/runtime tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:systoai-design/astra-animation",
+      "canonical_repository": "systoai-design/astra-animation",
+      "repository_id": 1497779742,
+      "source_pin": "a98742e1ba8f0e2a7da9d93cea3e846b8619a0f3",
+      "root_license": "MIT (code only)",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "931d1e1f85a8dbbcc049420218da48d712a37bd8",
+          "sha256": "a56a3d159d98bc7f6f9677d19f727a8e9b6ee1286ff9580ce6356674e63df7e5",
+          "bytes": 20695
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ee29f6e3fd6f05f918f5bc010ffc94981ff9a279",
+          "sha256": "cf481abf68a8e9378d0cb9586ffa2ef66a87b3cca0df9bf616f07d7882e40117",
+          "bytes": 1404
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Motion direction skill source reference; Pragma brand film, frames, clips, characters, soundtrack, mixes and stems explicitly excluded from reuse; no external service, install, media generation or copyright clearance.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
