@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2057,
-    "pinned_records": 2023,
-    "pinned_documentation": 1948,
-    "pinned_root_terms": 2022,
-    "single_reported_root_label": 1938,
+    "public_catalogue": 2065,
+    "pinned_records": 2031,
+    "pinned_documentation": 1956,
+    "pinned_root_terms": 2030,
+    "single_reported_root_label": 1946,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2103,
+    "accepted_receipt_rows": 2111,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2871,
-    "receipts": 166,
+    "receipt_rows": 2879,
+    "receipts": 167,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -12159,6 +12159,44 @@
             "path": "LICENSE",
             "url": "https://github.com/borhanibarbod/NAFNet-Alpha/blob/5d3dc7eb2f6a78d83957d218c56e37ae920bdaab/LICENSE",
             "blob_sha": "791fdcb4f91d61fe3d0877c14fbb812e377dc9b4"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:boringmarketer/boring-marketing-skills",
+      "source_pin": "bd5aaedab44368d76326d98d488697158b886679",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/README.md",
+          "blob_sha": "dd54dde42edaaaacdcae9a77506132316be98e1a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/boringmarketer/boring-marketing-skills/blob/bd5aaedab44368d76326d98d488697158b886679/LICENSE",
+            "blob_sha": "dea89a6a74cd892f1c77db976b6adc5dcb886696"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -25817,6 +25855,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:getzep/graphiti",
+      "source_pin": "dddb835bc26cfe84eec5d9e83816bf904bf06f68",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/getzep/graphiti/blob/dddb835bc26cfe84eec5d9e83816bf904bf06f68/README.md",
+          "blob_sha": "ca6a1753367aba2386d585155c69781c0af1a5cf"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/getzep/graphiti/blob/dddb835bc26cfe84eec5d9e83816bf904bf06f68/LICENSE",
+            "blob_sha": "5feb0d9d299a1107adfa8331306b13cc0eff2d78"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:ggml-org/whisper.cpp",
       "source_pin": "c331e9ca30b539cb5104150cabd654b6d6cd011c",
       "receipt_date": "2026-12-21",
@@ -30108,6 +30184,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:huggingface/accelerate",
+      "source_pin": "377d83314a4221b165269ee25cee276f1058825e",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/huggingface/accelerate/blob/377d83314a4221b165269ee25cee276f1058825e/README.md",
+          "blob_sha": "344d31807fcb44ec034e2606233b7845b7b28942"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/huggingface/accelerate/blob/377d83314a4221b165269ee25cee276f1058825e/LICENSE",
+            "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:huggingface/diffusers",
       "source_pin": "0a0bdb377aa7716a1f5033faaa370c088f6903a8",
       "receipt_date": "2026-12-20",
@@ -30172,6 +30286,44 @@
             "path": "LICENSE",
             "url": "https://github.com/huggingface/paperswithcode/blob/5238c4b4d009be55a1e6382f88abbca70c80208c/LICENSE",
             "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:huggingface/trl",
+      "source_pin": "ae51994f0b86a221426c3aa493896ca88f9b5f98",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/huggingface/trl/blob/ae51994f0b86a221426c3aa493896ca88f9b5f98/README.md",
+          "blob_sha": "a78e879233d95399c8ff1c7a355eca28e6883b12"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/huggingface/trl/blob/ae51994f0b86a221426c3aa493896ca88f9b5f98/LICENSE",
+            "blob_sha": "f577b7741dfb5c6af119f250971549dd7750acb9"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -53964,6 +54116,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:papapitufo/atlas",
+      "source_pin": "392e75ed76d45ae051cda3636285b52426644fe0",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/papapitufo/atlas/blob/392e75ed76d45ae051cda3636285b52426644fe0/README.md",
+          "blob_sha": "97298551ae35a675364546b7ac6e22a906dca89a"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/papapitufo/atlas/blob/392e75ed76d45ae051cda3636285b52426644fe0/LICENSE",
+            "blob_sha": "3adb989bb311cb02933a7a0da7ca74ae5f29a0e6"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:paperclipai/paperclip",
       "source_pin": "c5baa10ae6579a0066cde81570e3e41342882281",
       "receipt_date": "2026-12-20",
@@ -56374,6 +56564,82 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:prefecthq/fastmcp",
+      "source_pin": "19e012a3e8e568a062f57dc738da18309a875ce2",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/PrefectHQ/fastmcp/blob/19e012a3e8e568a062f57dc738da18309a875ce2/README.md",
+          "blob_sha": "2959aefb0ba83b84c2ed5a47e8e17fbb5db6f93f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/PrefectHQ/fastmcp/blob/19e012a3e8e568a062f57dc738da18309a875ce2/LICENSE",
+            "blob_sha": "f49a4e16e68b128803cc2dcea614603632b04eac"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:prefecthq/prefect",
+      "source_pin": "74c03a73e04ee5e84e4ee716683156a515dc0f91",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/PrefectHQ/prefect/blob/74c03a73e04ee5e84e4ee716683156a515dc0f91/README.md",
+          "blob_sha": "95f2bfa8a02f6bf45ed4ee32e1db57dba73b035d"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/PrefectHQ/prefect/blob/74c03a73e04ee5e84e4ee716683156a515dc0f91/LICENSE",
+            "blob_sha": "8a8f20eedc6c4c32a671d51b12a46a543e27f1eb"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:previtlab/suno-lyrics-skill",
       "source_pin": "4e42c1fff5db4bfd937980f780cc4883591a7a5f",
       "receipt_date": "2026-12-24",
@@ -56771,6 +57037,44 @@
             "path": "LICENSE",
             "url": "https://github.com/purpleeddy/cue-thread/blob/880c78a3c843220c5a3d2fa6785c7ae49117b537/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:pydantic/pydantic-ai",
+      "source_pin": "b42b996f804999c2759b7ae6785bd5850151d9eb",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_TOOLING_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/pydantic/pydantic-ai/blob/b42b996f804999c2759b7ae6785bd5850151d9eb/README.md",
+          "blob_sha": "785c5e91fa8b9d22970f49829e40b08522ac1e80"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/b42b996f804999c2759b7ae6785bd5850151d9eb/LICENSE",
+            "blob_sha": "1bf1f55e6d1736b499ded961ec6b94bfebb17aec"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

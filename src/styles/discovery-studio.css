@@ -25,3 +25,20 @@
 }
 .atlas-studio-shell .brand,.atlas-studio-shell .brand strong{color:#183e31}
 .atlas-studio-shell .brand small{color:#53675d}
+/* Stable two-column intent grid and mobile hero reserve across SSR language/font hydration. */
+@media(max-width:560px){
+.atlas-studio-shell .discovery-hero{min-block-size:clamp(540px,calc(894px - 90vw),610px);align-content:start}
+.atlas-studio-shell .task-pills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(44px,auto)}
+.atlas-studio-shell .task-pills button{width:100%;overflow-wrap:anywhere;white-space:normal}
+.atlas-studio-shell .results-toolbar{min-block-size:95px;align-items:start}
+}
+@media(max-width:360px){
+.atlas-studio-shell .discovery-hero{min-block-size:630px}
+.atlas-studio-shell .hero-text h1{min-block-size:2.56em}
+.atlas-studio-shell .hero-text p:not(.kicker){min-block-size:5.25em}
+}
+
+/* Locale is selected by the prepaint document language, before React hydrates. */
+.atlas-studio-shell .studio-bi [lang=fa]{display:none}
+html[lang=fa] .atlas-studio-shell .studio-bi [lang=en]{display:none}
+html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
