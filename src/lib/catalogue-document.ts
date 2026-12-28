@@ -56,12 +56,13 @@ export function catalogueDocument(route:'index.html'|'tools/index.html') {
     const panel=`<section class="atlas-motion-panel" id="atlas-catalogue-progress" aria-labelledby="atlas-progress-heading">
       <h2 id="atlas-progress-heading" ${pair('Public catalogue · current count','کاتالوگ عمومی · تعداد فعلی')}</h2>
       <p class="atlas-motion-stats"><strong id="atlas-motion-count">${count.toLocaleString('en-US')}</strong> <span ${pair('source-linked tools','ابزار دارای پیوند منبع')}</span><span ${pair(categories+' categories',categories+' دسته')}</span></p>
-      <progress class="atlas-motion-track" id="atlas-motion-progress" value="${Math.min(count,target)}" max="${target}" aria-labelledby="atlas-progress-heading" aria-describedby="atlas-progress-note">${count} / ${target}</progress>
+      <progress class="sr-only" id="atlas-motion-progress" value="${Math.min(count,target)}" max="${target}" aria-labelledby="atlas-progress-heading" aria-describedby="atlas-progress-note">${count} / ${target}</progress>
+      <svg class="atlas-measure" data-atlas-measure viewBox="0 0 1000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="atlas-measure-track" width="1000" height="10"/><rect class="atlas-measure-fill" width="${Math.min(count/target,1)*1000}" height="10"/></svg>
       <p class="help" id="atlas-progress-note" ${pair('Goal: '+target.toLocaleString('en-US')+' · '+remaining.toLocaleString('en-US')+' remaining. Current public reference count, not a forecast or runtime test.','هدف: '+target+' · باقی‌مانده: '+remaining+'؛ شمار فعلی منابع عمومی، نه پیش‌بینی یا آزمون اجرا.')}</p>
     </section>`;
     if(!body.includes('<div class="home-task-grid">'))throw Error('Dashboard insertion point changed');
     body=body.replace('<div class="home-task-grid">',panel+'<div class="home-task-grid">');
-    head+='<link rel="stylesheet" href="assets/atlas-motion.css">';
+    head+='<link rel="stylesheet" href="assets/atlas-motion.css"><script src="assets/atlas-motion.js" defer></script>';
   }
   return {head,className:doc[2]||undefined,body};
 }

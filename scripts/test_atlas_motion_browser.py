@@ -27,7 +27,14 @@ def main():
                     def no_overflow():assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),(width,preference,page.url)
                     page.goto(url+'?lang=en')
                     progress=page.locator('#atlas-motion-progress')
-                    expect(progress).to_be_visible()
+                    visual=page.locator('#atlas-catalogue-progress .atlas-measure')
+                    expect(visual).to_be_visible()
+                    visual.scroll_into_view_if_needed()
+                    if preference=='no-preference':expect(visual).to_have_attribute('data-motion-visible','true')
+                    else:assert visual.get_attribute('data-motion-visible') is None
+                    fill=visual.locator('.atlas-measure-fill')
+                    assert abs(float(fill.get_attribute('width'))-min(len(items)/3500,1)*1000)<.00001
+                    assert fill.evaluate('(e)=>getComputedStyle(e).animationName')==('none' if preference=='reduce' else 'atlas-measure-reveal')
                     assert int(progress.get_attribute('value'))==min(len(items),3500)
                     assert progress.get_attribute('max')=='3500'
                     assert page.locator('#atlas-motion-count').inner_text().replace(',','')==str(len(items))
@@ -45,6 +52,11 @@ def main():
                     page.goto(url+'ecosystem/index.html')
                     values=page.locator('.atlas-taxonomy-bars li').evaluate_all('(xs)=>xs.map(x=>[x.querySelector("a").textContent,+x.querySelector("progress").value,+x.querySelector("progress").max])')
                     assert values==[[name,count,len(items)] for name,count in top],values
+                    chart=page.locator('.atlas-taxonomy-bars .atlas-measure').first;chart.scroll_into_view_if_needed()
+                    if preference=='no-preference':expect(chart).to_have_attribute('data-motion-visible','true')
+                    else:assert chart.get_attribute('data-motion-visible') is None
+                    assert abs(float(chart.locator('.atlas-measure-fill').get_attribute('width'))-top[0][1]/len(items)*1000)<.00001
+                    assert chart.locator('.atlas-measure-fill').evaluate('(e)=>getComputedStyle(e).animationName')==('none' if preference=='reduce' else 'atlas-measure-reveal')
                     no_overflow()
                     link=page.locator('.atlas-taxonomy-bars a').first;link.focus();page.keyboard.press('Enter')
                     expect(page.locator('#map-category')).to_have_value(top[0][0])

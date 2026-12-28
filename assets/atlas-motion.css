@@ -5,17 +5,17 @@
 .atlas-motion-stats{display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:baseline}
 .atlas-motion-stats strong{font-size:clamp(1.35rem,3vw,2rem);font-variant-numeric:tabular-nums;color:var(--ink)}
 .atlas-motion-stats span{color:var(--muted)}
-.atlas-motion-track{display:block;width:100%;height:.65rem;overflow:hidden;border:0;border-radius:999px;background:#dce7da;color:#286240;appearance:none}
-.atlas-motion-track::-webkit-progress-bar{background:#dce7da;border-radius:999px}
-.atlas-motion-track::-webkit-progress-value{background:#286240;border-radius:999px;transform-origin:left center;animation:atlas-measure-reveal .65s cubic-bezier(.2,.7,.25,1) both}
-.atlas-motion-track::-moz-progress-bar{background:#286240;border-radius:999px}
-[dir=rtl] .atlas-motion-track::-webkit-progress-value{transform-origin:right center}
+.atlas-measure{display:block;width:100%;height:.65rem;overflow:hidden;border-radius:999px}
+.atlas-measure-track{fill:#dce7da}
+.atlas-measure-fill{fill:#286240;transform-origin:left center;transform-box:fill-box}
+.atlas-measure[data-motion-visible="true"] .atlas-measure-fill{animation:atlas-measure-reveal .65s cubic-bezier(.2,.7,.25,1) both}
+[dir=rtl] .atlas-measure{transform:scaleX(-1)}
 @keyframes atlas-measure-reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .atlas-taxonomy-bars{list-style:none;padding:0;margin:.8rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1.2rem}
 .atlas-taxonomy-bars li{min-width:0}
 .atlas-taxonomy-label{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:44px}
 .atlas-taxonomy-label a{display:flex;align-items:center;min-height:44px;min-width:0}
-.atlas-taxonomy-bars .atlas-motion-track{height:.38rem}
+.atlas-taxonomy-bars .atlas-measure{height:.38rem}
 .atlas-motion-panel a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .atlas-stage-list{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;padding:0;margin:.8rem 0 .4rem}
 .atlas-stage-list li{position:relative;min-width:0;display:grid;align-content:start;gap:.35rem;padding:.8rem;border:1px solid var(--line);border-radius:.7rem;background:var(--surface)}
@@ -30,4 +30,4 @@
 .graph-network[data-atlas-focus="true"] .net-line{animation:atlas-edge-reveal .4s ease-out both}
 @keyframes atlas-edge-reveal{from{opacity:.35}to{opacity:1}}
 @media(max-width:620px){.atlas-taxonomy-bars,.atlas-stage-list{grid-template-columns:1fr}.atlas-stage-list li:not(:last-child)::after{inset-inline-start:50%;inset-inline-end:auto;top:auto;bottom:-.86rem;height:.88rem;width:0;border-top:0;border-inline-start:1px dashed #7b927b}}
-@media(prefers-reduced-motion:reduce){.atlas-motion-track::-webkit-progress-value,.atlas-stage-list li[data-stage-state],.graph-network[data-atlas-focus] .net-line{animation:none!important;transition:none!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){.atlas-measure[data-motion-visible="true"] .atlas-measure-fill,.atlas-stage-list li[data-stage-state],.graph-network[data-atlas-focus] .net-line{animation:none!important;transition:none!important;transform:none!important}}
