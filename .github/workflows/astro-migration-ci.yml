@@ -37,6 +37,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_astro_migration_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-browser-receipt.json
+      - name: Persian typography across built public routes
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_persian_typography_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-persian-typography-receipt.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

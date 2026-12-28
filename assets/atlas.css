@@ -120,3 +120,123 @@ html[dir=rtl],html[lang=fa]{line-height:1.7}
 [lang=fa],[dir=rtl]{font-family:var(--atlas-ui-font)}
 html[dir=rtl] .subhero h1,html[dir=rtl] .detail h2,html[dir=rtl] .guides h2{font-family:var(--atlas-ui-font);line-height:1.25;letter-spacing:normal}
 .eyebrow,.pill,.meta,.evidence-badge{min-width:0;line-height:1.45}
+
+/* Persian editorial typography — same licensed variable face, same colours.
+   The English editorial hierarchy and generated source text remain untouched. */
+html[lang=fa][dir=rtl] {
+  --fa-reading-leading: 1.78;
+  --fa-heading-leading: 1.38;
+  --fa-compact-leading: 1.55;
+  --fa-secondary-size: .84375rem;
+  font-family: var(--atlas-ui-font);
+  line-height: var(--fa-reading-leading);
+  font-synthesis: none;
+  letter-spacing: normal;
+}
+html[lang=fa][dir=rtl] :is(h1,h2,h3,h4) {
+  font-family: var(--atlas-ui-font);
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: var(--fa-heading-leading);
+}
+html[lang=fa][dir=rtl] :is(.hero h1,.subhero h1) {
+  font-weight: 780;
+  line-height: 1.34;
+  max-width: 24ch;
+}
+html[lang=fa][dir=rtl] body.home-mode .hero h1 {
+  line-height: 1.34;
+  max-width: 22ch;
+}
+html[lang=fa][dir=rtl] body.catalogue-mode .hero h1 {
+  line-height: 1.34;
+  max-width: 28ch;
+}
+html[lang=fa][dir=rtl] :is(.headrow h2,.home-intro h2,.catalogue-resources h2,.bootstrap-main .card h2) {
+  font-family: var(--atlas-ui-font);
+  font-weight: 720;
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+html[lang=fa][dir=rtl] :is(.lede,.help,.notice,.state,.resource-note,.checklist,.guide-copy,.document-body p,.card p) {
+  line-height: var(--fa-reading-leading);
+}
+html[lang=fa][dir=rtl] .card h3 {
+  font-size: 1.1875rem;
+  font-weight: 650;
+  line-height: 1.42;
+}
+html[lang=fa][dir=rtl] .card p { font-size: .96875rem; }
+html[lang=fa][dir=rtl] .navlinks a {
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+html[lang=fa][dir=rtl] :is(.button,.reset,.chip,.domain-chip,.catalogue-toolbar a,.card-foot a) {
+  font-weight: 650;
+  line-height: var(--fa-compact-leading);
+  letter-spacing: normal;
+}
+html[lang=fa][dir=rtl] :is(.card-foot a,.domain-chip,.chip,.reset) {
+  font-size: .9rem;
+}
+html[lang=fa][dir=rtl] :is(.field label,.topics span,.domain-group h3) {
+  font-size: .9rem;
+  font-weight: 650;
+  line-height: var(--fa-compact-leading);
+}
+html[lang=fa][dir=rtl] :is(.field input,.field select) {
+  font-family: var(--atlas-ui-font);
+  font-size: .9375rem;
+  font-weight: 450;
+  line-height: 1.5;
+}
+html[lang=fa][dir=rtl] :is(.eyebrow,.pill,.meta,.evidence-badge,.graph-meta,.graph-node-type,.studio-cell-source,.compare-search-status) {
+  font-size: var(--fa-secondary-size);
+  line-height: 1.62;
+  letter-spacing: normal;
+  text-transform: none;
+}
+html[lang=fa][dir=rtl] :is(.eyebrow,.pill,.evidence-badge) { font-weight: 630; }
+html[lang=fa][dir=rtl] .meta { font-weight: 430; }
+html[lang=fa][dir=rtl] :is(#count,#atlas-page-status,.metadata-line) {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.6;
+}
+html[lang=fa][dir=rtl] #listing-panel .headrow .help {font-size: .9375rem;}
+html[lang=fa][dir=rtl] #advanced-filters summary {font-weight: 650;line-height: 1.55;}
+/* Mixed-language document pages: Persian-labelled spans keep their shaping and
+   readable leading without changing the English heading face or source names. */
+[lang=fa]:not(html) {
+  font-family: var(--atlas-ui-font);
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.7;
+  font-synthesis: none;
+}
+:is(h1,h2,h3,h4) [lang=fa] {
+  font-weight: 680;
+  line-height: 1.38;
+}
+@media (max-width:540px) {
+  html[lang=fa][dir=rtl] body.catalogue-mode .hero h1 {font-size: 1.65rem;line-height:1.35;}
+  html[lang=fa][dir=rtl] #listing-panel .headrow h2 {font-size:1.6rem;line-height:1.4;}
+  html[lang=fa][dir=rtl] #listing-panel .field select {font-size:.875rem;}
+  html[lang=fa][dir=rtl] .navlinks a {font-size:.875rem;}
+  html[lang=fa][dir=rtl] .card h3 {font-size:1.125rem;}
+}
+
+/* Bilingual evidence titles occasionally contain untranslated inline Persian
+   without a lang span. This alias uses the same licensed bytes for Arabic-
+   script glyphs only; Latin glyphs still use the existing Georgia/serif face. */
+@font-face {
+  font-family: AtlasPersianGlyphs;
+  src: url('fonts/Vazirmatn-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF;
+}
+html:not([lang=fa]) :is(.detail h2,.guides h2,.subhero h1,.bootstrap-main .card h2,.catalogue-resources h2) {
+  font-family: AtlasPersianGlyphs, Georgia, serif;
+}
