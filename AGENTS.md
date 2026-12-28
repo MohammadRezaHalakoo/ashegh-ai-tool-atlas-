@@ -582,3 +582,6 @@ Typed knowledge graph Explorer and catalogue quick filters/pagination now includ
 
 ### Astro candidate v3 supply-chain remediation
 Initial npm audit flagged high and moderate transitive advisories in build-only SVG optimizer. Narrow scoped patched overrides installed, clean lockfile install and full npm audit 0 findings, SVG fixture and typecheck/build pass, all 11 browser-tested Astro output files byte-identical. CI now runs advisory high/critical gate and fixture. Independent exact-head release review still required; no broad security claim.
+
+## 2026-12-28 — Persian typography refinement
+Preserve licensed local Vazirmatn and green palette; scope typography to RTL Persian and mixed-script evidence titles, with same-font Unicode-range alias for unlabeled Arabic glyphs. Stronger headings, calmer labels and more readable card metadata, exact 2049 public rows/2064 sitemap URLs and application output preserved. Actual five widths plus Bootstrap/mixed/English/profile checks passed locally, existing 86 unit tests prior to isolated glyph alias passed. No source registry modification, new dependency or database. See docs/PERSIAN_TYPOGRAPHY_20261228.md and docs/typography receipts; require exact hosted and live Pages checks before release.
