@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2113,
-    "pinned_records": 2079,
-    "pinned_documentation": 2004,
-    "pinned_root_terms": 2078,
-    "single_reported_root_label": 1994,
+    "public_catalogue": 2117,
+    "pinned_records": 2083,
+    "pinned_documentation": 2008,
+    "pinned_root_terms": 2082,
+    "single_reported_root_label": 1998,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2159,
+    "accepted_receipt_rows": 2163,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2927,
-    "receipts": 173,
+    "receipt_rows": 2931,
+    "receipts": 174,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -3653,6 +3653,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:airbnb/lottie-web",
+      "source_pin": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_CODE_MOTION_ENGINES_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/README.md",
+          "blob_sha": "98de95b9459860384d8c42c129df278d94883ac4"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE.md",
+            "url": "https://github.com/airbnb/lottie-web/blob/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md",
+            "blob_sha": "9c1cd7cb84357f4aa3d57ff961cd37d993055ef5"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:ajaysurya1221/agent-reliability-ci",
       "source_pin": "dd5ce2f2ae238d8068eee4701b536b0e56096eb2",
       "receipt_date": "2026-12-24",
@@ -3837,6 +3875,44 @@
             "path": "LICENSE",
             "url": "https://github.com/AkosKappel/Paragraf/blob/60e09f3425976b48bd64d0ea77bfdee5450b9cf8/LICENSE",
             "blob_sha": "1dd8dd6a69678e26623a6fdaff58d805f15bd7af"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:albertshkhyan/motion-graphics-mcp",
+      "source_pin": "37b0bf69d496967e8dbfa7b75099617cb23f810f",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_CODE_MOTION_ENGINES_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/albertshkhyan/motion-graphics-mcp/blob/37b0bf69d496967e8dbfa7b75099617cb23f810f/README.md",
+          "blob_sha": "d7ca53b992d382a9450167f0f2d2565b6b3c4367"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/albertshkhyan/motion-graphics-mcp/blob/37b0bf69d496967e8dbfa7b75099617cb23f810f/LICENSE",
+            "blob_sha": "d1853159238c1b971f393e788e2ff92d4d12490a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -6062,6 +6138,44 @@
             "path": "LICENSE",
             "url": "https://github.com/andrisgauracs/whistle-esp32/blob/383e0088d7140a89a9111aa985671190a9048aa3/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:angomedia/ango-frames",
+      "source_pin": "c08a4934ec5c3d2b7ab6228c8f3aa2cd009a9072",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_CODE_MOTION_ENGINES_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/angomedia/ango-frames/blob/c08a4934ec5c3d2b7ab6228c8f3aa2cd009a9072/README.md",
+          "blob_sha": "79f1927bccb0cb50880383f68b50b42680a3866f"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "Apache-2.0",
+        "reported_labels": [
+          "Apache-2.0"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/angomedia/ango-frames/blob/c08a4934ec5c3d2b7ab6228c8f3aa2cd009a9072/LICENSE",
+            "blob_sha": "e12dd69b2960f5c871b42a3dbf4cac5c7d44cb54"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -48739,6 +48853,44 @@
             "path": "LICENSE",
             "url": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/LICENSE",
             "blob_sha": "b30f04e173f68773714b7d9e2652caecbeec53f9"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:motiondivision/motion",
+      "source_pin": "48cb2b27b8ab3d16e41752e0017fd3193d959251",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_CODE_MOTION_ENGINES_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/motiondivision/motion/blob/48cb2b27b8ab3d16e41752e0017fd3193d959251/README.md",
+          "blob_sha": "1c19548c80ea401121f5b1a462f8fd4b4fc350b3"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE.md",
+            "url": "https://github.com/motiondivision/motion/blob/48cb2b27b8ab3d16e41752e0017fd3193d959251/LICENSE.md",
+            "blob_sha": "81110442c72270dd317667cc52181522647401f2"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

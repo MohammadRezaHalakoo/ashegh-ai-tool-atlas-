@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-29",
+  "scope": "Independent public source-only code motion references; no runtime, service access, media, dependency, commercial or security clearance.",
+  "records": [
+    {
+      "id": "github:albertshkhyan/motion-graphics-mcp",
+      "canonical_repository": "albertshkhyan/motion-graphics-mcp",
+      "repository_id": 1487524854,
+      "source_pin": "37b0bf69d496967e8dbfa7b75099617cb23f810f",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d7ca53b992d382a9450167f0f2d2565b6b3c4367",
+          "sha256": "4b6d39194b758ca0e060de10718b32138ed4743ee217d9284d4771dcc4bb6756",
+          "bytes": 22693
+        },
+        {
+          "path": "LICENSE",
+          "blob": "d1853159238c1b971f393e788e2ff92d4d12490a",
+          "sha256": "e9af933329cb330da32d3c51559c2ae2c7ee9a0231b11be2e1957f68ad0c74fc",
+          "bytes": 1089
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT local-first code-driven motion graphics engine with timeline JSON, layers and FFmpeg verification; CPU suitability documented, no runtime/security or native MCP acceptance tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:angomedia/ango-frames",
+      "canonical_repository": "angomedia/ango-frames",
+      "repository_id": 1490147055,
+      "source_pin": "c08a4934ec5c3d2b7ab6228c8f3aa2cd009a9072",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "79f1927bccb0cb50880383f68b50b42680a3866f",
+          "sha256": "0cc005ac7a727356d03fa02178651660a9765a7d6e2f69ac30643f3e35cb935b",
+          "bytes": 14343
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e12dd69b2960f5c871b42a3dbf4cac5c7d44cb54",
+          "sha256": "52e19c1f6e914735bd945c01060be286452809a07207dac84329d0092b3be269",
+          "bytes": 11341
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Apache-2.0 code-driven JSON/Markdown video renderer using Chromium WebCodecs and GPU shaders; software encoder is documented but no CPU benchmark, runtime or tunnel approval.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:motiondivision/motion",
+      "canonical_repository": "motiondivision/motion",
+      "repository_id": 157846876,
+      "source_pin": "48cb2b27b8ab3d16e41752e0017fd3193d959251",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "1c19548c80ea401121f5b1a462f8fd4b4fc350b3",
+          "sha256": "5b707041e48afae2fa9c122fbf527e6b01c18f864c529cb220bf550248aa041e",
+          "bytes": 7228
+        },
+        {
+          "path": "LICENSE.md",
+          "blob": "81110442c72270dd317667cc52181522647401f2",
+          "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1",
+          "bytes": 1100
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT core React/JavaScript/Vue web-animation engine; not a standalone video renderer; premium assets and agent integrations have separate terms.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:airbnb/lottie-web",
+      "canonical_repository": "airbnb/lottie-web",
+      "repository_id": 31085130,
+      "source_pin": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "98de95b9459860384d8c42c129df278d94883ac4",
+          "sha256": "c65c2b4ebb100e75b9145d1822019cc5d1d9679a2646b84db266a8719d7696f9",
+          "bytes": 16651
+        },
+        {
+          "path": "LICENSE.md",
+          "blob": "9c1cd7cb84357f4aa3d57ff961cd37d993055ef5",
+          "sha256": "9d8d4d8b4bb99572ee8b51025a30b8493d949798cac465c6c15b1b29420bcb06",
+          "bytes": 1075
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT browser player for Lottie JSON with SVG/Canvas/HTML playback; source only, not a standalone MP4 renderer; After Effects/animation assets have separate terms.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    }
+  ]
+}
