@@ -60,6 +60,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_mobile_compact_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-mobile-compact-receipt.json
+      - name: Bilingual compact comparison-reference guides
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_compare_guides_bilingual_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-compare-guides-bilingual-receipt.json
       - name: Optional voice permission, immediate Escape and text fallback
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
