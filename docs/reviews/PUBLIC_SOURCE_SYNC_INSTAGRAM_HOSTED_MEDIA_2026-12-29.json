@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-29",
+  "scope": "Independent public source-only motion/editor documentary references; no runtime, service access, media, dependency, commercial or security clearance.",
+  "records": [
+    {
+      "id": "github:plugkitco/plugkit-docs",
+      "canonical_repository": "plugkitco/plugkit-docs",
+      "repository_id": 1289751450,
+      "source_pin": "cf5ddae0d0401c70f4ad7e4e37f9dd8d2376b54e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "b7f29a09851df5e36788af7610eaf92a4fe49e58",
+          "sha256": "335840ca7be4f45d020a098991288e02513780662f70ca5bcb862189b82487d6",
+          "bytes": 3018
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ca0fa5f2e3f7c74b94b8ba9fecc09a156fef6a8b",
+          "sha256": "61adbc1e91a6904474b392500c16d9bfb0ea30744fba8627b0258906b654b9de",
+          "bytes": 1064
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT documentation template and skill source for a hosted social MCP; service backend, authorization, privacy, pricing and posting actions not verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:blitzreels/agent-skills",
+      "canonical_repository": "blitzreels/agent-skills",
+      "repository_id": 1151280091,
+      "source_pin": "2697bc7620388ef353e687d9734faadf13379abd",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "a5dea58a9a48f09cf782c9aad53c5c243efce638",
+          "sha256": "67b234cd3e804574b4ea3487c58f53929e4b0e753d1b4fbbba08e87eeee5cc65",
+          "bytes": 3423
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9f1009af11d1d6a4ffeaf1c3b6447eb04f5b485a",
+          "sha256": "05b8d6d24d53075e376b5231251db71a071ad95064b1ef49a8de62c55792ee73",
+          "bytes": 1063
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT skill repository for hosted video editing MCP; paid generation/export, media transfer, account permissions and service rights not verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:itpartypattaya/reels-montage",
+      "canonical_repository": "itpartypattaya/reels-montage",
+      "repository_id": 1383873304,
+      "source_pin": "f6ba7c7642a54f1399681fbc35f9e2f63ad427d4",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "c83396bb5a469083408dde74b288a92722bb7eba",
+          "sha256": "23245703e269c9909f9ead21661ff837b5c5d3739cd1182eab6178786f727895",
+          "bytes": 7893
+        },
+        {
+          "path": "LICENSE",
+          "blob": "e9eadb6e049160c4f0f6a966bde186cffde7ae1f",
+          "sha256": "d938d663423d7a0a435b804d9bea911f8ee837f7aa9fe616b8f56fa214df00cd",
+          "bytes": 1071
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT plugin source for vertical video editing; local workflow is documented, separate online feature and Remotion license require review, no runtime assessed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:manymotions/manus-skills",
+      "canonical_repository": "manymotions/manus-skills",
+      "repository_id": 1417673071,
+      "source_pin": "d293bbc565a344a0749be81af31ca80aeefb4e73",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7c8fbddb9cd26b50ca2a9c1c919d9248196e2f27",
+          "sha256": "ce2c82b8272c336bf8c17506864a80fa59909800704eed4db589a605e61e4bfa",
+          "bytes": 2737
+        },
+        {
+          "path": "LICENSE",
+          "blob": "63bc71a01acc53518ff2947a05db59ee6bcd90a7",
+          "sha256": "84f935ac4927f91af3cd1159e79d29a182e92ff07318cfbf0a3c7c5d68899bb8",
+          "bytes": 1068
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT Manus skill documentation for hosted ManyMotions connectors; backend, generation rights, account access, credits and media transfers not verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    }
+  ]
+}
