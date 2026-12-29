@@ -16,6 +16,8 @@ export function initCatalogueIsland():void {
    window.dispatchEvent(new Event('atlas-react-ready'));
    document.documentElement.dataset.atlasReactCatalogue='ready';
   }).catch(()=>{document.documentElement.dataset.atlasReactCatalogue='fallback';});
+  // Voice remains optional and does not change the existing text search path.
+  void import('../components/CatalogueVoiceBridge').then(({mountCatalogueVoice})=>mountCatalogueVoice(listing)).catch(()=>{});
  };
  const observer=new MutationObserver(load);
  observer.observe(listing,{attributes:true,attributeFilter:['hidden']});

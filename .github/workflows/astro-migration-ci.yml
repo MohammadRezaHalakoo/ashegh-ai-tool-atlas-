@@ -60,6 +60,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_mobile_compact_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-mobile-compact-receipt.json
+      - name: Optional voice permission, immediate Escape and text fallback
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_atlas_voice_browser.py --stage "$RUNNER_TEMP/atlas-candidate" --receipt astro-voice-ui-receipt.json --ui-only --widths 390
       - uses: actions/upload-artifact@v4
         if: always()
         with:
