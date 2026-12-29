@@ -2,7 +2,6 @@ import {useEffect,useRef,useState} from 'react';
 import SiteGuide from './SiteGuide';
 import {BASE,mapCatalogue,routes} from './atlas-guide-data';
 import type {Language,Source} from './guide';
-import './atlas-guide.css';
 type Status='idle'|'loading'|'ready'|'error';
 export default function AtlasSiteGuide(){
  const [language,setLanguage]=useState<Language>('en'),[docs,setDocs]=useState<Source[]>(routes),[status,setStatus]=useState<Status>('idle');
