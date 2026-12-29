@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2103,
-    "pinned_records": 2069,
-    "pinned_documentation": 1994,
-    "pinned_root_terms": 2068,
-    "single_reported_root_label": 1984,
+    "public_catalogue": 2104,
+    "pinned_records": 2070,
+    "pinned_documentation": 1995,
+    "pinned_root_terms": 2069,
+    "single_reported_root_label": 1985,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2149,
+    "accepted_receipt_rows": 2150,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2917,
-    "receipts": 170,
+    "receipt_rows": 2918,
+    "receipts": 171,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -60184,6 +60184,44 @@
             "path": "LICENSE",
             "url": "https://github.com/reliagent/reliagent/blob/34526c205fd62cadc9b702a26a323996f7dafbde/LICENSE",
             "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:remi-kailli/blender-procedural-animation-skill",
+      "source_pin": "66dc2e977c1fe51909d8094ee3bf30cf3f02d93e",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_MOTION_SKILL_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/66dc2e977c1fe51909d8094ee3bf30cf3f02d93e/README.md",
+          "blob_sha": "ce770cf263639013c534b893fbe4b8cf9599d456"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT code and documentation only",
+        "reported_labels": [
+          "MIT code and documentation only"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/remi-kailli/blender-procedural-animation-skill/blob/66dc2e977c1fe51909d8094ee3bf30cf3f02d93e/LICENSE",
+            "blob_sha": "9e5fc16bb4ad36f048bb44baf6a2673e7bfe8e98"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

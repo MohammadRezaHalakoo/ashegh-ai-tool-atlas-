@@ -617,3 +617,7 @@ Four independently pinned official source-only references, 10 exact source docum
 ## 2026-12-29 — Enterprise learning workflow source-only intake
 
 Fifteen independently pinned official source-only documentary references, 32 exact source-document Git blob and SHA256 hashes, candidate 2,103 unique IDs against 3,500 target. Existing 2,088 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_LEARNING_WORKFLOW_2026-12-29.json. Refine symlink target exact; Docling model terms separate; Robot Framework software/documentation licensing distinct; Iceberg bundled component terms and NOTICE preserved. No installation, runtime, dependencies, data, external services, commercial or security clearance. No private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
+
+## 2026-12-29 — Procedural Blender animation documentary source
+
+One independently pinned official source-only documentary reference; two exact source-document Git blob and SHA256 hashes, candidate 2,104 unique IDs against 3,500 target. Existing 2,103 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_MOTION_SKILL_2026-12-29.json. MIT code, examples and documentation only; graphic/brand assets, character designs, references and sample films explicitly excluded. No installation, runtime, media copied, generation, external services, dependencies, data, commercial or security clearance. No private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.

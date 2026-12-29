@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "scope": "Single separate owner motion-workflow lead, pinned source-only README/root terms. No media or external services, install/runtime, generation or rights clearance.",
+  "records": [
+    {
+      "id": "github:remi-kailli/blender-procedural-animation-skill",
+      "canonical_repository": "remi-kailli/blender-procedural-animation-skill",
+      "repository_id": 1481902280,
+      "source_pin": "66dc2e977c1fe51909d8094ee3bf30cf3f02d93e",
+      "root_license": "MIT code and documentation only",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "ce770cf263639013c534b893fbe4b8cf9599d456",
+          "sha256": "03c8b08f00b3ba4cd5437a4026a3d198ff7315abcffa66b4ec964c957cff7f19",
+          "bytes": 41089
+        },
+        {
+          "path": "LICENSE",
+          "blob": "9e5fc16bb4ad36f048bb44baf6a2673e7bfe8e98",
+          "sha256": "f76cc9cdd8dc99d030a76cf2395a59bfb99bb5360102dd3da2942d035eb46eb5",
+          "bytes": 1698
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Procedural Blender motion-design skill source reference; code, skills, examples and documentation are MIT, graphic and brand assets, characters, reference images and sample films are all-rights-reserved and excluded. No runtime, asset reuse, external service, install or media generation acceptance in this intake.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
