@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {answer,normalize,safeHref} from '../src/components/site-guide/guide.ts';
+import {BASE,mapCatalogue,routes} from '../src/components/site-guide/atlas-guide-data.ts';
+const payload=JSON.parse(readFileSync('data/public_examples.json','utf8')),tools=mapCatalogue(payload),docs=[...routes,...tools];
+test('all public manifest rows mapped without extra ids or duplicate paths',()=>{assert.equal(tools.length,payload.items.length);assert.equal(new Set(tools.map(x=>x.id)).size,tools.length);assert.equal(new Set(tools.map(x=>x.href)).size,tools.length);assert.ok(tools.every(x=>x.href.startsWith(BASE)&&existsSync(x.href.slice(BASE.length))));assert.ok(routes.every(x=>existsSync(x.href.slice(BASE.length)+'index.html')))});
+test('exact source and correct profile',()=>{assert.equal(answer('HyperFrames',docs,'en').source?.id,'github:heygen-com/hyperframes');assert.equal(answer('Motion Graphics MCP',docs,'en').source?.id,'github:albertshkhyan/motion-graphics-mcp')});
+test('Persian Arabic variants and route',()=>{assert.equal(normalize('گراف دانش'),'گراف دانش');assert.equal(answer('گراف دانش',docs,'fa').source?.id,'route:graph');assert.equal(answer('مقايسه',docs,'fa').source?.id,'route:compare')});
+test('source followup only when previous source known',()=>{assert.equal(answer('more',docs,'en','github:heygen-com/hyperframes').source?.id,'github:heygen-com/hyperframes');assert.equal(answer('more',docs,'en').kind,'abstain')});
+test('unknown, tie and unsafe source abstain',()=>{assert.equal(answer('impossible-zz987654321',docs,'en').kind,'abstain');let a={...routes[0],id:'a',tags:['abc']},c={...a,id:'b'};assert.equal(answer('abc',[a,c],'en').kind,'abstain');assert.equal(safeHref('//example.com'),false);assert.equal(answer('abc',[{...a,href:'javascript:alert(1)'}],'en').kind,'abstain')});
+test('invalid or private-looking source rejected, duplicate rejected',()=>{assert.throws(()=>mapCatalogue({items:[{id:'private:erp',name:'X',category:'x'}]}));assert.throws(()=>mapCatalogue({items:[payload.items[0],payload.items[0]]}));assert.throws(()=>mapCatalogue({items:[{id:'github:foo/../../secret',name:'X',category:'x'}]}))});

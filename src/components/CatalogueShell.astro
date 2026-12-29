@@ -1,4 +1,5 @@
 ---
+import AtlasSiteGuide from './site-guide/AtlasSiteGuide';
 import {catalogueDocument} from '../lib/catalogue-document';
 interface Props {route:'index.html'|'tools/index.html'}
 const {route}=Astro.props;
@@ -24,5 +25,6 @@ document.documentElement.dataset.atlasUi='1';
   import {initCatalogueIsland} from '../lib/catalogue-island';
   initCatalogueIsland();
 </script>
+<AtlasSiteGuide client:load/>
 </body>
 </html>

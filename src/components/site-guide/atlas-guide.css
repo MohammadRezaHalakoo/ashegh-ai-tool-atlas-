@@ -1,0 +1,22 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./SiteGuide.tsx";
+.atlas-guide-shell .atlas-guide-widget{position:fixed;inset-block-end:16px;inset-inline-end:16px;z-index:60;max-width:calc(100vw - 32px);font-family:AtlasVazirmatn,system-ui,sans-serif;line-height:1.55;color-scheme:light}
+.atlas-guide-widget *,.atlas-guide-widget *::before,.atlas-guide-widget *::after{box-sizing:border-box}
+.atlas-guide-widget .atlas-guide-trigger{border:0;background:#20583f;color:#fff;min-height:44px;border-radius:999px;cursor:pointer;padding:11px 18px;font:inherit;font-weight:650}
+.atlas-guide-widget .atlas-guide-panel{position:absolute;inset-block-end:60px;inset-inline-end:0;display:flex;flex-direction:column;width:min(26rem,calc(100vw - 32px));height:min(34rem,calc(100dvh - 90px));margin:0;overflow:hidden;border:1px solid #c9d6cb;border-radius:24px;background:#fff;color:#172e29;box-shadow:0 12px 36px #172e2944}
+.atlas-guide-panel header{position:static;background:#f6faf6;color:#172e29;padding:16px;border:0;border-bottom:1px solid #dce4df}
+.atlas-guide-panel p,.atlas-guide-panel h2{margin:0;color:inherit;line-height:1.55}
+.atlas-guide-panel form{margin:0;background:#fff}
+.atlas-guide-panel input{background:#f7faf6;color:#172e29;border:1px solid #aebfb4;min-height:40px}
+.atlas-guide-panel button{cursor:pointer;min-height:40px;font-family:inherit}
+.atlas-guide-panel button:disabled{cursor:not-allowed}
+.atlas-guide-panel a{color:#145c43}
+.atlas-guide-widget :focus-visible{outline:2px solid #11694b;outline-offset:2px}
+@media(max-width:360px){.atlas-guide-widget .atlas-guide-panel{width:calc(100vw - 32px)}}
+
+.atlas-guide-panel [class*="bg-teal-800"]{background:#20583f;color:#fff}
+.atlas-guide-panel button[type=submit]{background:#20583f;color:#fff;border:0;border-radius:12px;padding:8px 12px}
+.atlas-guide-panel button[type=submit]:disabled{opacity:.55}
+.atlas-guide-panel header p{color:#374d43}
+.atlas-guide-panel [role=log] p{overflow-wrap:anywhere}
