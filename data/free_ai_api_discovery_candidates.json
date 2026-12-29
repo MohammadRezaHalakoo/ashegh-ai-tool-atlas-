@@ -30,8 +30,8 @@
     "openrouter:qwen/qwen3-coder:free"
   ],
   "state": "METADATA_ONLY",
-  "checked_at": "2026-12-28T14:43:00+00:00",
-  "source_catalog_date": "2026-12-28",
+  "checked_at": "2026-12-29T13:50:45+00:00",
+  "source_catalog_date": "2026-12-29",
   "models": [
     {
       "id": "agnes:agnes-2.0-flash",
@@ -4035,21 +4035,6 @@
       "reported_tool_calling": false
     },
     {
-      "id": "nano-gpt:z-ai/glm-5.4-uncensored:free",
-      "provider": "nano-gpt",
-      "model_id": "z-ai/glm-5.4-uncensored:free",
-      "source_url": "https://models.dev/api.json",
-      "state": "DISCOVERED_UNREVIEWED",
-      "runtime_status": "NOT_RUN",
-      "approved_for_execution": false,
-      "note": "Reported zero input/output price; account, other charges, privacy and capability require official review.",
-      "reported_input_modalities": [
-        "image",
-        "text"
-      ],
-      "reported_tool_calling": true
-    },
-    {
       "id": "nova:nova-2-lite-v1",
       "provider": "nova",
       "model_id": "nova-2-lite-v1",
@@ -7524,7 +7509,7 @@
     },
     {
       "id": "cloudflare-workers-ai",
-      "reported_model_count": 25,
+      "reported_model_count": 24,
       "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
       "state": "COMMUNITY_REPORT_ONLY",
       "approved_for_execution": false
@@ -7600,15 +7585,8 @@
       "approved_for_execution": false
     },
     {
-      "id": "ollama-cloud",
-      "reported_model_count": 2,
-      "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
-      "state": "COMMUNITY_REPORT_ONLY",
-      "approved_for_execution": false
-    },
-    {
       "id": "opencode",
-      "reported_model_count": 20,
+      "reported_model_count": 9,
       "source_url": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
       "state": "COMMUNITY_REPORT_ONLY",
       "approved_for_execution": false
