@@ -10,3 +10,17 @@
 .graph-ledger,.graph-visual-grid{max-block-size:32rem;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:12px;padding:.6rem;align-content:start}.graph-ledger article{min-height:0;padding:.75rem}.graph-ledger article p{margin:.35rem 0}
 
 .api-pagination{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;padding:.65rem}.api-pagination span{font-variant-numeric:tabular-nums}.api-compact-card[hidden]{display:none!important}
+
+/* Source-review compact metrics and actual, accessible record pagination. */
+.freshness-page .subhero{padding-block:clamp(1.35rem,3vw,2.4rem)}
+.freshness-page .subhero h1{font-size:clamp(1.8rem,4vw,2.65rem);margin-block:.35rem .65rem}
+.freshness-page .subhero .lede{max-width:60ch;margin-block:.6rem 0}
+.freshness-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.freshness-metrics .card{padding:.75rem .45rem!important;text-align:center;min-width:0;margin:0}
+.freshness-metrics strong{display:block;color:var(--ink);font-size:clamp(1.35rem,2.6vw,2rem);font-variant-numeric:tabular-nums;line-height:1.15}
+.freshness-metrics span{display:block;color:var(--ink);font-size:.77rem;line-height:1.35;margin-top:.3rem;overflow-wrap:anywhere}
+.freshness-archive{margin:.5rem 0 .85rem}
+#freshness-grid .card[hidden]{display:none!important}.freshness-pagination{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;margin-top:.85rem}.freshness-pagination .button{min-height:44px}
+@media(max-width:540px){.freshness-page .subhero{padding-block:1.15rem}.freshness-metrics .card{padding:.6rem .25rem!important}}
+
+#freshness-query{min-height:44px;padding:.65rem .8rem;border:1px solid #9db8a7;border-radius:8px;background:var(--surface);color:var(--ink)}#freshness-query:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.freshness-pagination[hidden]{display:none!important}

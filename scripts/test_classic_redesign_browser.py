@@ -26,7 +26,16 @@ def main():
       elif route=='ecosystem/':
        expect(page.locator('#map-controls')).to_be_visible();page.locator('#map-query').fill('Whisper');expect(page.locator('#map-groups [data-map-tool-id]:visible').first).to_be_visible()
       elif route=='ecosystem/freshness/':
+       expect(page.locator('#freshness-checks article')).to_have_count(20)
+       expect(page.locator('#freshness-checks article:visible')).to_have_count(6)
+       first=page.locator('#freshness-checks article:visible').first.get_attribute('data-freshness-id')
+       page.locator('.freshness-pagination button').nth(1).click()
+       expect(page.locator('#freshness-checks article:visible')).to_have_count(6)
+       assert page.locator('#freshness-checks article:visible').first.get_attribute('data-freshness-id')!=first
+       page.locator('.freshness-pagination button').nth(2).click()
+       expect(page.locator('#freshness-checks article:visible')).to_have_count(20)
        page.locator('#freshness-query').fill('zzzz-test-none');expect(page.locator('#freshness-checks article:visible')).to_have_count(0)
+       page.locator('#freshness-query').fill('');expect(page.locator('#freshness-checks article:visible')).to_have_count(6)
       elif route=='ecosystem/graph/':expect(page.locator('#graph-ledger article')).to_have_count(30)
       elif route=='ecosystem/topics/':expect(page.locator('article#rag summary')).to_be_visible()
       elif route=='ecosystem/ai-build-guide/':expect(page.locator('.build-guide-disclosure').first).to_be_visible()

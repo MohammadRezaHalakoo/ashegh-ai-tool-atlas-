@@ -644,3 +644,6 @@ Existing public Atlas Astro home, catalogue and graph only. Shared React/TypeScr
 
 ## 2026-12-29 — Classic Atlas UX follow-up candidate
 Public-only original four-scene React walkthrough; compact Compare language labels, guided Bootstrap anchors and optional stack disclosure, compact ecosystem and source-check filters. No catalogue or source-claim changes; 2117 source references remain. Preserve existing source links, exact fixture gates, honest runtime labels and all current routes. Full remaining classic-route localization and wizard behavior require additional review; no production completion claim until actual exact CI and Pages readback.
+
+## 2026-12-29 — Source Review compact follow-up
+On existing public Atlas 749546e51da583927d3aac20297d0a90116f1927, scoped bilingual freshness UI: three compact evidence counters, six-card client pagination with all 20 exact source checks retained, filter/reset and show-all, optional dated coverage, visible keyboard focus. Design routing followed Atlas frontend-react-ts source reference, product-stream primary / platform delivery / enabling QA; Bootstrap-router, UX and delivery-evidence guidance read; private resolver NOT_RUN, no native staffing claim. Public manifests, source claims, IDs, sitemap and other routes unchanged. Exact browser/CI and postmerge readback required; no runtime or security approval.
