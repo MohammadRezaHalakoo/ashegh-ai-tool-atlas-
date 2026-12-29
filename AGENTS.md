@@ -650,3 +650,6 @@ On existing public Atlas 749546e51da583927d3aac20297d0a90116f1927, scoped biling
 
 ## 2026-12-29 semantic motion adoption
 Existing public Discovery Studio walkthrough only: local exact Motion 15.0.3 (MIT), two documented source illustrations, V4 compact controls with 44px Prev/Next/Pause and optional direct steps. Load only when the walkthrough is visible or the user explicitly selects the alternate Whisper dependency view; keep original source links, full graph ledger and existing controls. Original 2117 records and manifest unchanged; no runtime/install claim for catalogued tools. Atlas bootstrap-router frontend-react-ts, UX/frontend mobile SEO and delivery evidence role hats; any public release requires actual scoped CI and post-deploy verification.
+
+## 2026-12-29 compact mobile P0
+Public-only package injects one deterministic same-origin mobile enhancement into each exact sitemap HTML page AFTER original overlay parity; removal of that one marker must recover bytes exactly. Existing source/data/route content unchanged. Mobile only: consistent 4 icon tabs, compact 8-at-a-time reveal within original logical 24-record catalogue page, API group and ecosystem category disclosure with exact source links/counts retained. Desktop stays original. Complete host CI and actual mobile search, reveal, focus, route/state tests required; no new native tool claims.

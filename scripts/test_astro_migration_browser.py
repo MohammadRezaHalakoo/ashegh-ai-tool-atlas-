@@ -17,7 +17,7 @@ def serve(root):
     threading.Thread(target=server.serve_forever,daemon=True).start()
     return server,f'http://127.0.0.1:{server.server_port}'+PREFIX
 def state(page):
-    return {'count':page.locator('#count').inner_text(),'cards':page.locator('#cards article').evaluate_all("(xs)=>xs.map(x=>({id:x.dataset.cardId,text:x.innerText,links:[...x.querySelectorAll('a')].map(a=>[a.getAttribute('href'),a.getAttribute('aria-label')])}))")}
+    return {'count':page.locator('#count').inner_text(),'cards':page.locator('#cards article').evaluate_all("(xs)=>xs.map(x=>{const hidden=x.hasAttribute('data-compact-hidden');if(hidden)x.removeAttribute('data-compact-hidden');const value={id:x.dataset.cardId,text:x.innerText,links:[...x.querySelectorAll('a')].map(a=>[a.getAttribute('href'),a.getAttribute('aria-label')])};if(hidden)x.setAttribute('data-compact-hidden','');return value})")}
 def exercise(browser, url, width, candidate=False, axe=None):
     page=browser.new_page(viewport={'width':width,'height':920}, device_scale_factor=1)
     errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
