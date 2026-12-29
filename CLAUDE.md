@@ -644,3 +644,7 @@ Five source-only public references, ten independently byte-matched official READ
 ## 2026-12-29 — Instagram hosted media/editor documentary intake
 
 Four source-only public references, eight independently byte-matched official README and root terms; public candidate 2,113, prior 2,109 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_INSTAGRAM_HOSTED_MEDIA_2026-12-29.json`. Exact hosted CI and Pages verification required.
+
+## 2026-12-29 — Code motion graphics engine documentary intake
+
+Four source-only public references, eight independently byte-matched official README and root terms; public candidate 2,117, prior 2,113 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_CODE_MOTION_ENGINES_2026-12-29.json`. Exact hosted CI and Pages verification required.
