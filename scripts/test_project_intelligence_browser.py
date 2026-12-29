@@ -20,6 +20,14 @@ def main():
                 page.on('pageerror',lambda e: errors.append(str(e)))
                 page.on('request',lambda r:outside.append(r.url) if not r.url.startswith(base.split('/project-bootstrap/')[0]+'/') else None)
                 page.goto(base,wait_until='networkidle')
+                assert page.locator('#wizard-status').inner_text().startswith('Step 1')
+                expect(page.locator('#config-title')).to_be_visible()
+                expect(page.locator('#blueprint-title')).to_be_hidden()
+                page.locator('#wizard-next').click()
+                expect(page.locator('#blueprint-title')).to_be_visible()
+                page.locator('#wizard-all').click()
+                expect(page.locator('#config-title')).to_be_visible()
+
                 # The optional view is closed, expandable by keyboard, data-backed and localized.
                 overview=page.locator('#bootstrap-overview')
                 assert not overview.evaluate('el => el.open')
@@ -73,6 +81,8 @@ def main():
                 expect(page.locator('#seo-platform-checks')).to_contain_text('Metadata API')
                 page.locator('#profiles').select_option(['ai'])
                 expect(page.locator('#blueprint-select')).to_have_value('ai-agent-rag')
+                assert not page.locator('#stack-extra').evaluate('el => el.open')
+                page.locator('#stack-extra > summary').click()
                 page.locator('#stack-host').select_option('codex')
                 page.locator('#stack-compute').select_option('cpu_only')
                 page.locator('#stack-data').select_option('private')

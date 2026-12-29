@@ -49,7 +49,7 @@
       if (count) categoryCount += 1;
       total += count;
     }
-    status.textContent = total + (total === 1 ? " tool in " : " tools in ") + categoryCount +
+    status.textContent = document.documentElement.lang==="fa"?total+" ابزار در "+categoryCount+" دسته":total + (total === 1 ? " tool in " : " tools in ") + categoryCount +
       (categoryCount === 1 ? " category." : " categories.");
     empty.hidden = total !== 0;
     if (syncUrl) {

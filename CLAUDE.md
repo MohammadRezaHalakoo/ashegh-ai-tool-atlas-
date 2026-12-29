@@ -652,3 +652,6 @@ Four source-only public references, eight independently byte-matched official RE
 ## 2026-12-29 — Shared local site guide adoption
 
 Existing public Atlas Astro home, catalogue and graph only. Shared React/TypeScript widget, same-origin public manifest fetched lazily after explicit opening, exact public profile links, route guidance, bilingual abstention and session-only chat state; no LLM/API, microphone capture, telemetry, private registry or external requests. Existing public catalogue/profiles/sitemap and Discovery remain untouched. Local source mapper/unit/browser acceptance added to original CI without reducing any gate. Release requires exact hosted CI and direct Pages verification.
+
+## 2026-12-29 — Classic Atlas UX follow-up candidate
+Public-only original four-scene React walkthrough; compact Compare language labels, guided Bootstrap anchors and optional stack disclosure, compact ecosystem and source-check filters. No catalogue or source-claim changes; 2117 source references remain. Preserve existing source links, exact fixture gates, honest runtime labels and all current routes. Full remaining classic-route localization and wizard behavior require additional review; no production completion claim until actual exact CI and Pages readback.

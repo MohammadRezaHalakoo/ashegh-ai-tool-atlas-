@@ -48,6 +48,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_discovery_studio_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-discovery-browser-receipt.json
+      - name: Classic Atlas redesign five-width bilingual interactions
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_classic_redesign_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-classic-redesign-receipt.json
       - name: Local evidence-backed site guide browser acceptance
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js

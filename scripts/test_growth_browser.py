@@ -18,6 +18,7 @@ def main():
                 page.on('pageerror',lambda e:errors.append(str(e)))
                 page.on('request',lambda r:external.append(r.url) if not r.url.startswith(origin) else None)
                 page.goto(origin+'ecosystem/',wait_until='networkidle')
+                page.locator('.atlas-classic-disclosure > summary',has_text='All Atlas sections').click()
                 page.get_by_role('link',name='AI engineering topic guides | راهنمای موضوعی').click()
                 expect(page.get_by_role('heading',name='AI engineering topic guides')).to_be_visible()
                 expect(page.locator('article.card')).to_have_count(6)
@@ -29,6 +30,7 @@ def main():
                     axe=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})")
                     violations=[{'id':v['id'],'targets':[n['target'] for n in v['nodes']]} for v in axe['violations']]
                     assert not violations,violations
+                page.locator('#speech details > summary').click()
                 page.locator('#speech a[href$="openai--whisper.html"]').click()
                 expect(page.get_by_role('heading',name='whisper',exact=True)).to_be_visible()
                 assert not errors,errors
