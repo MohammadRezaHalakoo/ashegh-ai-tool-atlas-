@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2104,
-    "pinned_records": 2070,
-    "pinned_documentation": 1995,
-    "pinned_root_terms": 2069,
-    "single_reported_root_label": 1985,
+    "public_catalogue": 2109,
+    "pinned_records": 2075,
+    "pinned_documentation": 2000,
+    "pinned_root_terms": 2074,
+    "single_reported_root_label": 1990,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2150,
+    "accepted_receipt_rows": 2155,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2918,
-    "receipts": 171,
+    "receipt_rows": 2923,
+    "receipts": 172,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -20189,6 +20189,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:diffusionstudio/lottie",
+      "source_pin": "3c72912fad543897f90045ed4d355813837927fc",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/diffusionstudio/lottie/blob/3c72912fad543897f90045ed4d355813837927fc/README.md",
+          "blob_sha": "f1cc111caebc12a0b4aa8e853c699015983cd8f0"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT-style root terms",
+        "reported_labels": [
+          "MIT-style root terms"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/diffusionstudio/lottie/blob/3c72912fad543897f90045ed4d355813837927fc/LICENSE",
+            "blob_sha": "45a12d8044c8ca0e09db6aa59dd31d7d9ec72f78"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:digitalsamba/agent-video-toolkit",
       "source_pin": "eb5923ca9de8879c3855fd64f3384162a3357b7d",
       "receipt_date": "2026-12-21",
@@ -28412,6 +28450,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:greensock/gsap-skills",
+      "source_pin": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/README.md",
+          "blob_sha": "5b7def98e5c1ad79d49c01d133f9370ebd65a2c5"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/LICENSE",
+            "blob_sha": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:grolea-hq/paperclip-blueprints",
       "source_pin": "1122a3c3a21c0fb6256dc97a2b2547a3485dee15",
       "receipt_date": "2026-12-27",
@@ -28856,6 +28932,44 @@
             "path": "LICENSE",
             "url": "https://github.com/haiderfarooq3/physics-reel/blob/8440141443eed18d2922f423f63a4d8329ac797a/LICENSE",
             "blob_sha": "038915c8de2ebc21242df6598deb0eec25f98793"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:haidrrrry/claude-remotion-skill",
+      "source_pin": "bab811d1201896180fc5bca154c359434ef54c5e",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/haidrrrry/claude-remotion-skill/blob/bab811d1201896180fc5bca154c359434ef54c5e/README.md",
+          "blob_sha": "6db069d9805c687ed58bbb24f0c7e39643265659"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/haidrrrry/claude-remotion-skill/blob/bab811d1201896180fc5bca154c359434ef54c5e/LICENSE",
+            "blob_sha": "656eca77b5aedacdbcd0d9ea3452a3cfd2a5f544"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -53832,6 +53946,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:opencut-app/editor",
+      "source_pin": "e668010778568641babef2cc40be4703ae6916d6",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/OpenCut-app/editor/blob/e668010778568641babef2cc40be4703ae6916d6/README.md",
+          "blob_sha": "2c715d8e2b99237322f7be93512b603a399155fb"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT-style root terms",
+        "reported_labels": [
+          "MIT-style root terms"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/OpenCut-app/editor/blob/e668010778568641babef2cc40be4703ae6916d6/LICENSE",
+            "blob_sha": "ad719023a02fbc933ede5bffb861afa124a90842"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:openfilm/openfilm",
       "source_pin": "77601e7a2dfde5bdbb9e1678631e458d65f25e9e",
       "receipt_date": "2026-12-28",
@@ -73557,6 +73709,44 @@
             "path": "LICENSE",
             "url": "https://github.com/Victoroide/quarry-rag/blob/3b025e5297875827ff41c0b29b718519a61d249f/LICENSE",
             "blob_sha": "d4ab3cf8b8406569ca022443f63635869774127e"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:video-db/skills",
+      "source_pin": "e1c40646a9160d6c0cacfdca424f9f7a3c863bcc",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/video-db/skills/blob/e1c40646a9160d6c0cacfdca424f9f7a3c863bcc/README.md",
+          "blob_sha": "29ed943a64fbb7ea170bf971aac7907d358fddd6"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/video-db/skills/blob/e1c40646a9160d6c0cacfdca424f9f7a3c863bcc/LICENSE",
+            "blob_sha": "967167359b86a0f1c6c9da50a967c125eb461966"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

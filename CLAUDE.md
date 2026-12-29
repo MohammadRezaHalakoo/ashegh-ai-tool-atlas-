@@ -636,3 +636,7 @@ Fifteen independently pinned official source-only documentary references, 32 exa
 ## 2026-12-29 — Procedural Blender animation documentary source
 
 One independently pinned official source-only documentary reference; two exact source-document Git blob and SHA256 hashes, candidate 2,104 unique IDs against 3,500 target. Existing 2,103 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_MOTION_SKILL_2026-12-29.json. MIT code, examples and documentation only; graphic/brand assets, character designs, references and sample films explicitly excluded. No installation, runtime, media copied, generation, external services, dependencies, data, commercial or security clearance. No private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
+
+## 2026-12-29 — Instagram motion/editor documentary intake
+
+Five source-only public references, ten independently byte-matched official README and root terms; public candidate 2,109, prior 2,104 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json`. Exact hosted CI and Pages verification required.
