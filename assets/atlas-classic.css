@@ -24,3 +24,21 @@
 @media(max-width:540px){.freshness-page .subhero{padding-block:1.15rem}.freshness-metrics .card{padding:.6rem .25rem!important}}
 
 #freshness-query{min-height:44px;padding:.65rem .8rem;border:1px solid #9db8a7;border-radius:8px;background:var(--surface);color:var(--ink)}#freshness-query:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.freshness-pagination[hidden]{display:none!important}
+
+/* Bilingual compact comparison-reference pages, scoped to the four guides. */
+.compare-guide-page .subhero{padding-block:clamp(1.15rem,3vw,2.4rem)}
+.compare-guide-page .subhero h1{font-size:clamp(1.65rem,3.8vw,2.5rem);margin-block:.4rem .55rem}
+.compare-guide-page .subhero .lede{max-width:64ch;line-height:1.55}
+.compare-guide-page .brand svg{width:24px;height:24px;flex:none}
+.compare-guide-page .guide-criteria{margin-block:1rem}
+.compare-guide-page .guide-criteria>.checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem .9rem;margin:.5rem 0}
+.compare-guide-page .guide-source-list{align-items:start;gap:.55rem}
+.compare-guide-page .guide-list-status{grid-column:1/-1;margin:.15rem 0;color:var(--ink);font-size:.86rem}
+.compare-guide-page .guide-source-card{min-height:0;padding:.85rem 1rem;margin:0}
+.compare-guide-page .guide-source-card h3{margin:0 0 .45rem;font-size:1.06rem;overflow-wrap:anywhere}
+.compare-guide-page .guide-source-card details{border-top:1px solid var(--line);margin-top:.55rem}
+.compare-guide-page .guide-source-card summary{min-height:44px;padding:.7rem 0;cursor:pointer;font-size:.86rem;font-weight:650;color:var(--link)}
+.compare-guide-page .guide-source-card details p{margin:.25rem 0 .5rem;line-height:1.55;overflow-wrap:anywhere}
+.compare-guide-page .guide-source-card a.doclink{display:inline-flex;align-items:center;min-height:44px}
+.compare-guide-page :is(a,summary,button):focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media(max-width:680px){.compare-guide-page .guide-criteria>.checklist{grid-template-columns:1fr}.compare-guide-page .guide-source-list{grid-template-columns:1fr}.compare-guide-page .guide-source-card{padding:.75rem .85rem}}
