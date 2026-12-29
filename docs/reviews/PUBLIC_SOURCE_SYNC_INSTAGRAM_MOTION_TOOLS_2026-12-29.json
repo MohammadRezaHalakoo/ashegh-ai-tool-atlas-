@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-29",
+  "scope": "Independent public source-only motion/editor documentary references; no runtime, service access, media, dependency, commercial or security clearance.",
+  "records": [
+    {
+      "id": "github:greensock/gsap-skills",
+      "canonical_repository": "greensock/gsap-skills",
+      "repository_id": 1172781277,
+      "source_pin": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "5b7def98e5c1ad79d49c01d133f9370ebd65a2c5",
+          "sha256": "2cd27948cd1486056271d8d962918eec074e9956b594111b5f84304ec1c13914",
+          "bytes": 8508
+        },
+        {
+          "path": "LICENSE",
+          "blob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8",
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90",
+          "bytes": 1066
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT skill repository; GSAP engine and dependencies require separate terms review. Official source documents motion-design and seekable animation patterns.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:haidrrrry/claude-remotion-skill",
+      "canonical_repository": "haidrrrry/claude-remotion-skill",
+      "repository_id": 1268250339,
+      "source_pin": "bab811d1201896180fc5bca154c359434ef54c5e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "6db069d9805c687ed58bbb24f0c7e39643265659",
+          "sha256": "3936ce6128fbbc3a1efd2898027fa45efa21291cfc65c3bdfd552317a002cfea",
+          "bytes": 8215
+        },
+        {
+          "path": "LICENSE",
+          "blob": "656eca77b5aedacdbcd0d9ea3452a3cfd2a5f544",
+          "sha256": "e9cb352fbe6212007b61e7c43982e4741852b1e467fe07093256ec04228f2b85",
+          "bytes": 1066
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT skill repository for programmatic motion and editing; Remotion engine license is separate and no runtime or commercial rights are established.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:diffusionstudio/lottie",
+      "canonical_repository": "diffusionstudio/lottie",
+      "repository_id": 1259415257,
+      "source_pin": "3c72912fad543897f90045ed4d355813837927fc",
+      "root_license": "MIT-style root terms",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f1cc111caebc12a0b4aa8e853c699015983cd8f0",
+          "sha256": "0c1ff49abeee92581cb805fae751ac0a966ab51ae05c5909304517a554e19653",
+          "bytes": 4503
+        },
+        {
+          "path": "LICENSE",
+          "blob": "45a12d8044c8ca0e09db6aa59dd31d7d9ec72f78",
+          "sha256": "53e75f4653f37f979bef6ae2d13fee2cba97239689a2439678c79a100e2740af",
+          "bytes": 1064
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Source reference for vector-animation creation and Lottie output; separate model, assets, fonts, cloud and dependencies not reviewed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:opencut-app/editor",
+      "canonical_repository": "OpenCut-app/editor",
+      "repository_id": 1006414368,
+      "source_pin": "e668010778568641babef2cc40be4703ae6916d6",
+      "root_license": "MIT-style root terms",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2c715d8e2b99237322f7be93512b603a399155fb",
+          "sha256": "95ccfeb63ebca77afdde080e2923b5f29b680db6b42a9be8b9098ea7ba25c050",
+          "bytes": 2661
+        },
+        {
+          "path": "LICENSE",
+          "blob": "ad719023a02fbc933ede5bffb861afa124a90842",
+          "sha256": "05ab02fd3151198e3c0a698a3b7abfa6149c7bec26230f47c80c4dc5b6dc263f",
+          "bytes": 1060
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Open-source editor rewrite source reference; planned MCP, plugins and headless workflows are not verified as implemented. Separate media rights and runtime not reviewed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    },
+    {
+      "id": "github:video-db/skills",
+      "canonical_repository": "video-db/skills",
+      "repository_id": 1165584571,
+      "source_pin": "e1c40646a9160d6c0cacfdca424f9f7a3c863bcc",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "29ed943a64fbb7ea170bf971aac7907d358fddd6",
+          "sha256": "f99f51267fabd969faaa339a350d2058e01f901b7b96eeb33efb7c265991fb9f",
+          "bytes": 9337
+        },
+        {
+          "path": "LICENSE",
+          "blob": "967167359b86a0f1c6c9da50a967c125eb461966",
+          "sha256": "9531068dda9cb78b1140d016220656127b207b29ba9f567e04b3c5bfc23ffb6d",
+          "bytes": 1064
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "MIT skill code and documentation for a hosted video workflow; server-side data transfers, service terms, credits, API/MCP authorization and runtime not verified.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE",
+      "installation_authorized": false
+    }
+  ]
+}

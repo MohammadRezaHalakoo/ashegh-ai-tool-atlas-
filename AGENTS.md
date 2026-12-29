@@ -625,3 +625,7 @@ One independently pinned official source-only documentary reference; two exact s
 
 ## 2026-12-29 — Owner-approved brand identity
 Discovery Studio header uses the original approved `04-ashegh-atlas.svg` exact vector geometry; light neutral backing; redundant accessible brand name remains text. Root favicon points to the same asset. Source SHA256 `46de03346be219a7935d7bbb441ea829fdbca2b73cdacf447958da7a6a4ba363`. No public catalogue, registry, private data, or licensing metadata changes. Existing hosted CI and direct Pages readback are required before calling the visual release complete. Rollback: revert isolated logo PR.
+
+## 2026-12-29 — Instagram motion/editor documentary intake
+
+Five source-only public references, ten independently byte-matched official README and root terms; public candidate 2,109, prior 2,104 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json`. Exact hosted CI and Pages verification required.
