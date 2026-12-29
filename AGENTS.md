@@ -621,3 +621,7 @@ Fifteen independently pinned official source-only documentary references, 32 exa
 ## 2026-12-29 — Procedural Blender animation documentary source
 
 One independently pinned official source-only documentary reference; two exact source-document Git blob and SHA256 hashes, candidate 2,104 unique IDs against 3,500 target. Existing 2,103 entries preserved. Receipt docs/reviews/PUBLIC_SOURCE_SYNC_MOTION_SKILL_2026-12-29.json. MIT code, examples and documentation only; graphic/brand assets, character designs, references and sample films explicitly excluded. No installation, runtime, media copied, generation, external services, dependencies, data, commercial or security clearance. No private data exported. Exact hosted CI and direct Pages readback are required. Rollback: revert isolated source-only addition.
+
+
+## 2026-12-29 — Owner-approved brand identity
+Discovery Studio header uses the original approved `04-ashegh-atlas.svg` exact vector geometry; light neutral backing; redundant accessible brand name remains text. Root favicon points to the same asset. Source SHA256 `46de03346be219a7935d7bbb441ea829fdbca2b73cdacf447958da7a6a4ba363`. No public catalogue, registry, private data, or licensing metadata changes. Existing hosted CI and direct Pages readback are required before calling the visual release complete. Rollback: revert isolated logo PR.
