@@ -1341,6 +1341,13 @@
       "description": "Interactive JavaScript chart and visualization library; root terms and NOTICE only, no downstream component rights or performance verification."
     },
     {
+      "id": "github:apache/iceberg",
+      "name": "Apache Iceberg",
+      "category": "Data Engineering",
+      "url": "https://github.com/apache/iceberg",
+      "description": "Open table format source reference; root terms and NOTICE pinned; no connectors, storage, data or service runtime assessed."
+    },
+    {
       "id": "github:apache/seatunnel",
       "name": "Apache SeaTunnel",
       "category": "Document Processing",
@@ -1941,6 +1948,13 @@
       "category": "Data Engineering",
       "description": "Entity resolution tooling for linking records and retaining match provenance.",
       "url": "https://github.com/benseverndev-oss/goldenmatch"
+    },
+    {
+      "id": "github:bentoml/bentoml",
+      "name": "BentoML",
+      "category": "Serving & MLOps",
+      "url": "https://github.com/bentoml/BentoML",
+      "description": "Model inference API and multimodel serving documentation; no deployment, external service, inference, model or data rights tested."
     },
     {
       "id": "github:berriai/litellm",
@@ -3322,6 +3336,13 @@
       "url": "https://github.com/data-ai-platform/dsh-semantic-layer"
     },
     {
+      "id": "github:data-centric-ai-community/fg-data-profiling",
+      "name": "FG Data Profiling",
+      "category": "Data Engineering",
+      "url": "https://github.com/Data-Centric-AI-Community/fg-data-profiling",
+      "description": "Tabular data profiling reference, canonical repository transferred from ydataai/ydata-profiling; no dataset, runtime or privacy assessment."
+    },
+    {
       "id": "github:datadog-labs/ephyra",
       "name": "Ephyra",
       "category": "Evaluation & Observability",
@@ -3726,6 +3747,13 @@
       "category": "Interfaces",
       "description": "Desktop digital darkroom image-processing reference for monochrome film-style effects; no image manipulation performed.",
       "url": "https://github.com/dlxarl/OFLIM"
+    },
+    {
+      "id": "github:docling-project/docling",
+      "name": "Docling",
+      "category": "Document Processing",
+      "url": "https://github.com/docling-project/docling",
+      "description": "Document conversion and parsing reference; individual model license obligations remain separate, no conversion of private data, inference or runtime tested."
     },
     {
       "id": "github:dodai0419/breakout-panel",
@@ -4442,6 +4470,13 @@
       "url": "https://github.com/fista2252/Origin"
     },
     {
+      "id": "github:fivetran/great_expectations",
+      "name": "Great Expectations",
+      "category": "Data Engineering",
+      "url": "https://github.com/fivetran/great_expectations",
+      "description": "Data quality expectation and validation framework reference; no connected data sources, validation run, or integration tested."
+    },
+    {
       "id": "github:fl0w1nd/seekmux",
       "name": "seekmux",
       "category": "RAG & Search",
@@ -4608,6 +4643,20 @@
       "category": "Model Optimization",
       "url": "https://github.com/FrankoFPM/RSL",
       "description": "Replication-package reference for a systematic review of edge LLM optimization; data and code terms are distinct."
+    },
+    {
+      "id": "github:frappe/charts",
+      "name": "Frappe Charts",
+      "category": "Interfaces",
+      "url": "https://github.com/frappe/charts",
+      "description": "SVG charting reference for transparent reporting dashboards; no data, chart runtime, or third-party assets tested."
+    },
+    {
+      "id": "github:frappe/wiki",
+      "name": "Frappe Wiki",
+      "category": "Learning & Education",
+      "url": "https://github.com/frappe/wiki",
+      "description": "Wiki framework source reference for maintainable training documentation; no Frappe deployment, company content or external service used."
     },
     {
       "id": "github:freekheijting/three.js-claude-skill-package",
@@ -5105,6 +5154,13 @@
       "category": "Serving & MLOps",
       "description": "Training-tool source; hardware and model rights remain separate.",
       "url": "https://github.com/Gradiated/grad"
+    },
+    {
+      "id": "github:gradio-app/gradio",
+      "name": "Gradio",
+      "category": "Interfaces",
+      "url": "https://github.com/gradio-app/gradio",
+      "description": "Python machine-learning web interface source reference; no model, web sharing, runtime or privacy review performed."
     },
     {
       "id": "github:grain64-labs/clearbar",
@@ -8677,6 +8733,13 @@
       "description": "Documentary GPU-first compiled language and static checking examples; compiler, binaries, compatibility and runtime not tested."
     },
     {
+      "id": "github:mkdocs/mkdocs",
+      "name": "MkDocs",
+      "category": "Learning & Education",
+      "url": "https://github.com/mkdocs/mkdocs",
+      "description": "Markdown project-documentation generator reference; no document build, theme, hosting or asset rights assessed."
+    },
+    {
       "id": "github:mkots/specknit",
       "name": "specknit",
       "category": "AI Coding",
@@ -9242,6 +9305,13 @@
       "category": "RAG & Search",
       "url": "https://github.com/nestarc/nestjs-rag",
       "description": "Module for document indexing, tenant-scoped retrieval and revision-aware source citations in NestJS."
+    },
+    {
+      "id": "github:networkx/networkx",
+      "name": "NetworkX",
+      "category": "Data Engineering",
+      "url": "https://github.com/networkx/networkx",
+      "description": "Graph representation and network-analysis reference for knowledge mapping; no graph data, algorithm, dependency or runtime tested."
     },
     {
       "id": "github:neul-labs/ormai",
@@ -10665,6 +10735,13 @@
       "description": "Desktop speech-recognition and subtitle-translation reference for Korean and English; third-party media and models not redistributed."
     },
     {
+      "id": "github:pydantic/pydantic",
+      "name": "Pydantic",
+      "category": "Developer Tooling",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Python type-hint data validation source reference; no schema integration, dependency or runtime test performed."
+    },
+    {
       "id": "github:pydantic/pydantic-ai",
       "name": "Pydantic AI",
       "category": "Agent Frameworks",
@@ -11015,6 +11092,13 @@
       "url": "https://github.com/Refgerty/german-call-trainer"
     },
     {
+      "id": "github:refinedev/refine",
+      "name": "Refine",
+      "category": "Interfaces",
+      "url": "https://github.com/refinedev/refine",
+      "description": "React framework reference for internal tools and admin dashboards; root README is preserved as a symlink target plus exact component documentation. No production service or dependency tested."
+    },
+    {
       "id": "github:rehaan1203/nl2sql",
       "name": "NL2SQL Enterprise",
       "category": "Data Engineering",
@@ -11167,6 +11251,13 @@
       "category": "Multimodal AI",
       "url": "https://github.com/roboflow/supervision",
       "description": "Computer-vision utility package for processing detections, annotation and evaluation outputs."
+    },
+    {
+      "id": "github:robotframework/robotframework",
+      "name": "Robot Framework",
+      "category": "Evaluation & Observability",
+      "url": "https://github.com/robotframework/robotframework",
+      "description": "Generic acceptance-testing and RPA framework reference; documentation, tools and libraries may carry separate terms; no target automation or integration tested."
     },
     {
       "id": "github:robthepcguy/rag-vault",
@@ -12142,6 +12233,13 @@
       "description": "Go agent framework with event-driven orchestration, modular plugins and work recovery."
     },
     {
+      "id": "github:sphinx-doc/sphinx",
+      "name": "Sphinx",
+      "category": "Learning & Education",
+      "url": "https://github.com/sphinx-doc/sphinx",
+      "description": "Documentation generator source reference for structured training and reference material; source root BSD applies unless otherwise indicated, no build/theme or asset rights assessed."
+    },
+    {
       "id": "github:spiceai/spiceai",
       "name": "Spice.ai",
       "category": "Data Engineering",
@@ -12343,6 +12441,13 @@
       "category": "Local Inference",
       "description": "C++ and CUDA inference engine documentation for memory-constrained mixture-of-experts models; speed and model rights not verified.",
       "url": "https://github.com/Straull/ChonkStream"
+    },
+    {
+      "id": "github:streamlit/streamlit",
+      "name": "Streamlit",
+      "category": "Interfaces",
+      "url": "https://github.com/streamlit/streamlit",
+      "description": "Python data-app and dashboard development reference; no app execution, hosting, or user information processed."
     },
     {
       "id": "github:structurescomp/dismech-rods",
