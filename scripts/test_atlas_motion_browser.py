@@ -50,7 +50,8 @@ def main():
                     assert page.locator('#atlas-catalogue-progress').count()==0
                     assert page.locator('#cards article').first.evaluate('(e)=>getComputedStyle(e).animationName')=='none'
                     page.goto(url+'ecosystem/index.html')
-                    values=page.locator('.atlas-taxonomy-bars li').evaluate_all('(xs)=>xs.map(x=>[x.querySelector("a").textContent,+x.querySelector("progress").value,+x.querySelector("progress").max])')
+                    values=page.locator('.atlas-taxonomy-bars li').evaluate_all('(xs)=>xs.map(x=>[new URL(x.querySelector("a").href).searchParams.get("category"),+x.querySelector("progress").value,+x.querySelector("progress").max])')
+                    assert all(page.locator('.atlas-taxonomy-bars a').all_text_contents()),'Labels must remain visible'
                     assert values==[[name,count,len(items)] for name,count in top],values
                     chart=page.locator('.atlas-taxonomy-bars .atlas-measure').first;chart.scroll_into_view_if_needed()
                     if preference=='no-preference':expect(chart).to_have_attribute('data-motion-visible','true')
@@ -69,7 +70,7 @@ def main():
                     anim=edge.evaluate('(e)=>getComputedStyle(e).animationName')
                     assert anim==('none' if preference=='reduce' else 'atlas-edge-reveal'),anim
                     no_overflow()
-                    page.goto(url+'project-bootstrap/index.html')
+                    page.goto(url+'project-bootstrap/index.html?lang=en')
                     page.locator('#wizard-all').click()
                     stage=page.locator('#atlas-stage-list li')
                     expect(stage).to_have_count(4)
