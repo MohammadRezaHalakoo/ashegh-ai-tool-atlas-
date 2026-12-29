@@ -298,7 +298,7 @@ body.atlas-mobile-ready #listing-panel .results{align-items:center;gap:.45rem}
 body.atlas-mobile-ready:has(.atlas-guide-widget) .atlas-mobile-nav:not([hidden]),
 body.atlas-mobile-studio:has(.atlas-guide-widget) .atlas-studio-shell .studio-nav{padding-inline-end:62px}
 body.atlas-mobile-ready .atlas-guide-shell .atlas-guide-widget{inset-block-end:calc(5px + env(safe-area-inset-bottom,0px));inset-inline-end:6px;max-width:calc(100vw - 12px)}
-body.atlas-mobile-ready .atlas-guide-widget .atlas-guide-trigger{display:flex;flex-flow:column;justify-content:center;align-items:center;gap:3px;width:50px;min-height:56px;padding:4px 2px;background:#dcebdd;color:#1b5039;border-radius:10px;font-size:0;line-height:1.2}
+body.atlas-mobile-ready .atlas-guide-widget .atlas-guide-trigger{display:flex;flex-flow:column;justify-content:center;align-items:center;gap:3px;width:50px;min-height:56px;padding:4px 2px;background:transparent;color:#425e51;border:1px solid #b9cbbd;border-radius:10px;font-size:0;line-height:1.2}
 body.atlas-mobile-ready .atlas-guide-widget .atlas-guide-trigger::before{content:"✦";font-size:21px}
 body.atlas-mobile-ready .atlas-guide-widget .atlas-guide-trigger::after{content:"Guide";font-size:11px;font-weight:650}
 html[lang=fa] body.atlas-mobile-ready .atlas-guide-widget .atlas-guide-trigger::after{content:"راهنما"}
