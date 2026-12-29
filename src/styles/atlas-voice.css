@@ -1,0 +1,19 @@
+/* Shared voice control: separate from existing query; no new model assets in Atlas. */
+.atlas-voice-row{display:flex;align-items:center;gap:12px;position:relative;min-width:0;width:100%}
+.atlas-voice-row>.search-bar,.atlas-voice-row>input{flex:1 1 auto;min-width:0;width:0}
+.atlas-voice-row .voice-control,.atlas-voice-mount{flex:0 0 46px;min-width:0;display:flex;align-items:center}
+.atlas-voice-row .voice-mic{display:grid;place-items:center;flex:0 0 46px;min-width:46px;width:46px;height:46px;min-height:46px;padding:8px;border:1px solid #547060;border-radius:8px;background:#edf5eb;color:#174e37;cursor:pointer}
+.atlas-voice-row .voice-mic svg{width:24px;height:24px;display:block}
+.atlas-voice-row button:focus-visible,.atlas-voice-row select:focus-visible,.atlas-voice-row .voice-search-panel:focus-visible{outline:2px solid #287747;outline-offset:3px}
+.atlas-voice-row .voice-search-panel{position:absolute;inset-inline:0;inset-block-start:calc(100% + 8px);z-index:70;padding:16px;border:1px solid #547060;border-radius:12px;background:#fbfdf8;color:#18392d;box-shadow:0 12px 30px #152d2450;font-family:inherit;font-size:14px;line-height:1.55;max-height:min(65vh,520px);overflow:auto;overflow-wrap:anywhere;box-sizing:border-box}
+.atlas-voice-row .voice-search-panel h3{margin:0 0 8px;color:#18392d;font-size:17px;font-weight:750;line-height:1.35}
+.atlas-voice-row .voice-search-panel p{margin:8px 0;color:#294c3c;font-size:14px;font-weight:400;line-height:1.55}
+.atlas-voice-row .voice-language{display:grid;gap:5px;font-weight:650;font-size:14px;margin:12px 0;color:#18392d}
+.atlas-voice-row .voice-language select{width:100%;min-height:44px;background:white;color:#18392d;border:1px solid #547060;border-radius:8px;padding:7px}
+.atlas-voice-row .voice-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.atlas-voice-row .voice-actions button{min-height:44px;border:1px solid #547060;border-radius:8px;padding:8px 12px;font-weight:650;font-size:14px;font-family:inherit;cursor:pointer;line-height:1.35;max-width:100%}
+.atlas-voice-row .voice-primary{background:#215c43;color:white}
+.atlas-voice-row .voice-secondary{background:#edf5eb;color:#174e37}
+.atlas-voice-row .voice-recording span{display:inline-block;width:10px;height:10px;border-radius:50%;background:#a82c35;vertical-align:middle}
+.atlas-voice-classic>input{min-width:0!important;flex:1 1 0;width:0!important}
+@media(max-width:360px){.atlas-voice-row .voice-search-panel{padding:12px}.atlas-voice-row .voice-actions{gap:6px}}
