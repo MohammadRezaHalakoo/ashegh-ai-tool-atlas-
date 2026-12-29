@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-29",
+  "scope": "Fifteen independent source-only enterprise learning/QA/data engineering tool references; no private data exported, install/runtime, dependencies, data, services, commercial or security clearance.",
+  "records": [
+    {
+      "id": "github:apache/iceberg",
+      "canonical_repository": "apache/iceberg",
+      "repository_id": 158256479,
+      "source_pin": "a51e57f996cf1d8a22562fc60288cbb4da942fbd",
+      "root_license": "Apache-2.0 with bundled component terms and NOTICE",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7de24c77373acec815a47171f540b46afa7014af",
+          "sha256": "c2bbafebecdbd97adf45121fceb5395a0bd114767d6976f4cd244e5088806a32",
+          "bytes": 5332
+        },
+        {
+          "path": "LICENSE",
+          "blob": "a573816b7362beb80d5b1c123ebcbec434f86e4a",
+          "sha256": "d1294cc8a1bb7d2b24d9ba4bd1e6178d203b50286f269737e5315071b7edfcd4",
+          "bytes": 16738
+        },
+        {
+          "path": "NOTICE",
+          "blob": "bb5768452b864b17569c67ee53fe910839662427",
+          "sha256": "27a8972724b64bfc0b2ccdcf4129cf043220a9417ca36382d87a95b0f9bf7ce1",
+          "bytes": 1413
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Open table format source reference; root terms and NOTICE pinned; no connectors, storage, data or service runtime assessed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:bentoml/bentoml",
+      "canonical_repository": "bentoml/BentoML",
+      "repository_id": 178976529,
+      "source_pin": "adb91c7c8169b00ee04c1f0a804afebe0c845cfd",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "f3fa37f9c4ab176951d40e20f16cbfc07efc798b",
+          "sha256": "1d6c4b7b86b6f2bbc94280b59dabb30e88ef8231cd6fa5e670f0ad3c5f822f0c",
+          "bytes": 8820
+        },
+        {
+          "path": "LICENSE",
+          "blob": "231bcb00f2e3fc427b6e701bc421da36c597a0f9",
+          "sha256": "ec03feec4b53dc334141f77bd630ecbf3308bbe4899e3c33981982613869a87f",
+          "bytes": 11347
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Model inference API and multimodel serving documentation; no deployment, external service, inference, model or data rights tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:data-centric-ai-community/fg-data-profiling",
+      "canonical_repository": "Data-Centric-AI-Community/fg-data-profiling",
+      "repository_id": 49346299,
+      "source_pin": "c27f8dcf54ba9e382b4dd235d61ef1acbe3926b9",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "d5310f8a72d9501d1614ca4fc4024bd1d64b113a",
+          "sha256": "12431a9d01442b3949700a97384ae908af9041bd9f257f72ebbd3082d5be572a",
+          "bytes": 18741
+        },
+        {
+          "path": "LICENSE",
+          "blob": "2ca9866eb1ed290ace870040aae777f36d9b420c",
+          "sha256": "94ef35ca6a81b18c9f8c03adeb5a816f97947d1e16991959b881ceb267211dd9",
+          "bytes": 1133
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Tabular data profiling reference, canonical repository transferred from ydataai/ydata-profiling; no dataset, runtime or privacy assessment.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:docling-project/docling",
+      "canonical_repository": "docling-project/docling",
+      "repository_id": 826168160,
+      "source_pin": "1576517131461757620d1acec062f25e3cf16d82",
+      "root_license": "MIT code",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9eb5780e933f3ff23319b542d00e0fe46f8b7a45",
+          "sha256": "7640889422b17366a6d4420d2f631575c06facac391e5221fb177291e8665efe",
+          "bytes": 8857
+        },
+        {
+          "path": "LICENSE",
+          "blob": "6684a401bf0f700fd37104ab7c8da340036f7166",
+          "sha256": "edb765d1e3e60d0c7a7d5fba5f2bb2c3c29f7465cecb5c22cf1185c884954e4c",
+          "bytes": 1072
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Document conversion and parsing reference; individual model license obligations remain separate, no conversion of private data, inference or runtime tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:fivetran/great_expectations",
+      "canonical_repository": "fivetran/great_expectations",
+      "repository_id": 103071520,
+      "source_pin": "8af0e83b93a538f6a7e6438efdaa892ad2fb4f00",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0dbea4d3066273e95dd8a33c440de1d25597ffc0",
+          "sha256": "768598900a253668f84df1c6689e14527e647a9155f280184adea5dddabbdf98",
+          "bytes": 4374
+        },
+        {
+          "path": "LICENSE",
+          "blob": "8dada3edaf50dbc082c9a125058f25def75e625a",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "bytes": 11357
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Data quality expectation and validation framework reference; no connected data sources, validation run, or integration tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:frappe/charts",
+      "canonical_repository": "frappe/charts",
+      "repository_id": 108395495,
+      "source_pin": "584529c61c5bf5e79a3b6507a4da97d8de1abcfb",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "e7168fbdec5822bfc07bededfa70ace3b97b96be",
+          "sha256": "257622afa03eb90b81cedd6e2b223bda72b9870cb40245fd56200ce4c125963f",
+          "bytes": 3753
+        },
+        {
+          "path": "LICENSE",
+          "blob": "b7fb8e21823af9461549500855d4066b7389415a",
+          "sha256": "de239831b7e2d2e6e6ce61a232f6494d2e8d581b8cd5f7337950d4ce39172a69",
+          "bytes": 1073
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "SVG charting reference for transparent reporting dashboards; no data, chart runtime, or third-party assets tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:frappe/wiki",
+      "canonical_repository": "frappe/wiki",
+      "repository_id": 298861997,
+      "source_pin": "c8106eec4294c53236fe8d369c499ec3cf745900",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "39f3a4a68e9a11a808edfcf1b13cd3240001d869",
+          "sha256": "c43832ddb81797283690fa6303dbc6070a9a2dc80a6e8d2e0f37c362d54c6aeb",
+          "bytes": 10612
+        },
+        {
+          "path": "LICENSE",
+          "blob": "bac641010024795d22107b247f9d2e003e8308d4",
+          "sha256": "6bedbe529079c289c6c5c91f8971ee2c20711d635ab6194cef9ed53d7d887df7",
+          "bytes": 1063
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Wiki framework source reference for maintainable training documentation; no Frappe deployment, company content or external service used.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:gradio-app/gradio",
+      "canonical_repository": "gradio-app/gradio",
+      "repository_id": 162405963,
+      "source_pin": "9482133f6e64dfa87af9af30e16c01a877c60395",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "0742c33aa8adf835c5161f617befa60ab6692ce3",
+          "sha256": "1c10a6a19ae8736e3ce0a1d7e3e64c3208240c3c27a1d50ec90a2cc00112fa38",
+          "bytes": 13739
+        },
+        {
+          "path": "LICENSE",
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Python machine-learning web interface source reference; no model, web sharing, runtime or privacy review performed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:mkdocs/mkdocs",
+      "canonical_repository": "mkdocs/mkdocs",
+      "repository_id": 15830664,
+      "source_pin": "2862536793b3c67d9d83c33e0dd6d50a791928f8",
+      "root_license": "BSD-2-Clause",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7b665a23ab7eb6ab295fdbc4dfadf295ea8eb880",
+          "sha256": "46cf6024fc50fca19117e869cdbaa750edfb6586e28bc9ecfe5e3517dbd15c26",
+          "bytes": 3117
+        },
+        {
+          "path": "LICENSE",
+          "blob": "7bb507395f28850a9b99d7f50c0deb356111960a",
+          "sha256": "26041bd625fc39411dc4b32748216236931c904adb90c2b3e0ba697090a5d54e",
+          "bytes": 1292
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Markdown project-documentation generator reference; no document build, theme, hosting or asset rights assessed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:networkx/networkx",
+      "canonical_repository": "networkx/networkx",
+      "repository_id": 890377,
+      "source_pin": "48267e703e31b320b032213ee0a3ccc893a6e2d0",
+      "root_license": "BSD-3-Clause",
+      "evidence": [
+        {
+          "path": "README.rst",
+          "blob": "44048ec5f9780e0cc0672a6b0eb16c408656e32a",
+          "sha256": "ac07e076559de153dbf8aa0f692ca5eb3a7e11a58e9e3ac7923f2bee70f55511",
+          "bytes": 3002
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "02547fc890c22287c5cacfc4ec6bfc384e6ce785",
+          "sha256": "6025f323ea29dc2f0ee0abd9523bf910186f55b0e148e6ebf646c55566278e2e",
+          "bytes": 1763
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Graph representation and network-analysis reference for knowledge mapping; no graph data, algorithm, dependency or runtime tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:pydantic/pydantic",
+      "canonical_repository": "pydantic/pydantic",
+      "repository_id": 90194616,
+      "source_pin": "9b7d695f1a77d838387f71b3051546bc5a7b918e",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "2c2b16fccef379fbb5b186dc977bc11d2feac02d",
+          "sha256": "e25dddc4aeaf6be0b2150d1c4e2b905b2466d811d3f2c6b3923d897c9f6f399e",
+          "bytes": 3562
+        },
+        {
+          "path": "LICENSE",
+          "blob": "488c6260c10f2e88fa1fae58a63fccec8d600cd1",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+          "bytes": 1129
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Python type-hint data validation source reference; no schema integration, dependency or runtime test performed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:refinedev/refine",
+      "canonical_repository": "refinedev/refine",
+      "repository_id": 331293626,
+      "source_pin": "2352eb5b6539e2f39ad9aef652279ad1dcf2c467",
+      "root_license": "MIT",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "dfd012e09487f0931d70a36603616b8a1619a87f",
+          "sha256": "af0c08d6f291aa75c55d4ad3ec19fd4b728edcf43a39c80d566f661b3b311c44",
+          "bytes": 23
+        },
+        {
+          "path": "LICENSE",
+          "blob": "1028bea7bced4b6b511011509a9dc7f9f103b53e",
+          "sha256": "ae616936d77df09838b97cb6d4a41921bcd47b676fe9ce623a5ee4cdbb1db91f",
+          "bytes": 1079
+        },
+        {
+          "path": "packages/core/README.md",
+          "blob": "5fb805e8c85a1787abd26338cbfcf62268b62d34",
+          "sha256": "84802ac05d70634bed60c8003a2a2b60cbdf8448bc3b74d3e1c94a732160078f",
+          "bytes": 10233
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "React framework reference for internal tools and admin dashboards; root README is preserved as a symlink target plus exact component documentation. No production service or dependency tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:robotframework/robotframework",
+      "canonical_repository": "robotframework/robotframework",
+      "repository_id": 21273155,
+      "source_pin": "29ebd9accbaa8cf637c7dd250eb0c1f11b61270d",
+      "root_license": "Apache-2.0 software; CC BY 3.0 documentation",
+      "evidence": [
+        {
+          "path": "README.rst",
+          "blob": "a18d3ee81206a6046f854a65a99b86f7fd4c21a2",
+          "sha256": "6327012ed15cb9f119e56c44129ebbd97aa0ec4ab42c200e758e037b3b641638",
+          "bytes": 5528
+        },
+        {
+          "path": "LICENSE.txt",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Generic acceptance-testing and RPA framework reference; documentation, tools and libraries may carry separate terms; no target automation or integration tested.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:sphinx-doc/sphinx",
+      "canonical_repository": "sphinx-doc/sphinx",
+      "repository_id": 28710753,
+      "source_pin": "456bf308c6fdf530a7f3e03098462470381bca93",
+      "root_license": "BSD-2-Clause",
+      "evidence": [
+        {
+          "path": "README.rst",
+          "blob": "2ff1a4fda700ecaf221b28847e126576b04381c8",
+          "sha256": "b30425a9c740c1c240fdadc520743483fad0f6d272879723c77612f3588fae98",
+          "bytes": 2322
+        },
+        {
+          "path": "LICENSE.rst",
+          "blob": "009a5cc97c0b549781e0095e6f228a7022466696",
+          "sha256": "802b61d8e268d296d5569de4eb4f5852373e51250100bd5a4087040c4d886de2",
+          "bytes": 1476
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Documentation generator source reference for structured training and reference material; source root BSD applies unless otherwise indicated, no build/theme or asset rights assessed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    },
+    {
+      "id": "github:streamlit/streamlit",
+      "canonical_repository": "streamlit/streamlit",
+      "repository_id": 204086862,
+      "source_pin": "a57bc699de07fc588ca6225d71817cdfbc9c349d",
+      "root_license": "Apache-2.0",
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "7ca4f2a8fe9a6935b53a63c8394eeb03ae0ab91d",
+          "sha256": "abcbd614c8aec49865c7fb38a91dafcf423b24e7681f9bba6b82ab8160905005",
+          "bytes": 11221
+        },
+        {
+          "path": "LICENSE",
+          "blob": "57bc88a15a0ee8266c259b2667e64608d3f7e292",
+          "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+          "bytes": 11358
+        }
+      ],
+      "evidence_state": "PINNED_CONNECTOR_BYTES_SHA1_AND_SHA256_VERIFIED",
+      "review_note": "Python data-app and dashboard development reference; no app execution, hosting, or user information processed.",
+      "runtime": "NOT_RUN",
+      "operational_acceptance": "NOT_GRANTED",
+      "review_scope": "DOCUMENTARY_ONLY",
+      "public_disposition": "ADDED_REFERENCE"
+    }
+  ]
+}
