@@ -160,11 +160,22 @@ def main():
    assert 'metadata' in pending
    active=page.locator('#cards article').first.locator('[data-focus-action="title"]')
    active.focus();expect(active).to_be_focused()
-   synthetic={'items':[{'id':x['id'],'license_spdx':'MIT','archived':False,'checked_at':'2026-12-25T00:00:00Z'} for x in rows]}
+   synthetic={'items':[{'id':x['id'],'canonical_url':x['url'],'license_spdx':'MIT','archived':False,'checked_at':'2026-12-25T00:00:00Z'} for x in rows]}
    pending['metadata'].fulfill(status=200,content_type='application/json',body=json.dumps(synthetic))
    expect(page.locator('#cards article')).to_have_count(0)
    expect(page.locator('#filters input[name=q]')).to_be_focused()
    observations.append({'route':'','lang':'en','width':390,'removed_result_focus':'PASS'})
+   page.close()
+   # A present row with the wrong repository identity must remain unknown.
+   page=browser.new_page(viewport={'width':390,'height':844})
+   synthetic['items'][0]['canonical_url']='https://github.com/example/wrong-repository'
+   page.route('**/source_metadata.json',lambda route:route.fulfill(status=200,content_type='application/json',body=json.dumps(synthetic)))
+   page.route('**/public_facet_index.json',lambda route:route.fulfill(status=200,content_type='application/json',body=facet_body))
+   page.goto(base+'?license=unknown',wait_until='networkidle')
+   expect(page.locator('#cards article')).to_have_count(1)
+   expect(page.locator('#cards article')).to_have_attribute('data-card-id',rows[0]['id'])
+   expect(page.locator('#cards article [data-tool]')).to_contain_text('Upstream SPDX metadata: Unknown')
+   observations.append({'route':'','lang':'en','width':390,'identity_mismatch_stays_unknown':'PASS'})
    page.close()
    page=browser.new_page()
    page.route('**/public_facet_index.json',lambda route:route.fulfill(status=503,body='Unavailable'))

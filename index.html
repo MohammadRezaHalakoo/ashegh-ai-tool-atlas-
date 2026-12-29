@@ -87,6 +87,7 @@
 <p id="static-catalogue-fallback" class="notice">Interactive catalogue search requires JavaScript. You can still <a href="compare/index.html">read comparison guides</a> or <a href="ecosystem/topics/index.html">browse topic guides</a>. <span lang="fa" dir="rtl">جست‌وجوی تعاملی نیاز به جاوااسکریپت دارد؛ راهنماها در دسترس هستند.</span></p>
 </main>
 <footer class="wrap foot"><a id="footer-topics" href="ecosystem/topics/index.html">AI engineering topic guides / راهنماهای موضوعی</a> · <a id="footer-freshness" href="ecosystem/freshness/index.html">Source freshness / تازگی منابع</a> · <span id="footer-suggest-label">Know a useful tool?</span> <a id="footer-suggest" href="https://github.com/MohammadRezaHalakoo/ashegh-ai-tool-atlas-/issues">Suggest it on GitHub</a>.</footer>
+<script src="assets/atlas-public-metadata.js"></script>
 <script id="atlas-ui-i18n">
 const AtlasUX=(()=>{
  const categories={'AI Coding':'کدنویسی با هوش مصنوعی','AI Infrastructure':'زیرساخت هوش مصنوعی','Agent Frameworks':'چارچوب‌های ایجنت','Agent Memory':'حافظهٔ ایجنت','Automation & Integration':'اتوماسیون و یکپارچه‌سازی','Data Engineering':'مهندسی داده','Developer Tooling':'ابزارهای توسعه‌دهنده','Document Processing':'پردازش سند','Evaluation & Observability':'ارزیابی و مشاهده‌پذیری','Foundation Models':'مدل‌های پایه','Interfaces':'رابط‌ها','Language Learning':'یادگیری زبان','Learning & Education':'یادگیری و آموزش','Local Inference':'استنتاج محلی','MCP, Skills & Plugins':'MCP، مهارت‌ها و افزونه‌ها','Model Optimization':'بهینه‌سازی مدل','Model Training':'آموزش مدل','Multimodal AI':'هوش مصنوعی چندوجهی','RAG & Search':'RAG و جست‌وجو','SEO & AI Visibility':'سئو و دیده‌شدن در هوش مصنوعی','Serving & MLOps':'سروینگ و MLOps','Speech & Audio':'گفتار و صوت','Trading Research & Backtesting':'پژوهش تاریخی ترید و بک‌تست','Video & Content':'ویدئو و محتوا'};
@@ -302,7 +303,7 @@ async function start(){
   if(initial){locationState();initial=false}ready=true;render();
   getJSON('./data/source_metadata.json').then(d=>{
    if(!Array.isArray(d?.items))throw Error('Invalid metadata');
-   snapshots=new Map(d.items.filter(x=>x&&typeof x.id==='string').map(x=>[x.id,x]));metadataState='ready';
+   if(!globalThis.AtlasPublicMetadata)throw Error('Metadata validation unavailable');snapshots=AtlasPublicMetadata.index(entries,d.items);metadataState='ready';
    const chosen=license.value, values=[...new Set(entries.map(x=>AtlasSearch.licenseValue(snapshots.get(x.id))).filter(v=>v!=='unknown'))].sort();
    license.replaceChildren(new Option('All license metadata',''),new Option('Unknown / no snapshot','unknown'),...values.map(v=>new Option(v,v)));
    if(chosen&&!Array.from(license.options).some(o=>o.value===chosen))license.add(new Option('Requested metadata: '+chosen,chosen));license.value=chosen;
