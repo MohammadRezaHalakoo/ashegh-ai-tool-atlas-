@@ -56,6 +56,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_atlas_site_guide_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-site-guide-browser-receipt.json
+      - name: Compact mobile navigation and progressive catalogue
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_mobile_compact_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-mobile-compact-receipt.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -56,7 +56,21 @@ def overlay(stage):
         rel=u.path[len(PAGES_PREFIX):]
         if not rel or rel.endswith('/'):rel+='index.html'
         assert (stage/rel).is_file(),url
-    receipt={'status':'LOCAL_PACKAGE_PARITY','public_rows':len(rows),'unique_sitemap_urls':len(urls),'preserved_files':len(before)-len(changed),'changed':{k:{'before':before[k],'after':after[k]} for k in sorted(changed)},'compiled_assets':{k:{'sha256':after[k],'bytes':(stage/k).stat().st_size} for k in sorted(additions)},'semantic_runtime_present':(stage/'semantic/runtime').is_dir()}
+    # All public sitemap HTML pages receive exactly one same-origin compact nav enhancement.
+    # Preserve the earlier evidence parity check; this separate additive transformation
+    # verifies original bytes by removing exactly the injected tag.
+    marker=b'<script src="/ashegh-ai-tool-atlas-/assets/atlas-mobile-compact.js" defer></script>'
+    nav_touched=0
+    for url in urls:
+        u=urlparse(url);rel=u.path[len(PAGES_PREFIX):]
+        if not rel or rel.endswith('/'):rel+='index.html'
+        p=stage/rel;original=p.read_bytes()
+        assert marker not in original and original.count(b'</body>')==1,rel
+        modified=original.replace(b'</body>',marker+b'</body>')
+        assert modified.replace(marker,b'',1)==original and modified.count(marker)==1,rel
+        p.write_bytes(modified);nav_touched+=1
+    assert nav_touched==len(urls)
+    receipt={'navigation_only_html':nav_touched,'navigation_only_marker_sha256':hashlib.sha256(marker).hexdigest(),'status':'LOCAL_PACKAGE_PARITY' ,'public_rows':len(rows),'unique_sitemap_urls':len(urls),'preserved_files':len(before)-len(changed),'changed':{k:{'before':before[k],'after':after[k]} for k in sorted(changed)},'compiled_assets':{k:{'sha256':after[k],'bytes':(stage/k).stat().st_size} for k in sorted(additions)},'semantic_runtime_present':(stage/'semantic/runtime').is_dir()}
     print(json.dumps(receipt,indent=2))
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
