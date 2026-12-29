@@ -9,3 +9,9 @@
 
 /* Keep the popup anchored outside document flow so blur/clear cannot move the submit button. */
 .compare-search-panel{position:absolute;z-index:4;inset-block-start:calc(100% + .35rem);inset-inline:0;background:#fff;border:1px solid #849b8e;border-radius:.5rem;box-shadow:0 .45rem 1rem #19362922;overflow:hidden}.compare-search-panel .compare-search-status{padding:.45rem .6rem;margin:0;min-height:0;background:#edf4e9;border-bottom:1px solid var(--line)}.compare-search-panel .compare-search-status:empty{padding:0;border-bottom:0}.compare-search-panel .compare-search-list{margin:0;border:0;border-radius:0;max-height:17rem}@media(max-width:670px){.compare-search-panel .compare-search-list{max-height:13rem}}
+
+.atlas-disclosure{border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;margin-block:1.2rem;background:var(--surface)}
+.atlas-disclosure>summary{cursor:pointer;min-height:44px;font-weight:750;color:var(--link)}
+.compare-results .field{display:grid;grid-template-columns:1fr auto;gap:.45rem;align-items:end}.compare-results .field label{grid-column:1/-1}
+.compare-table-scroll th,.compare-table-scroll td{padding:.52rem!important;line-height:1.5}
+@media(max-width:540px){.compare-results .field{grid-template-columns:1fr}.compare-results .field button{justify-self:start}}

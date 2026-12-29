@@ -240,3 +240,10 @@ html[lang=fa][dir=rtl] #advanced-filters summary {font-weight: 650;line-height: 
 html:not([lang=fa]) :is(.detail h2,.guides h2,.subhero h1,.bootstrap-main .card h2,.catalogue-resources h2) {
   font-family: AtlasPersianGlyphs, Georgia, serif;
 }
+
+/* Readable concise directory rows without changing stable catalogue pagination. */
+body.browse-only #cards,body.catalogue-mode #cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+body.browse-only #cards article,body.catalogue-mode #cards article{padding:.75rem 1rem;gap:.35rem;min-height:0}
+body.browse-only #cards article h3,body.catalogue-mode #cards article h3{margin:.15rem 0}
+body.browse-only #cards article p,body.catalogue-mode #cards article p{margin:.25rem 0}
+@media(max-width:680px){body.browse-only #cards,body.catalogue-mode #cards{grid-template-columns:1fr}body.browse-only #cards article,body.catalogue-mode #cards article{padding:.65rem .75rem}}

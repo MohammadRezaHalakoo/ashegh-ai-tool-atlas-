@@ -42,3 +42,23 @@
 .atlas-studio-shell .studio-bi [lang=fa]{display:none}
 html[lang=fa] .atlas-studio-shell .studio-bi [lang=en]{display:none}
 html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
+
+/* Guided Atlas workbench: an actual state transition, not a progress bar. */
+.atlas-journey{margin:1rem 0 2.2rem;padding:clamp(1rem,3vw,1.65rem);border:1px solid #b8cdbf;border-radius:20px;background:#f3f7ef;color:#183e31;min-width:0}
+.journey-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.journey-heading h2{margin:.35rem 0 .4rem;font-size:clamp(1.2rem,2.4vw,1.75rem);letter-spacing:-.02em}
+.journey-stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:1rem 0}
+.journey-stages button{width:100%;text-align:start;min-height:56px;padding:.6rem;border:1px solid #9db8a7;background:#fff;color:#183e31;border-radius:10px;font-weight:650;overflow-wrap:anywhere}
+.journey-stages button span{display:block;color:#507365;font-size:.74rem;direction:ltr}
+.journey-stages button[aria-current=step]{background:#183e31;color:white;border-color:#183e31}
+.journey-stages button[aria-current=step] span{color:#d8eee0}
+.journey-scene{position:relative;min-height:170px;padding:20px;background:white;border:1px solid #b6c8b9;border-radius:14px;display:grid;align-content:center;gap:9px;animation:journey-enter .42s ease both}
+.journey-scene h3{margin:0;font-size:1.04rem;max-width:80%;color:#183e31}
+.journey-marker{position:absolute;inset-block-start:12px;inset-inline-end:14px;font-size:.73rem;color:#507365;direction:ltr}
+.journey-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.journey-cards>div{display:grid;gap:5px;border:1px solid #c5d5c7;border-radius:10px;padding:10px;overflow-wrap:anywhere;min-width:0}
+.journey-query{padding:9px 13px;border:1px solid #9db8a7;border-radius:9px;display:flex;align-items:center;gap:8px;color:#183e31}
+.journey-note{margin:.7rem 0 0;color:#425f53;font-size:.81rem}
+@keyframes journey-enter{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:540px){.journey-stages{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-scene{padding:15px;min-height:176px}.journey-cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.journey-scene{animation:none}}

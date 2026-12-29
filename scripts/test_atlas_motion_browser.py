@@ -70,6 +70,7 @@ def main():
                     assert anim==('none' if preference=='reduce' else 'atlas-edge-reveal'),anim
                     no_overflow()
                     page.goto(url+'project-bootstrap/index.html')
+                    page.locator('#wizard-all').click()
                     stage=page.locator('#atlas-stage-list li')
                     expect(stage).to_have_count(4)
                     assert stage.evaluate_all('(xs)=>xs.map(x=>x.dataset.stageState)')==['REFERENCE_SELECTED','NOT_RUN','NOT_RUN','HOLD']
