@@ -24,6 +24,7 @@ jobs:
         run: |
           npm audit --audit-level=high
           node scripts/test_svg_optimizer.mjs
+          node --test scripts/test_site_guide.mjs
           npm run typecheck
           python scripts/build_tool_pages.py
           npm run build
@@ -47,6 +48,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_discovery_studio_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-discovery-browser-receipt.json
+      - name: Local evidence-backed site guide browser acceptance
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_atlas_site_guide_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-site-guide-browser-receipt.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

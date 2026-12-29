@@ -648,3 +648,7 @@ Four source-only public references, eight independently byte-matched official RE
 ## 2026-12-29 — Code motion graphics engine documentary intake
 
 Four source-only public references, eight independently byte-matched official README and root terms; public candidate 2,117, prior 2,113 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_CODE_MOTION_ENGINES_2026-12-29.json`. Exact hosted CI and Pages verification required.
+
+## 2026-12-29 — Shared local site guide adoption
+
+Existing public Atlas Astro home, catalogue and graph only. Shared React/TypeScript widget, same-origin public manifest fetched lazily after explicit opening, exact public profile links, route guidance, bilingual abstention and session-only chat state; no LLM/API, microphone capture, telemetry, private registry or external requests. Existing public catalogue/profiles/sitemap and Discovery remain untouched. Local source mapper/unit/browser acceptance added to original CI without reducing any gate. Release requires exact hosted CI and direct Pages verification.

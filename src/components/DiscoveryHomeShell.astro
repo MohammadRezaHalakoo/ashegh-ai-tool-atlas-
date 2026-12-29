@@ -1,4 +1,6 @@
 ---
+import './site-guide/atlas-guide.css';
+import AtlasSiteGuide from './site-guide/AtlasSiteGuide';
 import {catalogueDocument} from '../lib/catalogue-document';
 import {discoverySummary} from '../lib/discovery-summary';
 import {DiscoveryStudio} from './DiscoveryStudio';
@@ -29,5 +31,6 @@ body.home-mode[data-atlas-discovery="true"] #atlas-legacy-shell{display:none}
   import {initCatalogueIsland} from '../lib/catalogue-island';
   initCatalogueIsland();
 </script>
+<AtlasSiteGuide client:load/>
 </body>
 </html>

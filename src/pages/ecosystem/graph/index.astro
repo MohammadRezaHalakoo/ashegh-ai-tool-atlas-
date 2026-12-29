@@ -1,4 +1,6 @@
 ---
+import '../../../components/site-guide/atlas-guide.css';
+import AtlasSiteGuide from '../../../components/site-guide/AtlasSiteGuide';
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import GraphExplorer from '../../../components/GraphExplorer';
@@ -11,5 +13,6 @@ const intro=match[2].replace('کل ۴۰۱ ابزار','کل کاتالوگ اب�
 ---
 <!doctype html>
 <html lang="en"><head><Fragment set:html={head}/><link rel="stylesheet" href="../../assets/atlas-motion.css"/></head>
-<body><Fragment set:html={intro}/><GraphExplorer client:load/><Fragment set:html={match[3]}/></body>
+<body><Fragment set:html={intro}/><GraphExplorer client:load/><Fragment set:html={match[3]}/><AtlasSiteGuide client:load/>
+</body>
 </html>
