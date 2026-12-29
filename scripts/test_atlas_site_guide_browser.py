@@ -12,7 +12,7 @@ def main():
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
    for width,route,lang in [(320,'','fa'),(390,'','en'),(768,'','fa'),(1280,'','en'),(390,'tools/','fa'),(390,'ecosystem/graph/','en')]:
     page=browser.new_page(viewport={'width':width,'height':800});errors=[];requests=[]
-    page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url()))
+    page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url))
     page.goto(url+route+'?lang='+lang);trigger=page.locator('.atlas-guide-trigger');expect(trigger).to_be_visible(timeout=20000)
     if not route:assert not any('/data/public_examples.json' in x for x in requests),'home catalogue loaded before guide'
     fa=page.locator('html').get_attribute('lang')=='fa';send='ارسال' if fa else 'Send';query=page.locator('#guide-query')
