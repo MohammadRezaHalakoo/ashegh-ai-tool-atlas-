@@ -1,5 +1,6 @@
 """Generate the public profile directory, profiles, and sitemap from curated data."""
 import html
+from collections import Counter
 import json
 import re
 from urllib.parse import quote
@@ -19,6 +20,7 @@ def directory(home):
         '<title>Browse AI tools | Ashegh AI Tool Atlas</title>')
         .replace(f'<link rel="canonical" href="{BASE}">', f'<link rel="canonical" href="{BASE}tools/">')
         .replace('href="assets/atlas.css"', 'href="../assets/atlas.css"')
+        .replace('src="assets/atlas-public-metadata.js"', 'src="../assets/atlas-public-metadata.js"')
         .replace('href="./"', 'href="../index.html"')
         .replace('href="compare/index.html"', 'href="../compare/index.html"')
         .replace('href="free-ai-api/index.html"', 'href="../free-ai-api/index.html"')
@@ -120,11 +122,14 @@ def _source_panel(pinned,claims,evidence):
     date_rows="".join(f'<li>{esc(k)}: <time>{esc(v)}</time></li>' for k,v in sorted(timeline,key=lambda v:v[1],reverse=True))
     return f'<section class="notice"><h2>Pinned source documents | مدارک پین‌شده</h2>{pinned_html}</section><section class="notice"><h2>Documented characteristics | مشخصات مستند</h2>{claim_note}<dl class="evidence-grid">{"".join(extra)}</dl><p>Runtime, security, pricing entitlement and license compliance remain NOT_RUN/UNKNOWN.</p></section><section class="notice"><h2>Recorded evidence history | تاریخچه شواهد</h2><p>Distinct observed events, not historical growth or verified release timeline.</p><ul class="checklist">{date_rows or "<li>No dated evidence recorded.</li>"}</ul></section>'
 
-def profile(nav, x, evidence, pinned=None, claims=None):
+def profile(nav, x, evidence, pinned=None, claims=None, disambiguate=False):
     key = slug(x)
     assert re.fullmatch(r"[a-z0-9_.-]+--[a-z0-9_.-]+", key)
     assert x["url"].startswith("https://github.com/")
     name, description, category, source = (html.escape(x[k], quote=True) for k in ("name", "description", "category", "url"))
+    identity=html.escape(x["id"][7:], quote=True)
+    title=name+(" · "+identity if disambiguate else "")
+    identity_line=f'<p class="meta" dir="ltr">{identity}</p>' if disambiguate else ""
     compare_id=quote(x["id"],safe="")
     category_param=quote(x["category"],safe="")
     checked=html.escape(evidence["source_checked_at"] or "Unknown — no matching snapshot")
@@ -134,12 +139,12 @@ def profile(nav, x, evidence, pinned=None, claims=None):
     ld=json.dumps({"@context":"https://schema.org","@type":"WebPage","name":x["name"],"description":x["description"],"url":f"{BASE}tools/{key}.html","isBasedOn":x["url"]},ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} | Ashegh AI Tool Atlas</title><meta name="description" content="{description}">
+<title>{title} | Ashegh AI Tool Atlas</title><meta name="description" content="{description}">
 <link rel="canonical" href="{BASE}tools/{key}.html"><link rel="stylesheet" href="../assets/atlas.css"><script type="application/ld+json">{ld}</script></head>
 <body><a class="skip" href="#content">Skip to content</a>{nav}
 <header class="hero dark"><div class="wrap subhero">
 <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">Atlas home</a><span aria-hidden="true">/</span><a href="index.html">Tool profiles</a><span aria-hidden="true">/</span><span aria-current="page">{name}</span></nav>
-<p class="eyebrow">{category}</p><h1>{name}</h1><p class="lede">{description}</p>
+<p class="eyebrow">{category}</p><h1>{name}</h1>{identity_line}<p class="lede">{description}</p>
 <div class="actions"><a class="button primary" href="{source}" target="_blank" rel="noopener noreferrer">Open GitHub source <span aria-hidden="true">↗</span></a><a class="button ghost" href="../compare/index.html?tool={compare_id}">Compare this tool</a><a class="button ghost" href="index.html">All profiles</a></div>
 </div></header>
 <main id="content" class="wrap main document-body detail" tabindex="-1">
@@ -150,8 +155,9 @@ def profile(nav, x, evidence, pinned=None, claims=None):
 <p class="metadata-line" id="metadata" aria-live="polite">GitHub snapshot: {checked}.</p><p><a class="doclink" href="../data/public_evidence.json">Read public-only evidence JSON →</a><br><a class="doclink" href="../ecosystem/freshness/">Source freshness →</a><br><a class="doclink" href="../data/public_pinned_evidence.json">Pinned public receipts JSON →</a><br><a class="doclink" href="../data/public_documented_claims.json">Documented claims JSON →</a></p></section>
 {_source_panel(pinned,claims,evidence)}
 </main><footer class="wrap foot"><a href="../index.html#catalogue">Back to public catalogue</a> · Source listings are not endorsements.</footer>
+<script src="../assets/atlas-public-metadata.js"></script>
 <script>
-fetch('../data/source_metadata.json').then(r=>{{if(!r.ok)throw Error('unavailable');return r.json()}}).then(d=>{{const x=d.items.find(v=>v.id==={json.dumps(x['id'])});if(!x)return;document.getElementById('metadata').textContent='GitHub snapshot: '+x.checked_at+' · Stars: '+(x.stars??'unknown')+' · SPDX metadata: '+(x.license_spdx||'UNKNOWN')+' · Archived: '+(x.archived??'unknown')}}).catch(()=>{{}});
+fetch('../data/source_metadata.json').then(r=>{{if(!r.ok)throw Error('unavailable');return r.json()}}).then(d=>{{const key={json.dumps(x['id'])};const x=globalThis.AtlasPublicMetadata?.index([{{id:key}}],d.items).get(key);if(!x)return;document.getElementById('metadata').textContent='GitHub snapshot: '+x.checked_at+' · Stars: '+(x.stars??'unknown')+' · SPDX metadata: '+(x.license_spdx||'UNKNOWN')+' · Archived: '+(x.archived??'unknown')}}).catch(()=>{{}});
 </script></body></html>"""
 
 def build():
@@ -182,8 +188,9 @@ def build():
     nav = re.search(r'<header class="dark top">.*?</header>', listing, re.S).group(0)
     nav = nav.replace('href="#catalogue"', 'href="../index.html#catalogue"')
     (OUT / "index.html").write_text(listing.rstrip("\n") + "\n", encoding="utf-8")
+    title_counts=Counter(x["name"].strip().casefold() for x in entries)
     for x in entries:
-        (OUT / (slug(x) + ".html")).write_text(profile(nav, x, evidence[x["id"]], pin_snapshot.get(x["id"]), claims.get(x["id"])) + "\n", encoding="utf-8")
+        (OUT / (slug(x) + ".html")).write_text(profile(nav, x, evidence[x["id"]], pin_snapshot.get(x["id"]), claims.get(x["id"]), title_counts[x["name"].strip().casefold()]>1) + "\n", encoding="utf-8")
     routes = ["", "compare/", "compare/agent-frameworks.html", "compare/rag-search.html", "compare/mcp.html", "compare/llm-serving.html", "tools/", "free-ai-api/", "project-bootstrap/", "ecosystem/", "ecosystem/ai-build-guide/", "ecosystem/freshness/", "ecosystem/graph/", "ecosystem/topics/"]
     if (ROOT/"semantic/index.html").is_file():routes.append("semantic/")
     routes += ["tools/" + slug(x) + ".html" for x in entries]

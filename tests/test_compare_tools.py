@@ -33,7 +33,7 @@ assert.equal(unknown.license,m.UNKNOWN);assert.equal(unknown.archived,m.UNKNOWN)
 const known=m.evidenceCells(index.get(ids[0]),{license_spdx:'MIT',archived:false,checked_at:'2026-12-21',last_push:'2026-12-20',review_status:'METADATA_ONLY_NOT_AUDITED'},manifest.review_status);
 assert.match(known.license,/MIT.*GitHub-reported repository SPDX/);assert.match(known.archived,/No/);assert.equal(known.checked,'2026-12-21');
 assert.equal(m.evidenceCells(index.get(ids[0]),{license_spdx:'NOASSERTION'}).license,m.UNKNOWN);
-assert.equal(m.metadataIndex({items:[{id:ids[0]},{id:'github:private/not-public'}]},index).size,1);
+const raw={id:ids[0],canonical_url:index.get(ids[0]).url,checked_at:'2026-12-21T00:00:00Z',license_spdx:'MIT'};assert.equal(m.metadataIndex({items:[raw,{id:'github:private/not-public'}]},index).size,1);assert.equal(m.metadataIndex({items:[{...raw,canonical_url:'https://github.com/example/wrong'},raw]},index).size,0);assert.equal(m.metadataIndex({items:[{...raw,checked_at:'2026-12-21'}]},index).size,0);
 assert.throws(()=>m.catalogIndex({items:[]}));
 """
         subprocess.run(['node','-e',script],cwd=ROOT,check=True)
