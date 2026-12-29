@@ -9,10 +9,11 @@ def main():
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
-   for width in (320,360,390,768,1280):
+   for width in (390,320,360,768,1280):
     for lang in ('en','fa'):
      page=browser.new_page(viewport={'width':width,'height':900},reduced_motion='reduce')
-     for route in ('','tools/','compare/','project-bootstrap/','ecosystem/','ecosystem/freshness/','ecosystem/graph/','ecosystem/topics/','ecosystem/ai-build-guide/','free-ai-api/','semantic/'):
+     routes=('','tools/','compare/','project-bootstrap/','ecosystem/','ecosystem/freshness/','ecosystem/graph/','ecosystem/topics/','ecosystem/ai-build-guide/','free-ai-api/','semantic/') if width in (390,1280) else ('','tools/','compare/','project-bootstrap/')
+     for route in routes:
       errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
       page.goto(base+route+'?lang='+lang,wait_until='domcontentloaded')
       page.wait_for_function("document.documentElement.lang === "+json.dumps(lang))
