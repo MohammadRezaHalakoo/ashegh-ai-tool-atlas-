@@ -3,15 +3,15 @@
   "scope": "PUBLIC_RECEIPTS_ONLY",
   "note": "Historical receipt evidence at selected recorded revisions only. Labels are recorded observations, not license compliance, security review, model or dependency rights, or runtime testing.",
   "coverage": {
-    "public_catalogue": 2109,
-    "pinned_records": 2075,
-    "pinned_documentation": 2000,
-    "pinned_root_terms": 2074,
-    "single_reported_root_label": 1990,
+    "public_catalogue": 2113,
+    "pinned_records": 2079,
+    "pinned_documentation": 2004,
+    "pinned_root_terms": 2078,
+    "single_reported_root_label": 1994,
     "without_pinned_records": 34
   },
   "receipt_dispositions": {
-    "accepted_receipt_rows": 2155,
+    "accepted_receipt_rows": 2159,
     "conflicting_paths": 0,
     "identity_mismatch": 0,
     "invalid_document_candidates": 0,
@@ -21,8 +21,8 @@
     "negative_or_unknown_disposition": 122,
     "no_valid_pinned_documents": 0,
     "non_catalogue_rows": 613,
-    "receipt_rows": 2923,
-    "receipts": 172,
+    "receipt_rows": 2927,
+    "receipts": 173,
     "rejected_pin_collisions": 0,
     "runtime_scope_rejected": 0
   },
@@ -11594,6 +11594,44 @@
             "path": "LICENSE",
             "url": "https://github.com/blisspixel/deepr/blob/f9e901a691c905063cfe9522c70d8fd1c2236861/LICENSE",
             "blob_sha": "5f87ae95840ca267ea8898192115048ce2e3fcce"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:blitzreels/agent-skills",
+      "source_pin": "2697bc7620388ef353e687d9734faadf13379abd",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_HOSTED_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/blitzreels/agent-skills/blob/2697bc7620388ef353e687d9734faadf13379abd/README.md",
+          "blob_sha": "a5dea58a9a48f09cf782c9aad53c5c243efce638"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/blitzreels/agent-skills/blob/2697bc7620388ef353e687d9734faadf13379abd/LICENSE",
+            "blob_sha": "9f1009af11d1d6a4ffeaf1c3b6447eb04f5b485a"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -33110,6 +33148,44 @@
       "license_compliance": "NOT_RUN"
     },
     {
+      "id": "github:itpartypattaya/reels-montage",
+      "source_pin": "f6ba7c7642a54f1399681fbc35f9e2f63ad427d4",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_HOSTED_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/itpartypattaya/reels-montage/blob/f6ba7c7642a54f1399681fbc35f9e2f63ad427d4/README.md",
+          "blob_sha": "c83396bb5a469083408dde74b288a92722bb7eba"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/itpartypattaya/reels-montage/blob/f6ba7c7642a54f1399681fbc35f9e2f63ad427d4/LICENSE",
+            "blob_sha": "e9eadb6e049160c4f0f6a966bde186cffde7ae1f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
       "id": "github:its-magdy/evalup",
       "source_pin": "0cdcec3cc09e4909796d068c086b2dab5bb553f3",
       "receipt_date": "2026-12-27",
@@ -43976,6 +44052,44 @@
             "path": "LICENSE",
             "url": "https://github.com/mankidev/antialgorithm/blob/71e13cd50228f9191d941e969ed5cb4b3f952224/LICENSE",
             "blob_sha": "c733b8b841f262ede8f722a082b304146098062c"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:manymotions/manus-skills",
+      "source_pin": "d293bbc565a344a0749be81af31ca80aeefb4e73",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_HOSTED_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/manymotions/manus-skills/blob/d293bbc565a344a0749be81af31ca80aeefb4e73/README.md",
+          "blob_sha": "7c8fbddb9cd26b50ca2a9c1c919d9248196e2f27"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/manymotions/manus-skills/blob/d293bbc565a344a0749be81af31ca80aeefb4e73/LICENSE",
+            "blob_sha": "63bc71a01acc53518ff2947a05db59ee6bcd90a7"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
@@ -56984,6 +57098,44 @@
             "path": "LICENSE",
             "url": "https://github.com/plotly/plotly.js/blob/a7d7ccfaeac602dff5180cbeadbb8fd201fbfe29/LICENSE",
             "blob_sha": "13ffac3c942fd6f6e8af7d4e58860bb306db3e2f"
+          }
+        ],
+        "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"
+      },
+      "other_evidence": [],
+      "other_valid_pins": [],
+      "model_dependency_license_scope": "NOT_REVIEWED",
+      "runtime": "NOT_RUN",
+      "security": "NOT_RUN",
+      "license_compliance": "NOT_RUN"
+    },
+    {
+      "id": "github:plugkitco/plugkit-docs",
+      "source_pin": "cf5ddae0d0401c70f4ad7e4e37f9dd8d2376b54e",
+      "receipt_date": "2026-12-29",
+      "receipts": [
+        "PUBLIC_SOURCE_SYNC_INSTAGRAM_HOSTED_MEDIA_2026-12-29.json"
+      ],
+      "documentation": [
+        {
+          "kind": "documentation",
+          "path": "README.md",
+          "url": "https://github.com/plugkitco/plugkit-docs/blob/cf5ddae0d0401c70f4ad7e4e37f9dd8d2376b54e/README.md",
+          "blob_sha": "b7f29a09851df5e36788af7610eaf92a4fe49e58"
+        }
+      ],
+      "root_terms": {
+        "status": "PINNED_ROOT_FILE_RECORDED",
+        "label": "MIT",
+        "reported_labels": [
+          "MIT"
+        ],
+        "files": [
+          {
+            "kind": "root_terms_file",
+            "path": "LICENSE",
+            "url": "https://github.com/plugkitco/plugkit-docs/blob/cf5ddae0d0401c70f4ad7e4e37f9dd8d2376b54e/LICENSE",
+            "blob_sha": "ca0fa5f2e3f7c74b94b8ba9fecc09a156fef6a8b"
           }
         ],
         "scope": "ROOT_FILE_ONLY_NOT_LICENSE_COMPLIANCE"

@@ -629,3 +629,7 @@ Discovery Studio header uses the original approved `04-ashegh-atlas.svg` exact v
 ## 2026-12-29 — Instagram motion/editor documentary intake
 
 Five source-only public references, ten independently byte-matched official README and root terms; public candidate 2,109, prior 2,104 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_INSTAGRAM_MOTION_TOOLS_2026-12-29.json`. Exact hosted CI and Pages verification required.
+
+## 2026-12-29 — Instagram hosted media/editor documentary intake
+
+Four source-only public references, eight independently byte-matched official README and root terms; public candidate 2,113, prior 2,109 entries unchanged. Private reconciliation complete. Separate engine, cloud, dependency and asset terms remain review-gated. No install or runtime, no media copying or generation, and no commercial clearance. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_INSTAGRAM_HOSTED_MEDIA_2026-12-29.json`. Exact hosted CI and Pages verification required.
