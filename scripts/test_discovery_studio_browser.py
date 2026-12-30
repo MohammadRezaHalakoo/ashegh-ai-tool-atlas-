@@ -32,6 +32,11 @@ def main():
       p.add_script_tag(path=axe);violations=p.evaluate("async()=> (await axe.run(document.querySelector('#atlas-studio-shell'),{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.filter(v=>v.impact==='critical'||v.impact==='serious').map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)}))")
       assert not violations,(width,lang,violations)
      journey=p.locator('.atlas-journey');expect(journey).to_be_visible();journey.scroll_into_view_if_needed()
+     expect(journey.locator('.journey-inline-figure')).to_be_visible();assert journey.locator('.semantic-card').count()==0;assert not journey.locator('.journey-replay-drawer').evaluate('e=>e.open')
+     assert journey.locator('button').count()==2;assert journey.locator('.journey-inline-trace').evaluate('e=>getComputedStyle(e).animationName')=='none'
+     compact_height=journey.bounding_box()['height'];assert compact_height<=340 if width<=680 else compact_height<=320,(width,lang,compact_height)
+     toggle=journey.locator('.ambient-motion-toggle');assert toggle.evaluate('e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44');assert toggle.is_disabled()
+     journey.locator('.journey-replay-drawer>summary').focus();p.keyboard.press('Enter')
      motion=journey.locator('.semantic-card');expect(motion).to_be_visible(timeout=30000)
      motion.locator('[data-control=next]').click();expect(motion).to_have_attribute('data-stage','1')
      motion.locator('[data-control=next]').click();expect(motion).to_have_attribute('data-stage','2')
@@ -46,7 +51,8 @@ def main():
      motion.locator('.semantic-details summary').click();motion.locator('[data-control=reset]').click();expect(motion).to_have_attribute('data-stage','0');motion.locator('.semantic-details summary').click()
      motion.locator('[data-control=play]').click();expect(motion).to_have_attribute('data-stage','4')
      motion.locator('.semantic-details summary').click();motion.locator('[data-control=reset]').click();motion.locator('.semantic-details summary').click()
-     q=p.locator('#intent-query');q.fill('تشخیص گفتار فارسی' if lang=='fa' else 'Persian ASR')
+     journey.locator('.journey-replay-drawer>summary').click();journey.locator('.journey-inline-copy .primary-button').click()
+     q=p.locator('#intent-query');expect(q).to_have_value('RAG');q.fill('تشخیص گفتار فارسی' if lang=='fa' else 'Persian ASR')
      expect(p.locator('#atlas-studio-shell .tool-card').first).to_be_visible(timeout=30000)
      expect(p.locator('#atlas-studio-shell .notice')).to_be_visible()
      assert sum('/data/public_examples.json' in x for x in requests)==1,requests
@@ -68,10 +74,15 @@ def main():
      assert not errors,errors
      p.goto(base+'?view=legacy&lang='+lang);expect(p.locator('#home-guide')).to_be_visible();expect(p.locator('#atlas-studio-shell')).to_be_hidden()
      p.goto(base+'?q=whisper#catalogue');expect(p.locator('#cards article').first).to_be_visible();expect(p.locator('#atlas-studio-shell')).to_be_hidden()
-     rows.append({'width':width,'lang':lang,'lazy_initial':'PASS','search':'PASS','compare':'PASS','graph':'PASS','bootstrap':'PASS','legacy':'PASS','errors':errors});print('PASS',width,lang,flush=True);p.close()
+     rows.append({'width':width,'lang':lang,'lazy_initial':'PASS','search':'PASS','compare':'PASS','graph':'PASS','bootstrap':'PASS','legacy':'PASS','compactInlineHeight':compact_height,'reducedMotionStatic':'PASS','intentionalReplay':'PASS','errors':errors});print('PASS',width,lang,flush=True);p.close()
    p=browser.new_page(viewport={'width':1280,'height':900},reduced_motion='no-preference')
    p.goto(base)
-   journey=p.locator('.atlas-journey');journey.scroll_into_view_if_needed();motion=journey.locator('.semantic-card');expect(motion).to_be_visible(timeout=30000)
+   journey=p.locator('.atlas-journey');journey.scroll_into_view_if_needed();expect(journey).to_have_attribute('data-ambient-playing','true')
+   trace=journey.locator('.journey-inline-trace');a1=trace.evaluate('e=>getComputedStyle(e).strokeDashoffset');p.wait_for_timeout(450);a2=trace.evaluate('e=>getComputedStyle(e).strokeDashoffset');assert a1!=a2,(a1,a2)
+   toggle=journey.locator('.ambient-motion-toggle');toggle.focus();p.keyboard.press('Enter');expect(journey).to_have_attribute('data-ambient-playing','false');assert toggle.get_attribute('aria-pressed')=='true';p.wait_for_timeout(100);frozen=trace.evaluate('e=>getComputedStyle(e).strokeDashoffset');p.wait_for_timeout(450);assert trace.evaluate('e=>getComputedStyle(e).strokeDashoffset')==frozen
+   p.reload();journey=p.locator('.atlas-journey');journey.scroll_into_view_if_needed();toggle=journey.locator('.ambient-motion-toggle');expect(toggle).to_have_attribute('aria-pressed','true');expect(journey).to_have_attribute('data-ambient-playing','false');toggle.click();expect(journey).to_have_attribute('data-ambient-playing','true')
+   p.set_viewport_size({'width':390,'height':420});p.evaluate("window.scrollTo({top:0,behavior:'instant'})");p.wait_for_function("()=>{let b=document.querySelector('.atlas-journey').getBoundingClientRect();return b.bottom<=0||b.top>=innerHeight}");expect(journey).to_have_attribute('data-ambient-playing','false');p.set_viewport_size({'width':1280,'height':900});journey.scroll_into_view_if_needed();expect(journey).to_have_attribute('data-ambient-playing','true');p.emulate_media(reduced_motion='reduce');expect(journey).to_have_attribute('data-ambient-playing','false');assert journey.locator('.journey-inline-trace').evaluate('e=>getComputedStyle(e).animationName')=='none';p.emulate_media(reduced_motion='no-preference');expect(journey).to_have_attribute('data-ambient-playing','true')
+   journey.locator('.journey-replay-drawer>summary').click();expect(journey).to_have_attribute('data-ambient-playing','false');motion=journey.locator('.semantic-card');expect(motion).to_be_visible(timeout=30000)
    scene=motion.evaluate("""async card=>{const wait=ms=>new Promise(r=>setTimeout(r,ms));const b=card.querySelector('[data-control=play]'),s=card.querySelector('.semantic-frame svg');let initial=s.innerHTML,t0=performance.now(),move=false,elapsed=0;b.click();do{await wait(50);elapsed=performance.now()-t0;move=s.innerHTML!==initial}while(!move&&elapsed<2000);b.click();await wait(120);let paused=s.innerHTML;await wait(500);return {move,elapsed,stable:paused===s.innerHTML}}""")
    assert scene['move'] and scene['elapsed']<=2000 and scene['stable'],scene
    p.locator('#atlas-studio-shell .studio-nav button').nth(2).click();expect(p.locator('.network')).to_be_visible()
@@ -86,7 +97,7 @@ def main():
    relation.locator('[data-control=prev]').click();expect(relation).to_have_attribute('data-stage','2')
    p.locator('.graph-controls button').nth(1).click();expect(p.locator('.network')).to_be_visible()
    browser.close()
-  a.receipt.write_text(json.dumps({'classification':'ACTUAL_PACKAGED_BROWSER_NOT_FIELD_PERFORMANCE','rows':rows,'motion':samples,'semantic_motion':scene},indent=2))
+  a.receipt.write_text(json.dumps({'classification':'ACTUAL_PACKAGED_BROWSER_NOT_FIELD_PERFORMANCE','rows':rows,'motion':samples,'semantic_motion':scene,'ambient_inline':{'pause':'PASS','persistReload':'PASS','offscreen':'PASS','manualReplayDisablesAmbient':'PASS'}},indent=2))
  finally:server.shutdown()
 
 if __name__=='__main__':main()

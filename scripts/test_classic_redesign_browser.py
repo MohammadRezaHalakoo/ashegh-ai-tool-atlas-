@@ -18,7 +18,7 @@ def main():
       page.goto(base+route+'?lang='+lang,wait_until='domcontentloaded')
       page.wait_for_function("document.documentElement.lang === "+json.dumps(lang))
       if route=='':
-       expect(page.locator('.atlas-journey')).to_be_visible();page.locator('.atlas-journey').scroll_into_view_if_needed();motion=page.locator('.atlas-journey .semantic-card');expect(motion).to_be_visible(timeout=30000);motion.locator('[data-control=next]').click();expect(motion).to_have_attribute('data-stage','1')
+       expect(page.locator('.atlas-journey')).to_be_visible();page.locator('.atlas-journey').scroll_into_view_if_needed();page.locator('.journey-replay-drawer>summary').click();motion=page.locator('.atlas-journey .semantic-card');expect(motion).to_be_visible(timeout=30000);motion.locator('[data-control=next]').click();expect(motion).to_have_attribute('data-stage','1')
       elif route=='tools/':expect(page.locator('#cards article').first).to_be_visible()
       elif route=='compare/':expect(page.locator('#compare-submit')).to_be_enabled()
       elif route=='project-bootstrap/':
