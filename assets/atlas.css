@@ -249,6 +249,7 @@ body.browse-only #cards article p,body.catalogue-mode #cards article p{margin:.2
 @media(max-width:680px){body.browse-only #cards,body.catalogue-mode #cards{grid-template-columns:1fr}body.browse-only #cards article,body.catalogue-mode #cards article{padding:.65rem .75rem}}
 
 /* Mobile social navigation and compact progressive lists; desktop layout remains unchanged. */
+.atlas-studio-shell .studio-nav .studio-nav-compact{display:none}
 .atlas-mobile-nav,.atlas-mobile-more,.atlas-compact-more,.atlas-mobile-disclosure>summary{display:none}
 .atlas-mobile-disclosure{display:contents}.atlas-mobile-disclosure-body{display:contents}
 @media(max-width:680px){
@@ -265,7 +266,8 @@ body.atlas-mobile-ready header.top .navlinks{display:none}body.atlas-mobile-read
 body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav{position:fixed;inset:auto 0 0;z-index:45;max-width:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:5px 6px max(5px,env(safe-area-inset-bottom,0px));background:#fffcf6;border-top:1px solid #b9cbbd}
 body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav button{min-width:0;min-height:64px;height:64px;display:flex;flex-flow:column;align-items:center;justify-content:center;gap:3px;padding:4px 2px;border-radius:10px;border:0;white-space:normal;font-size:11px;line-height:1.15;text-align:center;position:relative}
 body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav button>svg{flex:none;width:22px;height:22px}
-body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav button>span{display:grid;place-items:center;min-height:26px;max-width:100%;line-height:13px;overflow-wrap:anywhere}
+body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav .studio-nav-full{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav .studio-nav-compact{display:grid;place-items:center;min-height:26px;max-width:100%;line-height:13px;overflow-wrap:anywhere}
 body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav button.current{background:#dcebdd;color:#1b5039}body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav .nav-count{position:absolute;inset-block-start:2px;inset-inline-end:5px}
 body:is(.atlas-mobile-ready,.home-mode[data-atlas-discovery="true"]) .atlas-guide-shell .atlas-guide-widget{inset-block-end:calc(88px + env(safe-area-inset-bottom,0px))}
 .atlas-mobile-ready .atlas-journey,.atlas-mobile-ready .semantic-card{scroll-margin-block-start:90px}

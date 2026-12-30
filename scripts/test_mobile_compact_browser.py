@@ -8,7 +8,7 @@ def first_paint(browser,base,width,lang):
  p=browser.new_page(viewport={'width':width,'height':930},reduced_motion='reduce')
  errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
  def measure():
-  return p.evaluate("""()=>{let n=document.querySelector('.studio-nav'),g=document.querySelector('.atlas-guide-trigger');let box=e=>{let b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom,position:getComputedStyle(e).position}};return {nav:box(n),guide:box(g),buttons:[...n.querySelectorAll('button')].map(box),overflow:document.documentElement.scrollWidth-innerWidth,ready:document.body.classList.contains('atlas-mobile-ready'),dir:document.documentElement.dir,labels:[...n.querySelectorAll('button>span')].map(e=>({h:e.clientHeight,scroll:e.scrollHeight,w:e.clientWidth,scrollw:e.scrollWidth}))}}""")
+  return p.evaluate("""()=>{let n=document.querySelector('.studio-nav'),g=document.querySelector('.atlas-guide-trigger');let box=e=>{let b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom,position:getComputedStyle(e).position}};return {nav:box(n),guide:box(g),buttons:[...n.querySelectorAll('button')].map(box),overflow:document.documentElement.scrollWidth-innerWidth,ready:document.body.classList.contains('atlas-mobile-ready'),dir:document.documentElement.dir,labels:[...n.querySelectorAll('button>.studio-nav-compact')].map(e=>({h:e.clientHeight,scroll:e.scrollHeight,w:e.clientWidth,scrollw:e.scrollWidth}))}}""")
  def block(r):
   if r.request.resource_type in ('script','font'):r.abort()
   else:r.continue_()
