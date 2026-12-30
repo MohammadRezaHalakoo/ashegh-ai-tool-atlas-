@@ -38,7 +38,7 @@ def first_paint(browser,base,width,lang):
 
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--candidate',type=Path,required=True);ap.add_argument('--receipt',type=Path,required=True);ap.add_argument('--widths',default='320,360,390,768,1280');ap.add_argument('--screens',type=Path);a=ap.parse_args()
- server,base=serve(a.candidate);rows=[];prepaint=[];axe=os.getenv('ATLAS_AXE_PATH')
+ server,base=serve(a.candidate);rows=[];prepaint=[];classic_geometry=[];axe=os.getenv('ATLAS_AXE_PATH')
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
@@ -56,6 +56,28 @@ def main():
        expect(bar).to_be_visible();assert bar.evaluate('e=>getComputedStyle(e).position')=='fixed'
        assert bar.locator('a').evaluate_all('xs=>xs.every(e=>{let r=e.getBoundingClientRect();return r.width>=44&&r.height>=44})')
       else:expect(bar).to_be_hidden()
+      # Actual published package: check the visible classic header and main
+      # wrapper (where present) without changing the existing route assertions.
+      header=p.locator('header.top .nav.wrap');expect(header).to_be_visible()
+      gutters=[{'element':'header',**header.evaluate("e=>({start:parseFloat(getComputedStyle(e).paddingInlineStart),end:parseFloat(getComputedStyle(e).paddingInlineEnd)})")}]
+      main=p.locator('main.wrap:visible')
+      if main.count():
+       gutters.append({'element':'main',**main.first.evaluate("e=>({start:parseFloat(getComputedStyle(e).paddingInlineStart),end:parseFloat(getComputedStyle(e).paddingInlineEnd)})")})
+      target=12 if mobile else 24
+      assert all(x['start']==target and x['end']==target for x in gutters),(route,width,lang,gutters)
+      menu=header.locator('.navlinks');more=header.locator('.atlas-mobile-more')
+      if mobile:
+       expect(menu).to_be_hidden();expect(more).to_have_attribute('aria-expanded','false')
+       more.focus();p.keyboard.press('Enter');expect(menu).to_be_visible();expect(more).to_have_attribute('aria-expanded','true')
+       assert menu.evaluate("e=>getComputedStyle(e).display==='grid'&&getComputedStyle(e).gridTemplateColumns.trim().split(/\\s+/).length===2"),(route,width,lang)
+      else:
+       expect(menu).to_be_visible()
+      links=menu.locator('a:visible').evaluate_all("xs=>xs.map(e=>{let b=e.getBoundingClientRect();return {w:b.width,h:b.height}})")
+      assert links and all(x['w']>=44 and x['h']>=44 for x in links),(route,width,lang,links)
+      assert p.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(width,lang,route,'expanded nav')
+      if mobile:
+       more.focus();p.keyboard.press('Enter');expect(menu).to_be_hidden();expect(more).to_have_attribute('aria-expanded','false')
+      classic_geometry.append({'route':route,'width':width,'lang':lang,'gutters':gutters,'linkRects':links,'expandedMenuColumns':2 if mobile else None,'keyboardToggle':'PASS' if mobile else 'NOT_APPLICABLE'})
      def audit(route):
       assert p.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(width,lang,route)
       assert not errors,(width,lang,route,errors)
@@ -96,6 +118,6 @@ def main():
       nav(route,tab);audit(route)
      print('PASS',width,lang,flush=True);p.close()
    browser.close()
-  a.receipt.write_text(json.dumps({'scope':'packaged public UX, not runtime tools','rows':rows,'prepaint':prepaint},indent=2))
+  a.receipt.write_text(json.dumps({'scope':'packaged public UX, not runtime tools','rows':rows,'prepaint':prepaint,'classicGeometry':classic_geometry},indent=2))
  finally:server.shutdown()
 if __name__=='__main__':main()
