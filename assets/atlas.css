@@ -312,7 +312,7 @@ body:is(.atlas-mobile-ready,.home-mode[data-atlas-discovery="true"]) .atlas-guid
 }
 
 /* Shared classic-route spacing and compact navigation; no change to links or data. */
-header.top .navlinks a{min-height:44px;display:inline-flex;align-items:center}
+header.top .navlinks a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
 @media(max-width:680px){
  .wrap{padding-inline:12px}
  body.atlas-mobile-ready header.top .navlinks.atlas-more-open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:100%}
