@@ -28,8 +28,8 @@ def prepare(stage):
     for name in ('index.html','robots.txt','sitemap.xml'):shutil.copyfile(ROOT/name,stage/name)
 # Match only the established, same-origin atlas.css stylesheet link. Never alter
 # other assets, link targets, page text or pre-existing unrelated query strings.
-CSS_LINK=re.compile(rb'(<link\\b[^>]*?\\brel="stylesheet"[^>]*?\\bhref=")((?:/ashegh-ai-tool-atlas-/|(?:\\.\\./)*)assets/atlas\\.css)(?:\\?v=[0-9a-f]{12,64})?("[^>]*>)')
-CSS_TAG=re.compile(rb'<link\\b[^>]*atlas\\.css[^>]*>')
+CSS_LINK=re.compile(rb'(<link\b[^>]*?\brel="stylesheet"[^>]*?\bhref=")((?:/ashegh-ai-tool-atlas-/|(?:\.\./)*)assets/atlas\.css)(?:\?v=[0-9a-f]{12,64})?("[^>]*>)')
+CSS_TAG=re.compile(rb'<link\b[^>]*atlas\.css[^>]*>')
 PUBLIC_CSS='https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/assets/atlas.css'
 def version_css(original,url,version):
     assert re.fullmatch(rb'[0-9a-f]{12}',version),version
