@@ -4,15 +4,48 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 from test_astro_migration_browser import serve
 
+def first_paint(browser,base,width,lang):
+ p=browser.new_page(viewport={'width':width,'height':930},reduced_motion='reduce')
+ errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+ def measure():
+  return p.evaluate("""()=>{let n=document.querySelector('.studio-nav'),g=document.querySelector('.atlas-guide-trigger');let box=e=>{let b=e.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height,right:b.right,bottom:b.bottom,position:getComputedStyle(e).position}};return {nav:box(n),guide:box(g),buttons:[...n.querySelectorAll('button')].map(box),overflow:document.documentElement.scrollWidth-innerWidth,ready:document.body.classList.contains('atlas-mobile-ready'),dir:document.documentElement.dir}}""")
+ def block(r):
+  if r.request.resource_type in ('script','font'):r.abort()
+  else:r.continue_()
+ try:
+  p.route('**/*',block);p.goto(base+'?lang='+lang,wait_until='load');cold=measure()
+  p.unroute('**/*',block);p.reload(wait_until='load');p.wait_for_function("document.body.classList.contains('atlas-mobile-studio')&&!document.querySelector('.atlas-studio-shell astro-island[ssr]')&&!document.querySelector('astro-island[ssr] .atlas-guide-shell')")
+  p.evaluate('document.fonts.ready');p.wait_for_timeout(150);live=measure()
+  p.route('**/*',block);p.reload(wait_until='load');returning=measure()
+  assert not cold['ready'] and not returning['ready'] and live['ready'],(width,lang,cold,live,returning)
+  for state in [cold,live,returning]:
+   assert state['overflow']==0 and len(state['buttons'])==4 and state['dir']==('rtl' if lang=='fa' else 'ltr'),(width,lang,state)
+   assert all(b['w']>=44 and b['h']>=44 for b in state['buttons']),(width,lang,state)
+   if width<=680:
+    assert state['nav']['position']=='fixed' and abs(state['nav']['bottom']-930)<1,(width,lang,state)
+    q=state['guide'];assert all(q['right']<=b['x'] or q['x']>=b['right'] or q['bottom']<=b['y'] or q['y']>=b['bottom'] for b in state['buttons']),(width,lang,state)
+   else:assert state['nav']['position']=='static',(width,lang,state)
+  if width<=680:
+   for state in [cold,returning]:
+    for key in ['nav','guide']:
+     assert all(abs(state[key][dim]-live[key][dim])<1.1 for dim in ('x','y','w','h')),(width,lang,key,state[key],live[key])
+    for a,b in zip(state['buttons'],live['buttons']):
+     assert all(abs(a[dim]-b[dim])<1.1 for dim in ('x','y','w','h')),(width,lang,a,b)
+  assert not errors,(width,lang,errors)
+  print('PASS prepaint',width,lang,flush=True)
+  return {'width':width,'lang':lang,'cold':cold,'returning':returning,'hydrated':live}
+ finally:p.close()
+
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--candidate',type=Path,required=True);ap.add_argument('--receipt',type=Path,required=True);ap.add_argument('--widths',default='320,360,390,768,1280');ap.add_argument('--screens',type=Path);a=ap.parse_args()
- server,base=serve(a.candidate);rows=[];axe=os.getenv('ATLAS_AXE_PATH')
+ server,base=serve(a.candidate);rows=[];prepaint=[];axe=os.getenv('ATLAS_AXE_PATH')
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
    for width in map(int,a.widths.split(',')):
     mobile=width<=680
     for lang in ['fa','en']:
+     prepaint.append(first_paint(browser,base,width,lang))
      p=browser.new_page(viewport={'width':width,'height':930},reduced_motion='reduce')
      errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
      def go(route):
@@ -63,6 +96,6 @@ def main():
       nav(route,tab);audit(route)
      print('PASS',width,lang,flush=True);p.close()
    browser.close()
-  a.receipt.write_text(json.dumps({'scope':'packaged public UX, not runtime tools','rows':rows},indent=2))
+  a.receipt.write_text(json.dumps({'scope':'packaged public UX, not runtime tools','rows':rows,'prepaint':prepaint},indent=2))
  finally:server.shutdown()
 if __name__=='__main__':main()
