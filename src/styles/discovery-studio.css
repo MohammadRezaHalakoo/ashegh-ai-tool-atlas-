@@ -91,4 +91,8 @@ html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
 .journey-inline .journey-note{margin:4px 0 0;font-size:11px;line-height:1.5;color:#516b59}
 @media(max-width:540px){.journey-inline{padding:12px;margin-block:1rem 1.4rem}.journey-inline-body{grid-template-columns:minmax(105px,43%) minmax(0,1fr);gap:10px}.journey-inline-figure{padding:4px}.journey-inline-copy p{font-size:12px;line-height:1.65}.journey-inline-copy .primary-button{padding:7px 8px;font-size:12px}.journey-inline .journey-inline-head h2{font-size:1.02rem}}
 @media(prefers-reduced-motion:reduce){.journey-inline-trace,.journey-inline-node rect{animation:none!important}}
+
+/* Native form submission to the independent catalogue; inline preview remains available. */
+.studio-search-submit,.search-clear{min-width:44px;min-height:44px;display:grid;place-items:center;flex:none;border:0;background:transparent;color:inherit;padding:0}
+@media(max-width:680px){.mast-inner,.studio-nav,.main-wrap,.footer-inner{padding-inline:12px}.search-bar{gap:4px;padding-inline:5px}}
 }

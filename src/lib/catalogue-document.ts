@@ -45,6 +45,11 @@ export function catalogueDocument(route:'index.html'|'tools/index.html') {
     .replace("count.textContent=AtlasUX.text('Catalogue unavailable.'","cards.removeAttribute('data-atlas-loading');count.textContent=AtlasUX.text('Catalogue unavailable.'")
     .replace('syncView();\n</script>','window.addEventListener("atlas-react-ready",()=>render());\nsyncView();\n</script>');
   if (!body.includes('atlas-react-ready')) throw new Error('Catalogue init source drift');
+  if(route==='tools/index.html'){
+    const urlWrite="if(url.href!==location.href&&location.protocol!=='file:'){if(push)history.pushState(null,'',url);else history.replaceState(null,'',url);}";
+    if(body.split(urlWrite).length!==2)throw Error('Catalogue filter URL source drift');
+    body=body.replace(urlWrite,urlWrite+"window.dispatchEvent(new Event('atlas-query-changed'));");
+  }
   let head=doc[1];
   if(route==='index.html'){
     const manifest=JSON.parse(readFileSync(resolve(process.cwd(),'data/public_examples.json'),'utf8'));
