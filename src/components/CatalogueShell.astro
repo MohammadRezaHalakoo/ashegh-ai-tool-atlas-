@@ -12,10 +12,26 @@ const {head,className,body}=catalogueDocument(route);
 <head>
 <script is:inline>
 document.documentElement.dataset.atlasUi='1';
+// Only arbitrary result/filter URLs get a dynamic noindex. The unfiltered directory
+// keeps its original source canonical and remains indexable without JavaScript.
+(()=>{
+ const keys=['q','category','sort','license','archive','basis','deployment','platform','page'];
+ function update(){
+  const p=new URLSearchParams(location.search), filtered=keys.some(k=>(p.get(k)||'').trim()!=='');
+  let tag=document.getElementById('atlas-query-robots');
+  if(filtered){if(!tag){tag=document.createElement('meta');tag.id='atlas-query-robots';tag.name='robots';document.head.append(tag)}tag.content='noindex,follow';}
+  else tag?.remove();
+ }
+ update();window.addEventListener('popstate',update);window.addEventListener('atlas-query-changed',update);
+})();
+
 </script>
 <Fragment set:html={head}/>
 <style is:inline>
 #cards[data-atlas-loading]:empty{min-block-size:72vh}
+body.browse-only .wrap{max-width:none;padding-inline:24px}
+body.browse-only #search{min-height:44px}
+@media(max-width:680px){body.browse-only .wrap{padding-inline:12px}}
 </style>
 </head>
 <body class={className}>
