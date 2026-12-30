@@ -26,6 +26,7 @@ jobs:
           node scripts/test_svg_optimizer.mjs
           node --test scripts/test_site_guide.mjs
           node --test scripts/test_discovery_load_gate.mjs
+          python scripts/test_atlas_css_version.py
           npm run typecheck
           python scripts/build_tool_pages.py
           npm run build
