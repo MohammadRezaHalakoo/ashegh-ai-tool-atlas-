@@ -2,9 +2,9 @@
 No network, no private paths, no deployment.
 """
 from pathlib import Path
-import argparse, hashlib, json, shutil
+import argparse, hashlib, json, re, shutil
 import xml.etree.ElementTree as ET
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 ROOT=Path(__file__).resolve().parents[1]
 PAGES_PREFIX='/ashegh-ai-tool-atlas-/'
 OVERLAYS=('index.html','tools/index.html','ecosystem/graph/index.html')
@@ -26,6 +26,25 @@ def prepare(stage):
     for name in SEMANTIC:shutil.copyfile(ROOT/'semantic'/name,stage/'semantic'/name)
     if (ROOT/'semantic/runtime').exists():shutil.copytree(ROOT/'semantic/runtime',stage/'semantic/runtime')
     for name in ('index.html','robots.txt','sitemap.xml'):shutil.copyfile(ROOT/name,stage/name)
+# Match only the established, same-origin atlas.css stylesheet link. Never alter
+# other assets, link targets, page text or pre-existing unrelated query strings.
+CSS_LINK=re.compile(rb'(<link\\b[^>]*?\\brel="stylesheet"[^>]*?\\bhref=")((?:/ashegh-ai-tool-atlas-/|(?:\\.\\./)*)assets/atlas\\.css)(?:\\?v=[0-9a-f]{12,64})?("[^>]*>)')
+CSS_TAG=re.compile(rb'<link\\b[^>]*atlas\\.css[^>]*>')
+PUBLIC_CSS='https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/assets/atlas.css'
+def version_css(original,url,version):
+    assert re.fullmatch(rb'[0-9a-f]{12}',version),version
+    original_tags=[m.group(0) for m in CSS_LINK.finditer(original)]
+    assert len(original_tags)==len(CSS_TAG.findall(original)),('stylesheet source drift',url)
+    def replace(m):
+        assert urljoin(url,m.group(2).decode('ascii'))==PUBLIC_CSS,('stylesheet target drift',url)
+        return m.group(1)+m.group(2)+b'?v='+version+m.group(3)
+    updated=CSS_LINK.sub(replace,original)
+    matches=list(CSS_LINK.finditer(updated))
+    assert len(matches)==len(original_tags),url
+    assert all(b'?v='+version+b'"' in m.group(0) for m in matches),url
+    tags=iter(original_tags)
+    assert CSS_LINK.sub(lambda m:next(tags),updated)==original,('non-stylesheet byte drift',url)
+    return updated,len(matches)
 def overlay(stage):
     before=snapshot(stage)
     dist=ROOT/'dist'
@@ -61,16 +80,22 @@ def overlay(stage):
     # verifies original bytes by removing exactly the injected tag.
     marker=b'<script src="/ashegh-ai-tool-atlas-/assets/atlas-mobile-compact.js" defer></script>'
     nav_touched=0
+    css_digest=digest(stage/'assets/atlas.css');css_version=css_digest[:12].encode('ascii')
+    css_pages=0;css_links=0;css_skipped=[]
     for url in urls:
         u=urlparse(url);rel=u.path[len(PAGES_PREFIX):]
         if not rel or rel.endswith('/'):rel+='index.html'
         p=stage/rel;original=p.read_bytes()
         assert marker not in original and original.count(b'</body>')==1,rel
-        modified=original.replace(b'</body>',marker+b'</body>')
-        assert modified.replace(marker,b'',1)==original and modified.count(marker)==1,rel
+        styled,link_count=version_css(original,url,css_version)
+        if link_count:css_pages+=1;css_links+=link_count
+        else:css_skipped.append(rel)
+        modified=styled.replace(b'</body>',marker+b'</body>')
+        assert modified.replace(marker,b'',1)==styled and modified.count(marker)==1,rel
         p.write_bytes(modified);nav_touched+=1
     assert nav_touched==len(urls)
-    receipt={'navigation_only_html':nav_touched,'navigation_only_marker_sha256':hashlib.sha256(marker).hexdigest(),'status':'LOCAL_PACKAGE_PARITY' ,'public_rows':len(rows),'unique_sitemap_urls':len(urls),'preserved_files':len(before)-len(changed),'changed':{k:{'before':before[k],'after':after[k]} for k in sorted(changed)},'compiled_assets':{k:{'sha256':after[k],'bytes':(stage/k).stat().st_size} for k in sorted(additions)},'semantic_runtime_present':(stage/'semantic/runtime').is_dir()}
+    assert css_pages+len(css_skipped)==len(urls) and css_pages>0
+    receipt={'navigation_only_html':nav_touched,'shared_css_sha256':css_digest,'shared_css_version':css_version.decode('ascii'),'shared_css_versioned_pages':css_pages,'shared_css_versioned_links':css_links,'shared_css_skipped_pages':css_skipped,'navigation_only_marker_sha256':hashlib.sha256(marker).hexdigest(),'status':'LOCAL_PACKAGE_PARITY' ,'public_rows':len(rows),'unique_sitemap_urls':len(urls),'preserved_files':len(before)-len(changed),'changed':{k:{'before':before[k],'after':after[k]} for k in sorted(changed)},'compiled_assets':{k:{'sha256':after[k],'bytes':(stage/k).stat().st_size} for k in sorted(additions)},'semantic_runtime_present':(stage/'semantic/runtime').is_dir()}
     print(json.dumps(receipt,indent=2))
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
