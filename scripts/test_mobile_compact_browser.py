@@ -69,7 +69,7 @@ def main():
      if mobile:
       assert studio.evaluate('e=>getComputedStyle(e).position')=='fixed';assert studio.locator('button').evaluate_all('xs=>xs.every(e=>{let q=e.getBoundingClientRect();return q.width>=44&&q.height>=44})')
       assert p.evaluate("()=>{let g=document.querySelector('.atlas-guide-trigger').getBoundingClientRect();return [...document.querySelectorAll('.studio-nav button')].every(e=>{let b=e.getBoundingClientRect();return g.right<=b.left||g.left>=b.right||g.bottom<=b.top||g.top>=b.bottom})}")
-     j=p.locator('.atlas-journey');j.scroll_into_view_if_needed();motion=j.locator('.semantic-card');expect(motion).to_be_visible(timeout=30000);motion.locator('[data-control=next]').click();expect(motion).to_have_attribute('data-stage','1');audit('')
+     j=p.locator('.atlas-journey');j.scroll_into_view_if_needed();j.locator('.journey-replay-drawer>summary').click();motion=j.locator('.semantic-card');expect(motion).to_be_visible(timeout=30000);motion.locator('[data-control=next]').click();expect(motion).to_have_attribute('data-stage','1');audit('')
      nav('tools/','discover');cards=p.locator('#cards article');expect(cards).to_have_count(24,timeout=30000);expect(p.locator('#cards article:visible')).to_have_count(8 if mobile else 24)
      first=cards.first.locator('h3').inner_text();audit('tools/')
      if mobile:
