@@ -14,7 +14,7 @@ class ClassicSpacingContract(unittest.TestCase):
     def test_existing_mobile_disclosure_remains_gated(self):
         self.assertIn('body.atlas-mobile-ready header.top .navlinks{display:none}', CSS)
         self.assertIn('body.atlas-mobile-ready header.top .navlinks.atlas-more-open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))', CSS)
-        self.assertIn('header.top .navlinks a{min-height:44px;display:inline-flex;align-items:center}', CSS)
+        self.assertIn('header.top .navlinks a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}', CSS)
     def test_classic_routes_use_shared_stylesheet(self):
         for path in ('index.html','tools/index.html','compare/index.html','project-bootstrap/index.html','ecosystem/index.html'):
             with self.subTest(path=path):
