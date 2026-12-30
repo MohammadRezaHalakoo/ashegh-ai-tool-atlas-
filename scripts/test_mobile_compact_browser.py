@@ -1,5 +1,5 @@
 """Public packaged mobile UI evidence: original page state and source records retained."""
-import argparse,json,os
+import argparse,hashlib,json,os
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 from test_astro_migration_browser import serve
@@ -38,7 +38,7 @@ def first_paint(browser,base,width,lang):
 
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--candidate',type=Path,required=True);ap.add_argument('--receipt',type=Path,required=True);ap.add_argument('--widths',default='320,360,390,768,1280');ap.add_argument('--screens',type=Path);a=ap.parse_args()
- server,base=serve(a.candidate);rows=[];prepaint=[];classic_geometry=[];axe=os.getenv('ATLAS_AXE_PATH')
+ server,base=serve(a.candidate);rows=[];prepaint=[];classic_geometry=[];css_version=hashlib.sha256((a.candidate/'assets/atlas.css').read_bytes()).hexdigest()[:12];css_pins=[];axe=os.getenv('ATLAS_AXE_PATH')
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu'])
@@ -50,6 +50,9 @@ def main():
      errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
      def go(route):
       p.goto(base+route+'?lang='+lang,wait_until='domcontentloaded');expect(p.locator('body')).to_have_class(__import__('re').compile('atlas-mobile-ready'),timeout=30000)
+      pins=p.evaluate("""()=>[...document.querySelectorAll('link[rel="stylesheet"]')].map(e=>new URL(e.href)).filter(u=>u.pathname.endsWith('/assets/atlas.css')).map(u=>({path:u.pathname,query:u.search}))""")
+      assert pins and all(x['path']=='/ashegh-ai-tool-atlas-/assets/atlas.css' and x['query']=='?v='+css_version for x in pins),(route,width,lang,pins)
+      css_pins.append({'route':route,'width':width,'lang':lang,'links':pins})
      def nav(route,tab):
       go(route);bar=p.locator('.atlas-mobile-nav');expect(bar.locator('a')).to_have_count(4);expect(bar.locator('a[aria-current=page]')).to_have_count(1);expect(bar.locator('a[aria-current=page]')).to_have_attribute('data-mobile-tab',tab)
       if mobile:
@@ -118,6 +121,6 @@ def main():
       nav(route,tab);audit(route)
      print('PASS',width,lang,flush=True);p.close()
    browser.close()
-  a.receipt.write_text(json.dumps({'scope':'packaged public UX, not runtime tools','rows':rows,'prepaint':prepaint,'classicGeometry':classic_geometry},indent=2))
+  a.receipt.write_text(json.dumps({'scope':'packaged public UX, not runtime tools','rows':rows,'prepaint':prepaint,'classicGeometry':classic_geometry,'sharedStylesheetVersion':css_version,'sharedStylesheetPins':css_pins},indent=2))
  finally:server.shutdown()
 if __name__=='__main__':main()
