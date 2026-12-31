@@ -96,3 +96,15 @@ html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
 .studio-search-submit,.search-clear{min-width:44px;min-height:44px;display:grid;place-items:center;flex:none;border:0;background:transparent;color:inherit;padding:0}
 @media(max-width:680px){.mast-inner,.studio-nav,.main-wrap,.footer-inner{padding-inline:12px}.search-bar{gap:4px;padding-inline:5px}}
 }
+
+/* Stagger whole phrases rather than splitting Persian glyphs or hiding SSR text. */
+.studio-title-stagger .title-phrase{display:inline-block;max-inline-size:100%;vertical-align:baseline}
+@media (prefers-reduced-motion:no-preference){
+ .studio-title-stagger .title-phrase{animation:atlas-title-settle .22s ease-out both}
+ .studio-title-stagger .title-phrase:last-child{animation-delay:.06s}
+}
+@keyframes atlas-title-settle{from{transform:translateY(2px)}to{transform:none}}
+
+@media (max-width:768px){.mast-inner,.studio-nav,.main-wrap,.footer-inner{padding-inline:12px}}
+/* Explicit scope: shell content gutters, not the fixed mobile nav's guide slot. */
+@media(max-width:768px){#atlas-studio-shell .main-wrap,#atlas-studio-shell .mast-inner,#atlas-studio-shell .footer-inner{padding-inline:12px}}

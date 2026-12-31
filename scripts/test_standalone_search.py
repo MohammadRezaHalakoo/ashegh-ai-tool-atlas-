@@ -14,7 +14,7 @@ def main():
  try:
   with sync_playwright() as pw:
    browser=pw.chromium.launch(executable_path=os.getenv('ATLAS_CHROMIUM'),args=['--no-sandbox'])
-   for width in (320,360,390,768,1280):
+   for width in (320,360,390,767,768,769,1280):
     for lang in ('fa','en'):
      p=browser.new_page(viewport={'width':width,'height':900},reduced_motion='reduce')
      errors=[];external=[];model=[];p.on('pageerror',lambda e:errors.append(str(e)));p.on('request',lambda r:(external.append(r.url) if not r.url.startswith(base) else None,model.append(r.url) if ('tinyasr.wasm' in r.url or '.tzf' in r.url) else None))
@@ -22,7 +22,7 @@ def main():
      expect(p.locator('form[role=search] #intent-query')).to_be_visible()
      root_gutter=p.locator('.main-wrap').evaluate('e=>parseFloat(getComputedStyle(e).paddingInlineStart)')
      hit=p.locator('.studio-search-submit').evaluate('e=>Math.min(e.getBoundingClientRect().width,e.getBoundingClientRect().height)')
-     assert root_gutter==(12 if width<=680 else 24) and hit>=44,(width,root_gutter,hit)
+     assert root_gutter==(12 if width<=768 else 24) and hit>=44,(width,root_gutter,hit)
      q=p.locator('#intent-query');q.fill('Whisper');expect(p.locator('#atlas-studio-shell .tool-card').first).to_be_visible(timeout=30000)
      if lang=='fa':q.press('Enter')
      else:p.locator('.studio-search-submit').click()
@@ -37,7 +37,7 @@ def main():
      assert p.locator('link[rel=canonical]').get_attribute('href')=='https://mohammadrezahalakoo.github.io/ashegh-ai-tool-atlas-/tools/'
      result_gutter=p.locator('main.wrap').evaluate('e=>parseFloat(getComputedStyle(e).paddingInlineStart)')
      result_hit=p.locator('#search').evaluate('e=>Math.min(e.getBoundingClientRect().width,e.getBoundingClientRect().height)')
-     assert result_gutter==(12 if width<=680 else 24) and result_hit>=44,(width,result_gutter,result_hit)
+     assert result_gutter==(12 if width<=768 else 24) and result_hit>=44,(width,result_gutter,result_hit)
      assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
      p.reload();expect(p.locator('#cards .card').first).to_be_visible(timeout=30000);assert p.locator('#search').input_value()=='Whisper'
      opts=p.locator('#category option').evaluate_all('(xs)=>xs.map(x=>x.value).filter(Boolean)')

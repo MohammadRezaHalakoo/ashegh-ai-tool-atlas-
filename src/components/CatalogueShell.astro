@@ -29,6 +29,8 @@ document.documentElement.dataset.atlasUi='1';
 <Fragment set:html={head}/>
 <style is:inline>
 #cards[data-atlas-loading]:empty{min-block-size:72vh}
+/* Explicit results-route gutter contract; compact controls keep their own breakpoints. */
+@media (max-width:768px){body.browse-only header.top .nav.wrap,body.browse-only main.wrap{padding-inline:12px}}
 body.browse-only .wrap{max-width:none;padding-inline:24px}
 body.browse-only #search{min-height:44px}
 @media(max-width:680px){body.browse-only .wrap{padding-inline:12px}}
