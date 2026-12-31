@@ -106,3 +106,5 @@ html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
 @keyframes atlas-title-settle{from{transform:translateY(2px)}to{transform:none}}
 
 @media (max-width:768px){.mast-inner,.studio-nav,.main-wrap,.footer-inner{padding-inline:12px}}
+/* Explicit scope: shell content gutters, not the fixed mobile nav's guide slot. */
+@media(max-width:768px){#atlas-studio-shell .main-wrap,#atlas-studio-shell .mast-inner,#atlas-studio-shell .footer-inner{padding-inline:12px}}
