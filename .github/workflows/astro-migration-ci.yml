@@ -66,6 +66,8 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_mobile_compact_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-mobile-compact-receipt.json
+      - name: Mobile settings disclosure, keyboard, and blocked-storage locale
+        run: python scripts/test_discovery_settings_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-discovery-settings-receipt.json
       - name: Bilingual compact comparison-reference guides
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js

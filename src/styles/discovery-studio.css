@@ -108,3 +108,19 @@ html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
 @media (max-width:768px){.mast-inner,.studio-nav,.main-wrap,.footer-inner{padding-inline:12px}}
 /* Explicit scope: shell content gutters, not the fixed mobile nav's guide slot. */
 @media(max-width:768px){#atlas-studio-shell .main-wrap,#atlas-studio-shell .mast-inner,#atlas-studio-shell .footer-inner{padding-inline:12px}}
+
+/* Compact mobile disclosure; primary navigation and footer remain unchanged. */
+@scope (.atlas-studio-shell){
+.studio-settings{display:none;position:relative;flex:none}
+.studio-settings summary{display:grid;place-items:center;width:44px;min-height:44px;list-style:none;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--forest);cursor:pointer}
+.studio-settings summary::-webkit-details-marker{display:none}
+.studio-settings summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.studio-settings[open]>summary{background:#e9f1e3;border-color:#a8bda8}
+.studio-settings-panel{position:absolute;inset-block-start:calc(100% + 6px);inset-inline-end:0;inline-size:min(260px,calc(100vw - 24px));max-block-size:max(100px,calc(100dvh - 154px));overflow:auto;overscroll-behavior:contain;padding:6px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 22px #172e2924;z-index:50}
+.studio-settings-panel nav{display:grid;gap:2px;margin:0;padding:0}
+.studio-settings-panel :is(a,button){min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 10px;text-decoration:none;color:var(--ink);background:transparent;border:0;border-radius:7px;text-align:start;white-space:normal;font-size:13px;line-height:1.4}
+.studio-settings-panel button{width:100%;border-bottom:1px solid var(--line);font-weight:650}
+.studio-settings-panel :is(a,button):hover{background:#eff4ea}
+.studio-settings-panel :is(a,button):focus-visible{outline-offset:0}
+@media(max-width:768px){.masthead .lang-button{display:none}.studio-settings{display:block}}
+}
