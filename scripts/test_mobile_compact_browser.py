@@ -66,7 +66,8 @@ def main():
       main=p.locator('main.wrap:visible')
       if main.count():
        gutters.append({'element':'main',**main.first.evaluate("e=>({start:parseFloat(getComputedStyle(e).paddingInlineStart),end:parseFloat(getComputedStyle(e).paddingInlineEnd)})")})
-      target=12 if mobile else 24
+      # Tools shell has the owner 768px gutter boundary; its navigation compactness still uses 680px.
+      target=12 if width<=(768 if route=='tools/' else 680) else 24
       assert all(x['start']==target and x['end']==target for x in gutters),(route,width,lang,gutters)
       menu=header.locator('.navlinks');more=header.locator('.atlas-mobile-more')
       if mobile:

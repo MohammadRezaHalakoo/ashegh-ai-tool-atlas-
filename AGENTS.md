@@ -670,3 +670,7 @@ Existing public Discovery Studio only, based on `732d1fb2e890ff3f859f7ff9db0d8f4
 
 ## 2026-12-31 — Exact tablet search boundary acceptance
 PR214 head `76b733909a825c5a557dd5c8c3b092b13be05be9` hosted run 52951971030 failed the old standalone-search assertion: `(768, 12, 44)`. Owner contract is 12px at ≤768, 24px at ≥769. Apply the same explicit content-only gutter to existing standalone search results route, preserve all original navigation, filter, search, reload/back, semantic, link, privacy and hit-target assertions; add 767/768/769 checks in both languages. Local TypeScript, Astro build, official package parity, 14 full search layouts (axe 4.14.1) and 20 title layouts plus 2 no-JS fallbacks all passed. New hosted CI pending; no deployment claim.
+
+
+## 2026-12-31 — Results header gutter parity
+PR214 head `362f7d5fc2a616b5b0a5f465109b1be9dc427e9e`, run 52953176288 failed compact browser step for tools/ at 768px: header 24/24 but main 12/12. Scoped the same 768px results content gutter to its header, left navigation compactness at 680px, and assert the correct route-specific gutter on header and main. All old navigation, hit-size, menu, privacy, accessibility and geometry assertions remain. Local exact build and package, all 10 full compact/prepaint width-language cases, 14 full standalone search layouts (axe4.14.1), 20 title tests + 2 no-JS and 6 independent both-side header/main boundary checks at 767/768/769 passed. Hosted rerun pending; no deployment claim.
