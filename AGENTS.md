@@ -666,3 +666,7 @@ PR212 merge 1376a6a67397e85bdd86c46391925b74ecdc7190 / Pages 52814900406 served 
 
 ## 2026-12-31 — Bilingual title motion candidate
 Existing public Discovery Studio only, based on `732d1fb2e890ff3f859f7ff9db0d8f44e1f7d800`. The original English and Persian title text is retained in two whole phrases; 60 ms staggering and 2 px transform settle in 220 ms. No opacity, character splitting, external asset, dependency or data change. Reduced motion is static; 12 px mobile/tablet (<=768), 24 px desktop. Local TypeScript and Astro three-page build passed. Cloud transport disconnected before package/browser acceptance; repeat on hosted CI and focused browser test before release. Rollback: revert this scoped PR. No live claim.
+
+
+## 2026-12-31 — Exact tablet search boundary acceptance
+PR214 head `76b733909a825c5a557dd5c8c3b092b13be05be9` hosted run 52951971030 failed the old standalone-search assertion: `(768, 12, 44)`. Owner contract is 12px at ≤768, 24px at ≥769. Apply the same explicit content-only gutter to existing standalone search results route, preserve all original navigation, filter, search, reload/back, semantic, link, privacy and hit-target assertions; add 767/768/769 checks in both languages. Local TypeScript, Astro build, official package parity, 14 full search layouts (axe 4.14.1) and 20 title layouts plus 2 no-JS fallbacks all passed. New hosted CI pending; no deployment claim.
