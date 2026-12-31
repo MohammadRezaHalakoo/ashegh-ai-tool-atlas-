@@ -17,13 +17,13 @@ def main():
      details=page.locator('.studio-settings');summary=details.locator('summary');desktop=page.locator('.masthead .lang-button');expect(details).not_to_have_attribute('open','')
      assert page.evaluate('document.documentElement.scrollWidth===innerWidth')
      if width<=768:
-      expect(summary).to_be_visible();expect(desktop).to_be_hidden();expect(summary).to_have_attribute('aria-label','منو و زبان' if lang=='fa' else 'More and language');summary.focus();page.keyboard.press('Enter');expect(details).to_have_attribute('open','');panel=details.locator('.studio-settings-panel');expect(panel).to_be_visible();box=summary.bounding_box();pb=panel.bounding_box();assert box['width']>=44 and box['height']>=44 and pb['x']>=-.5 and pb['x']+pb['width']<=width+.5
+      expect(summary).to_be_visible();expect(desktop).to_be_hidden();expect(summary).to_have_attribute('aria-label','تنظیمات و پیوندها' if lang=='fa' else 'Settings and links');summary.focus();page.keyboard.press('Enter');expect(details).to_have_attribute('open','');panel=details.locator('.studio-settings-panel');expect(panel).to_be_visible();box=summary.bounding_box();pb=panel.bounding_box();assert box['width']>=44 and box['height']>=44 and pb['x']>=-.5 and pb['x']+pb['width']<=width+.5
       links=panel.locator('nav a');expect(links).to_have_count(9)
       for link in links.all():
        assert link.get_attribute('href').endswith('?lang='+lang);assert link.bounding_box()['height']>=44
       page.keyboard.press('Escape');expect(details).not_to_have_attribute('open','');expect(summary).to_be_focused()
       summary.click();page.locator('.mast-inner .brand').click();expect(details).not_to_have_attribute('open','')
-      summary.click();panel.locator('button').click();other='en' if lang=='fa' else 'fa';expect(details).not_to_have_attribute('open','');expect(summary).to_be_focused();assert page.evaluate('document.documentElement.lang')==other and 'lang='+other in page.url
+      summary.click();panel.locator('.studio-settings-lang').click();other='en' if lang=='fa' else 'fa';expect(details).not_to_have_attribute('open','');expect(summary).to_be_focused();assert page.evaluate('document.documentElement.lang')==other and 'lang='+other in page.url
       summary.click();page.set_viewport_size({'width':1280,'height':740});expect(details).not_to_have_attribute('open','');page.set_viewport_size({'width':width,'height':740});expect(details).not_to_have_attribute('open','')
       page.reload();expect(details).not_to_have_attribute('open','');assert page.evaluate('document.documentElement.lang')==other
      else:
