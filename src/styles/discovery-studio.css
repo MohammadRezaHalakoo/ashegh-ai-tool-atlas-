@@ -124,3 +124,28 @@ html[lang=fa] .atlas-studio-shell .studio-bi [lang=fa]{display:inline}
 .studio-settings-panel :is(a,button):focus-visible{outline-offset:0}
 @media(max-width:768px){.masthead .lang-button{display:none}.studio-settings{display:block}}
 }
+
+/* Discovery Studio only: intentional dark palette, no inversion or theme claim for legacy routes. */
+@scope (.atlas-studio-shell){
+.studio-desktop-settings{display:flex;gap:8px;align-items:center}
+.studio-theme-button{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--forest)}
+@media(max-width:768px){.studio-desktop-settings{display:none}}
+}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell{--ink:#e6f1eb;--muted:#b6c9bf;--forest:#bde4c7;--mint:#b8d7a2;--line:#405a50;--cream:#10241e;--surface:#1a3329;--focus:#a8e8b9;--green:#a6ddbd;color-scheme:dark}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.studio-skip,.masthead,.brand-logo,.lang-button,.studio-theme-button,.search-bar,.surface,.tool-card,.quiet-button,.pagination button,.journey-scene,.journey-stages button,.journey-inline .ambient-motion-toggle){background:var(--surface);border-color:var(--line);color:var(--ink)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.brand,.brand strong,.section-head h1,.journey-scene h3){color:var(--ink)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.brand small,.description,.evidence-edge p,.journey-marker,.journey-note,.journey-inline-copy p,.journey-inline .journey-note,.journey-stages button span){color:var(--muted)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.search-panel,.atlas-journey,.atlas-semantic-journey,.stage-flow li,.notice,.filter-panel select,.graph-controls select,.build-config select,.task-pills button,.icon-select,.tool-monogram,.evidence,.license,.tag,.journey-inline-figure){background:#213d31;color:var(--ink);border-color:var(--line)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.evidence.pinned,.icon-select.selected,.stage-flow li.ref-selected,.task-pills button.active,.journey-stages button[aria-current=step],.studio-settings[open]>summary,.nav-count){background:#355543;color:#e2f4e8;border-color:#6a9679}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.journey-stages button[aria-current=step] span,.kicker,.source-link,.status-live,.text-button,.studio-nav button.current,.journey-replay-drawer>summary,.stage-flow .step-n){color:var(--green)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .hero-text .kicker{color:#d8e9ba}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell :is(.quiet-button,.pagination button,.studio-settings-panel a,.studio-settings-panel button):hover{background:#355543;color:var(--ink)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell footer{background:var(--surface);color:var(--muted)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .network{background:radial-gradient(circle,#405a50 1px,transparent 1px) #172f25;border-color:var(--line)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .semantic-card .semantic-source{color:#a7e8d0}
+@media(max-width:680px){html[data-atlas-studio-theme=dark] body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav{background:#1a3329;border-color:#405a50}html[data-atlas-studio-theme=dark] body:is(.atlas-mobile-studio,.home-mode[data-atlas-discovery="true"]) .atlas-studio-shell .studio-nav button.current{background:#355543;color:#e2f4e8}}
+
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .search-bar input::placeholder{color:var(--muted);opacity:1}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .atlas-voice-row :is(.voice-mic,.voice-secondary,.voice-search-panel,.voice-language select){background:#213d31;border-color:#6a9679;color:var(--ink)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .voice-search-panel :is(h3,p,.voice-language){color:var(--ink)}
+html[data-atlas-studio-theme=dark] .atlas-studio-shell .atlas-voice-row :is(button,select,.voice-search-panel):focus-visible{outline-color:var(--focus)}
