@@ -40,6 +40,10 @@ jobs:
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
         run: python scripts/test_astro_migration_browser.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-browser-receipt.json
+      - name: Graph reviewed-edge filter geometry and reduced-motion
+        env:
+          ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
+        run: python scripts/test_graph_filter_morph.py --candidate "$RUNNER_TEMP/atlas-candidate" --receipt astro-graph-filter-morph-receipt.json
       - name: Persian typography across built public routes
         env:
           ATLAS_AXE_PATH: ${{ runner.temp }}/atlas-qa/node_modules/axe-core/axe.min.js
