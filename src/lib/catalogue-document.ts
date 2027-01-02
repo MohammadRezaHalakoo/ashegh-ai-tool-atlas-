@@ -55,7 +55,7 @@ export function catalogueDocument(route:'index.html'|'tools/index.html') {
     const manifest=JSON.parse(readFileSync(resolve(process.cwd(),'data/public_examples.json'),'utf8'));
     const rows=manifest.items as {id:string,category:string}[];
     if(!Array.isArray(rows)||new Set(rows.map(r=>r.id.toLowerCase())).size!==rows.length)throw Error('Invalid public tool rows for motion dashboard');
-    const count=rows.length,target=3500,remaining=Math.max(target-count,0),categories=new Set(rows.map(r=>r.category)).size;
+    const count=rows.length,target=5100,remaining=Math.max(target-count,0),categories=new Set(rows.map(r=>r.category)).size;
     const esc=(text:string)=>text.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
     const pair=(en:string,fa:string)=>`data-en="${esc(en)}" data-fa="${esc(fa)}">${esc(en)}`;
     const panel=`<section class="atlas-motion-panel" id="atlas-catalogue-progress" aria-labelledby="atlas-progress-heading">

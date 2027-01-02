@@ -541,3 +541,7 @@ Six independently pinned public documentary references added, catalogue candidat
 ## 2026-12-28 — W123 educational interface and notebook documentary sources
 
 Nine independently pinned source-only references, 2,049 public candidate unique IDs and 2,064 sitemap URLs. Eighteen pinned README/root terms byte hashes. Receipt `docs/reviews/PUBLIC_SOURCE_SYNC_WAVE123_2026-12-28.json`. Existing 2,040 public source rows unchanged. Source-specific scope, dependency/data/extension/font/asset/service/license-compliance and runtime NOT_RUN; no private data exported. Local canonical build and 84/84 unittest PASS. Exact hosted CI and live Pages readback required before release. Rollback revert W123.
+
+
+## 2027-01-02 — Public reference coverage target
+Owner raised public catalogue coverage goal to 5,100 unique source references. Update Astro progress denominator, remainder, SVG width and accessible progress contract together with the existing browser expectations. No source records were added or changed. Public count remains data-derived and is not an approval, installation or benchmark. Candidate must pass exact hosted CI and deployed artifact verification before reporting public availability.
