@@ -33,17 +33,21 @@ def main():
                     if preference=='no-preference':expect(visual).to_have_attribute('data-motion-visible','true')
                     else:assert visual.get_attribute('data-motion-visible') is None
                     fill=visual.locator('.atlas-measure-fill')
-                    assert abs(float(fill.get_attribute('width'))-min(len(items)/3500,1)*1000)<.00001
+                    assert abs(float(fill.get_attribute('width'))-min(len(items)/5100,1)*1000)<.00001
                     assert fill.evaluate('(e)=>getComputedStyle(e).animationName')==('none' if preference=='reduce' else 'atlas-measure-reveal')
-                    assert int(progress.get_attribute('value'))==min(len(items),3500)
-                    assert progress.get_attribute('max')=='3500'
+                    assert int(progress.get_attribute('value'))==min(len(items),5100)
+                    assert progress.get_attribute('max')=='5100'
                     assert page.locator('#atlas-motion-count').inner_text().replace(',','')==str(len(items))
                     assert page.locator('#atlas-progress-note').inner_text().count('not a forecast')==1
+                    assert '5,100' in page.locator('#atlas-progress-note').inner_text()
+                    assert f'{max(5100-len(items),0):,}' in page.locator('#atlas-progress-note').inner_text()
                     assert not page.locator('#cards article').count()
                     no_overflow()
                     page.locator('#atlas-lang').focus();page.keyboard.press('Enter')
                     expect(page.locator('html')).to_have_attribute('dir','rtl')
                     assert 'پیش‌بینی' in page.locator('#atlas-progress-note').inner_text()
+                    assert '5100' in page.locator('#atlas-progress-note').inner_text()
+                    assert str(max(5100-len(items),0)) in page.locator('#atlas-progress-note').inner_text()
                     no_overflow()
                     page.goto(url+'tools/index.html')
                     expect(page.locator('#cards article')).to_have_count(24)
